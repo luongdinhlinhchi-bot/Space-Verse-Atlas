@@ -13,11 +13,39 @@
      "type": "university",
      "research": "Kỹ thuật hàng không vũ trụ, vệ tinh nhỏ.",
      "url": "https://www.rtu.lv",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.rtu.lv",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Viện đã đổi tên thành Viện Hàng không, Kỹ thuật Vũ trụ và Giao thông; hai trang của RTU ghi hai người lãnh đạo khác nhau, nên ghi cả hai.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo viện",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Riga Technical University",
+       "topics": "Đào tạo kỹ sư hàng không và hệ thống hàng không vũ trụ; vật liệu thông minh và chế tạo bồi đắp, quản lý và bảo vệ nhiệt; dự án Astro Pi của ESA; tên lửa và khí cầu tầng bình lưu của sinh viên.",
+       "url": "https://latviaspace.gov.lv/en/directory/rtu-institute-of-aeronautics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilmārs Blumbergs",
+          "role": "Phó giáo sư; giám đốc Viện Hàng không (AERTI, theo trang cũ)",
+          "url": "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+         },
+         {
+          "name": "Aleksejs Klokovs",
+          "role": "Quyền giám đốc viện sau tái cấu trúc (trang ASETI)",
+          "url": "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
