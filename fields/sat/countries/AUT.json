@@ -48,11 +48,40 @@
      "type": "institute",
      "research": "Chế tạo từ kế và máy tính bay cho vệ tinh, đo laser vệ tinh.",
      "url": "https://www.oeaw.ac.at/iwf",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.oeaw.ac.at/iwf",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo bổ nhiệm và trang ảnh sự kiện của viện; viện có khoảng 100 người, trang Team chưa lấy.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ÖAW",
+       "topics": "Thiết bị bay (từ kế cho BepiColombo, SMILE), plasma không gian, khí quyển hành tinh và ngoại hành tinh, trạm đo khoảng cách laser vệ tinh Lustbühel.",
+       "url": "https://www.oeaw.ac.at/en/iwf/institute/this-is-us",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christiane Helling",
+          "role": "Giám đốc viện; giáo sư (TU Graz)",
+          "url": "https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space"
+         }
+        ],
+        "external": [
+         {
+          "name": "Wolfgang Baumjohann",
+          "role": "Giám đốc danh dự (nghỉ hưu)",
+          "url": "https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space"
+         }
+        ],
+        "sources": [
+         "https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

@@ -57,11 +57,34 @@
      "type": "institute",
      "research": "Vệ tinh nhỏ (AISSat, NorSat), theo dõi tàu biển từ vũ trụ.",
      "url": "https://www.ffi.no",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ffi.no",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin của FFI và hồ sơ diễn giả.",
+     "units": [
+      {
+       "name": "Mảng vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FFI",
+       "topics": "Vi vệ tinh giám sát hàng hải (chuỗi NorSat, AISSat), vệ tinh quân sự, radar xuyên đất RIMFAX trên xe tự hành Perseverance.",
+       "url": "https://www.ffi.no/en/news/space-scouts",
+       "researchers": {
+        "people": [
+         {
+          "name": "Richard Olsen",
+          "role": "Giám đốc nghiên cứu Vũ trụ (Director of Research, Space)",
+          "url": "https://www.ffi.no/en/news/it-was-like-turning-on-the-light"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ffi.no/en/news/it-was-like-turning-on-the-light"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

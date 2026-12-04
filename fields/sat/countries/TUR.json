@@ -70,11 +70,34 @@
      "type": "university",
      "research": "Vệ tinh nano (ITUpSAT, BeEagleSat), thử nghiệm vũ trụ.",
      "url": "https://www.itu.edu.tr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.itu.edu.tr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang giới thiệu phòng thí nghiệm (2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo USTTL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "İstanbul Teknik Üniversitesi",
+       "topics": "Vệ tinh nano đầu tiên của Thổ Nhĩ Kỳ ITUpSAT1 và các CubeSat tiếp theo (ASELSAT, BeEagleSat), buồng nhiệt chân không, trạm mặt đất, động cơ đẩy cho vệ tinh nhỏ.",
+       "url": "https://usttl.itu.edu.tr/en/about/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alim Rüstem Aslan",
+          "role": "Giáo sư; nhà sáng lập và trưởng phòng thí nghiệm",
+          "url": "https://akademi.itu.edu.tr/en/aslanr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://akademi.itu.edu.tr/en/aslanr/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

@@ -13,11 +13,39 @@
      "type": "institute",
      "research": "Thiết bị bay, viễn thám vệ tinh, điều khiển vệ tinh.",
      "url": "https://www.space.bas.bg",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.space.bas.bg",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin Tân Hoa xã (04/2026). Một tin BTA khác gọi Kamen Iliev là viện trưởng; chưa rõ tin nào mới hơn.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Space Research and Technology Institute",
+       "topics": "Viện nghiên cứu vũ trụ Bulgaria: thiết bị bay, viễn thám và GIS, theo dõi không gian, hợp tác với ESA, NASA và Trung Quốc.",
+       "url": "https://www.space.bas.bg",
+       "researchers": {
+        "people": [
+         {
+          "name": "Georgi Zhelev",
+          "role": "Giáo sư; viện trưởng",
+          "url": "https://www.bta.bg/en/news/1179302-bulgarian-academy-of-sciences-plovdiv-regional-administration-join-efforts-to-e"
+         },
+         {
+          "name": "Georgi Sotirov",
+          "role": "Quyền thư ký khoa học",
+          "url": "https://www.bta.bg/en/news/1179302-bulgarian-academy-of-sciences-plovdiv-regional-administration-join-efforts-to-e"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bta.bg/en/news/1179302-bulgarian-academy-of-sciences-plovdiv-regional-administration-join-efforts-to-e"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

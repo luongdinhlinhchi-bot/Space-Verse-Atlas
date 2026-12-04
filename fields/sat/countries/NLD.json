@@ -194,11 +194,44 @@
      "type": "institute",
      "research": "Thiết bị quang học cho vệ tinh quan sát Trái Đất và khoa học (TROPOMI), truyền thông quang học vệ tinh.",
      "url": "https://www.tno.nl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.tno.nl",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Our People của TNO (2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và đầu mối",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TNO",
+       "topics": "Thiết bị quang cho quan sát Trái Đất (TROPOMI), liên lạc laser vệ tinh, thiết bị thiên văn mặt đất, chế tạo và hiệu chuẩn tải trọng.",
+       "url": "https://tno.nl/en/sustainable/space",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kees Buijsrogge",
+          "role": "Giám đốc Space & Scientific Instrumentation",
+          "url": "https://tno.nl/en/about-tno/our-people/andy-court"
+         },
+         {
+          "name": "Ton Maree",
+          "role": "Phát triển kinh doanh cấp cao",
+          "url": "https://tno.nl/en/about-tno/our-people/andy-court"
+         },
+         {
+          "name": "Andy Court",
+          "role": "Quản lý dự án EU (tiến sĩ vật lý)",
+          "url": "https://tno.nl/en/about-tno/our-people/andy-court"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tno.nl/en/about-tno/our-people/andy-court"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -216,11 +249,59 @@
      "type": "institute",
      "research": "Kỹ thuật hệ thống vũ trụ, thử nghiệm vật liệu và cấu trúc vệ tinh, ứng dụng quan sát Trái Đất.",
      "url": "https://www.nlr.org",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.nlr.org",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo các tin của NLR (2025–2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và mảng vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NLR",
+       "topics": "Trung tâm hàng không vũ trụ Hà Lan (hơn 1.000 người): thiết kế vệ tinh, tải trọng và hệ thống phóng, kiểm soát nhiệt, điện tử bay, nhận thức tình huống không gian, phòng thí nghiệm động cơ đẩy hoá học xanh của ESA.",
+       "url": "https://www.nlr.org/newsroom/expertise/space-technology/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tineke van der Veen",
+          "role": "Thành viên ban điều hành; CEO",
+          "url": "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+         },
+         {
+          "name": "Martin Nagelsmit",
+          "role": "Thành viên ban điều hành; giám đốc công nghệ (CTO)",
+          "url": "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+         },
+         {
+          "name": "Jan Lintsen",
+          "role": "Thành viên ban điều hành",
+          "url": "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+         },
+         {
+          "name": "Michel Keuning",
+          "role": "Giám đốc Vũ trụ (Director Space)",
+          "url": "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+         },
+         {
+          "name": "Olivier den Ouden",
+          "role": "Trưởng khối Hệ thống hàng không vũ trụ (từ 07/2026)",
+          "url": "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+         },
+         {
+          "name": "Rik Bosma",
+          "role": "Trưởng chương trình Vũ trụ cho Quốc phòng và Xã hội",
+          "url": "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ioplus.nl/en/posts/achieving-space-ambitions-through-united-efforts"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -238,11 +319,44 @@
      "type": "university",
      "research": "Ứng dụng dữ liệu vệ tinh quan sát Trái Đất, viễn thám và địa tin học.",
      "url": "https://www.itc.nl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.itc.nl",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin của ITC (2024) và trang cá nhân.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo ITC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Twente",
+       "topics": "Khoa Khoa học Thông tin địa lý và Quan sát Trái Đất: viễn thám, phổ học cao cho khoáng sản, mạng lưới điểm quan sát GEOSS, hợp tác NASA SERVIR.",
+       "url": "https://www.utwente.nl/en/itc/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Freek van der Meer",
+          "role": "Giáo sư; trưởng khoa (Dean)",
+          "url": "https://research.utwente.nl/en/persons/wan-bakx/"
+         },
+         {
+          "name": "Jaap Zevenbergen",
+          "role": "Giáo sư; phó trưởng khoa phụ trách đào tạo",
+          "url": "https://research.utwente.nl/en/persons/wan-bakx/"
+         },
+         {
+          "name": "Wan Bakx",
+          "role": "Giảng viên bộ môn Earth Observation Science; giám đốc chương trình Geoinformatics",
+          "url": "https://research.utwente.nl/en/persons/wan-bakx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.utwente.nl/en/persons/wan-bakx/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

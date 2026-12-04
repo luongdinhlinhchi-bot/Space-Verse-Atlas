@@ -53,11 +53,44 @@
      "type": "institute",
      "research": "Thiết bị đo phổ cho vệ tinh nhỏ, vi sóng và quang học vũ trụ.",
      "url": "https://www.vttresearch.com",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.vttresearch.com",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo của VTT và hồ sơ hội chợ; VTT không công bố danh sách nhóm.",
+     "units": [
+      {
+       "name": "Nhóm công nghệ vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "VTT",
+       "topics": "Công nghệ sóng milimét cho vệ tinh (phòng thí nghiệm ngoài của ESA Millilab), vệ tinh W-Cube và vệ tinh 6G, mạng 5G phi mặt đất, camera siêu phổ ASPECT trên Hera.",
+       "url": "https://www.vttresearch.com/en/ourservices/space-technology",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marko Höyhtyä",
+          "role": "Giáo sư nghiên cứu (Research professor); liên lạc vệ tinh",
+          "url": "https://2020.smallsatshow.com/?p=2207"
+         },
+         {
+          "name": "Jussi Säily",
+          "role": "Chưa rõ — đầu mối dự án W-Cube",
+          "url": "https://2020.smallsatshow.com/?p=2207"
+         },
+         {
+          "name": "Antti Näsilä",
+          "role": "Trưởng nhóm phổ kế vi mô (2020)",
+          "url": "https://2020.smallsatshow.com/?p=2207"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://2020.smallsatshow.com/?p=2207"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -75,11 +108,44 @@
      "type": "institute",
      "research": "Thiết bị bay, dữ liệu vệ tinh khí tượng và khí quyển.",
      "url": "https://www.ilmatieteenlaitos.fi",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ilmatieteenlaitos.fi",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ban lãnh đạo FMI (01/2026) và trang tổ chức của trung tâm.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo Trung tâm Vũ trụ và Quan sát Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Finnish Meteorological Institute",
+       "topics": "Trung tâm Vũ trụ Bắc Cực Sodankylä (thu dữ liệu vệ tinh, siêu điểm hiệu chuẩn của ESA), thời tiết không gian 24/7, thiết bị bay cho sứ mệnh hành tinh, nhận thức tình huống không gian.",
+       "url": "https://space.fmi.fi",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jouni Pulliainen",
+          "role": "Giáo sư; giám đốc Trung tâm Vũ trụ và Quan sát Trái Đất",
+          "url": "https://www.maanmittauslaitos.fi/en/node/18679"
+         },
+         {
+          "name": "Johanna Tamminen",
+          "role": "Trưởng đơn vị Nghiên cứu Quan sát Trái Đất",
+          "url": "https://www.maanmittauslaitos.fi/en/node/18679"
+         },
+         {
+          "name": "Ari-Matti Harri",
+          "role": "Trưởng đơn vị nghiên cứu (radar và công nghệ vũ trụ)",
+          "url": "https://www.maanmittauslaitos.fi/en/node/18679"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.maanmittauslaitos.fi/en/node/18679"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

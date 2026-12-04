@@ -575,11 +575,39 @@
      "type": "institute",
      "research": "Nghiên cứu hàng không vũ trụ: tái nhập, kết cấu và hệ thống vũ trụ.",
      "url": "https://www.cira.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.cira.it",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin Teleborsa (07/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CIRA",
+       "topics": "Trung tâm nghiên cứu hàng không vũ trụ Ý (Capua): bay siêu thanh, tái nhập khí quyển, vệ tinh, thiết bị bay không người lái Mặt Trăng, chương trình PRORA.",
+       "url": "https://aiad.it/aziende-federate/cira-centro-italiano-ricerche-aerospaziali-2026/?lang=en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tommaso Edoardo Frosini",
+          "role": "Chủ tịch",
+          "url": "https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html"
+         },
+         {
+          "name": "Stefania Cantoni",
+          "role": "Tổng giám đốc (Direttore Generale)",
+          "url": "https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

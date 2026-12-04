@@ -154,11 +154,49 @@
      "type": "institute",
      "research": "Thiết bị vệ tinh khoa học và quan sát Trái Đất, thử nghiệm, trạm mặt đất Chilbolton.",
      "url": "https://www.ralspace.stfc.ac.uk",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ralspace.stfc.ac.uk",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo các trang ban lãnh đạo của RAL Space. Giám đốc Sarah Beardsley rời chức cuối 10/2026 để sang Surrey Space Institute.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "STFC RAL Space",
+       "topics": "Phòng thí nghiệm vũ trụ quốc gia của Anh (khoảng 350 người): thiết bị bay quan sát Trái Đất và khoa học vũ trụ, thử nghiệm môi trường, dữ liệu CEDA, đài Chilbolton.",
+       "url": "https://www.ralspace.stfc.ac.uk",
+       "researchers": {
+        "people": [
+         {
+          "name": "Brian Moyna",
+          "role": "Trưởng Vận hành; thay giám đốc khi vắng",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         },
+         {
+          "name": "Zoe Snelling",
+          "role": "Trưởng Danh mục dự án (Head of Portfolio)",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         },
+         {
+          "name": "Charlie Haire",
+          "role": "Trưởng Phát triển kinh doanh",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         },
+         {
+          "name": "Paul Eccleston",
+          "role": "Trưởng chủ đề Khoa học và Thám hiểm vũ trụ",
+          "url": "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -481,11 +519,49 @@
      "type": "university",
      "research": "Kỹ thuật hệ thống vũ trụ, vệ tinh nhỏ, rác vũ trụ.",
      "url": "https://www.cranfield.ac.uk",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.cranfield.ac.uk",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tài liệu năng lực vũ trụ và trang cá nhân của trường (2026).",
+     "units": [
+      {
+       "name": "Centre for Space Systems",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Cranfield University",
+       "topics": "Thiết kế vệ tinh nhỏ, thiết bị tăng lực cản để rời quỹ đạo (buồm hãm), kỹ thuật hệ thống vũ trụ, động lực học quỹ đạo, robot vũ trụ; khoá thạc sĩ Astronautics lâu đời nhất ở Anh.",
+       "url": "https://www.cranfield.ac.uk/centres/centre-for-space-systems",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jennifer Kingston",
+          "role": "Giảng viên chính (Senior Lecturer) hệ thống vũ trụ; giám đốc khoá thạc sĩ Astronautics",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         },
+         {
+          "name": "Stephen Hobbs",
+          "role": "Giáo sư (hệ thống vũ trụ, thiết bị rời quỹ đạo)",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         },
+         {
+          "name": "Leonard Felicetti",
+          "role": "Giảng viên (Lecturer) kỹ thuật vũ trụ",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         },
+         {
+          "name": "Nicola Garzaniti",
+          "role": "Giảng viên (Lecturer) kỹ thuật vũ trụ",
+          "url": "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

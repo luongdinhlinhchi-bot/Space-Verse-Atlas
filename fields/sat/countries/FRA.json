@@ -212,11 +212,40 @@
      "type": "university",
      "research": "Thiết kế, chế tạo và vận hành vệ tinh nano (ROBUSTA).",
      "url": "https://csum.umontpellier.fr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://csum.umontpellier.fr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nhóm Quỹ Van Allen (2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo CSUM",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Université de Montpellier",
+       "topics": "Trung tâm vũ trụ đại học đầu tiên của Pháp, dẫn đầu về vệ tinh nano sinh viên (ROBUSTA), bức xạ lên linh kiện điện tử; nhóm khoảng 20–30 người.",
+       "url": "https://csum.umontpellier.fr/en/home/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Laurent Dusseau",
+          "role": "Giám đốc CSUM và Quỹ Van Allen",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf"
+         }
+        ],
+        "external": [
+         {
+          "name": "Michel Tognini",
+          "role": "Chủ tịch Quỹ Van Allen; phi hành gia",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf"
+         }
+        ],
+        "sources": [
+         "https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -234,11 +263,39 @@
      "type": "university",
      "research": "Vệ tinh nano (AMICal Sat), đào tạo và thiết bị vũ trụ.",
      "url": "https://www.csug.fr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.csug.fr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo thay đổi lãnh đạo (2021); chưa kiểm tra lại năm 2026.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo CSUG",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Université Grenoble Alpes",
+       "topics": "Vệ tinh nano của UGA và Grenoble INP (AMICal Sat, ThingSat, QlevEr-Sat), thiết bị bay quan sát Trái Đất, đào tạo kỹ thuật hệ thống vũ trụ.",
+       "url": "https://univ-grenoble-alpes.fr/news/headlines/the-first-grenoble-nanosatellite-amical-sat-will-soon-join-arianespace--644990.kjsp",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jean-Louis Monin",
+          "role": "Giám đốc CSUG (từ 07/2021); nhà vật lý thiên văn",
+          "url": "https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp"
+         },
+         {
+          "name": "Mathieu Barthélemy",
+          "role": "Giám đốc sáng lập (2015–2021)",
+          "url": "https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
