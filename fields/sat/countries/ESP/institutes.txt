@@ -1,0 +1,69 @@
+@city madrid | Madrid | -3.70, 40.42
+@city torrejon | Torrejón de Ardoz | -3.45, 40.45
+@city barcelona | Barcelona | 2.17, 41.39
+@city vigo | Vigo | -8.72, 42.24
+@city sevilla | Sevilla | -5.99, 37.39
+
+@inst INTA — Instituto Nacional de Técnica Aeroespacial
+city: torrejon
+type: institute
+url: https://www.inta.es
+research: Vệ tinh nhỏ (Paz, OPTOS), thử nghiệm vũ trụ, trạm mặt đất.
+coverage: partial
+structure: 
+structureUrl: https://www.inta.es
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Universidad Politécnica de Madrid — IDR/UPM
+city: madrid
+type: university
+url: https://www.idr.upm.es
+research: Vệ tinh nhỏ (UPMSat), kiểm soát nhiệt, hệ thống vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.idr.upm.es
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Universitat Politècnica de Catalunya — NanoSat Lab
+city: barcelona
+type: university
+url: https://nanosatlab.upc.edu
+research: Vệ tinh nano (3Cat), viễn thám GNSS-R.
+coverage: partial
+structure: 
+structureUrl: https://nanosatlab.upc.edu
+scope: Theo hai trang Team (12/2026). Trang thành viên có thể chưa cập nhật: tin UPC 2025 còn nêu các NCS và học viên khác (như Nataly Buitrago, Luis Contreras) chưa có trên trang.
+
+#unit NanoSat Lab
+parent: Universitat Politècnica de Catalunya
+topics: Vệ tinh nano (³Cat-4, FSSCat), viễn thám bằng tín hiệu GNSS phản xạ (GNSS-R), bức xạ kế vi sóng, hệ thống vệ tinh liên kết.
+url: https://nanosatlab.upc.edu
+src: https://nanosatlab.upc.edu/en/team/directors
+src: https://nanosatlab.upc.edu/en/team/current-members
+pp: Giáo sư; đồng giám đốc | Adriano Camps
+pp: Phó giáo sư (Associate Professor); đồng giám đốc | Eduard Alarcón
+pp: Phó giáo sư (Associate Professor) | Elisenda Bou-Balust
+pp: Trợ lý giáo sư (Assistant Professor) | Hyuk Park
+pp: Nghiên cứu sinh | Joan A. Ruiz-de-Azúa; Carles Araguz; Joan Francesc Muñoz; Lara Fernandez; Adrián Perez; David Llaveria
+pp: Học viên thạc sĩ | Guillem Anglada; Marc Badia; Marco Sobrino; Álvaro Gonzalez
+pp: Kỹ thuật viên | Albert Marton
+
+@inst Universidade de Vigo — Grupo de Tecnoloxía Aeroespacial (UVigo SpaceLab)
+city: vigo
+type: university
+url: https://www.uvigo.gal
+research: Vệ tinh nhỏ (Xatcobeo, LUME), hệ thống điện tử vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.uvigo.gal
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Agencia Espacial Española (AEE)
+city: sevilla
+type: institute
+url: https://www.aee.gob.es
+research: Cơ quan vũ trụ Tây Ban Nha thành lập 2023.
+coverage: partial
+structure: 
+structureUrl: https://www.aee.gob.es
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.

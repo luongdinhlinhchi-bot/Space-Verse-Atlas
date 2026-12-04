@@ -1,0 +1,123 @@
+@city guildford | Guildford | -0.57, 51.24
+@city harwell | Harwell (Oxfordshire) | -1.31, 51.57
+@city glasgow | Glasgow | -4.25, 55.86
+@city cranfield | Cranfield | -0.63, 52.07
+@city southampton | Southampton | -1.40, 50.90
+@city leicester | Leicester | -1.13, 52.64
+@city london | London | -0.13, 51.51
+@city swindon | Swindon | -1.78, 51.56
+
+@inst University of Surrey — Surrey Space Centre
+city: guildford
+type: university
+url: https://www.surrey.ac.uk/surrey-space-centre
+research: Vệ tinh nhỏ, robot vũ trụ, động cơ đẩy, rác vũ trụ (RemoveDEBRIS).
+coverage: partial
+structure: 
+structureUrl: https://www.surrey.ac.uk/surrey-space-centre
+scope: Giảng viên và nghiên cứu viên theo hai trang danh sách (12/2026); chưa có nghiên cứu sinh.
+
+#unit Surrey Space Centre
+parent: University of Surrey
+topics: Vệ tinh nhỏ, xử lý dữ liệu trên vệ tinh, cơ học quỹ đạo, viễn thám vệ tinh, động cơ đẩy điện, môi trường bức xạ vũ trụ.
+url: https://www.surrey.ac.uk/surrey-space-centre
+src: https://www.surrey.ac.uk/surrey-space-centre/people/academic-staff
+src: https://surrey.ac.uk/surrey-space-centre/people/research-staff
+pp: Trưởng trung tâm; giáo sư kỹ thuật vũ trụ | Keith Ryden
+pp: Giáo sư xuất sắc (Distinguished Professor) kỹ thuật vũ trụ | Martin Sweeting
+pp: Phó giáo sư (Reader / Associate Professor) | Christopher Bridges; Raffaella Guida; Andrea Lucca Fabris
+pp: Giảng viên cao cấp (Senior Lecturer) | Nicola Baresi; Sungwoo Lim
+pp: Nghiên cứu viên (Research Fellow) | Ben Clewer; Christopher Davis; Alesia Herasimenka
+pp: Nghiên cứu viên cao cấp (Senior Research Fellow) | Fan Lei
+pp: Giáo sư danh dự (Emeritus Professor) | Craig Underwood
+xx: Giáo sư thỉnh giảng (Visiting Professor) | Clive Dyer
+
+@inst ESA ECSAT — European Centre for Space Applications and Telecommunications
+city: harwell
+type: institute
+url: https://www.esa.int/About_Us/ECSAT
+research: Trung tâm ESA về viễn thông vệ tinh, ứng dụng và khí hậu.
+coverage: partial
+structure: 
+structureUrl: https://www.esa.int/About_Us/ECSAT
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst STFC RAL Space
+city: harwell
+type: institute
+url: https://www.ralspace.stfc.ac.uk
+research: Thiết bị vệ tinh khoa học và quan sát Trái Đất, thử nghiệm, trạm mặt đất Chilbolton.
+coverage: partial
+structure: 
+structureUrl: https://www.ralspace.stfc.ac.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst University of Strathclyde — Aerospace Centre of Excellence
+city: glasgow
+type: university
+url: https://www.strath.ac.uk
+research: Động lực học vũ trụ, vệ tinh nhỏ, tối ưu hoá nhiệm vụ, rác vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.strath.ac.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst University of Glasgow — Space Glasgow / Space and Exploration Technology Group
+city: glasgow
+type: university
+url: https://www.gla.ac.uk
+research: Hệ thống vệ tinh, công nghệ vũ trụ và cảm biến.
+coverage: partial
+structure: 
+structureUrl: https://www.gla.ac.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Cranfield University — Centre for Autonomous and Cyberphysical Systems (Space)
+city: cranfield
+type: university
+url: https://www.cranfield.ac.uk
+research: Kỹ thuật hệ thống vũ trụ, vệ tinh nhỏ, rác vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.cranfield.ac.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst University of Southampton — Astronautics Research Group
+city: southampton
+type: university
+url: https://www.southampton.ac.uk
+research: Động cơ đẩy điện, môi trường vũ trụ, thiết kế nhiệm vụ vệ tinh.
+coverage: partial
+structure: 
+structureUrl: https://www.southampton.ac.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst University of Leicester — Space Park Leicester
+city: leicester
+type: university
+url: https://www.spaceparkleicester.co.uk
+research: Thiết bị vệ tinh, quan sát Trái Đất, công nghệ vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.spaceparkleicester.co.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Imperial College London — Space Lab / Department of Aeronautics
+city: london
+type: university
+url: https://www.imperial.ac.uk
+research: Động cơ đẩy vệ tinh, cấu trúc triển khai, robot vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.imperial.ac.uk
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst UK Space Agency
+city: swindon
+type: institute
+url: https://www.gov.uk/government/organisations/uk-space-agency
+research: Cơ quan vũ trụ Vương quốc Anh: chương trình vệ tinh và đóng góp cho ESA.
+coverage: partial
+structure: 
+structureUrl: https://www.gov.uk/government/organisations/uk-space-agency
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.

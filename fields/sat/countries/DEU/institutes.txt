@@ -1,0 +1,235 @@
+@city darmstadt | Darmstadt | 8.65, 49.87
+@city bremen | Bremen | 8.81, 53.08
+@city oberpfaffenhofen | Oberpfaffenhofen (Weßling) | 11.28, 48.08
+@city muenchen | München / Garching | 11.58, 48.14
+@city stuttgart | Stuttgart | 9.18, 48.78
+@city berlin | Berlin | 13.40, 52.52
+@city wuerzburg | Würzburg | 9.93, 49.79
+@city braunschweig | Braunschweig | 10.52, 52.27
+@city dresden | Dresden | 13.74, 51.05
+@city lampoldshausen | Lampoldshausen | 9.38, 49.27
+@city freiburg | Freiburg | 7.85, 48.00
+@city neubiberg | Neubiberg | 11.67, 48.08
+
+@inst ESA ESOC — European Space Operations Centre
+city: darmstadt
+type: institute
+url: https://www.esa.int/About_Us/ESOC
+research: Điều khiển và vận hành vệ tinh ESA, động lực học bay, trạm mặt đất, rác vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.esa.int/About_Us/ESOC
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst EUMETSAT
+city: darmstadt
+type: institute
+url: https://www.eumetsat.int
+research: Tổ chức liên chính phủ vận hành vệ tinh khí tượng châu Âu (Meteosat, Metop) và xử lý dữ liệu.
+coverage: partial
+structure: 
+structureUrl: https://www.eumetsat.int
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst DLR — Institut für Raumfahrtsysteme
+city: bremen
+type: institute
+url: https://www.dlr.de/irs
+research: Thiết kế hệ thống vệ tinh và tàu vũ trụ, kỹ thuật đồng thời, nhiệm vụ vệ tinh nhỏ và khám phá.
+coverage: partial
+structure: 
+structureUrl: https://www.dlr.de/irs
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst DLR — Institut für Kommunikation und Navigation
+city: oberpfaffenhofen
+type: institute
+url: https://www.dlr.de/kn
+research: Truyền thông vệ tinh, định vị vệ tinh (Galileo), truyền thông quang học.
+coverage: partial
+structure: 
+structureUrl: https://www.dlr.de/kn
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst DLR — German Space Operations Center (GSOC)
+city: oberpfaffenhofen
+type: institute
+url: https://www.dlr.de/rb
+research: Vận hành vệ tinh và nhiệm vụ có người lái, động lực học bay, trạm mặt đất.
+coverage: partial
+structure: 
+structureUrl: https://www.dlr.de/rb
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst DLR — Earth Observation Center (EOC)
+city: oberpfaffenhofen
+type: institute
+url: https://www.dlr.de/eoc
+research: Xử lý và ứng dụng dữ liệu vệ tinh quan sát Trái Đất, radar (TerraSAR-X, TanDEM-X).
+coverage: partial
+structure: 
+structureUrl: https://www.dlr.de/eoc
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst DLR — Institut für Raumfahrtantriebe
+city: lampoldshausen
+type: institute
+url: https://www.dlr.de/ra
+research: Động cơ tên lửa và động cơ đẩy vệ tinh, thử nghiệm động cơ.
+coverage: partial
+structure: 
+structureUrl: https://www.dlr.de/ra
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Technische Universität München — Lehrstuhl für Raumfahrttechnik (LRT)
+city: muenchen
+type: university
+url: https://www.asg.ed.tum.de/lrt
+research: Hệ thống vũ trụ, vệ tinh nhỏ, robot vũ trụ, mô phỏng nhiệm vụ.
+coverage: partial
+structure: 
+structureUrl: https://www.asg.ed.tum.de/lrt
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Universität der Bundeswehr München — Institut für Raumfahrttechnik und Weltraumnutzung
+city: neubiberg
+type: university
+url: https://www.unibw.de/space
+research: Vệ tinh nhỏ (ATHENE-1), định vị vệ tinh, ứng dụng vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.unibw.de/space
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Universität Stuttgart — Institut für Raumfahrtsysteme (IRS)
+city: stuttgart
+type: university
+url: https://www.irs.uni-stuttgart.de
+research: Vệ tinh nhỏ (Flying Laptop), động cơ đẩy điện, tái nhập khí quyển.
+coverage: full
+structure: 
+structureUrl: https://www.irs.uni-stuttgart.de
+scope: Đủ nhân sự khoa học theo trang Team (12/2026); bỏ hành chính, thợ cơ khí, học viên nghề. Trang chỉ ghi "wissenschaftliche/r Mitarbeiter/in" nên người có M.Sc. để ở nhóm chưa rõ (ở Đức thường là nghiên cứu sinh).
+
+#unit Institut für Raumfahrtsysteme (IRS) — toàn viện
+parent: Universität Stuttgart
+topics: Kỹ thuật vệ tinh (Flying Laptop, SOURCE, ROMEO), vận hành vệ tinh và hệ thống mặt đất, động cơ đẩy điện và plasma, tái nhập khí quyển, robot thám hiểm, bụi vũ trụ, Trung tâm dữ liệu SOFIA.
+url: https://www.irs.uni-stuttgart.de
+src: https://www.irs.uni-stuttgart.de/institut/team
+pp: Giám đốc điều hành; giáo sư công nghệ vận tải vũ trụ | Stefanos Fasoulas
+pp: Phó giám đốc điều hành; giáo sư công nghệ vệ tinh | Sabine Klinkner
+pp: Giáo sư du hành vũ trụ và thám hiểm | Claas Olthoff
+pp: Giáo sư (apl. Prof.); trưởng nhóm | Georg Herdrich; Ralf Srama
+pp: Phó giáo sư trẻ (Juniorprofessor); trưởng nhóm | Artem Smirnov
+pp: Giáo sư động cơ đẩy hoá học; giám đốc Viện Động cơ vũ trụ DLR | Stefan Schlechtriem
+pp: Trưởng mảng (Fachbereichsleitung) hệ thống mặt đất và vận hành vệ tinh | Kai Leidig
+pp: Nhà khoa học cao cấp (Akademischer Oberrat) | Stefan Löhle
+pp: Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.) | Thomas Albin; André Beck; Benjamin Greiner; Christof Iserlohe; Adam Pagan; Constantin Traub; Manuel Wiedemann; Oliver Zeile; Bernhard Schulz; Martin Eberhart; David Leiser; Michael Lengowski; Yanwei Li; Anna Mocker; Marcel Pfeiffer; Heiko Strack
+pp: Nghiên cứu sinh | Marcel Bauer; Jan-Steffen Fischer; Sophie Förste; Paul J. Haufe; Jens Neubert; Alessandro Riedi; Fabrizio Turco; Christian Dürnhofer
+pp: Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in) | Denis Acker; Amran Al-Barwani; Alexander Behnke; Anastasia Natascha Bonidis; Aaron Bryant; Jonas Burgdorf; Lena Bötsch-Zavřel; Marius Eggert; Kim-Sophie Ellenberger; Jannik Ertl-Schatz; Rune Fritzsche; Patrick Fröhlich; Jonas Früh; Daniel Galla; Ferdinand Gerstenberger; Moritz Gewehr; Markus Graß; Julia Grill; Sabina Hadžić; Jérôme Hildebrandt; Andy Hinkel; Paul Erik Hofmeyer; Cedric Holeczek; Stephan Ingerl; Clemens Kaiser; Marlin Kanzow; Bastian Knieling; Maximilian Komposch; Dalia Konieczny; Markus Kranz; Antonie Käufl; Linus Köster; Dominik Künstler; Felicitas Leese; Thorben Löffler; Lorenz Maurer; Christian Mayer; Clemens Müller; Paul Nehlich; Omar Nimer; Athanasios Papanikolaou; Konstantinos Papavramidis; Oliver Patek; Nuno Pinto de Souza; Florian Rieth; Mario Ruoff; Robin Sauerzapf; Alexander Schlitzer; Robin Schweigert; Miklas Schütte; Jonathan Skalden; Mario Spahr; Alessa Sperber; Dominik Starzmann; Michael Steinert; David Steuer; Franziska Tuttas; Alexandros Vikas; Lasse Voigt; Bahareh Vossoughi; Kevin Waizenegger; David Wanke; Julia Zink
+pp: Nhân sự khoa học (trang không ghi vai trò) | Manfred Ehresmann; Pascal Gröger; Fabian Hufgard; Igor Hörner; Philipp Maier; Nadim Maraqten; Jakob Meier; Ulrich Mohr; Robin Müller; Jakob Rieser; Jonas Simolka; Karsten Schindler; Michael Hütwohl; Thomas Keilig
+pp: Danh dự / giáo sư đã nghỉ | Alfred Krabbe; Reinhold Ewald; Ernst Messerschmid
+xx: Giáo sư kiêm nhiệm (Honorarprofessor) | Jens Eickhoff; Hans-Ulrich Keller; Volker Liebig; Christoph Nöldeke
+
+@inst Technische Universität Berlin — Fachgebiet Raumfahrttechnik
+city: berlin
+type: university
+url: https://www.tu.berlin/raumfahrttechnik
+research: Vệ tinh nano và vệ tinh nhỏ (TUBSAT, BEESAT), hệ thống điều khiển tư thế.
+coverage: partial
+structure: 
+structureUrl: https://www.tu.berlin/raumfahrttechnik
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Julius-Maximilians-Universität Würzburg — Informatik VIII (Luft- und Raumfahrtinformatik)
+city: wuerzburg
+type: university
+url: https://www.informatik.uni-wuerzburg.de/space
+research: Vệ tinh nano (UWE, SONATE), tự động hoá vệ tinh, đội hình vệ tinh.
+coverage: full
+structure: 
+structureUrl: https://www.informatik.uni-wuerzburg.de/space
+scope: Theo danh bạ WueAddress của trường (12/2026); danh bạ không ghi chức danh.
+
+#unit Lehrstuhl für Informatik VIII — Informationstechnik für Luft- und Raumfahrt
+parent: Julius-Maximilians-Universität Würzburg
+topics: Phần mềm bay và hệ điều hành thời gian thực cho vệ tinh (RODOS), vệ tinh nano không dây (InnoCube), cảm biến và hệ nhúng cho quan sát Trái Đất.
+url: https://www.informatik.uni-wuerzburg.de/aerospaceinfo/
+src: https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/
+pp: Giáo sư cao cấp (Seniorprofessor); nhóm IT hàng không vũ trụ | Sergio Montenegro
+pp: Giáo sư; nhóm cảm biến và hệ nhúng cho quan sát Trái Đất | Marco Schmidt
+pp: Chưa rõ — nhân sự khoa học (wiss. Mitarbeitende) | Saurav Paudel; Moritz Heimbach
+pp: Nhân viên (Mitarbeitende; trang không ghi vai trò) | Felix Sittner; Lukas Heubach; Pawan Kumar; Amenosis Lopez; Luis Rodrigues Contreras; Frederick Wagner
+
+#unit Professur für Informatik (Raumfahrttechnik)
+parent: Julius-Maximilians-Universität Würzburg
+topics: Công nghệ vệ tinh nhỏ, thám hiểm vũ trụ, hệ thống tự động trên vệ tinh.
+url: https://wueaddress.uni-wuerzburg.de/oeh/10030830
+src: https://wueaddress.uni-wuerzburg.de/oeh/10030830
+pp: Giáo sư; trưởng nhóm | Hakan Kayal
+pp: Chưa rõ (danh bạ không ghi vai trò) | Tobias Herbst; Niklas Johne; Julian Junker; Jonathan Klesse; Jonathan Männel; Andreas Maurer; Julian Mutter; Tobias Neumann; Clemens Riegler; Joshua Stadler
+
+@inst Technische Universität Braunschweig — Institut für Raumfahrtsysteme (IRAS)
+city: braunschweig
+type: university
+url: https://www.tu-braunschweig.de/iras
+research: Rác vũ trụ, cơ học quỹ đạo, hệ thống vệ tinh.
+coverage: full
+structure: 
+structureUrl: https://www.tu-braunschweig.de/iras
+scope: Đủ theo trang The Team (12/2026); bỏ thư ký, kế toán, quản trị hệ thống, kỹ thuật viên. Enrico Stoll là viện trưởng trước, nay không ghi ở viện nên không đưa vào.
+
+#unit Institut für Raumfahrtsysteme (IRAS)
+parent: Technische Universität Braunschweig
+topics: Rác vũ trụ, động cơ đẩy vũ trụ, sản xuất trên quỹ đạo.
+url: https://www.tu-braunschweig.de/iras
+src: https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team
+pp: Giáo sư; viện trưởng | Simona Silvestri
+pp: Nhà khoa học cao cấp (Senior Scientist) | Carsten Wiedemann
+pp: Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.) | Aditya Thakur
+pp: Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in) | Manuel Schubert; Lorenz Böttcher; Daniel Raphael Wacker; Teresa Klinner-Teo; Antonio Depardon; Maximilian Bremer; Justus Caspar; Tobias Stelzer; Patrick Plörer; Janis Willger; Tom Linnemann; Moritz Förster; Declan Jonckers; Niklas Kyriazis
+pp: Danh dự / viện trưởng trước đây | Peter Vörsmann
+xx: Giảng viên thỉnh giảng (Lehrbeauftragte/r) | Peter Eichler; Holger Krag
+
+@inst Technische Universität Dresden — Professur für Raumfahrtsysteme
+city: dresden
+type: university
+url: https://tu-dresden.de/ing/maschinenwesen/ilr/rfs
+research: Vệ tinh nhỏ (SOMP), động cơ đẩy điện, hệ thống nhiệt.
+coverage: full
+structure: 
+structureUrl: https://tu-dresden.de/ing/maschinenwesen/ilr/rfs
+scope: Đủ theo trang Beschäftigte (12/2026); bỏ thư ký.
+
+#unit Professur für Raumfahrtsysteme — toàn bộ nhân sự
+parent: Technische Universität Dresden
+topics: Hệ thống vệ tinh nano (SOMP2), VLEO, truyền thông quang cho vệ tinh nhỏ, động cơ đẩy điện, hệ thống vận tải vũ trụ.
+url: https://tu-dresden.de/ing/maschinenwesen/ilr/rfs
+src: https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte
+pp: Giáo sư; trưởng bộ môn | Martin Tajmar
+pp: Trưởng mảng (Dr.-Ing.) | Oliver Neunzig; Tino Schmiel; Christian Bach
+pp: Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.) | Elisabeth Neumärker; Tetyana Nabokina; Suk Min Choi
+pp: Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in) | Jörg Heisig; Jan-Philipp Wulfkühler; Leo Peiffer; Elisabeth Berka; Willy Stark; Julius Karlapp; Til Reichelt; Georg Langer; Hendrik Tödter; Jan Sieder-Katzmann; Martin Propst; Maximilian Buchholz; Theodor Heutling; Jannis Petersen; Raphaela Günther
+pp: Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in) | Adheena Joseph; Giuseppe Scarlatella; Florian Ditsche
+pp: Nhân sự khoa học (trang không ghi vai trò) | Christoph Peter; Florian Prochnow; Lucas Nöller
+pp: Trợ lý sinh viên (wissenschaftliche Hilfskraft) | Jonathan Hertel
+
+@inst Universität Bremen — ZARM (Raumfahrttechnik)
+city: bremen
+type: university
+url: https://www.zarm.uni-bremen.de
+research: Công nghệ vũ trụ, điều khiển tư thế, thí nghiệm vi trọng lực.
+coverage: partial
+structure: 
+structureUrl: https://www.zarm.uni-bremen.de
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Fraunhofer EMI — Ernst-Mach-Institut (Raumfahrt)
+city: freiburg
+type: institute
+url: https://www.emi.fraunhofer.de
+research: Vệ tinh nhỏ (ERNST), va chạm tốc độ cao và bảo vệ vệ tinh khỏi rác vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.emi.fraunhofer.de
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.

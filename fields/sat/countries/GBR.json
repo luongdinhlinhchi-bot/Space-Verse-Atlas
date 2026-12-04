@@ -1,0 +1,294 @@
+{
+ "cities": [
+  {
+   "id": "guildford",
+   "city": "Guildford",
+   "coordinates": [
+    -0.57,
+    51.24
+   ],
+   "institutions": [
+    {
+     "name": "University of Surrey — Surrey Space Centre",
+     "type": "university",
+     "research": "Vệ tinh nhỏ, robot vũ trụ, động cơ đẩy, rác vũ trụ (RemoveDEBRIS).",
+     "url": "https://www.surrey.ac.uk/surrey-space-centre",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.surrey.ac.uk/surrey-space-centre",
+     "scopeNote": "Giảng viên và nghiên cứu viên theo hai trang danh sách (12/2026); chưa có nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Surrey Space Centre",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Surrey",
+       "topics": "Vệ tinh nhỏ, xử lý dữ liệu trên vệ tinh, cơ học quỹ đạo, viễn thám vệ tinh, động cơ đẩy điện, môi trường bức xạ vũ trụ.",
+       "url": "https://www.surrey.ac.uk/surrey-space-centre",
+       "researchers": {
+        "people": [
+         {
+          "name": "Keith Ryden",
+          "role": "Trưởng trung tâm; giáo sư kỹ thuật vũ trụ",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Martin Sweeting",
+          "role": "Giáo sư xuất sắc (Distinguished Professor) kỹ thuật vũ trụ",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Christopher Bridges",
+          "role": "Phó giáo sư (Reader / Associate Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Raffaella Guida",
+          "role": "Phó giáo sư (Reader / Associate Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Andrea Lucca Fabris",
+          "role": "Phó giáo sư (Reader / Associate Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Nicola Baresi",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Sungwoo Lim",
+          "role": "Giảng viên cao cấp (Senior Lecturer)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Ben Clewer",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Christopher Davis",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Alesia Herasimenka",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Fan Lei",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Fellow)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         },
+         {
+          "name": "Craig Underwood",
+          "role": "Giáo sư danh dự (Emeritus Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         }
+        ],
+        "external": [
+         {
+          "name": "Clive Dyer",
+          "role": "Giáo sư thỉnh giảng (Visiting Professor)",
+          "url": "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+         }
+        ],
+        "sources": [
+         "https://surrey.ac.uk/surrey-space-centre/people/research-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "harwell",
+   "city": "Harwell (Oxfordshire)",
+   "coordinates": [
+    -1.31,
+    51.57
+   ],
+   "institutions": [
+    {
+     "name": "ESA ECSAT — European Centre for Space Applications and Telecommunications",
+     "type": "institute",
+     "research": "Trung tâm ESA về viễn thông vệ tinh, ứng dụng và khí hậu.",
+     "url": "https://www.esa.int/About_Us/ECSAT",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.esa.int/About_Us/ECSAT",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "STFC RAL Space",
+     "type": "institute",
+     "research": "Thiết bị vệ tinh khoa học và quan sát Trái Đất, thử nghiệm, trạm mặt đất Chilbolton.",
+     "url": "https://www.ralspace.stfc.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ralspace.stfc.ac.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "glasgow",
+   "city": "Glasgow",
+   "coordinates": [
+    -4.25,
+    55.86
+   ],
+   "institutions": [
+    {
+     "name": "University of Strathclyde — Aerospace Centre of Excellence",
+     "type": "university",
+     "research": "Động lực học vũ trụ, vệ tinh nhỏ, tối ưu hoá nhiệm vụ, rác vũ trụ.",
+     "url": "https://www.strath.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.strath.ac.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "University of Glasgow — Space Glasgow / Space and Exploration Technology Group",
+     "type": "university",
+     "research": "Hệ thống vệ tinh, công nghệ vũ trụ và cảm biến.",
+     "url": "https://www.gla.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gla.ac.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cranfield",
+   "city": "Cranfield",
+   "coordinates": [
+    -0.63,
+    52.07
+   ],
+   "institutions": [
+    {
+     "name": "Cranfield University — Centre for Autonomous and Cyberphysical Systems (Space)",
+     "type": "university",
+     "research": "Kỹ thuật hệ thống vũ trụ, vệ tinh nhỏ, rác vũ trụ.",
+     "url": "https://www.cranfield.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cranfield.ac.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "southampton",
+   "city": "Southampton",
+   "coordinates": [
+    -1.4,
+    50.9
+   ],
+   "institutions": [
+    {
+     "name": "University of Southampton — Astronautics Research Group",
+     "type": "university",
+     "research": "Động cơ đẩy điện, môi trường vũ trụ, thiết kế nhiệm vụ vệ tinh.",
+     "url": "https://www.southampton.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.southampton.ac.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leicester",
+   "city": "Leicester",
+   "coordinates": [
+    -1.13,
+    52.64
+   ],
+   "institutions": [
+    {
+     "name": "University of Leicester — Space Park Leicester",
+     "type": "university",
+     "research": "Thiết bị vệ tinh, quan sát Trái Đất, công nghệ vũ trụ.",
+     "url": "https://www.spaceparkleicester.co.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.spaceparkleicester.co.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "london",
+   "city": "London",
+   "coordinates": [
+    -0.13,
+    51.51
+   ],
+   "institutions": [
+    {
+     "name": "Imperial College London — Space Lab / Department of Aeronautics",
+     "type": "university",
+     "research": "Động cơ đẩy vệ tinh, cấu trúc triển khai, robot vũ trụ.",
+     "url": "https://www.imperial.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.imperial.ac.uk",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "swindon",
+   "city": "Swindon",
+   "coordinates": [
+    -1.78,
+    51.56
+   ],
+   "institutions": [
+    {
+     "name": "UK Space Agency",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Vương quốc Anh: chương trình vệ tinh và đóng góp cho ESA.",
+     "url": "https://www.gov.uk/government/organisations/uk-space-agency",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gov.uk/government/organisations/uk-space-agency",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GBR",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,0 +1,1348 @@
+{
+ "cities": [
+  {
+   "id": "darmstadt",
+   "city": "Darmstadt",
+   "coordinates": [
+    8.65,
+    49.87
+   ],
+   "institutions": [
+    {
+     "name": "ESA ESOC — European Space Operations Centre",
+     "type": "institute",
+     "research": "Điều khiển và vận hành vệ tinh ESA, động lực học bay, trạm mặt đất, rác vũ trụ.",
+     "url": "https://www.esa.int/About_Us/ESOC",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.esa.int/About_Us/ESOC",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "EUMETSAT",
+     "type": "institute",
+     "research": "Tổ chức liên chính phủ vận hành vệ tinh khí tượng châu Âu (Meteosat, Metop) và xử lý dữ liệu.",
+     "url": "https://www.eumetsat.int",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.eumetsat.int",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bremen",
+   "city": "Bremen",
+   "coordinates": [
+    8.81,
+    53.08
+   ],
+   "institutions": [
+    {
+     "name": "DLR — Institut für Raumfahrtsysteme",
+     "type": "institute",
+     "research": "Thiết kế hệ thống vệ tinh và tàu vũ trụ, kỹ thuật đồng thời, nhiệm vụ vệ tinh nhỏ và khám phá.",
+     "url": "https://www.dlr.de/irs",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dlr.de/irs",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Universität Bremen — ZARM (Raumfahrttechnik)",
+     "type": "university",
+     "research": "Công nghệ vũ trụ, điều khiển tư thế, thí nghiệm vi trọng lực.",
+     "url": "https://www.zarm.uni-bremen.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.zarm.uni-bremen.de",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "oberpfaffenhofen",
+   "city": "Oberpfaffenhofen (Weßling)",
+   "coordinates": [
+    11.28,
+    48.08
+   ],
+   "institutions": [
+    {
+     "name": "DLR — Institut für Kommunikation und Navigation",
+     "type": "institute",
+     "research": "Truyền thông vệ tinh, định vị vệ tinh (Galileo), truyền thông quang học.",
+     "url": "https://www.dlr.de/kn",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dlr.de/kn",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "DLR — German Space Operations Center (GSOC)",
+     "type": "institute",
+     "research": "Vận hành vệ tinh và nhiệm vụ có người lái, động lực học bay, trạm mặt đất.",
+     "url": "https://www.dlr.de/rb",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dlr.de/rb",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "DLR — Earth Observation Center (EOC)",
+     "type": "institute",
+     "research": "Xử lý và ứng dụng dữ liệu vệ tinh quan sát Trái Đất, radar (TerraSAR-X, TanDEM-X).",
+     "url": "https://www.dlr.de/eoc",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dlr.de/eoc",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "muenchen",
+   "city": "München / Garching",
+   "coordinates": [
+    11.58,
+    48.14
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität München — Lehrstuhl für Raumfahrttechnik (LRT)",
+     "type": "university",
+     "research": "Hệ thống vũ trụ, vệ tinh nhỏ, robot vũ trụ, mô phỏng nhiệm vụ.",
+     "url": "https://www.asg.ed.tum.de/lrt",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.asg.ed.tum.de/lrt",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "stuttgart",
+   "city": "Stuttgart",
+   "coordinates": [
+    9.18,
+    48.78
+   ],
+   "institutions": [
+    {
+     "name": "Universität Stuttgart — Institut für Raumfahrtsysteme (IRS)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ (Flying Laptop), động cơ đẩy điện, tái nhập khí quyển.",
+     "url": "https://www.irs.uni-stuttgart.de",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.irs.uni-stuttgart.de",
+     "scopeNote": "Đủ nhân sự khoa học theo trang Team (12/2026); bỏ hành chính, thợ cơ khí, học viên nghề. Trang chỉ ghi \"wissenschaftliche/r Mitarbeiter/in\" nên người có M.Sc. để ở nhóm chưa rõ (ở Đức thường là nghiên cứu sinh).",
+     "units": [
+      {
+       "name": "Institut für Raumfahrtsysteme (IRS) — toàn viện",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Stuttgart",
+       "topics": "Kỹ thuật vệ tinh (Flying Laptop, SOURCE, ROMEO), vận hành vệ tinh và hệ thống mặt đất, động cơ đẩy điện và plasma, tái nhập khí quyển, robot thám hiểm, bụi vũ trụ, Trung tâm dữ liệu SOFIA.",
+       "url": "https://www.irs.uni-stuttgart.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefanos Fasoulas",
+          "role": "Giám đốc điều hành; giáo sư công nghệ vận tải vũ trụ",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Sabine Klinkner",
+          "role": "Phó giám đốc điều hành; giáo sư công nghệ vệ tinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Claas Olthoff",
+          "role": "Giáo sư du hành vũ trụ và thám hiểm",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Georg Herdrich",
+          "role": "Giáo sư (apl. Prof.); trưởng nhóm",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Ralf Srama",
+          "role": "Giáo sư (apl. Prof.); trưởng nhóm",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Artem Smirnov",
+          "role": "Phó giáo sư trẻ (Juniorprofessor); trưởng nhóm",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Stefan Schlechtriem",
+          "role": "Giáo sư động cơ đẩy hoá học; giám đốc Viện Động cơ vũ trụ DLR",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Kai Leidig",
+          "role": "Trưởng mảng (Fachbereichsleitung) hệ thống mặt đất và vận hành vệ tinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Stefan Löhle",
+          "role": "Nhà khoa học cao cấp (Akademischer Oberrat)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Thomas Albin",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "André Beck",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Benjamin Greiner",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Christof Iserlohe",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Adam Pagan",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Constantin Traub",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Manuel Wiedemann",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Oliver Zeile",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Bernhard Schulz",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Martin Eberhart",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "David Leiser",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Michael Lengowski",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Yanwei Li",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Anna Mocker",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Marcel Pfeiffer",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Heiko Strack",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Marcel Bauer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jan-Steffen Fischer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Sophie Förste",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Paul J. Haufe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jens Neubert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Alessandro Riedi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Fabrizio Turco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Christian Dürnhofer",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Denis Acker",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Amran Al-Barwani",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Alexander Behnke",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Anastasia Natascha Bonidis",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Aaron Bryant",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jonas Burgdorf",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Lena Bötsch-Zavřel",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Marius Eggert",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Kim-Sophie Ellenberger",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jannik Ertl-Schatz",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Rune Fritzsche",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Patrick Fröhlich",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jonas Früh",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Daniel Galla",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Ferdinand Gerstenberger",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Moritz Gewehr",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Markus Graß",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Julia Grill",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Sabina Hadžić",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jérôme Hildebrandt",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Andy Hinkel",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Paul Erik Hofmeyer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Cedric Holeczek",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Stephan Ingerl",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Clemens Kaiser",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Marlin Kanzow",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Bastian Knieling",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Maximilian Komposch",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Dalia Konieczny",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Markus Kranz",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Antonie Käufl",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Linus Köster",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Dominik Künstler",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Felicitas Leese",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Thorben Löffler",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Lorenz Maurer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Christian Mayer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Clemens Müller",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Paul Nehlich",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Omar Nimer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Athanasios Papanikolaou",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Konstantinos Papavramidis",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Oliver Patek",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Nuno Pinto de Souza",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Florian Rieth",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Mario Ruoff",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Robin Sauerzapf",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Alexander Schlitzer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Robin Schweigert",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Miklas Schütte",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jonathan Skalden",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Mario Spahr",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Alessa Sperber",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Dominik Starzmann",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Michael Steinert",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "David Steuer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Franziska Tuttas",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Alexandros Vikas",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Lasse Voigt",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Bahareh Vossoughi",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Kevin Waizenegger",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "David Wanke",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Julia Zink",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Manfred Ehresmann",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Pascal Gröger",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Fabian Hufgard",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Igor Hörner",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Philipp Maier",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Nadim Maraqten",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jakob Meier",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Ulrich Mohr",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Robin Müller",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jakob Rieser",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Jonas Simolka",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Karsten Schindler",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Michael Hütwohl",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Thomas Keilig",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Alfred Krabbe",
+          "role": "Danh dự / giáo sư đã nghỉ",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Reinhold Ewald",
+          "role": "Danh dự / giáo sư đã nghỉ",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Ernst Messerschmid",
+          "role": "Danh dự / giáo sư đã nghỉ",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         }
+        ],
+        "external": [
+         {
+          "name": "Jens Eickhoff",
+          "role": "Giáo sư kiêm nhiệm (Honorarprofessor)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Hans-Ulrich Keller",
+          "role": "Giáo sư kiêm nhiệm (Honorarprofessor)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Volker Liebig",
+          "role": "Giáo sư kiêm nhiệm (Honorarprofessor)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         },
+         {
+          "name": "Christoph Nöldeke",
+          "role": "Giáo sư kiêm nhiệm (Honorarprofessor)",
+          "url": "https://www.irs.uni-stuttgart.de/institut/team"
+         }
+        ],
+        "sources": [
+         "https://www.irs.uni-stuttgart.de/institut/team"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "city": "Berlin",
+   "coordinates": [
+    13.4,
+    52.52
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Berlin — Fachgebiet Raumfahrttechnik",
+     "type": "university",
+     "research": "Vệ tinh nano và vệ tinh nhỏ (TUBSAT, BEESAT), hệ thống điều khiển tư thế.",
+     "url": "https://www.tu.berlin/raumfahrttechnik",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.tu.berlin/raumfahrttechnik",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wuerzburg",
+   "city": "Würzburg",
+   "coordinates": [
+    9.93,
+    49.79
+   ],
+   "institutions": [
+    {
+     "name": "Julius-Maximilians-Universität Würzburg — Informatik VIII (Luft- und Raumfahrtinformatik)",
+     "type": "university",
+     "research": "Vệ tinh nano (UWE, SONATE), tự động hoá vệ tinh, đội hình vệ tinh.",
+     "url": "https://www.informatik.uni-wuerzburg.de/space",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.informatik.uni-wuerzburg.de/space",
+     "scopeNote": "Theo danh bạ WueAddress của trường (12/2026); danh bạ không ghi chức danh.",
+     "units": [
+      {
+       "name": "Lehrstuhl für Informatik VIII — Informationstechnik für Luft- und Raumfahrt",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Julius-Maximilians-Universität Würzburg",
+       "topics": "Phần mềm bay và hệ điều hành thời gian thực cho vệ tinh (RODOS), vệ tinh nano không dây (InnoCube), cảm biến và hệ nhúng cho quan sát Trái Đất.",
+       "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergio Montenegro",
+          "role": "Giáo sư cao cấp (Seniorprofessor); nhóm IT hàng không vũ trụ",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Marco Schmidt",
+          "role": "Giáo sư; nhóm cảm biến và hệ nhúng cho quan sát Trái Đất",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Saurav Paudel",
+          "role": "Chưa rõ — nhân sự khoa học (wiss. Mitarbeitende)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Moritz Heimbach",
+          "role": "Chưa rõ — nhân sự khoa học (wiss. Mitarbeitende)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Felix Sittner",
+          "role": "Nhân viên (Mitarbeitende; trang không ghi vai trò)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Lukas Heubach",
+          "role": "Nhân viên (Mitarbeitende; trang không ghi vai trò)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Pawan Kumar",
+          "role": "Nhân viên (Mitarbeitende; trang không ghi vai trò)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Amenosis Lopez",
+          "role": "Nhân viên (Mitarbeitende; trang không ghi vai trò)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Luis Rodrigues Contreras",
+          "role": "Nhân viên (Mitarbeitende; trang không ghi vai trò)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         },
+         {
+          "name": "Frederick Wagner",
+          "role": "Nhân viên (Mitarbeitende; trang không ghi vai trò)",
+          "url": "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.informatik.uni-wuerzburg.de/aerospaceinfo/mitarbeiter/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Professur für Informatik (Raumfahrttechnik)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Julius-Maximilians-Universität Würzburg",
+       "topics": "Công nghệ vệ tinh nhỏ, thám hiểm vũ trụ, hệ thống tự động trên vệ tinh.",
+       "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hakan Kayal",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Tobias Herbst",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Niklas Johne",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Julian Junker",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Jonathan Klesse",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Jonathan Männel",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Andreas Maurer",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Julian Mutter",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Tobias Neumann",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Clemens Riegler",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         },
+         {
+          "name": "Joshua Stadler",
+          "role": "Chưa rõ (danh bạ không ghi vai trò)",
+          "url": "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wueaddress.uni-wuerzburg.de/oeh/10030830"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "braunschweig",
+   "city": "Braunschweig",
+   "coordinates": [
+    10.52,
+    52.27
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Braunschweig — Institut für Raumfahrtsysteme (IRAS)",
+     "type": "university",
+     "research": "Rác vũ trụ, cơ học quỹ đạo, hệ thống vệ tinh.",
+     "url": "https://www.tu-braunschweig.de/iras",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.tu-braunschweig.de/iras",
+     "scopeNote": "Đủ theo trang The Team (12/2026); bỏ thư ký, kế toán, quản trị hệ thống, kỹ thuật viên. Enrico Stoll là viện trưởng trước, nay không ghi ở viện nên không đưa vào.",
+     "units": [
+      {
+       "name": "Institut für Raumfahrtsysteme (IRAS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Braunschweig",
+       "topics": "Rác vũ trụ, động cơ đẩy vũ trụ, sản xuất trên quỹ đạo.",
+       "url": "https://www.tu-braunschweig.de/iras",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simona Silvestri",
+          "role": "Giáo sư; viện trưởng",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Carsten Wiedemann",
+          "role": "Nhà khoa học cao cấp (Senior Scientist)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Aditya Thakur",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Manuel Schubert",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Lorenz Böttcher",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Daniel Raphael Wacker",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Teresa Klinner-Teo",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Antonio Depardon",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Maximilian Bremer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Justus Caspar",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Tobias Stelzer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Patrick Plörer",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Janis Willger",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Tom Linnemann",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Moritz Förster",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Declan Jonckers",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Niklas Kyriazis",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Peter Vörsmann",
+          "role": "Danh dự / viện trưởng trước đây",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         }
+        ],
+        "external": [
+         {
+          "name": "Peter Eichler",
+          "role": "Giảng viên thỉnh giảng (Lehrbeauftragte/r)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         },
+         {
+          "name": "Holger Krag",
+          "role": "Giảng viên thỉnh giảng (Lehrbeauftragte/r)",
+          "url": "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+         }
+        ],
+        "sources": [
+         "https://www.tu-braunschweig.de/en/fmb/institute-fk4/institutes/translate-to-english-institut-fuer-raumfahrtsysteme/translate-to-english-das-iras/the-team"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "dresden",
+   "city": "Dresden",
+   "coordinates": [
+    13.74,
+    51.05
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Dresden — Professur für Raumfahrtsysteme",
+     "type": "university",
+     "research": "Vệ tinh nhỏ (SOMP), động cơ đẩy điện, hệ thống nhiệt.",
+     "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs",
+     "scopeNote": "Đủ theo trang Beschäftigte (12/2026); bỏ thư ký.",
+     "units": [
+      {
+       "name": "Professur für Raumfahrtsysteme — toàn bộ nhân sự",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Dresden",
+       "topics": "Hệ thống vệ tinh nano (SOMP2), VLEO, truyền thông quang cho vệ tinh nhỏ, động cơ đẩy điện, hệ thống vận tải vũ trụ.",
+       "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Tajmar",
+          "role": "Giáo sư; trưởng bộ môn",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Oliver Neunzig",
+          "role": "Trưởng mảng (Dr.-Ing.)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Tino Schmiel",
+          "role": "Trưởng mảng (Dr.-Ing.)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Christian Bach",
+          "role": "Trưởng mảng (Dr.-Ing.)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Elisabeth Neumärker",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Tetyana Nabokina",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Suk Min Choi",
+          "role": "Nghiên cứu sau tiến sĩ / nghiên cứu viên (Dr.)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Jörg Heisig",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Jan-Philipp Wulfkühler",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Leo Peiffer",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Elisabeth Berka",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Willy Stark",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Julius Karlapp",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Til Reichelt",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Georg Langer",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Hendrik Tödter",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Jan Sieder-Katzmann",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Martin Propst",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Maximilian Buchholz",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Theodor Heutling",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Jannis Petersen",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Raphaela Günther",
+          "role": "Chưa rõ — nhân sự khoa học bằng Dipl.-Ing. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Adheena Joseph",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Giuseppe Scarlatella",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Florian Ditsche",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (wissenschaftliche/r Mitarbeiter/in)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Christoph Peter",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Florian Prochnow",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Lucas Nöller",
+          "role": "Nhân sự khoa học (trang không ghi vai trò)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         },
+         {
+          "name": "Jonathan Hertel",
+          "role": "Trợ lý sinh viên (wissenschaftliche Hilfskraft)",
+          "url": "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tu-dresden.de/ing/maschinenwesen/ilr/rfs/die-professur/beschaeftigte"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lampoldshausen",
+   "city": "Lampoldshausen",
+   "coordinates": [
+    9.38,
+    49.27
+   ],
+   "institutions": [
+    {
+     "name": "DLR — Institut für Raumfahrtantriebe",
+     "type": "institute",
+     "research": "Động cơ tên lửa và động cơ đẩy vệ tinh, thử nghiệm động cơ.",
+     "url": "https://www.dlr.de/ra",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dlr.de/ra",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "freiburg",
+   "city": "Freiburg",
+   "coordinates": [
+    7.85,
+    48.0
+   ],
+   "institutions": [
+    {
+     "name": "Fraunhofer EMI — Ernst-Mach-Institut (Raumfahrt)",
+     "type": "institute",
+     "research": "Vệ tinh nhỏ (ERNST), va chạm tốc độ cao và bảo vệ vệ tinh khỏi rác vũ trụ.",
+     "url": "https://www.emi.fraunhofer.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.emi.fraunhofer.de",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "neubiberg",
+   "city": "Neubiberg",
+   "coordinates": [
+    11.67,
+    48.08
+   ],
+   "institutions": [
+    {
+     "name": "Universität der Bundeswehr München — Institut für Raumfahrttechnik und Weltraumnutzung",
+     "type": "university",
+     "research": "Vệ tinh nhỏ (ATHENE-1), định vị vệ tinh, ứng dụng vũ trụ.",
+     "url": "https://www.unibw.de/space",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.unibw.de/space",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "DEU",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

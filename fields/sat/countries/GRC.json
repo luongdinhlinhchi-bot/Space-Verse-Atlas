@@ -1,0 +1,66 @@
+{
+ "cities": [
+  {
+   "id": "athens",
+   "city": "Athens",
+   "coordinates": [
+    23.73,
+    37.98
+   ],
+   "institutions": [
+    {
+     "name": "National Technical University of Athens — School of Electrical and Computer Engineering (Space)",
+     "type": "university",
+     "research": "Truyền thông vệ tinh, vệ tinh nhỏ.",
+     "url": "https://www.ece.ntua.gr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ece.ntua.gr",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Hellenic Space Center",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Hy Lạp; chương trình vệ tinh nhỏ quốc gia.",
+     "url": "https://hsc.gov.gr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://hsc.gov.gr",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "thessaloniki",
+   "city": "Thessaloniki",
+   "coordinates": [
+    22.94,
+    40.64
+   ],
+   "institutions": [
+    {
+     "name": "Aristotle University of Thessaloniki — SpaceDot / AcubeSAT",
+     "type": "university",
+     "research": "Vệ tinh nano sinh học (AcubeSAT, chương trình ESA Fly Your Satellite).",
+     "url": "https://acubesat.spacedot.gr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://acubesat.spacedot.gr",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GRC",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

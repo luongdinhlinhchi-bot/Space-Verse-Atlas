@@ -1,0 +1,66 @@
+{
+ "cities": [
+  {
+   "id": "lisboa",
+   "city": "Lisboa",
+   "coordinates": [
+    -9.14,
+    38.72
+   ],
+   "institutions": [
+    {
+     "name": "Instituto Superior Técnico — ISTSat / Space Systems",
+     "type": "university",
+     "research": "Vệ tinh nano (ISTSat-1), hệ thống vũ trụ.",
+     "url": "https://tecnico.ulisboa.pt",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://tecnico.ulisboa.pt",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Portugal Space — Agência Espacial Portuguesa",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Bồ Đào Nha.",
+     "url": "https://ptspace.pt",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://ptspace.pt",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "porto",
+   "city": "Porto",
+   "coordinates": [
+    -8.61,
+    41.15
+   ],
+   "institutions": [
+    {
+     "name": "Universidade do Porto — Faculdade de Engenharia (Space)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ, hệ thống tự hành, quan sát đại dương.",
+     "url": "https://sigarra.up.pt/feup",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://sigarra.up.pt/feup",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "PRT",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

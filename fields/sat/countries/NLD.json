@@ -1,0 +1,110 @@
+{
+ "cities": [
+  {
+   "id": "noordwijk",
+   "city": "Noordwijk",
+   "coordinates": [
+    4.42,
+    52.22
+   ],
+   "institutions": [
+    {
+     "name": "ESA ESTEC — European Space Research and Technology Centre",
+     "type": "institute",
+     "research": "Trung tâm kỹ thuật lớn nhất của ESA: thiết kế, thử nghiệm và quản lý vệ tinh; phòng thí nghiệm và cơ sở thử nghiệm môi trường.",
+     "url": "https://www.esa.int/About_Us/ESTEC",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.esa.int/About_Us/ESTEC",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "delft",
+   "city": "Delft",
+   "coordinates": [
+    4.37,
+    52.0
+   ],
+   "institutions": [
+    {
+     "name": "TU Delft — Space Engineering (Faculty of Aerospace Engineering)",
+     "type": "university",
+     "research": "Hệ thống vệ tinh nhỏ (Delfi), động lực học quỹ đạo, cảm biến từ xa, đo đạc vệ tinh và điều khiển tư thế.",
+     "url": "https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.tudelft.nl/lr/organisatie/afdelingen/space-engineering",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "TNO — Space & Scientific Instrumentation",
+     "type": "institute",
+     "research": "Thiết bị quang học cho vệ tinh quan sát Trái Đất và khoa học (TROPOMI), truyền thông quang học vệ tinh.",
+     "url": "https://www.tno.nl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.tno.nl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "amsterdam",
+   "city": "Amsterdam",
+   "coordinates": [
+    4.9,
+    52.37
+   ],
+   "institutions": [
+    {
+     "name": "NLR — Royal Netherlands Aerospace Centre (Space)",
+     "type": "institute",
+     "research": "Kỹ thuật hệ thống vũ trụ, thử nghiệm vật liệu và cấu trúc vệ tinh, ứng dụng quan sát Trái Đất.",
+     "url": "https://www.nlr.org",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.nlr.org",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "twente",
+   "city": "Enschede",
+   "coordinates": [
+    6.89,
+    52.22
+   ],
+   "institutions": [
+    {
+     "name": "University of Twente — ITC (Geo-Information Science and Earth Observation)",
+     "type": "university",
+     "research": "Ứng dụng dữ liệu vệ tinh quan sát Trái Đất, viễn thám và địa tin học.",
+     "url": "https://www.itc.nl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.itc.nl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NLD",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

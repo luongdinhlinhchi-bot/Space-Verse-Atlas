@@ -1,0 +1,431 @@
+{
+ "cities": [
+  {
+   "id": "roma",
+   "city": "Roma",
+   "coordinates": [
+    12.5,
+    41.9
+   ],
+   "institutions": [
+    {
+     "name": "ASI — Agenzia Spaziale Italiana",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Ý: chương trình vệ tinh (COSMO-SkyMed, PRISMA), trung tâm dữ liệu.",
+     "url": "https://www.asi.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.asi.it",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Sapienza Università di Roma — Scuola di Ingegneria Aerospaziale / S5Lab",
+     "type": "university",
+     "research": "Vệ tinh nano, theo dõi rác vũ trụ, hệ thống vũ trụ.",
+     "url": "https://www.s5lab.space",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.s5lab.space",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "frascati",
+   "city": "Frascati",
+   "coordinates": [
+    12.68,
+    41.81
+   ],
+   "institutions": [
+    {
+     "name": "ESA ESRIN — Centre for Earth Observation",
+     "type": "institute",
+     "research": "Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.",
+     "url": "https://www.esa.int/About_Us/ESRIN",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.esa.int/About_Us/ESRIN",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "milano",
+   "city": "Milano",
+   "coordinates": [
+    9.19,
+    45.46
+   ],
+   "institutions": [
+    {
+     "name": "Politecnico di Milano — Dipartimento di Scienze e Tecnologie Aerospaziali (DAER)",
+     "type": "university",
+     "research": "Động lực học vũ trụ, vệ tinh nano, nhiệm vụ sâu không gian (ASTRA, DART/LICIACube).",
+     "url": "https://www.aero.polimi.it",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.aero.polimi.it",
+     "scopeNote": "Đủ thành viên hiện tại theo trang Team (12/2026); bỏ mục cựu thành viên.",
+     "units": [
+      {
+       "name": "DART Lab — Deep-space Astrodynamics Research & Technology",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Milano",
+       "topics": "Vệ tinh nano liên hành tinh (LUMIO, RCS-1 tới Apophis, Hera), dẫn đường – định vị – điều khiển tự động, động lực học tiểu hành tinh.",
+       "url": "https://dart.polimi.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Topputo",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Fabio Ferrari",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Paolo Lunghi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessandro Morselli",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Iosto Fodde",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Paolo Panicucci",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Bellanca",
+          "role": "Quản lý chương trình (Program Manager)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Eric Scott Frizzell",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA Fellow)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Maxime Robic",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA Fellow)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Zhong Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (MSCA Fellow)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessandro Martinelli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Carmine Giordano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Fabio Ornati",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Michele Ceresoli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Irina Luciana San Sebastián",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alban Beshaj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessandro Costa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Alessia Cremasco",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Jimmy Pacursa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Pizzetti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Chenbao Xue",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Claudio Matarrese",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Davide Perico",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Elena Pilo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Gabriele Nuccio",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Giacomo Battaglia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Gonçalo Oliveira Pinho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Guido Grossi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Luca Frassinella",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Lucia Francesca Civati",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Luigi Bruzzese",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Marvin Ahlborn",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Maurizio Ondeggia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Niccolò Michelotti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Omar Regantini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Pietro Califano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Sabrina Sughi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Samuele Vaghi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Silvia Della Torre",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Umberto Mondini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Michele Marrone",
+          "role": "Nghiên cứu sinh",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Marion Burnichon",
+          "role": "Nghiên cứu sinh (ESA OSIP)",
+          "url": "https://dart.polimi.it/team/"
+         },
+         {
+          "name": "Andrea Nicali",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://dart.polimi.it/team/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dart.polimi.it/team/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "torino",
+   "city": "Torino",
+   "coordinates": [
+    7.69,
+    45.07
+   ],
+   "institutions": [
+    {
+     "name": "Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale",
+     "type": "university",
+     "research": "Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.",
+     "url": "https://www.dimeas.polito.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dimeas.polito.it",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "padova",
+   "city": "Padova",
+   "coordinates": [
+    11.88,
+    45.41
+   ],
+   "institutions": [
+    {
+     "name": "Università di Padova — CISAS \"Giuseppe Colombo\"",
+     "type": "university",
+     "research": "Thiết bị vũ trụ, động lực học vệ tinh, ứng dụng vũ trụ.",
+     "url": "https://cisas.unipd.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://cisas.unipd.it",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "forli",
+   "city": "Forlì",
+   "coordinates": [
+    12.04,
+    44.22
+   ],
+   "institutions": [
+    {
+     "name": "Università di Bologna — Laboratorio di Microsatelliti e Microsistemi Spaziali (u3S)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.",
+     "url": "https://site.unibo.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://site.unibo.it",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "napoli",
+   "city": "Napoli",
+   "coordinates": [
+    14.27,
+    40.85
+   ],
+   "institutions": [
+    {
+     "name": "Università di Napoli Federico II — Dipartimento di Ingegneria Industriale (Space)",
+     "type": "university",
+     "research": "Bay đội hình vệ tinh, radar khẩu độ tổng hợp, hệ thống vũ trụ.",
+     "url": "https://www.dii.unina.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dii.unina.it",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "capua",
+   "city": "Capua",
+   "coordinates": [
+    14.21,
+    41.11
+   ],
+   "institutions": [
+    {
+     "name": "CIRA — Centro Italiano Ricerche Aerospaziali",
+     "type": "institute",
+     "research": "Nghiên cứu hàng không vũ trụ: tái nhập, kết cấu và hệ thống vũ trụ.",
+     "url": "https://www.cira.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cira.it",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ITA",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

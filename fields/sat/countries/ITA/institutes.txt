@@ -1,0 +1,113 @@
+@city roma | Roma | 12.50, 41.90
+@city frascati | Frascati | 12.68, 41.81
+@city milano | Milano | 9.19, 45.46
+@city torino | Torino | 7.69, 45.07
+@city padova | Padova | 11.88, 45.41
+@city forli | Forlì | 12.04, 44.22
+@city napoli | Napoli | 14.27, 40.85
+@city capua | Capua | 14.21, 41.11
+
+@inst ASI — Agenzia Spaziale Italiana
+city: roma
+type: institute
+url: https://www.asi.it
+research: Cơ quan vũ trụ Ý: chương trình vệ tinh (COSMO-SkyMed, PRISMA), trung tâm dữ liệu.
+coverage: partial
+structure: 
+structureUrl: https://www.asi.it
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst ESA ESRIN — Centre for Earth Observation
+city: frascati
+type: institute
+url: https://www.esa.int/About_Us/ESRIN
+research: Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.
+coverage: partial
+structure: 
+structureUrl: https://www.esa.int/About_Us/ESRIN
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Sapienza Università di Roma — Scuola di Ingegneria Aerospaziale / S5Lab
+city: roma
+type: university
+url: https://www.s5lab.space
+research: Vệ tinh nano, theo dõi rác vũ trụ, hệ thống vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.s5lab.space
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Politecnico di Milano — Dipartimento di Scienze e Tecnologie Aerospaziali (DAER)
+city: milano
+type: university
+url: https://www.aero.polimi.it
+research: Động lực học vũ trụ, vệ tinh nano, nhiệm vụ sâu không gian (ASTRA, DART/LICIACube).
+coverage: full
+structure: 
+structureUrl: https://www.aero.polimi.it
+scope: Đủ thành viên hiện tại theo trang Team (12/2026); bỏ mục cựu thành viên.
+
+#unit DART Lab — Deep-space Astrodynamics Research & Technology
+parent: Politecnico di Milano
+topics: Vệ tinh nano liên hành tinh (LUMIO, RCS-1 tới Apophis, Hera), dẫn đường – định vị – điều khiển tự động, động lực học tiểu hành tinh.
+url: https://dart.polimi.it/
+src: https://dart.polimi.it/team/
+pp: Giáo sư; trưởng nhóm | Francesco Topputo
+pp: Phó giáo sư (Associate Professor) | Fabio Ferrari; Paolo Lunghi
+pp: Trợ lý giáo sư (Assistant Professor) | Alessandro Morselli; Iosto Fodde; Paolo Panicucci
+pp: Quản lý chương trình (Program Manager) | Andrea Bellanca
+pp: Nghiên cứu sau tiến sĩ (MSCA Fellow) | Eric Scott Frizzell; Maxime Robic; Zhong Zhang
+pp: Nghiên cứu sau tiến sĩ | Alessandro Martinelli; Carmine Giordano; Fabio Ornati; Michele Ceresoli; Irina Luciana San Sebastián
+pp: Nghiên cứu sinh | Alban Beshaj; Alessandro Costa; Alessia Cremasco; Andrea Jimmy Pacursa; Andrea Pizzetti; Chenbao Xue; Claudio Matarrese; Davide Perico; Elena Pilo; Gabriele Nuccio; Giacomo Battaglia; Gonçalo Oliveira Pinho; Guido Grossi; Luca Frassinella; Lucia Francesca Civati; Luigi Bruzzese; Marvin Ahlborn; Maurizio Ondeggia; Niccolò Michelotti; Omar Regantini; Pietro Califano; Sabrina Sughi; Samuele Vaghi; Silvia Della Torre; Umberto Mondini; Michele Marrone
+pp: Nghiên cứu sinh (ESA OSIP) | Marion Burnichon
+pp: Trợ lý nghiên cứu (Research Assistant) | Andrea Nicali
+
+@inst Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale
+city: torino
+type: university
+url: https://www.dimeas.polito.it
+research: Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.dimeas.polito.it
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Università di Padova — CISAS "Giuseppe Colombo"
+city: padova
+type: university
+url: https://cisas.unipd.it
+research: Thiết bị vũ trụ, động lực học vệ tinh, ứng dụng vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://cisas.unipd.it
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Università di Bologna — Laboratorio di Microsatelliti e Microsistemi Spaziali (u3S)
+city: forli
+type: university
+url: https://site.unibo.it
+research: Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.
+coverage: partial
+structure: 
+structureUrl: https://site.unibo.it
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst Università di Napoli Federico II — Dipartimento di Ingegneria Industriale (Space)
+city: napoli
+type: university
+url: https://www.dii.unina.it
+research: Bay đội hình vệ tinh, radar khẩu độ tổng hợp, hệ thống vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.dii.unina.it
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+
+@inst CIRA — Centro Italiano Ricerche Aerospaziali
+city: capua
+type: institute
+url: https://www.cira.it
+research: Nghiên cứu hàng không vũ trụ: tái nhập, kết cấu và hệ thống vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.cira.it
+scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.

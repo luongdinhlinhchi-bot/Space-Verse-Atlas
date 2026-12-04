@@ -1,0 +1,94 @@
+{
+ "cities": [
+  {
+   "id": "espoo",
+   "city": "Espoo",
+   "coordinates": [
+    24.66,
+    60.21
+   ],
+   "institutions": [
+    {
+     "name": "Aalto University — Department of Electronics and Nanoengineering (Space)",
+     "type": "university",
+     "research": "Vệ tinh nano (Aalto-1, Aalto-2, Foresail), hệ thống vũ trụ.",
+     "url": "https://www.aalto.fi",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.aalto.fi",
+     "scopeNote": "Mới có trưởng nhóm theo trang nhóm và trang Spacecraft (12/2026); trang nhóm không có danh sách thành viên.",
+     "units": [
+      {
+       "name": "Space Technology group (Jaan Praks) và Spacecraft",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aalto University",
+       "topics": "Vệ tinh nano Aalto-1, Aalto-2, Foresail-1, viễn thám vi sóng; nhóm đã sinh ra các công ty vệ tinh như ICEYE và Kuva Space.",
+       "url": "https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/space-technology",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jaan Praks",
+          "role": "Phó giáo sư công nghệ vũ trụ; trưởng nhóm",
+          "url": "https://aalto.fi/spacecraft"
+         },
+         {
+          "name": "Esa Kallio",
+          "role": "Giáo sư (liên hệ Spacecraft)",
+          "url": "https://aalto.fi/spacecraft"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aalto.fi/spacecraft"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "VTT Technical Research Centre of Finland (Space)",
+     "type": "institute",
+     "research": "Thiết bị đo phổ cho vệ tinh nhỏ, vi sóng và quang học vũ trụ.",
+     "url": "https://www.vttresearch.com",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.vttresearch.com",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "helsinki",
+   "city": "Helsinki",
+   "coordinates": [
+    24.94,
+    60.17
+   ],
+   "institutions": [
+    {
+     "name": "Finnish Meteorological Institute — Space and Earth Observation Centre",
+     "type": "institute",
+     "research": "Thiết bị bay, dữ liệu vệ tinh khí tượng và khí quyển.",
+     "url": "https://www.ilmatieteenlaitos.fi",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ilmatieteenlaitos.fi",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "FIN",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

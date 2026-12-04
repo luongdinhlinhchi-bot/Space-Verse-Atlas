@@ -1,0 +1,110 @@
+{
+ "cities": [
+  {
+   "id": "warszawa",
+   "city": "Warszawa",
+   "coordinates": [
+    21.01,
+    52.23
+   ],
+   "institutions": [
+    {
+     "name": "Centrum Badań Kosmicznych PAN (CBK PAN)",
+     "type": "institute",
+     "research": "Thiết bị vũ trụ, vệ tinh khoa học (BRITE-PL), hệ thống bay.",
+     "url": "https://www.cbk.waw.pl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cbk.waw.pl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Warsaw University of Technology — Faculty of Power and Aeronautical Engineering (PW-Sat)",
+     "type": "university",
+     "research": "Vệ tinh sinh viên (PW-Sat), hệ thống vũ trụ.",
+     "url": "https://www.meil.pw.edu.pl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.meil.pw.edu.pl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "krakow",
+   "city": "Kraków",
+   "coordinates": [
+    19.94,
+    50.06
+   ],
+   "institutions": [
+    {
+     "name": "AGH University of Kraków — Space Technology Centre",
+     "type": "university",
+     "research": "Vệ tinh nano (KRAKsat), robot vũ trụ.",
+     "url": "https://www.agh.edu.pl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.agh.edu.pl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wroclaw",
+   "city": "Wrocław",
+   "coordinates": [
+    17.04,
+    51.11
+   ],
+   "institutions": [
+    {
+     "name": "Wrocław University of Science and Technology — Space Technology",
+     "type": "university",
+     "research": "Vệ tinh sinh viên, viễn thám vệ tinh.",
+     "url": "https://pwr.edu.pl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://pwr.edu.pl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "gdansk",
+   "city": "Gdańsk",
+   "coordinates": [
+    18.65,
+    54.35
+   ],
+   "institutions": [
+    {
+     "name": "POLSA — Polish Space Agency",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Ba Lan.",
+     "url": "https://polsa.gov.pl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://polsa.gov.pl",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "POL",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

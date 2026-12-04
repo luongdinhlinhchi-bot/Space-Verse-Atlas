@@ -1,0 +1,66 @@
+{
+ "cities": [
+  {
+   "id": "ankara",
+   "city": "Ankara",
+   "coordinates": [
+    32.85,
+    39.93
+   ],
+   "institutions": [
+    {
+     "name": "TÜBİTAK Uzay Teknolojileri Araştırma Enstitüsü",
+     "type": "institute",
+     "research": "Thiết kế và chế tạo vệ tinh quan sát Trái Đất (RASAT, GÖKTÜRK-2, İMECE).",
+     "url": "https://uzay.tubitak.gov.tr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://uzay.tubitak.gov.tr",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Türkiye Uzay Ajansı (TUA)",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Thổ Nhĩ Kỳ.",
+     "url": "https://tua.gov.tr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://tua.gov.tr",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "istanbul",
+   "city": "İstanbul",
+   "coordinates": [
+    28.98,
+    41.01
+   ],
+   "institutions": [
+    {
+     "name": "İstanbul Teknik Üniversitesi — Space Systems Design and Test Laboratory (USTTL)",
+     "type": "university",
+     "research": "Vệ tinh nano (ITUpSAT, BeEagleSat), thử nghiệm vũ trụ.",
+     "url": "https://www.itu.edu.tr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.itu.edu.tr",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TUR",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

@@ -1,0 +1,66 @@
+{
+ "cities": [
+  {
+   "id": "praha",
+   "city": "Praha",
+   "coordinates": [
+    14.42,
+    50.09
+   ],
+   "institutions": [
+    {
+     "name": "EUSPA — EU Agency for the Space Programme",
+     "type": "institute",
+     "research": "Cơ quan EU quản lý Galileo, EGNOS và ứng dụng Copernicus.",
+     "url": "https://www.euspa.europa.eu",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.euspa.europa.eu",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Czech Technical University in Prague — Faculty of Electrical Engineering (Space)",
+     "type": "university",
+     "research": "Vệ tinh nano (VZLUSAT), điện tử vũ trụ.",
+     "url": "https://fel.cvut.cz",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://fel.cvut.cz",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "brno",
+   "city": "Brno",
+   "coordinates": [
+    16.61,
+    49.2
+   ],
+   "institutions": [
+    {
+     "name": "Brno University of Technology — Institute of Aerospace Engineering",
+     "type": "university",
+     "research": "Kỹ thuật hàng không vũ trụ, vệ tinh nhỏ.",
+     "url": "https://www.fme.vutbr.cz",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.fme.vutbr.cz",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CZE",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

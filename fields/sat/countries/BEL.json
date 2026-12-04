@@ -1,0 +1,76 @@
+{
+ "cities": [
+  {
+   "id": "liege",
+   "city": "Liège",
+   "coordinates": [
+    5.57,
+    50.63
+   ],
+   "institutions": [
+    {
+     "name": "Centre Spatial de Liège (CSL)",
+     "type": "institute",
+     "research": "Thiết kế và thử nghiệm thiết bị quang học vũ trụ; buồng thử nghiệm chân không.",
+     "url": "https://www.csl.uliege.be",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.csl.uliege.be",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bruxelles",
+   "city": "Bruxelles / Rhode-Saint-Genèse",
+   "coordinates": [
+    4.37,
+    50.8
+   ],
+   "institutions": [
+    {
+     "name": "von Karman Institute for Fluid Dynamics (Space)",
+     "type": "institute",
+     "research": "Tái nhập khí quyển, động cơ đẩy, vệ tinh nano (QB50).",
+     "url": "https://www.vki.ac.be",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.vki.ac.be",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leuven",
+   "city": "Leuven",
+   "coordinates": [
+    4.7,
+    50.88
+   ],
+   "institutions": [
+    {
+     "name": "KU Leuven — Department of Mechanical Engineering (Space)",
+     "type": "university",
+     "research": "Kiểm soát tư thế, cấu trúc và robot vũ trụ.",
+     "url": "https://www.mech.kuleuven.be",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.mech.kuleuven.be",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BEL",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

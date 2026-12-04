@@ -1,0 +1,213 @@
+{
+ "cities": [
+  {
+   "id": "madrid",
+   "city": "Madrid",
+   "coordinates": [
+    -3.7,
+    40.42
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Politécnica de Madrid — IDR/UPM",
+     "type": "university",
+     "research": "Vệ tinh nhỏ (UPMSat), kiểm soát nhiệt, hệ thống vũ trụ.",
+     "url": "https://www.idr.upm.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.idr.upm.es",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "torrejon",
+   "city": "Torrejón de Ardoz",
+   "coordinates": [
+    -3.45,
+    40.45
+   ],
+   "institutions": [
+    {
+     "name": "INTA — Instituto Nacional de Técnica Aeroespacial",
+     "type": "institute",
+     "research": "Vệ tinh nhỏ (Paz, OPTOS), thử nghiệm vũ trụ, trạm mặt đất.",
+     "url": "https://www.inta.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.inta.es",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "barcelona",
+   "city": "Barcelona",
+   "coordinates": [
+    2.17,
+    41.39
+   ],
+   "institutions": [
+    {
+     "name": "Universitat Politècnica de Catalunya — NanoSat Lab",
+     "type": "university",
+     "research": "Vệ tinh nano (3Cat), viễn thám GNSS-R.",
+     "url": "https://nanosatlab.upc.edu",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://nanosatlab.upc.edu",
+     "scopeNote": "Theo hai trang Team (12/2026). Trang thành viên có thể chưa cập nhật: tin UPC 2025 còn nêu các NCS và học viên khác (như Nataly Buitrago, Luis Contreras) chưa có trên trang.",
+     "units": [
+      {
+       "name": "NanoSat Lab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universitat Politècnica de Catalunya",
+       "topics": "Vệ tinh nano (³Cat-4, FSSCat), viễn thám bằng tín hiệu GNSS phản xạ (GNSS-R), bức xạ kế vi sóng, hệ thống vệ tinh liên kết.",
+       "url": "https://nanosatlab.upc.edu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adriano Camps",
+          "role": "Giáo sư; đồng giám đốc",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Eduard Alarcón",
+          "role": "Phó giáo sư (Associate Professor); đồng giám đốc",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Elisenda Bou-Balust",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Hyuk Park",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Joan A. Ruiz-de-Azúa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Carles Araguz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Joan Francesc Muñoz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Lara Fernandez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Adrián Perez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "David Llaveria",
+          "role": "Nghiên cứu sinh",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Guillem Anglada",
+          "role": "Học viên thạc sĩ",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Marc Badia",
+          "role": "Học viên thạc sĩ",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Marco Sobrino",
+          "role": "Học viên thạc sĩ",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Álvaro Gonzalez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         },
+         {
+          "name": "Albert Marton",
+          "role": "Kỹ thuật viên",
+          "url": "https://nanosatlab.upc.edu/en/team/current-members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nanosatlab.upc.edu/en/team/current-members"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "vigo",
+   "city": "Vigo",
+   "coordinates": [
+    -8.72,
+    42.24
+   ],
+   "institutions": [
+    {
+     "name": "Universidade de Vigo — Grupo de Tecnoloxía Aeroespacial (UVigo SpaceLab)",
+     "type": "university",
+     "research": "Vệ tinh nhỏ (Xatcobeo, LUME), hệ thống điện tử vũ trụ.",
+     "url": "https://www.uvigo.gal",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uvigo.gal",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sevilla",
+   "city": "Sevilla",
+   "coordinates": [
+    -5.99,
+    37.39
+   ],
+   "institutions": [
+    {
+     "name": "Agencia Espacial Española (AEE)",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Tây Ban Nha thành lập 2023.",
+     "url": "https://www.aee.gob.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.aee.gob.es",
+     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ESP",
+ "checked": "2026-12-04",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}
