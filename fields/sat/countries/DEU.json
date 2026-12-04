@@ -13,11 +13,39 @@
      "type": "institute",
      "research": "Điều khiển và vận hành vệ tinh ESA, động lực học bay, trạm mặt đất, rác vũ trụ.",
      "url": "https://www.esa.int/About_Us/ESOC",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.esa.int/About_Us/ESOC",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ban lãnh đạo ESOC. ESA tuyển Giám đốc Vận hành không gian mới (hạn 07/2026), nên người đứng đầu có thể đã thay.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESOC",
+       "topics": "Trung tâm điều khiển vệ tinh của ESA (Darmstadt): vận hành sứ mệnh, động lực học bay, trạm mặt đất ESTRACK, rác vũ trụ.",
+       "url": "https://esoc.esa.int/explore-management-team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rolf Densing",
+          "role": "Giám đốc Vận hành; trưởng ESOC (từ 2016)",
+          "url": "https://www.esa.int/media/flying-spacecraft-means-balancing-operational-efficiency-with-human-connection-isabel-rojo-at-esoc"
+         },
+         {
+          "name": "Isabel Rojo",
+          "role": "Trưởng đơn vị EarthCARE, SMOS và FORUM",
+          "url": "https://www.esa.int/media/flying-spacecraft-means-balancing-operational-efficiency-with-human-connection-isabel-rojo-at-esoc"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/media/flying-spacecraft-means-balancing-operational-efficiency-with-human-connection-isabel-rojo-at-esoc"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -25,11 +53,39 @@
      "type": "institute",
      "research": "Tổ chức liên chính phủ vận hành vệ tinh khí tượng châu Âu (Meteosat, Metop) và xử lý dữ liệu.",
      "url": "https://www.eumetsat.int",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.eumetsat.int",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo của EUMETSAT và báo ngành (2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EUMETSAT",
+       "topics": "Tổ chức vệ tinh khí tượng châu Âu: vệ tinh Meteosat thế hệ 3, vệ tinh quỹ đạo cực EPS-SG, dữ liệu khí hậu, Destination Earth.",
+       "url": "https://eumetsat.int/who-we-are/governance",
+       "researchers": {
+        "people": [
+         {
+          "name": "Phil Evans",
+          "role": "Tổng giám đốc (Director-General)",
+          "url": "https://aeromorning.com/en/eumetsat-names-chris-hartley-director-of-technical-support/"
+         },
+         {
+          "name": "Chris Hartley",
+          "role": "Giám đốc Hỗ trợ Kỹ thuật và Khoa học (nhận nhiệm vụ 02/2027)",
+          "url": "https://aeromorning.com/en/eumetsat-names-chris-hartley-director-of-technical-support/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aeromorning.com/en/eumetsat-names-chris-hartley-director-of-technical-support/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -47,11 +103,34 @@
      "type": "institute",
      "research": "Thiết kế hệ thống vệ tinh và tàu vũ trụ, kỹ thuật đồng thời, nhiệm vụ vệ tinh nhỏ và khám phá.",
      "url": "https://www.dlr.de/irs",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dlr.de/irs",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Mới có giám đốc khoa học theo trang Institutsleitung (12/2026); bỏ giám đốc hành chính.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo viện",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Thiết kế hệ thống tàu vũ trụ, phân tích hệ thống không gian và vận tải vũ trụ, điện tử bay, dẫn đường – điều khiển, công nghệ hạ cánh và thám hiểm (MMX, CALLISTO).",
+       "url": "https://www.dlr.de/de/irs/ueber-uns/das-institut/institutsleitung",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Rittweger",
+          "role": "Giám đốc khoa học viện; giáo sư (Đại học Bremen)",
+          "url": "https://www.dlr.de/de/irs/ueber-uns/das-institut/institutsleitung"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dlr.de/de/irs/ueber-uns/das-institut/institutsleitung"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -114,11 +193,39 @@
      "type": "institute",
      "research": "Truyền thông vệ tinh, định vị vệ tinh (Galileo), truyền thông quang học.",
      "url": "https://www.dlr.de/kn",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dlr.de/kn",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Viện trưởng và trưởng phòng Định vị theo trang của viện (12/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo viện",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Liên lạc quang giữa vệ tinh và mặt đất (OSIRIS), mạng vệ tinh, phân phối khoá lượng tử, định vị vệ tinh thế hệ 3 (Galileo, Kepler).",
+       "url": "https://www.dlr.de/de/kn/ueber-uns/das-institut/institutsleitung",
+       "researchers": {
+        "people": [
+         {
+          "name": "Florian David",
+          "role": "Viện trưởng (Dr.-Ing.)",
+          "url": "https://www.dlr.de/en/kn/about-us/departments/navigation"
+         },
+         {
+          "name": "Michael Meurer",
+          "role": "Giáo sư; trưởng phòng Định vị",
+          "url": "https://www.dlr.de/en/kn/about-us/departments/navigation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dlr.de/en/kn/about-us/departments/navigation"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -126,11 +233,49 @@
      "type": "institute",
      "research": "Vận hành vệ tinh và nhiệm vụ có người lái, động lực học bay, trạm mặt đất.",
      "url": "https://www.dlr.de/rb",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dlr.de/rb",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Giám đốc và trưởng ba phòng theo trang từng phòng (12/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và trưởng phòng GSOC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Điều khiển vệ tinh và tàu vũ trụ (hơn 60 sứ mệnh), Trung tâm điều khiển Columbus, động lực học bay cho Galileo, trạm mặt đất Weilheim, trung tâm điều khiển thám hiểm có người HECC.",
+       "url": "https://www.dlr.de/en/rb/about-us/space-operations-and-astronaut-training",
+       "researchers": {
+        "people": [
+         {
+          "name": "Felix Huber",
+          "role": "Giáo sư; giám đốc (Space Operations and Astronaut Training)",
+          "url": "https://www.dlr.de/en/rb/about-us/departments/space-flight-technology-gsoc"
+         },
+         {
+          "name": "Andreas Ohndorf",
+          "role": "Trưởng phòng Vận hành sứ mệnh",
+          "url": "https://www.dlr.de/en/rb/about-us/departments/space-flight-technology-gsoc"
+         },
+         {
+          "name": "Steffen Zimmermann",
+          "role": "Trưởng phòng Công nghệ sứ mệnh",
+          "url": "https://www.dlr.de/en/rb/about-us/departments/space-flight-technology-gsoc"
+         },
+         {
+          "name": "Heike Frei",
+          "role": "Trưởng phòng Công nghệ bay vũ trụ",
+          "url": "https://www.dlr.de/en/rb/about-us/departments/space-flight-technology-gsoc"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dlr.de/en/rb/about-us/departments/space-flight-technology-gsoc"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -138,11 +283,39 @@
      "type": "institute",
      "research": "Xử lý và ứng dụng dữ liệu vệ tinh quan sát Trái Đất, radar (TerraSAR-X, TanDEM-X).",
      "url": "https://www.dlr.de/eoc",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dlr.de/eoc",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Giám đốc hai viện thành viên theo trang EOC (12/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo EOC (DFD và IMF)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Trung tâm quan sát Trái Đất của Đức: thu nhận và lưu trữ dữ liệu vệ tinh, xử lý radar SAR, cảm biến quang và phổ khí quyển, bản đồ khủng hoảng (ZKI).",
+       "url": "https://www.dlr.de/en/eoc/about-us/earth-observation-center-eoc",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefan Dech",
+          "role": "Giáo sư; giám đốc DFD (Trung tâm dữ liệu viễn thám)",
+          "url": "https://www.dlr.de/en/eoc/about-us/remote-sensing-technology-institute"
+         },
+         {
+          "name": "Michael Eineder",
+          "role": "Giáo sư; quyền giám đốc IMF; đồng trưởng phòng xử lý tín hiệu SAR",
+          "url": "https://www.dlr.de/en/eoc/about-us/remote-sensing-technology-institute"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dlr.de/en/eoc/about-us/remote-sensing-technology-institute"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1429,11 +1602,44 @@
      "type": "institute",
      "research": "Động cơ tên lửa và động cơ đẩy vệ tinh, thử nghiệm động cơ.",
      "url": "https://www.dlr.de/ra",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dlr.de/ra",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang cơ sở và trang các phòng (12/2026). Trang của Đại học Stuttgart vẫn ghi Stefan Schlechtriem là giám đốc viện; trang DLR hiện nêu Anja Frank là người đứng đầu.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và trưởng phòng (Lampoldshausen)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DLR",
+       "topics": "Thử nghiệm động cơ tên lửa nhiên liệu lỏng (Ariane 6), động cơ đẩy cho vệ tinh và quỹ đạo, nhiên liệu xanh, công nghệ hydro.",
+       "url": "https://www.dlr.de/de/ra/ueber-uns/raumfahrtantriebe",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anja Frank",
+          "role": "Trưởng cơ sở (Einrichtungsleitung)",
+          "url": "https://www.dlr.de/de/ra/ueber-uns/abteilungen/raketenantriebstechnologie"
+         },
+         {
+          "name": "Jan Deeken",
+          "role": "Giáo sư; trưởng phòng Hệ thống động cơ tên lửa",
+          "url": "https://www.dlr.de/de/ra/ueber-uns/abteilungen/raketenantriebstechnologie"
+         },
+         {
+          "name": "Justin Hardi",
+          "role": "Trưởng phòng Công nghệ động cơ tên lửa (Dr.)",
+          "url": "https://www.dlr.de/de/ra/ueber-uns/abteilungen/raketenantriebstechnologie"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dlr.de/de/ra/ueber-uns/abteilungen/raketenantriebstechnologie"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

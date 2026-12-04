@@ -13,11 +13,34 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Romania; vệ tinh nhỏ (Goliat).",
      "url": "https://www.rosa.ro",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.rosa.ro",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo UNISEC-Global và chương trình hội thảo (2025); chưa thấy thông báo thay đổi trong 2026.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ROSA",
+       "topics": "Cơ quan vũ trụ Romania: điều phối chương trình vũ trụ quốc gia, đại diện tại ESA, trung tâm nghiên cứu riêng về công nghệ vệ tinh và quan sát Trái Đất.",
+       "url": "https://www.rosa.ro",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel-Eugeniu Crunțeanu",
+          "role": "Chủ tịch – tổng giám đốc; giáo sư, trưởng khoa Kỹ thuật hàng không vũ trụ (Politehnica Bucharest)",
+          "url": "https://www.incas.ro/wp-content/uploads/2025/07/CL4_InfoDay_Agenda.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.incas.ro/wp-content/uploads/2025/07/CL4_InfoDay_Agenda.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -25,11 +48,34 @@
      "type": "institute",
      "research": "Khoa học và công nghệ vũ trụ, thiết bị bay.",
      "url": "https://www.spacescience.ro",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.spacescience.ro",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo danh sách đoàn Romania tại Hội đồng Bộ trưởng ESA (dẫn trên LinkedIn).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Space Science",
+       "topics": "Vật lý thiên văn năng lượng cao, plasma không gian và từ kế, vệ tinh nano (RoBiSAT, EMISAR), thử nghiệm thiết bị bay cho ESA.",
+       "url": "https://ippog.org/node/1273",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandru Florin Dobrin",
+          "role": "Giám đốc (Dr.)",
+          "url": "https://ro.linkedin.com/in/dragoshmihai"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ro.linkedin.com/in/dragoshmihai"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

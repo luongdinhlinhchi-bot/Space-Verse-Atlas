@@ -285,11 +285,34 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Tây Ban Nha thành lập 2023.",
      "url": "https://www.aee.gob.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.aee.gob.es",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo Công báo BOE và thông cáo Bộ Khoa học (2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Agencia Espacial Española",
+       "topics": "Cơ quan vũ trụ Tây Ban Nha (Sevilla), thành lập 2023; đại diện Tây Ban Nha tại ESA.",
+       "url": "https://www.aee.gob.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Carlos Cortés Pulido",
+          "role": "Giám đốc; chủ tịch Hội đồng ESA (từ 2026)",
+          "url": "https://www.ciencia.gob.es/Noticias/2026/marzo/Cortes-elegido-presidente-Consejo-AEE.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ciencia.gob.es/Noticias/2026/marzo/Cortes-elegido-presidente-Consejo-AEE.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

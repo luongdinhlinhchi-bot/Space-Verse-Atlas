@@ -13,11 +13,39 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Ý: chương trình vệ tinh (COSMO-SkyMed, PRISMA), trung tâm dữ liệu.",
      "url": "https://www.asi.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.asi.it",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chủ tịch Teodoro Valente qua đời tháng 7/2026 và hội đồng quản trị giải thể tháng 8/2026; cơ quan đang do uỷ viên đặc biệt điều hành tới khi có chủ tịch mới.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ASI",
+       "topics": "Cơ quan vũ trụ Ý: chòm vệ tinh radar COSMO-SkyMed, quan sát Trái Đất, khoa học vũ trụ, trung tâm NEO.",
+       "url": "https://www.asi.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mario Cospito",
+          "role": "Uỷ viên đặc biệt (Commissario straordinario), điều hành tạm thời",
+          "url": "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+         },
+         {
+          "name": "Maria Salamone",
+          "role": "Tổng giám đốc (Direttore Generale)",
+          "url": "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -80,11 +108,34 @@
      "type": "institute",
      "research": "Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.",
      "url": "https://www.esa.int/About_Us/ESRIN",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.esa.int/About_Us/ESRIN",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Directors of ESA (2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESRIN",
+       "topics": "Trung tâm quan sát Trái Đất của ESA (Frascati): Copernicus, các sứ mệnh Earth Explorer, xử lý và phân phối dữ liệu, Φ-lab.",
+       "url": "https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simonetta Cheli",
+          "role": "Giám đốc Quan sát Trái Đất; trưởng ESRIN",
+          "url": "https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

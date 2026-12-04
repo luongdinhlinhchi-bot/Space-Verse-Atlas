@@ -25,11 +25,49 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Hy Lạp; chương trình vệ tinh nhỏ quốc gia.",
      "url": "https://hsc.gov.gr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://hsc.gov.gr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo hồ sơ diễn giả và chương trình Greek Space Tech Forum (07/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Hellenic Space Center",
+       "topics": "Cơ quan vũ trụ Hy Lạp: chiến lược vũ trụ quốc gia, chương trình HELLAS-SPACE 2.0, vệ tinh nhỏ quan sát Trái Đất, radar theo dõi không gian.",
+       "url": "https://hsc.gov.gr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emmanuel Rammos",
+          "role": "Chủ tịch (từ 03/2025)",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         },
+         {
+          "name": "Dimitris Bliziotis",
+          "role": "Cán bộ khoa học (Scientific Officer)",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         },
+         {
+          "name": "Dimitris Christopoulos",
+          "role": "Cán bộ khoa học (Scientific Officer)",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         },
+         {
+          "name": "Athena Coustenis",
+          "role": "Thành viên hội đồng; giám đốc nghiên cứu CNRS",
+          "url": "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

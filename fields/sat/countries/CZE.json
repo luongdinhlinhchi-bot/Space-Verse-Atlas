@@ -13,11 +13,39 @@
      "type": "institute",
      "research": "Cơ quan EU quản lý Galileo, EGNOS và ứng dụng Copernicus.",
      "url": "https://www.euspa.europa.eu",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.euspa.europa.eu",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin của EUSPA (06/2026) và chương trình hội thảo (07/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EUSPA",
+       "topics": "Cơ quan Chương trình Vũ trụ EU (Praha): vận hành Galileo và EGNOS, trung tâm GOVSATCOM, thị trường dữ liệu Copernicus.",
+       "url": "https://www.euspa.europa.eu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rodrigo da Costa",
+          "role": "Giám đốc điều hành (Executive Director)",
+          "url": "https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf"
+         },
+         {
+          "name": "Christina Giannopapa",
+          "role": "Trưởng Văn phòng Giám đốc điều hành",
+          "url": "https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {

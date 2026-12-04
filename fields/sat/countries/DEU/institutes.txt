@@ -16,70 +16,138 @@ city: darmstadt
 type: institute
 url: https://www.esa.int/About_Us/ESOC
 research: Điều khiển và vận hành vệ tinh ESA, động lực học bay, trạm mặt đất, rác vũ trụ.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.esa.int/About_Us/ESOC
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang ban lãnh đạo ESOC. ESA tuyển Giám đốc Vận hành không gian mới (hạn 07/2026), nên người đứng đầu có thể đã thay.
+
+#unit Ban lãnh đạo
+parent: ESA ESOC
+topics: Trung tâm điều khiển vệ tinh của ESA (Darmstadt): vận hành sứ mệnh, động lực học bay, trạm mặt đất ESTRACK, rác vũ trụ.
+url: https://esoc.esa.int/explore-management-team
+src: https://esoc.esa.int/explore-management-team
+src: https://impactpool.org/jobs/1220381
+src: https://www.esa.int/media/flying-spacecraft-means-balancing-operational-efficiency-with-human-connection-isabel-rojo-at-esoc
+pp: Giám đốc Vận hành; trưởng ESOC (từ 2016) | Rolf Densing
+pp: Trưởng đơn vị EarthCARE, SMOS và FORUM | Isabel Rojo
 
 @inst EUMETSAT
 city: darmstadt
 type: institute
 url: https://www.eumetsat.int
 research: Tổ chức liên chính phủ vận hành vệ tinh khí tượng châu Âu (Meteosat, Metop) và xử lý dữ liệu.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.eumetsat.int
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo thông cáo của EUMETSAT và báo ngành (2026).
+
+#unit Ban lãnh đạo
+parent: EUMETSAT
+topics: Tổ chức vệ tinh khí tượng châu Âu: vệ tinh Meteosat thế hệ 3, vệ tinh quỹ đạo cực EPS-SG, dữ liệu khí hậu, Destination Earth.
+url: https://eumetsat.int/who-we-are/governance
+src: https://www.eumetsat.int/node/4488
+src: https://aeromorning.com/en/eumetsat-names-chris-hartley-director-of-technical-support/
+pp: Tổng giám đốc (Director-General) | Phil Evans
+pp: Giám đốc Hỗ trợ Kỹ thuật và Khoa học (nhận nhiệm vụ 02/2027) | Chris Hartley
 
 @inst DLR — Institut für Raumfahrtsysteme
 city: bremen
 type: institute
 url: https://www.dlr.de/irs
 research: Thiết kế hệ thống vệ tinh và tàu vũ trụ, kỹ thuật đồng thời, nhiệm vụ vệ tinh nhỏ và khám phá.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.dlr.de/irs
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Mới có giám đốc khoa học theo trang Institutsleitung (12/2026); bỏ giám đốc hành chính.
+
+#unit Ban lãnh đạo viện
+parent: DLR
+topics: Thiết kế hệ thống tàu vũ trụ, phân tích hệ thống không gian và vận tải vũ trụ, điện tử bay, dẫn đường – điều khiển, công nghệ hạ cánh và thám hiểm (MMX, CALLISTO).
+url: https://www.dlr.de/de/irs/ueber-uns/das-institut/institutsleitung
+src: https://www.dlr.de/de/irs/ueber-uns/das-institut/institutsleitung
+pp: Giám đốc khoa học viện; giáo sư (Đại học Bremen) | Andreas Rittweger
 
 @inst DLR — Institut für Kommunikation und Navigation
 city: oberpfaffenhofen
 type: institute
 url: https://www.dlr.de/kn
 research: Truyền thông vệ tinh, định vị vệ tinh (Galileo), truyền thông quang học.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.dlr.de/kn
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Viện trưởng và trưởng phòng Định vị theo trang của viện (12/2026).
+
+#unit Ban lãnh đạo viện
+parent: DLR
+topics: Liên lạc quang giữa vệ tinh và mặt đất (OSIRIS), mạng vệ tinh, phân phối khoá lượng tử, định vị vệ tinh thế hệ 3 (Galileo, Kepler).
+url: https://www.dlr.de/de/kn/ueber-uns/das-institut/institutsleitung
+src: https://www.dlr.de/de/kn/ueber-uns/das-institut/institutsleitung
+src: https://www.dlr.de/en/kn/about-us/departments/navigation
+pp: Viện trưởng (Dr.-Ing.) | Florian David
+pp: Giáo sư; trưởng phòng Định vị | Michael Meurer
 
 @inst DLR — German Space Operations Center (GSOC)
 city: oberpfaffenhofen
 type: institute
 url: https://www.dlr.de/rb
 research: Vận hành vệ tinh và nhiệm vụ có người lái, động lực học bay, trạm mặt đất.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.dlr.de/rb
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Giám đốc và trưởng ba phòng theo trang từng phòng (12/2026).
+
+#unit Ban lãnh đạo và trưởng phòng GSOC
+parent: DLR
+topics: Điều khiển vệ tinh và tàu vũ trụ (hơn 60 sứ mệnh), Trung tâm điều khiển Columbus, động lực học bay cho Galileo, trạm mặt đất Weilheim, trung tâm điều khiển thám hiểm có người HECC.
+url: https://www.dlr.de/en/rb/about-us/space-operations-and-astronaut-training
+src: https://www.dlr.de/en/rb/about-us/space-operations-and-astronaut-training
+src: https://www.dlr.de/en/rb/about-us/departments/mission-operations-gsoc
+src: https://www.dlr.de/en/rb/about-us/departments/mission-technology-gsoc
+src: https://www.dlr.de/en/rb/about-us/departments/space-flight-technology-gsoc
+pp: Giáo sư; giám đốc (Space Operations and Astronaut Training) | Felix Huber
+pp: Trưởng phòng Vận hành sứ mệnh | Andreas Ohndorf
+pp: Trưởng phòng Công nghệ sứ mệnh | Steffen Zimmermann
+pp: Trưởng phòng Công nghệ bay vũ trụ | Heike Frei
 
 @inst DLR — Earth Observation Center (EOC)
 city: oberpfaffenhofen
 type: institute
 url: https://www.dlr.de/eoc
 research: Xử lý và ứng dụng dữ liệu vệ tinh quan sát Trái Đất, radar (TerraSAR-X, TanDEM-X).
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.dlr.de/eoc
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Giám đốc hai viện thành viên theo trang EOC (12/2026).
+
+#unit Ban lãnh đạo EOC (DFD và IMF)
+parent: DLR
+topics: Trung tâm quan sát Trái Đất của Đức: thu nhận và lưu trữ dữ liệu vệ tinh, xử lý radar SAR, cảm biến quang và phổ khí quyển, bản đồ khủng hoảng (ZKI).
+url: https://www.dlr.de/en/eoc/about-us/earth-observation-center-eoc
+src: https://www.dlr.de/de/eoc/ueber-uns/earth-observation-center-eoc
+src: https://www.dlr.de/en/eoc/about-us/remote-sensing-technology-institute
+pp: Giáo sư; giám đốc DFD (Trung tâm dữ liệu viễn thám) | Stefan Dech
+pp: Giáo sư; quyền giám đốc IMF; đồng trưởng phòng xử lý tín hiệu SAR | Michael Eineder
 
 @inst DLR — Institut für Raumfahrtantriebe
 city: lampoldshausen
 type: institute
 url: https://www.dlr.de/ra
 research: Động cơ tên lửa và động cơ đẩy vệ tinh, thử nghiệm động cơ.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.dlr.de/ra
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang cơ sở và trang các phòng (12/2026). Trang của Đại học Stuttgart vẫn ghi Stefan Schlechtriem là giám đốc viện; trang DLR hiện nêu Anja Frank là người đứng đầu.
+
+#unit Ban lãnh đạo và trưởng phòng (Lampoldshausen)
+parent: DLR
+topics: Thử nghiệm động cơ tên lửa nhiên liệu lỏng (Ariane 6), động cơ đẩy cho vệ tinh và quỹ đạo, nhiên liệu xanh, công nghệ hydro.
+url: https://www.dlr.de/de/ra/ueber-uns/raumfahrtantriebe
+src: https://www.dlr.de/de/ra/ueber-uns/raumfahrtantriebe
+src: https://www.dlr.de/de/ra/ueber-uns/abteilungen/raketenantriebssysteme
+src: https://www.dlr.de/de/ra/ueber-uns/abteilungen/raketenantriebstechnologie
+pp: Trưởng cơ sở (Einrichtungsleitung) | Anja Frank
+pp: Giáo sư; trưởng phòng Hệ thống động cơ tên lửa | Jan Deeken
+pp: Trưởng phòng Công nghệ động cơ tên lửa (Dr.) | Justin Hardi
 
 @inst Technische Universität München — Lehrstuhl für Raumfahrttechnik (LRT)
 city: muenchen

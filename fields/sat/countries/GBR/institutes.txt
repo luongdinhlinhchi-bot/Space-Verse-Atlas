@@ -37,10 +37,17 @@ city: harwell
 type: institute
 url: https://www.esa.int/About_Us/ECSAT
 research: Trung tâm ESA về viễn thông vệ tinh, ứng dụng và khí hậu.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.esa.int/About_Us/ECSAT
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang tiểu sử của ESA.
+
+#unit Ban lãnh đạo
+parent: ESA ECSAT
+topics: Trung tâm ứng dụng và viễn thông của ESA (Harwell): viễn thông vệ tinh, định vị, khả năng chống chịu.
+url: https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity
+src: https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity
+pp: Giám đốc Khả năng chống chịu, Định vị và Kết nối (từ 02/2026); trưởng ECSAT | Laurent Jaffart
 
 @inst STFC RAL Space
 city: harwell
@@ -161,7 +168,16 @@ city: swindon
 type: institute
 url: https://www.gov.uk/government/organisations/uk-space-agency
 research: Cơ quan vũ trụ Vương quốc Anh: chương trình vệ tinh và đóng góp cho ESA.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.gov.uk/government/organisations/uk-space-agency
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: CEO Paul Bate rời chức 03/2026 (nay là giáo sư thực hành ở Surrey); ban điều hành cũ không còn sau khi sáp nhập.
+
+#unit Ban lãnh đạo
+parent: UK Space Agency
+topics: Cơ quan vũ trụ Anh; từ 04/2026 sáp nhập vào Bộ Khoa học, Đổi mới và Công nghệ (DSIT) nhưng giữ tên UK Space Agency.
+url: https://www.gov.uk/uksa
+src: https://www.adsgroup.org.uk/knowledge/industry-member-news/rebecca-evernden-appointed-as-director-of-new-uk-space-agency/
+src: https://www.gov.uk/government/people/mark-bacon
+pp: Giám đốc UK Space Agency mới (trong DSIT) | Rebecca Evernden
+pp: Phó giám đốc Chiến lược | Mark Bacon

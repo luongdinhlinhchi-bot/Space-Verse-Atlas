@@ -9,10 +9,23 @@ city: toulouse
 type: institute
 url: https://cnes.fr
 research: Cơ quan vũ trụ Pháp: thiết kế và vận hành vệ tinh, hệ thống mặt đất, chương trình quan sát Trái Đất và viễn thông.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://cnes.fr
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES.
+
+#unit Ban lãnh đạo CNES
+parent: CNES
+topics: Cơ quan vũ trụ Pháp; Trung tâm Toulouse là cơ sở kỹ thuật chính (khoảng 1.700 người): thiết kế và vận hành vệ tinh, phân tích sứ mệnh, quan sát Trái Đất, khoa học vũ trụ.
+url: https://cnes.fr/en/cnes-glance
+src: https://cnes.fr/sites/default/files/2026-04/Francois_Jacq_nomme_PDG_du_CNES.pdf
+src: https://cnes.fr/lionel-suchet
+src: https://cnes.fr/thierry-levoir
+src: https://cnes.fr/jean-claude-souyris
+pp: Chủ tịch – tổng giám đốc (PDG) | François Jacq
+pp: Phó tổng giám đốc (Directeur général délégué) | Lionel Suchet
+pp: Giám đốc an toàn – an ninh; trưởng cơ sở Trung tâm Toulouse | Thierry Levoir
+pp: Giám đốc chiến lược | Jean-Claude Souyris
 
 @inst ISAE-SUPAERO — Département d'Ingénierie des Systèmes Complexes / Systèmes spatiaux
 city: toulouse
@@ -38,10 +51,19 @@ city: toulouse
 type: institute
 url: https://www.onera.fr
 research: Quang học và radar vũ trụ, môi trường không gian, động cơ đẩy, hệ thống vệ tinh.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.onera.fr
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Đầu mối theo trang chủ đề và đề tài luận án 2026; trang ONERA không đăng danh sách nhân sự.
+
+#unit DPHY — Physique, instrumentation, environnement, espace
+parent: ONERA
+topics: Môi trường không gian (vành đai bức xạ, mô hình Salammbô), tích điện và phóng điện trên vệ tinh, lão hoá vật liệu dưới bức xạ, bụi Mặt Trăng.
+url: https://onera.fr/en/phy-dphy
+src: https://onera.fr/en/phy-dphy
+src: https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf
+pp: Chưa rõ — đầu mối chủ đề môi trường không gian | Angélica Sicard; Sébastien Bourdarie
+pp: Chưa rõ — hướng dẫn luận án (ONERA/DPHY Toulouse) | Thierry Paulmier; Julien Jarrige
 
 @inst ONERA — The French Aerospace Lab (Palaiseau)
 city: palaiseau

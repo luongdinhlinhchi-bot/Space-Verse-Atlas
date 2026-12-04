@@ -16,8 +16,51 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://space-agency.public.lu",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo chính phủ (09/2026) và trang The Agency. CEO cũ Marc Serres và phó CEO đều đã rời đi.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Luxembourg Space Agency",
+       "topics": "Cơ quan vũ trụ Luxembourg: tài nguyên vũ trụ (SpaceResources.lu), quan sát Trái Đất, công nghệ, thương mại hoá quỹ đạo thấp.",
+       "url": "https://space-agency.public.lu/en/agency.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ruy Pinto",
+          "role": "CEO tạm quyền (từ 14/09/2026)",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Bob Lamboray",
+          "role": "Quản lý cấp cao; trưởng mảng Thám hiểm và Tài nguyên vũ trụ",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Alessandro Grasso",
+          "role": "Quản lý; trưởng mảng Quan sát Trái Đất",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Charles Koner",
+          "role": "Quản lý; trưởng mảng Công nghệ",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         },
+         {
+          "name": "Estelle Badie",
+          "role": "Quản lý quan hệ quốc tế",
+          "url": "https://space-agency.public.lu/en/agency.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space-agency.public.lu/en/agency.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {

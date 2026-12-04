@@ -12,20 +12,36 @@ city: roma
 type: institute
 url: https://www.asi.it
 research: Cơ quan vũ trụ Ý: chương trình vệ tinh (COSMO-SkyMed, PRISMA), trung tâm dữ liệu.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.asi.it
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Chủ tịch Teodoro Valente qua đời tháng 7/2026 và hội đồng quản trị giải thể tháng 8/2026; cơ quan đang do uỷ viên đặc biệt điều hành tới khi có chủ tịch mới.
+
+#unit Ban lãnh đạo
+parent: ASI
+topics: Cơ quan vũ trụ Ý: chòm vệ tinh radar COSMO-SkyMed, quan sát Trái Đất, khoa học vũ trụ, trung tâm NEO.
+url: https://www.asi.it
+src: https://www.corrierecomunicazioni.it/?p=347577
+src: https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf
+pp: Uỷ viên đặc biệt (Commissario straordinario), điều hành tạm thời | Mario Cospito
+pp: Tổng giám đốc (Direttore Generale) | Maria Salamone
 
 @inst ESA ESRIN — Centre for Earth Observation
 city: frascati
 type: institute
 url: https://www.esa.int/About_Us/ESRIN
 research: Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.esa.int/About_Us/ESRIN
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang Directors of ESA (2026).
+
+#unit Ban lãnh đạo
+parent: ESA ESRIN
+topics: Trung tâm quan sát Trái Đất của ESA (Frascati): Copernicus, các sứ mệnh Earth Explorer, xử lý và phân phối dữ liệu, Φ-lab.
+url: https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
+src: https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
+pp: Giám đốc Quan sát Trái Đất; trưởng ESRIN | Simonetta Cheli
 
 @inst Sapienza Università di Roma — Scuola di Ingegneria Aerospaziale / S5Lab
 city: roma

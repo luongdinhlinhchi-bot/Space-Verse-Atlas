@@ -13,11 +13,34 @@
      "type": "institute",
      "research": "Trung tâm kỹ thuật lớn nhất của ESA: thiết kế, thử nghiệm và quản lý vệ tinh; phòng thí nghiệm và cơ sở thử nghiệm môi trường.",
      "url": "https://www.esa.int/About_Us/ESTEC",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.esa.int/About_Us/ESTEC",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông báo bổ nhiệm của ESA (05/2023); chưa kiểm tra lại năm 2026.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo ESTEC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESTEC",
+       "topics": "Trung tâm kỹ thuật lớn nhất của ESA: phát triển sứ mệnh, thử nghiệm môi trường, công nghệ (vệ tinh nhỏ, động cơ đẩy điện, AI, đảm bảo chất lượng).",
+       "url": "https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dietmar Pilz",
+          "role": "Giám đốc Công nghệ, Kỹ thuật và Chất lượng; trưởng ESTEC",
+          "url": "https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

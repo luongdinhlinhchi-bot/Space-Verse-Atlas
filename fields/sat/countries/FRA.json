@@ -13,11 +13,49 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Pháp: thiết kế và vận hành vệ tinh, hệ thống mặt đất, chương trình quan sát Trái Đất và viễn thông.",
      "url": "https://cnes.fr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://cnes.fr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo CNES",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CNES",
+       "topics": "Cơ quan vũ trụ Pháp; Trung tâm Toulouse là cơ sở kỹ thuật chính (khoảng 1.700 người): thiết kế và vận hành vệ tinh, phân tích sứ mệnh, quan sát Trái Đất, khoa học vũ trụ.",
+       "url": "https://cnes.fr/en/cnes-glance",
+       "researchers": {
+        "people": [
+         {
+          "name": "François Jacq",
+          "role": "Chủ tịch – tổng giám đốc (PDG)",
+          "url": "https://cnes.fr/jean-claude-souyris"
+         },
+         {
+          "name": "Lionel Suchet",
+          "role": "Phó tổng giám đốc (Directeur général délégué)",
+          "url": "https://cnes.fr/jean-claude-souyris"
+         },
+         {
+          "name": "Thierry Levoir",
+          "role": "Giám đốc an toàn – an ninh; trưởng cơ sở Trung tâm Toulouse",
+          "url": "https://cnes.fr/jean-claude-souyris"
+         },
+         {
+          "name": "Jean-Claude Souyris",
+          "role": "Giám đốc chiến lược",
+          "url": "https://cnes.fr/jean-claude-souyris"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cnes.fr/jean-claude-souyris"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -80,11 +118,49 @@
      "type": "institute",
      "research": "Quang học và radar vũ trụ, môi trường không gian, động cơ đẩy, hệ thống vệ tinh.",
      "url": "https://www.onera.fr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.onera.fr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Đầu mối theo trang chủ đề và đề tài luận án 2026; trang ONERA không đăng danh sách nhân sự.",
+     "units": [
+      {
+       "name": "DPHY — Physique, instrumentation, environnement, espace",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ONERA",
+       "topics": "Môi trường không gian (vành đai bức xạ, mô hình Salammbô), tích điện và phóng điện trên vệ tinh, lão hoá vật liệu dưới bức xạ, bụi Mặt Trăng.",
+       "url": "https://onera.fr/en/phy-dphy",
+       "researchers": {
+        "people": [
+         {
+          "name": "Angélica Sicard",
+          "role": "Chưa rõ — đầu mối chủ đề môi trường không gian",
+          "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf"
+         },
+         {
+          "name": "Sébastien Bourdarie",
+          "role": "Chưa rõ — đầu mối chủ đề môi trường không gian",
+          "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf"
+         },
+         {
+          "name": "Thierry Paulmier",
+          "role": "Chưa rõ — hướng dẫn luận án (ONERA/DPHY Toulouse)",
+          "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf"
+         },
+         {
+          "name": "Julien Jarrige",
+          "role": "Chưa rõ — hướng dẫn luận án (ONERA/DPHY Toulouse)",
+          "url": "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

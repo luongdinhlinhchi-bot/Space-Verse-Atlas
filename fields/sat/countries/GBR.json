@@ -119,11 +119,34 @@
      "type": "institute",
      "research": "Trung tâm ESA về viễn thông vệ tinh, ứng dụng và khí hậu.",
      "url": "https://www.esa.int/About_Us/ECSAT",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.esa.int/About_Us/ECSAT",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang tiểu sử của ESA.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ECSAT",
+       "topics": "Trung tâm ứng dụng và viễn thông của ESA (Harwell): viễn thông vệ tinh, định vị, khả năng chống chịu.",
+       "url": "https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity",
+       "researchers": {
+        "people": [
+         {
+          "name": "Laurent Jaffart",
+          "role": "Giám đốc Khả năng chống chịu, Định vị và Kết nối (từ 02/2026); trưởng ECSAT",
+          "url": "https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -957,11 +980,39 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Vương quốc Anh: chương trình vệ tinh và đóng góp cho ESA.",
      "url": "https://www.gov.uk/government/organisations/uk-space-agency",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.gov.uk/government/organisations/uk-space-agency",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "CEO Paul Bate rời chức 03/2026 (nay là giáo sư thực hành ở Surrey); ban điều hành cũ không còn sau khi sáp nhập.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UK Space Agency",
+       "topics": "Cơ quan vũ trụ Anh; từ 04/2026 sáp nhập vào Bộ Khoa học, Đổi mới và Công nghệ (DSIT) nhưng giữ tên UK Space Agency.",
+       "url": "https://www.gov.uk/uksa",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rebecca Evernden",
+          "role": "Giám đốc UK Space Agency mới (trong DSIT)",
+          "url": "https://www.gov.uk/government/people/mark-bacon"
+         },
+         {
+          "name": "Mark Bacon",
+          "role": "Phó giám đốc Chiến lược",
+          "url": "https://www.gov.uk/government/people/mark-bacon"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gov.uk/government/people/mark-bacon"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
