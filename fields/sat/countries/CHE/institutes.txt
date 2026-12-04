@@ -7,10 +7,24 @@ city: lausanne
 type: university
 url: https://espace.epfl.ch
 research: Bền vững vũ trụ và rác vũ trụ (ClearSpace), vệ tinh nhỏ (CHESS).
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://espace.epfl.ch
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Đủ theo trang People (12/2026); bỏ IT, truyền thông, hành chính.
+
+#unit EPFL Space Center (eSpace)
+parent: EPFL
+topics: Bền vững không gian và rác vũ trụ (Space Sustainability Rating), quan sát vật thể trên quỹ đạo, hỗ trợ các đội sinh viên vệ tinh và tên lửa; nơi khởi nguồn SwissCube, Astrocast, ClearSpace.
+url: https://espace.epfl.ch
+src: https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+pp: Giám đốc điều hành (Executive Director) | Emmanuelle David
+pp: Giáo sư; giám đốc học thuật | Jean-Paul Kneib
+pp: Nghiên cứu sau tiến sĩ | Stephan Hellmich; Andrew Price
+pp: Nghiên cứu sinh | Cui Kaiqi
+pp: Kỹ sư | Marnix Verkammen; Mathieu Udriot
+pp: Phụ trách dự án sinh viên | Pierre-Alain Maüsli
+pp: Cố vấn chính sách cao cấp (Senior Policy Advisor) | Xiao-Shan Yap
+pp: Phát triển phần mềm | Thai-Nam Hoang
 
 @inst ETH Zürich — Space Systems / ARIS
 city: zurich
@@ -27,7 +41,17 @@ city: bern
 type: university
 url: https://www.space.unibe.ch
 research: Chế tạo thiết bị bay cho vệ tinh và tàu vũ trụ.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.space.unibe.ch
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Các trưởng nhóm theo trang Team (12/2026); danh sách nhân sự khoa học và kỹ thuật nằm ở trang riêng chưa lấy.
+
+#unit Weltraumforschung und Planetologie (WP) — trưởng nhóm
+parent: Universität Bern
+topics: Thiết bị bay cho sứ mệnh hành tinh (khối phổ kế ROSINA, STROFIO trên BepiColombo, LIMS lên Mặt Trăng), camera CaSSIS, khoa học hành tinh và ngoại hành tinh.
+url: https://www.space.unibe.ch/about_us/team/index_eng.html
+src: https://www.space.unibe.ch/about_us/team/index_eng.html
+pp: Giáo sư; trưởng bộ phận | Christoph Mordasini
+pp: Giáo sư | Yann Alibert; Brice-Olivier Demory; Jonas G. Kühn; Ingo Leya; Raphael Marschall; Marek Tulej; Peter Wurz
+pp: Trợ lý giáo sư | Nora Hänni; Hugh Osborn; Audrey Vorburger
+pp: Giảng viên PD (Privatdozent) | Daniel Kitzmann; Martin Jutzi; Antoine Pommerol; Martin Rubin

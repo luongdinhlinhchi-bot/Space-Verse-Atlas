@@ -16,8 +16,116 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.kth.se",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang liên hệ của trung tâm (12/2026): giám đốc và nhóm tham chiếu gồm các giáo sư vũ trụ từ nhiều bộ môn; chưa có thành viên từng nhóm.",
+     "units": [
+      {
+       "name": "KTH Space Center (Rymdcenter) — nhóm tham chiếu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KTH Royal Institute",
+       "topics": "Trung tâm điều phối các nhóm vũ trụ của KTH: vệ tinh sinh viên MIST, phòng thí nghiệm công nghệ vũ trụ, kết cấu nhẹ, điện tử cho vũ trụ, viễn thám, trắc địa vệ tinh.",
+       "url": "https://kth.se/en/sci/centra/rymdcenter",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mark Pearce",
+          "role": "Chưa rõ — giám đốc trung tâm (Föreståndare)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Christer Fuglesang",
+          "role": "Giáo sư cao cấp (senior professor)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Johan Hoffman",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Mikael Forsman",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Sergei Glavatskih",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Tore Brinck",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Valdas Pasiskevicius",
+          "role": "Giáo sư",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Anita Kullen",
+          "role": "Giảng viên chính (universitetslektor)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Stefania Giacomello",
+          "role": "Giảng viên chính (universitetslektor)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Max Persson",
+          "role": "Kỹ sư nghiên cứu (forskningsingenjör)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Solène Frapard",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Carl-Mikael Zetterling",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Gunnar Tibert",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Jens Fridh",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Mohammad Bagherbandi",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Mykola Ivchenko",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Sven Reinhold Grahn",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         },
+         {
+          "name": "Yifang Ban",
+          "role": "Chưa rõ — thành viên nhóm tham chiếu (trang chỉ ghi bộ môn)",
+          "url": "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.kth.se/sci/centra/centra/2.62258/kontakt"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +143,54 @@
      "type": "university",
      "research": "Kỹ thuật vũ trụ, thiết bị vệ tinh, khí quyển.",
      "url": "https://www.ltu.se",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ltu.se",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Lãnh đạo bộ phận theo trang liên hệ và trang cá nhân (12/2026); bộ phận có khoảng 25 giảng viên và nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Division of Space Technology (Kiruna)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Luleå University of Technology",
+       "topics": "Hệ thống vũ trụ và vệ tinh nano, khoa học khí quyển và hành tinh, gần bãi phóng Esrange.",
+       "url": "https://www.ltu.se/en/about-the-university/organisation/department-of-computer-science-electrical-and-space-engineering/contact-us",
+       "researchers": {
+        "people": [
+         {
+          "name": "Victoria Barabash",
+          "role": "Giảng viên chính (Senior Lecturer); trưởng bộ phận",
+          "url": "https://www.ltu.se/en/staff/m/mathias-milz"
+         },
+         {
+          "name": "René Laufer",
+          "role": "Giáo sư; trưởng môn Hệ thống vũ trụ",
+          "url": "https://www.ltu.se/en/staff/m/mathias-milz"
+         },
+         {
+          "name": "Axel Hagermann",
+          "role": "Giáo sư; trưởng môn Khoa học khí quyển",
+          "url": "https://www.ltu.se/en/staff/m/mathias-milz"
+         },
+         {
+          "name": "Mathias Milz",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ltu.se/en/staff/m/mathias-milz"
+         },
+         {
+          "name": "Olle Persson",
+          "role": "Quản lý vận hành Trung tâm Công nghệ vũ trụ",
+          "url": "https://www.ltu.se/en/staff/m/mathias-milz"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ltu.se/en/staff/m/mathias-milz"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

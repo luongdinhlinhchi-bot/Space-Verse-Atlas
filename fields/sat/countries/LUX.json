@@ -25,11 +25,84 @@
      "type": "university",
      "research": "Robot vũ trụ, truyền thông vệ tinh.",
      "url": "https://www.uni.lu/snt-en",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.uni.lu/snt-en",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Đủ theo trang People của nhóm (12/2026).",
+     "units": [
+      {
+       "name": "SpaceR — Space Robotics Research Group (SnT)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Luxembourg",
+       "topics": "Robot cho thám hiểm Mặt Trăng và hành tinh, robot trên quỹ đạo và thao tác bằng tay máy, LunaLab và Zero-G Lab, AI cho vận hành tự hành.",
+       "url": "https://www.uni.lu/snt-en/research-groups/spacer/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miguel Angel Olivares Mendez",
+          "role": "Phó giáo sư (Associate Professor / Chief Scientist 2); trưởng nhóm",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Carol Martinez Luna",
+          "role": "Trợ lý giáo sư; phó trưởng nhóm",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Raul Castilla Arquillo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Loick Chovet",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Mhamed Matteo El Hariry",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Lina Maria Amaya Mejia",
+          "role": "Nghiên cứu sinh (Doctoral researcher)",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Aman Arora",
+          "role": "Nghiên cứu sinh (Doctoral researcher)",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Alexandre Frantz",
+          "role": "Nghiên cứu sinh (Doctoral researcher)",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Zhanna Bokal",
+          "role": "Kỹ thuật viên / chuyên viên R&D",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Joao Miguel da Costa Magalhaes",
+          "role": "Kỹ thuật viên / chuyên viên R&D",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         },
+         {
+          "name": "Pedro Lima",
+          "role": "Kỹ thuật viên / chuyên viên R&D",
+          "url": "https://www.uni.lu/snt-en/research-groups/spacer/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uni.lu/snt-en/research-groups/spacer/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

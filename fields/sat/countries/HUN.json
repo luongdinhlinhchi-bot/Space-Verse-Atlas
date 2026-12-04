@@ -13,11 +13,84 @@
      "type": "university",
      "research": "Vệ tinh pico (SMOG, MRC-100), đo phổ vô tuyến từ quỹ đạo.",
      "url": "https://www.bme.hu",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.bme.hu",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Đủ theo trang nhóm (12/2026); tên viết theo thứ tự Hungary (họ trước).",
+     "units": [
+      {
+       "name": "Space Technology Research Group (BME VIK)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Budapest University of Technology",
+       "topics": "Thiết bị bay cho hơn 40 sứ mệnh (nguồn điện, liên lạc trên tàu), vệ tinh Masat-1 đầu tiên của Hungary, thí nghiệm khí cầu BEXUS.",
+       "url": "https://research.vik.bme.hu/group/space-technology/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Csurgai-Horváth László",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Bitó János",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Gschwindt András",
+          "role": "Phó giáo sư danh dự",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Szabó József",
+          "role": "Nghiên cứu viên (research fellow)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Bánfalvi Antal",
+          "role": "Nghiên cứu viên (research fellow)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Rieger István",
+          "role": "Nghiên cứu viên (research fellow)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Váradi Zsolt",
+          "role": "Trợ lý nghiên cứu (assistant research fellow)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Szimler András",
+          "role": "Trợ lý nghiên cứu (assistant research fellow)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Albrecht Domonkos",
+          "role": "Trợ lý nghiên cứu (assistant research fellow)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Farkasvölgyi Andrea",
+          "role": "Trợ giảng (assistant lecturer)",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         },
+         {
+          "name": "Kertész József",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://research.vik.bme.hu/group/space-technology/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.vik.bme.hu/group/space-technology/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

@@ -86,10 +86,28 @@ city: muenchen
 type: university
 url: https://www.asg.ed.tum.de/lrt
 research: Hệ thống vũ trụ, vệ tinh nhỏ, robot vũ trụ, mô phỏng nhiệm vụ.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.asg.ed.tum.de/lrt
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Đủ theo trang Who we are (12/2026); bỏ trợ lý văn phòng và danh sách giảng viên khách.
+
+#unit Lehrstuhl für Spacecraft Systems (SPS)
+parent: Technische Universität München
+topics: Vệ tinh pico/nano, chòm vệ tinh, hệ thống vệ tinh liên kết và phân tán, tự hành vệ tinh, kỹ thuật hệ thống.
+url: https://www.asg.ed.tum.de/en/sps/home/
+src: https://www.asg.ed.tum.de/en/sps/team-members/
+pp: Giáo sư; trưởng bộ môn | Alessandro Golkar
+pp: Nghiên cứu sinh (Research Fellow, Doctoral Candidate) | Vincenzo Messina; Jaspar Sindermann; Ramón García Alarcia; Lara Schuberth; Clemente Javier Juan Oliver; Francesco Salmaso; Dina Sboui; Aditya Ranjan Dash
+
+#unit Professur für Human Spaceflight Technology (HSP)
+parent: Technische Universität München
+topics: Hệ thống hỗ trợ sự sống, quang sinh học (photobioreactor) cho bay có người, công nghệ bay vũ trụ có người lái.
+url: https://asg.ed.tum.de/en/hsp/who-we-are
+src: https://asg.ed.tum.de/en/hsp/who-we-are
+pp: Giáo sư; trưởng nhóm | Gisela Detrell
+pp: Nghiên cứu viên (Dr./PhD) | Sergio Santaeufemia Sánchez
+pp: Chưa rõ — nhân sự khoa học bằng M.Sc. (Research Staff) | Lina Salman; Timon Karl-Heinz Schwarz; Jayanth Narra
+xx: Nghiên cứu sinh bên ngoài (External PhD Candidate) | Kyunghwan Kim
 
 @inst Universität der Bundeswehr München — Institut für Raumfahrttechnik und Weltraumnutzung
 city: neubiberg
@@ -219,10 +237,19 @@ city: bremen
 type: university
 url: https://www.zarm.uni-bremen.de
 research: Công nghệ vũ trụ, điều khiển tư thế, thí nghiệm vi trọng lực.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.zarm.uni-bremen.de
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Mới có ban giám đốc theo trang Directorate (12/2026).
+
+#unit ZARM — ban giám đốc và nhóm vi vệ tinh
+parent: Universität Bremen
+topics: Tháp rơi Bremen cho thí nghiệm vi trọng lực, vi vệ tinh và phương pháp mô hình hoá, kiểm soát nhiệt vệ tinh, công nghệ thám hiểm có người.
+url: https://www.zarm.uni-bremen.de/en/about-us
+src: https://zarm.uni-bremen.de/en/about-us/directorate.html
+pp: Giáo sư cơ học chất lưu; đồng giám đốc | Marc Avila
+pp: Giáo sư công nghệ thám hiểm có người; đồng giám đốc | Katharina Brinkert
+pp: Giáo sư; phó giám đốc; trưởng nhóm vi vệ tinh và phương pháp mô hình | Benny Rievers
 
 @inst Fraunhofer EMI — Ernst-Mach-Institut (Raumfahrt)
 city: freiburg

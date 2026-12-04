@@ -13,11 +13,39 @@
      "type": "university",
      "research": "Vệ tinh nhỏ (UPMSat), kiểm soát nhiệt, hệ thống vũ trụ.",
      "url": "https://www.idr.upm.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.idr.upm.es",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo phỏng vấn của trường (2022) và trang cá nhân; chưa có danh sách nhóm.",
+     "units": [
+      {
+       "name": "UPMSat (IDR/UPM)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Politécnica de Madrid",
+       "topics": "Chuỗi vi vệ tinh UPMSat-1, UPMSat-2, UPMSat-3: thiết kế cơ – nhiệt – kết cấu, điều khiển tư thế, thiết kế đồng thời.",
+       "url": "https://sat3.idr.upm.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elena Roibás",
+          "role": "Nghiên cứu viên; giám đốc kỹ thuật UPMSat-2",
+          "url": "https://www.sataa.upm.es/AlvarezRomeroJoseMiguel.php"
+         },
+         {
+          "name": "José Miguel Álvarez Romero",
+          "role": "Giảng viên (Profesor Ayudante)",
+          "url": "https://www.sataa.upm.es/AlvarezRomeroJoseMiguel.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sataa.upm.es/AlvarezRomeroJoseMiguel.php"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -172,11 +200,74 @@
      "type": "university",
      "research": "Vệ tinh nhỏ (Xatcobeo, LUME), hệ thống điện tử vũ trụ.",
      "url": "https://www.uvigo.gal",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.uvigo.gal",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Đủ theo trang Team của nhóm (12/2026); trang không ghi chức danh của nhiều người.",
+     "units": [
+      {
+       "name": "Aerospace Technology Research Group (ATRG) và UVigo SpaceLab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de Vigo",
+       "topics": "Vệ tinh nhỏ và pico (XaTcobeo, HUMSAT, BIXO), truyền thông vệ tinh, chòm vệ tinh nhỏ, trạm mặt đất.",
+       "url": "https://aerospacetech.org/es/team/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fernando Aguado Agelet",
+          "role": "Giáo sư; điều phối nhóm",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Pedro Orgeira Crespo",
+          "role": "Giảng viên (Escuela de Ingeniería Aeroespacial)",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Alejandro M. Gómez-San-Juan",
+          "role": "Chưa rõ — tiến sĩ, trang không ghi chức danh",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Fermin Navarro Medina",
+          "role": "Chưa rõ — tiến sĩ, trang không ghi chức danh",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "José María Núñez Ortuño",
+          "role": "Chưa rõ — tiến sĩ, trang không ghi chức danh",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Carlos Ulloa Sande",
+          "role": "Chưa rõ — tiến sĩ, trang không ghi chức danh",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Guillermo Rey González",
+          "role": "Kỹ sư",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Uxía García Luis",
+          "role": "Kỹ sư",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         },
+         {
+          "name": "Alejandro Camanzo Mariño",
+          "role": "Học viên thạc sĩ; kỹ sư hệ thống chính sứ mệnh BIXO",
+          "url": "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aerospacetech.org/equipo/fernando-aguado-agelet/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

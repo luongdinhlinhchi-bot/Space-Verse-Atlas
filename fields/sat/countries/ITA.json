@@ -28,8 +28,41 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.s5lab.space",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo hồ sơ cá nhân trên cổng của trường (12/2026); phòng thí nghiệm không có trang danh sách thành viên.",
+     "units": [
+      {
+       "name": "S5Lab — Space Systems and Space Surveillance Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sapienza",
+       "topics": "Vệ tinh nano (GreenCube, URSA MAIOR), quan sát rác vũ trụ bằng mạng kính thiên văn, xác định quỹ đạo và tư thế, thí nghiệm tầng bình lưu.",
+       "url": "https://research.uniroma1.it/researcher/b1c779a6260982a5d9ab4c5d41f1c7b860e4a2b7fcb924a544890293?page=2",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabrizio Piergentili",
+          "role": "Giáo sư (Professore Ordinario); trưởng phòng thí nghiệm",
+          "url": "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+         },
+         {
+          "name": "Tommaso Pantalani",
+          "role": "Nghiên cứu sinh",
+          "url": "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+         },
+         {
+          "name": "Michela Boscia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -324,11 +357,39 @@
      "type": "university",
      "research": "Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.",
      "url": "https://www.dimeas.polito.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dimeas.polito.it",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Mới có hai người phụ trách theo trang chủ đề nghiên cứu (12/2026).",
+     "units": [
+      {
+       "name": "STAR Lab — Systems and Technologies for Aerospace Research",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Torino",
+       "topics": "Thiết kế, chế tạo và vận hành vệ tinh nhỏ (e-st@r, SPEISAT, ELECTRA), dẫn đường – định vị – điều khiển, hẹn gặp và ghép nối, bay đội hình.",
+       "url": "https://www.polito.it/en/node/8831",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sabrina Corpino",
+          "role": "Giáo sư; điều phối STAR Lab và CubeSat Team",
+          "url": "https://iris.polito.it/handle/11583/2657687"
+         },
+         {
+          "name": "Fabrizio Stesina",
+          "role": "Chưa rõ — thành viên STAR Lab (trang không ghi chức danh)",
+          "url": "https://iris.polito.it/handle/11583/2657687"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iris.polito.it/handle/11583/2657687"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -346,11 +407,34 @@
      "type": "university",
      "research": "Thiết bị vũ trụ, động lực học vệ tinh, ứng dụng vũ trụ.",
      "url": "https://cisas.unipd.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://cisas.unipd.it",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Mới có giám đốc theo danh bạ các trung tâm của trường (12/2026).",
+     "units": [
+      {
+       "name": "Ban giám đốc CISAS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Padova",
+       "topics": "Trung tâm vũ trụ của trường: thiết bị bay, robot vũ trụ, đo đạc hàng không vũ trụ, cấu trúc cho sứ mệnh.",
+       "url": "https://www.unipd.it/centri-di-ateneo",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giampaolo Piotto",
+          "role": "Giám đốc trung tâm",
+          "url": "https://www.unipd.it/centri-di-ateneo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unipd.it/centri-di-ateneo"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -368,11 +452,39 @@
      "type": "university",
      "research": "Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.",
      "url": "https://site.unibo.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://site.unibo.it",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Mới có người phụ trách; trang phòng thí nghiệm không còn truy cập được (12/2026).",
+     "units": [
+      {
+       "name": "Microsatellites and Space Microsystems Laboratory (u3S)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Bologna",
+       "topics": "Vi vệ tinh (ALMASat, ESEO), động cơ đẩy vi mô, dẫn đường bằng GPS, phân đoạn mặt đất, dẫn đường không gian sâu cho vệ tinh nhỏ.",
+       "url": "https://www.unibo.it/sitoweb/paolo.tortora",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paolo Tortora",
+          "role": "Giáo sư; phụ trách phòng thí nghiệm",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
+         },
+         {
+          "name": "Dario Modenini",
+          "role": "Chưa rõ — thành viên theo bài trình bày của phòng thí nghiệm",
+          "url": "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

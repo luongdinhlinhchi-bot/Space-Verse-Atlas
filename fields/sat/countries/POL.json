@@ -13,11 +13,34 @@
      "type": "institute",
      "research": "Thiết bị vũ trụ, vệ tinh khoa học (BRITE-PL), hệ thống bay.",
      "url": "https://www.cbk.waw.pl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.cbk.waw.pl",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Mới có giám đốc theo bài phỏng vấn (10/2026).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Centrum Badań Kosmicznych",
+       "topics": "Hơn 90 thiết bị bay cho các sứ mệnh (Solar Orbiter, JUICE, Rosetta), hệ thống điện tử vệ tinh và FPGA, robot vệ tinh.",
+       "url": "https://pan.pl/en/facility/space-research-centre-of-the-polish-academy-of-sciences/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Piotr Orleański",
+          "role": "Giám đốc (Dr hab. inż.)",
+          "url": "https://spidersweb.pl/plus/2026/10/piotr-orleanski-wywiad-centrum-badan-kosmicznych-pan"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://spidersweb.pl/plus/2026/10/piotr-orleanski-wywiad-centrum-badan-kosmicznych-pan"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {

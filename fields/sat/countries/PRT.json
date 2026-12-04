@@ -13,11 +13,74 @@
      "type": "university",
      "research": "Vệ tinh nano (ISTSat-1), hệ thống vũ trụ.",
      "url": "https://tecnico.ulisboa.pt",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://tecnico.ulisboa.pt",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Team của nhóm và tin INESC-ID (12/2026).",
+     "units": [
+      {
+       "name": "ISTNanosat / NanoSat Lab (ISTSat-1)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituto Superior Técnico",
+       "topics": "Vệ tinh nano ISTSat-1 (thu tín hiệu ADS-B máy bay từ quỹ đạo), anten, trạm mặt đất, phần mềm bay.",
+       "url": "https://istsat-one.tecnico.ulisboa.pt/~istsat-one.daemon/team/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rui Rocha",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Gonçalo Tavares",
+          "role": "Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Moisés Piedade",
+          "role": "Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Alexandre Silva",
+          "role": "Kỹ sư phần mềm",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Afonso Muralha",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Bernardo Galego",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Manuel Santos",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Rafael Branco",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         },
+         {
+          "name": "Tiago Santos",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.inesc-id.pt/?p=7333"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inesc-id.pt/?p=7333"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {

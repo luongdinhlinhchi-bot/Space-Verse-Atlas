@@ -13,11 +13,79 @@
      "type": "university",
      "research": "Bền vững vũ trụ và rác vũ trụ (ClearSpace), vệ tinh nhỏ (CHESS).",
      "url": "https://espace.epfl.ch",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://espace.epfl.ch",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Đủ theo trang People (12/2026); bỏ IT, truyền thông, hành chính.",
+     "units": [
+      {
+       "name": "EPFL Space Center (eSpace)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EPFL",
+       "topics": "Bền vững không gian và rác vũ trụ (Space Sustainability Rating), quan sát vật thể trên quỹ đạo, hỗ trợ các đội sinh viên vệ tinh và tên lửa; nơi khởi nguồn SwissCube, Astrocast, ClearSpace.",
+       "url": "https://espace.epfl.ch",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emmanuelle David",
+          "role": "Giám đốc điều hành (Executive Director)",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Jean-Paul Kneib",
+          "role": "Giáo sư; giám đốc học thuật",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Stephan Hellmich",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Andrew Price",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Cui Kaiqi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Marnix Verkammen",
+          "role": "Kỹ sư",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Mathieu Udriot",
+          "role": "Kỹ sư",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Pierre-Alain Maüsli",
+          "role": "Phụ trách dự án sinh viên",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Xiao-Shan Yap",
+          "role": "Cố vấn chính sách cao cấp (Senior Policy Advisor)",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         },
+         {
+          "name": "Thai-Nam Hoang",
+          "role": "Phát triển phần mềm",
+          "url": "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://epfl.ch/research/domains/epfl-space-center/centerdescription/people"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -57,11 +125,104 @@
      "type": "university",
      "research": "Chế tạo thiết bị bay cho vệ tinh và tàu vũ trụ.",
      "url": "https://www.space.unibe.ch",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.space.unibe.ch",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Các trưởng nhóm theo trang Team (12/2026); danh sách nhân sự khoa học và kỹ thuật nằm ở trang riêng chưa lấy.",
+     "units": [
+      {
+       "name": "Weltraumforschung und Planetologie (WP) — trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bern",
+       "topics": "Thiết bị bay cho sứ mệnh hành tinh (khối phổ kế ROSINA, STROFIO trên BepiColombo, LIMS lên Mặt Trăng), camera CaSSIS, khoa học hành tinh và ngoại hành tinh.",
+       "url": "https://www.space.unibe.ch/about_us/team/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christoph Mordasini",
+          "role": "Giáo sư; trưởng bộ phận",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Yann Alibert",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Brice-Olivier Demory",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Jonas G. Kühn",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Ingo Leya",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Raphael Marschall",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Marek Tulej",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Peter Wurz",
+          "role": "Giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Nora Hänni",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Hugh Osborn",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Audrey Vorburger",
+          "role": "Trợ lý giáo sư",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Daniel Kitzmann",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Martin Jutzi",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Antoine Pommerol",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         },
+         {
+          "name": "Martin Rubin",
+          "role": "Giảng viên PD (Privatdozent)",
+          "url": "https://www.space.unibe.ch/about_us/team/index_eng.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.unibe.ch/about_us/team/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

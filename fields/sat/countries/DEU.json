@@ -59,11 +59,44 @@
      "type": "university",
      "research": "Công nghệ vũ trụ, điều khiển tư thế, thí nghiệm vi trọng lực.",
      "url": "https://www.zarm.uni-bremen.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.zarm.uni-bremen.de",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Mới có ban giám đốc theo trang Directorate (12/2026).",
+     "units": [
+      {
+       "name": "ZARM — ban giám đốc và nhóm vi vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Bremen",
+       "topics": "Tháp rơi Bremen cho thí nghiệm vi trọng lực, vi vệ tinh và phương pháp mô hình hoá, kiểm soát nhiệt vệ tinh, công nghệ thám hiểm có người.",
+       "url": "https://www.zarm.uni-bremen.de/en/about-us",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marc Avila",
+          "role": "Giáo sư cơ học chất lưu; đồng giám đốc",
+          "url": "https://zarm.uni-bremen.de/en/about-us/directorate.html"
+         },
+         {
+          "name": "Katharina Brinkert",
+          "role": "Giáo sư công nghệ thám hiểm có người; đồng giám đốc",
+          "url": "https://zarm.uni-bremen.de/en/about-us/directorate.html"
+         },
+         {
+          "name": "Benny Rievers",
+          "role": "Giáo sư; phó giám đốc; trưởng nhóm vi vệ tinh và phương pháp mô hình",
+          "url": "https://zarm.uni-bremen.de/en/about-us/directorate.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://zarm.uni-bremen.de/en/about-us/directorate.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -127,11 +160,122 @@
      "type": "university",
      "research": "Hệ thống vũ trụ, vệ tinh nhỏ, robot vũ trụ, mô phỏng nhiệm vụ.",
      "url": "https://www.asg.ed.tum.de/lrt",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.asg.ed.tum.de/lrt",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Đủ theo trang Who we are (12/2026); bỏ trợ lý văn phòng và danh sách giảng viên khách.",
+     "units": [
+      {
+       "name": "Lehrstuhl für Spacecraft Systems (SPS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität München",
+       "topics": "Vệ tinh pico/nano, chòm vệ tinh, hệ thống vệ tinh liên kết và phân tán, tự hành vệ tinh, kỹ thuật hệ thống.",
+       "url": "https://www.asg.ed.tum.de/en/sps/home/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Golkar",
+          "role": "Giáo sư; trưởng bộ môn",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Vincenzo Messina",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Jaspar Sindermann",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Ramón García Alarcia",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Lara Schuberth",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Clemente Javier Juan Oliver",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Francesco Salmaso",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Dina Sboui",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         },
+         {
+          "name": "Aditya Ranjan Dash",
+          "role": "Nghiên cứu sinh (Research Fellow, Doctoral Candidate)",
+          "url": "https://www.asg.ed.tum.de/en/sps/team-members/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asg.ed.tum.de/en/sps/team-members/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Professur für Human Spaceflight Technology (HSP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität München",
+       "topics": "Hệ thống hỗ trợ sự sống, quang sinh học (photobioreactor) cho bay có người, công nghệ bay vũ trụ có người lái.",
+       "url": "https://asg.ed.tum.de/en/hsp/who-we-are",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gisela Detrell",
+          "role": "Giáo sư; trưởng nhóm",
+          "url": "https://asg.ed.tum.de/en/hsp/who-we-are"
+         },
+         {
+          "name": "Sergio Santaeufemia Sánchez",
+          "role": "Nghiên cứu viên (Dr./PhD)",
+          "url": "https://asg.ed.tum.de/en/hsp/who-we-are"
+         },
+         {
+          "name": "Lina Salman",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (Research Staff)",
+          "url": "https://asg.ed.tum.de/en/hsp/who-we-are"
+         },
+         {
+          "name": "Timon Karl-Heinz Schwarz",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (Research Staff)",
+          "url": "https://asg.ed.tum.de/en/hsp/who-we-are"
+         },
+         {
+          "name": "Jayanth Narra",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (Research Staff)",
+          "url": "https://asg.ed.tum.de/en/hsp/who-we-are"
+         }
+        ],
+        "external": [
+         {
+          "name": "Kyunghwan Kim",
+          "role": "Nghiên cứu sinh bên ngoài (External PhD Candidate)",
+          "url": "https://asg.ed.tum.de/en/hsp/who-we-are"
+         }
+        ],
+        "sources": [
+         "https://asg.ed.tum.de/en/hsp/who-we-are"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

@@ -35,11 +35,91 @@
      "type": "university",
      "research": "Thiết bị đo đạc vệ tinh, camera sao, từ trường, trắc địa vệ tinh.",
      "url": "https://www.space.dtu.dk",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.space.dtu.dk",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang liên hệ của nhóm (12/2026).",
+     "units": [
+      {
+       "name": "Measurement and Instrumentation Systems",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DTU Space",
+       "topics": "Thiết bị đo chính xác cho sứ mệnh vũ trụ: cảm biến sao và hệ dẫn đường bằng camera, từ kế cho vệ tinh và tàu thăm dò hành tinh.",
+       "url": "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "John Leif Jørgensen",
+          "role": "Giáo sư; trưởng bộ phận",
+          "url": "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees"
+         },
+         {
+          "name": "José M. G. Merayo",
+          "role": "Giáo sư; phó trưởng bộ phận",
+          "url": "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "General Engineering & Instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DTU Space",
+       "topics": "Kỹ thuật điện tử, phần mềm và hệ thống cho thiết bị bay của DTU Space.",
+       "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation",
+       "researchers": {
+        "people": [
+         {
+          "name": "Søren Møller Pedersen",
+          "role": "Kỹ sư trưởng (Chief Engineer)",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         },
+         {
+          "name": "Michael Avngaard",
+          "role": "Kỹ sư",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         },
+         {
+          "name": "Jan Raagaard Petersen",
+          "role": "Kỹ sư",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         },
+         {
+          "name": "Gabriel Cobos Tello",
+          "role": "Kỹ sư",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         },
+         {
+          "name": "Denis Tcherniak",
+          "role": "Kỹ sư",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         },
+         {
+          "name": "Klavs Rommedahl",
+          "role": "Kỹ sư",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         },
+         {
+          "name": "Luca Victoria Bune Jensen",
+          "role": "Kỹ sư",
+          "url": "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

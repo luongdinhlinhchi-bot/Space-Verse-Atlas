@@ -19,10 +19,19 @@ city: madrid
 type: university
 url: https://www.idr.upm.es
 research: Vệ tinh nhỏ (UPMSat), kiểm soát nhiệt, hệ thống vũ trụ.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.idr.upm.es
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo phỏng vấn của trường (2022) và trang cá nhân; chưa có danh sách nhóm.
+
+#unit UPMSat (IDR/UPM)
+parent: Universidad Politécnica de Madrid
+topics: Chuỗi vi vệ tinh UPMSat-1, UPMSat-2, UPMSat-3: thiết kế cơ – nhiệt – kết cấu, điều khiển tư thế, thiết kế đồng thời.
+url: https://sat3.idr.upm.es/
+src: https://www.upm.es/gsfs/SFS09991
+src: https://www.sataa.upm.es/AlvarezRomeroJoseMiguel.php
+pp: Nghiên cứu viên; giám đốc kỹ thuật UPMSat-2 | Elena Roibás
+pp: Giảng viên (Profesor Ayudante) | José Miguel Álvarez Romero
 
 @inst Universitat Politècnica de Catalunya — NanoSat Lab
 city: barcelona
@@ -53,10 +62,22 @@ city: vigo
 type: university
 url: https://www.uvigo.gal
 research: Vệ tinh nhỏ (Xatcobeo, LUME), hệ thống điện tử vũ trụ.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://www.uvigo.gal
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Đủ theo trang Team của nhóm (12/2026); trang không ghi chức danh của nhiều người.
+
+#unit Aerospace Technology Research Group (ATRG) và UVigo SpaceLab
+parent: Universidade de Vigo
+topics: Vệ tinh nhỏ và pico (XaTcobeo, HUMSAT, BIXO), truyền thông vệ tinh, chòm vệ tinh nhỏ, trạm mặt đất.
+url: https://aerospacetech.org/es/team/
+src: https://aerospacetech.org/es/team/
+src: https://aerospacetech.org/equipo/fernando-aguado-agelet/
+pp: Giáo sư; điều phối nhóm | Fernando Aguado Agelet
+pp: Giảng viên (Escuela de Ingeniería Aeroespacial) | Pedro Orgeira Crespo
+pp: Chưa rõ — tiến sĩ, trang không ghi chức danh | Alejandro M. Gómez-San-Juan; Fermin Navarro Medina; José María Núñez Ortuño; Carlos Ulloa Sande
+pp: Kỹ sư | Guillermo Rey González; Uxía García Luis
+pp: Học viên thạc sĩ; kỹ sư hệ thống chính sứ mệnh BIXO | Alejandro Camanzo Mariño
 
 @inst Agencia Espacial Española (AEE)
 city: sevilla
