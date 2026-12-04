@@ -98,11 +98,54 @@
      "type": "university",
      "research": "Vệ tinh nano (KRAKsat), robot vũ trụ.",
      "url": "https://www.agh.edu.pl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.agh.edu.pl",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Contact và Laboratories (2025–2026); tin cũ ghi Tadeusz Uhl là giám đốc trung tâm.",
+     "units": [
+      {
+       "name": "Centrum Technologii Kosmicznych và Khoa Công nghệ vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "AGH University",
+       "topics": "Phóng vệ tinh khoa học của Ba Lan và quan sát Trái Đất; trạm liên lạc vệ tinh mặt đất; vệ tinh PocketQube HYPE (01/2025, nhỏ nhất Ba Lan) và CubeSat 2U Puchacz của SatLab; viễn thám vệ tinh; thí nghiệm MXene in LEO.",
+       "url": "https://ctk.agh.edu.pl/en/about",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aleksandra Katarzyna Ochocka",
+          "role": "Giám đốc Trung tâm Công nghệ vũ trụ",
+          "url": "https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit"
+         },
+         {
+          "name": "Tadeusz Uhl",
+          "role": "Giáo sư; trưởng dự án Trung tâm nghiên cứu (IDUB Action 23)",
+          "url": "https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit"
+         },
+         {
+          "name": "Krzysztof Grabowski",
+          "role": "Phụ trách SatLab — phòng thiết kế và chế tạo vệ tinh (dr inż.)",
+          "url": "https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit"
+         },
+         {
+          "name": "Michał Lupa",
+          "role": "Phụ trách phòng viễn thám vệ tinh (dr inż.)",
+          "url": "https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit"
+         },
+         {
+          "name": "Paweł Rapta",
+          "role": "Chưa rõ — một trong những người làm vệ tinh HYPE",
+          "url": "https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -120,11 +163,34 @@
      "type": "university",
      "research": "Vệ tinh sinh viên, viễn thám vệ tinh.",
      "url": "https://pwr.edu.pl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://pwr.edu.pl",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo của trường (12/2024) và tài liệu năng lực vũ trụ (07/2026).",
+     "units": [
+      {
+       "name": "Centrum Badań Kosmicznych — Khoa Điện tử, Quang tử và Vi hệ thống",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Wrocław University of Science and Technology",
+       "topics": "Thiết bị cho sứ mệnh thời tiết không gian của ESA (cùng Creotech, CBK PAN), liên lạc vệ tinh và chòm vệ tinh, ăng-ten cho tàu đổ bộ Mặt Trăng Argonaut; nhóm sinh viên PWr Aerospace (CanSat), PWr in Space (tên lửa).",
+       "url": "https://www.wroclaw.pl/akademicki-wroclaw/naukowcy-z-pwr-w-nowej-misji-europejskiej-agencji-kosmicznej-pomoga-badac-pogode-kosmiczna",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paweł Knapkiewicz",
+          "role": "Giáo sư; trưởng Trung tâm Nghiên cứu vũ trụ của khoa",
+          "url": "https://biznes.pwr.edu.pl/wp-content/uploads/2026/07/oferta_kosmiczna_pwr_pl_2026_21072026.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://biznes.pwr.edu.pl/wp-content/uploads/2026/07/oferta_kosmiczna_pwr_pl_2026_21072026.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

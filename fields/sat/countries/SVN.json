@@ -16,8 +16,41 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.fe.uni-lj.si",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chỉ suy ra từ bài báo 2016 và giáo trình môn học; chưa có trang nhóm vũ trụ.",
+     "units": [
+      {
+       "name": "Liên lạc vệ tinh và Trung tâm xuất sắc Vesolje-SI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Ljubljana",
+       "topics": "Liên lạc và định vị vệ tinh, kỹ thuật vô tuyến; Trung tâm xuất sắc Vesolje-SI ở Ljubljana làm vi vệ tinh (dưới 100 kg). Vệ tinh TRISAT thuộc Đại học Maribor, không thuộc trường này.",
+       "url": "https://fe.uni-lj.si/en/faculty-of-electrical-engineering/space-technologies/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leon Pavlovič",
+          "role": "Chưa rõ — Trung tâm xuất sắc Vesolje-SI (email của khoa)",
+          "url": "https://fe.uni-lj.si/en/courses/module-k-satellite-communication-and-navigation/"
+         },
+         {
+          "name": "Boštjan Batagelj",
+          "role": "Chưa rõ — tác giả giáo trình liên lạc vệ tinh, Phòng thí nghiệm Bức xạ và Quang học",
+          "url": "https://fe.uni-lj.si/en/courses/module-k-satellite-communication-and-navigation/"
+         },
+         {
+          "name": "Matjaž Vidmar",
+          "role": "Chưa rõ — tác giả giáo trình kỹ thuật vô tuyến",
+          "url": "https://fe.uni-lj.si/en/courses/module-k-satellite-communication-and-navigation/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fe.uni-lj.si/en/courses/module-k-satellite-communication-and-navigation/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

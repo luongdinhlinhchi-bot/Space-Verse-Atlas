@@ -88,8 +88,31 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://acubesat.spacedot.gr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chỉ tìm được một giảng viên hướng dẫn qua hồ sơ cựu thành viên; trang nhóm chưa lấy được.",
+     "units": [
+      {
+       "name": "SpaceDot — AcubeSAT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aristotle University of Thessaloniki",
+       "topics": "Nhóm sinh viên phi lợi nhuận (thành lập 2020) làm CubeSat 3U AcubeSAT với thí nghiệm sinh học nấm men trên chip vi lưu (chương trình ESA Fly Your Satellite!); trường còn có PeakSat (liên lạc quang laser) và trạm quang học mặt đất HolOGS-1.",
+       "url": "https://www.esa.int/Education/CubeSats_-_Fly_Your_Satellite/Meet_the_team_AcubeSAT",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alkiviadis Hatzopoulos",
+          "role": "Giáo sư (hướng dẫn luận văn FDIR cho AcubeSAT)",
+          "url": "https://www.esa.int/articles/greek-cubesats-ready-for-assembly"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esa.int/articles/greek-cubesats-ready-for-assembly"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

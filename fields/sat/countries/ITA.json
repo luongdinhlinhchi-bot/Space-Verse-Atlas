@@ -556,8 +556,31 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.dii.unina.it",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chỉ có một giảng viên được nguồn ghi rõ vai trò; khoa không có trang nhóm vũ trụ riêng.",
+     "units": [
+      {
+       "name": "Phân ngành Hàng không vũ trụ (DII)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Napoli Federico II",
+       "topics": "Động lực học và điều khiển hệ thống vũ trụ, vi trọng lực, động cơ đẩy, hệ thống vũ trụ, vật liệu chống nhiệt; hệ vệ tinh phân tán, tác nghiệp tiếp cận gần, nhận thức tình huống vũ trụ.",
+       "url": "https://c3harme.eu/?p=108",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giancarmine Fasano",
+          "role": "Phó giáo sư (Associate Professor); hệ vệ tinh phân tán và tác nghiệp tiếp cận gần",
+          "url": "https://www-cloudfront-alias.coursera.org/instructor/~101407834"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www-cloudfront-alias.coursera.org/instructor/~101407834"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

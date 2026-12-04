@@ -99,11 +99,39 @@
      "type": "university",
      "research": "Viễn thám vệ tinh (radar, độ ẩm đất), trắc địa vệ tinh.",
      "url": "https://www.geo.tuwien.ac.at",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.geo.tuwien.ac.at",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang giáo sư mới và tin của khoa (2024); chưa có trưởng đơn vị Viễn thám E120-01.",
+     "units": [
+      {
+       "name": "Viễn thám khí hậu–môi trường và trắc địa quang học",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Wien",
+       "topics": "Radar vệ tinh theo dõi độ ẩm đất và thảm thực vật toàn cầu, viễn thám khí hậu–môi trường, LiDAR và đo sâu quang học.",
+       "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wouter Dorigo",
+          "role": "Giáo sư Viễn thám khí hậu và môi trường; trưởng nhóm CLIMERS",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Gottfried Mandlburger",
+          "role": "Giáo sư Đo sâu quang học (từ 04/2024)",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/en/mg/geo/news/5"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

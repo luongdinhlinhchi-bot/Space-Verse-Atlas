@@ -44,20 +44,41 @@ city: krakow
 type: university
 url: https://www.agh.edu.pl
 research: Vệ tinh nano (KRAKsat), robot vũ trụ.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.agh.edu.pl
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang Contact và Laboratories (2025–2026); tin cũ ghi Tadeusz Uhl là giám đốc trung tâm.
+
+#unit Centrum Technologii Kosmicznych và Khoa Công nghệ vũ trụ
+parent: AGH University
+topics: Phóng vệ tinh khoa học của Ba Lan và quan sát Trái Đất; trạm liên lạc vệ tinh mặt đất; vệ tinh PocketQube HYPE (01/2025, nhỏ nhất Ba Lan) và CubeSat 2U Puchacz của SatLab; viễn thám vệ tinh; thí nghiệm MXene in LEO.
+url: https://ctk.agh.edu.pl/en/about
+src: https://ctk.agh.edu.pl/en/contact
+src: https://spacetech.agh.edu.pl/research/laboratories
+src: https://spacetech.agh.edu.pl/news/detail/a-satellite-created-by-our-students-will-be-launched-into-orbit
+pp: Giám đốc Trung tâm Công nghệ vũ trụ | Aleksandra Katarzyna Ochocka
+pp: Giáo sư; trưởng dự án Trung tâm nghiên cứu (IDUB Action 23) | Tadeusz Uhl
+pp: Phụ trách SatLab — phòng thiết kế và chế tạo vệ tinh (dr inż.) | Krzysztof Grabowski
+pp: Phụ trách phòng viễn thám vệ tinh (dr inż.) | Michał Lupa
+pp: Chưa rõ — một trong những người làm vệ tinh HYPE | Paweł Rapta
 
 @inst Wrocław University of Science and Technology — Space Technology
 city: wroclaw
 type: university
 url: https://pwr.edu.pl
 research: Vệ tinh sinh viên, viễn thám vệ tinh.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://pwr.edu.pl
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo thông cáo của trường (12/2024) và tài liệu năng lực vũ trụ (07/2026).
+
+#unit Centrum Badań Kosmicznych — Khoa Điện tử, Quang tử và Vi hệ thống
+parent: Wrocław University of Science and Technology
+topics: Thiết bị cho sứ mệnh thời tiết không gian của ESA (cùng Creotech, CBK PAN), liên lạc vệ tinh và chòm vệ tinh, ăng-ten cho tàu đổ bộ Mặt Trăng Argonaut; nhóm sinh viên PWr Aerospace (CanSat), PWr in Space (tên lửa).
+url: https://www.wroclaw.pl/akademicki-wroclaw/naukowcy-z-pwr-w-nowej-misji-europejskiej-agencji-kosmicznej-pomoga-badac-pogode-kosmiczna
+src: https://pwr.edu.pl/fcp/TGBUKOQtTKlQhbx08SlkTUhZeUTgtCgg9ACFDC0RFT3RBG1gnBVcoFW8SBDRKHg/1/public/news_team/pdf/att_2024_12_2_andrew_kosmos.pdf
+src: https://biznes.pwr.edu.pl/wp-content/uploads/2026/07/oferta_kosmiczna_pwr_pl_2026_21072026.pdf
+pp: Giáo sư; trưởng Trung tâm Nghiên cứu vũ trụ của khoa | Paweł Knapkiewicz
 
 @inst POLSA — Polish Space Agency
 city: gdansk

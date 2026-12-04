@@ -181,8 +181,56 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.onera.fr",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Trang chủ đề của DPHY chỉ ghi đầu mối, không ghi chức danh hay trung tâm làm việc; đơn vị có người ở cả Palaiseau và Toulouse.",
+     "units": [
+      {
+       "name": "DPHY — đầu mối các chủ đề nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ONERA",
+       "topics": "DPHY (trụ sở Palaiseau) thiết kế thiết bị đo mới và đánh giá môi trường hàng không vũ trụ: hiệu ứng bức xạ vũ trụ lên vật liệu, sét, plasma và động cơ đẩy điện, đo lường bằng quang phổ laser, cảm biến quán tính, gia tốc kế và trọng lực kế vũ trụ.",
+       "url": "https://www.onera.fr/en/phy-dphy",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christophe Inguimbert",
+          "role": "Chưa rõ — đầu mối: tương tác môi trường vũ trụ với vật liệu",
+          "url": "https://rnsr.adc.education.fr/print/201722638M"
+         },
+         {
+          "name": "Laurent Artola",
+          "role": "Chưa rõ — đầu mối: tương tác môi trường vũ trụ với vật liệu",
+          "url": "https://rnsr.adc.education.fr/print/201722638M"
+         },
+         {
+          "name": "Paul-Quentin Elias",
+          "role": "Chưa rõ — đầu mối: sét, plasma và động cơ đẩy điện",
+          "url": "https://rnsr.adc.education.fr/print/201722638M"
+         },
+         {
+          "name": "Denis Packan",
+          "role": "Chưa rõ — đầu mối: sét, plasma và động cơ đẩy điện",
+          "url": "https://rnsr.adc.education.fr/print/201722638M"
+         },
+         {
+          "name": "Michael Schermann",
+          "role": "Chưa rõ — đầu mối: đo lường bằng quang phổ laser",
+          "url": "https://rnsr.adc.education.fr/print/201722638M"
+         },
+         {
+          "name": "Myriam Raybaut",
+          "role": "Chưa rõ — đầu mối: đo lường bằng quang phổ laser",
+          "url": "https://rnsr.adc.education.fr/print/201722638M"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rnsr.adc.education.fr/print/201722638M"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -190,11 +238,44 @@
      "type": "university",
      "research": "Vệ tinh nano sinh viên (IonSat), động cơ đẩy plasma.",
      "url": "https://www.polytechnique.edu",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.polytechnique.edu",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo đề xuất thực tập của CSEP (2024).",
+     "units": [
+      {
+       "name": "Centre Spatial de l’École polytechnique (CSEP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "École polytechnique",
+       "topics": "Dự án vũ trụ cho sinh viên: X-CubeSat (phóng 2017), IonSat — nanosatellite 6U động cơ ion duy trì quỹ đạo rất thấp (~300 km) cùng ThrustMe, CNES; trạm mặt đất; chương trình tài trợ Espace, Science et Défis du Spatial.",
+       "url": "https://www.polytechnique.edu/en/research/chairs-ecole-polytechnique/chairs-transport-mobility-and-space/space-education-sponsorship-science-and-space-challenges/ecole-polytechnique-space-centre",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pascal Chabert",
+          "role": "Giáo sư; phụ trách chương trình tài trợ Espace, Science et Défis du Spatial",
+          "url": "https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf"
+         },
+         {
+          "name": "Luca Bucciantini",
+          "role": "Giám đốc kỹ thuật CSEP",
+          "url": "https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf"
+         },
+         {
+          "name": "Borhane Bendaci",
+          "role": "Quản lý dự án IonSat",
+          "url": "https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

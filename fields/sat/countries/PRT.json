@@ -136,8 +136,36 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://sigarra.up.pt/feup",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tài liệu khóa học FEUP (2025) và chương trình Ciência Viva; Porto Space Team chưa có danh sách lãnh đạo.",
+     "units": [
+      {
+       "name": "FEUP — khóa học vệ tinh và Porto Space Team",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade do Porto",
+       "topics": "Khóa ngắn hạn về cảm biến vệ tinh, kỹ thuật hệ thống vệ tinh nhỏ và New Space; vật liệu kết cấu hàng không vũ trụ (LAETA); nhóm sinh viên Porto Space Team làm CubeSat 1U ICARUS.",
+       "url": "https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-aos-Sensores-de-Satelites.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paulo Garcia",
+          "role": "Phụ trách khóa Giới thiệu cảm biến vệ tinh",
+          "url": "https://lu.linkedin.com/in/filipe-reis-8b3916149"
+         },
+         {
+          "name": "Pedro Camanho",
+          "role": "Giáo sư FEUP; chủ tịch phòng thí nghiệm liên kết LAETA (vật liệu, kết cấu hàng không vũ trụ)",
+          "url": "https://lu.linkedin.com/in/filipe-reis-8b3916149"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lu.linkedin.com/in/filipe-reis-8b3916149"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

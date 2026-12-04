@@ -56,8 +56,51 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://fel.cvut.cz",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Ghép từ tin Radioklub (2026), slide ITU (2015) và tin Space Meet; khoa không có danh sách chung.",
+     "units": [
+      {
+       "name": "Khoa Điện — hoạt động vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Czech Technical University",
+       "topics": "Từ kế cho vệ tinh, bánh đà điều khiển tư thế, mô hình hóa truyền sóng, mạng vệ tinh đại học Séc–Slovakia; câu lạc bộ vô tuyến có nhóm vệ tinh nhỏ; hội sinh viên CTU Space Research.",
+       "url": "https://intranet.fel.cvut.cz/en/research/space-activities",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pavel Kovář",
+          "role": "Phó giáo sư (Doc.), Khoa Điện tử vô tuyến; ban chỉ đạo mạng vệ tinh",
+          "url": "https://radioklub.fel.cvut.cz/en/satellite-section"
+         },
+         {
+          "name": "Pavel Pačes",
+          "role": "Chưa rõ — Trung tâm Mô phỏng và Công nghệ tiên tiến (CAST)",
+          "url": "https://radioklub.fel.cvut.cz/en/satellite-section"
+         },
+         {
+          "name": "Petr Ondráček",
+          "role": "Đầu mối nhóm vệ tinh của Radioklub",
+          "url": "https://radioklub.fel.cvut.cz/en/satellite-section"
+         },
+         {
+          "name": "Tomáš Starosta",
+          "role": "Trưởng nhóm sinh viên CTU Space Research",
+          "url": "https://radioklub.fel.cvut.cz/en/satellite-section"
+         },
+         {
+          "name": "Tomáš Ehrenberger",
+          "role": "Trưởng mảng điện tử bay (sinh viên)",
+          "url": "https://radioklub.fel.cvut.cz/en/satellite-section"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://radioklub.fel.cvut.cz/en/satellite-section"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -78,8 +121,61 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.fme.vutbr.cz",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "YSpace và Space Applications thuộc FEKT, không phải Viện Kỹ thuật Hàng không; theo tin VUT/BusinessInfo (2025–2026).",
+     "units": [
+      {
+       "name": "FEKT — YSpace và chương trình Space Applications",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Brno University of Technology",
+       "topics": "CubeSat sinh viên KOSTKA (đầu tiên của Séc do sinh viên làm hoàn toàn), sứ mệnh CIMER với ESA, 5G trong vũ trụ, điện tử cho vũ trụ, động cơ ion cho quỹ đạo rất thấp; chương trình Space Applications.",
+       "url": "https://www.businessinfo.cz/clanky/vesmirny-program-vut-v-brne-ma-co-nabidnout/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomáš Götthans",
+          "role": "Phụ trách chương trình Space Applications",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         },
+         {
+          "name": "Šimon Sloboda",
+          "role": "Trưởng nhóm YSpace (sinh viên)",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         },
+         {
+          "name": "Dominik Klement",
+          "role": "Người sáng lập YSpace; trưởng nhóm trước đây",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         },
+         {
+          "name": "Roman Maršálek",
+          "role": "Chưa rõ — Viện Điện tử vô tuyến FEKT",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         },
+         {
+          "name": "Aleš Povalač",
+          "role": "Chưa rõ — Viện Điện tử vô tuyến FEKT",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         },
+         {
+          "name": "Lukáš Fujcik",
+          "role": "Chưa rõ — Viện Vi điện tử FEKT",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         },
+         {
+          "name": "Karel Juřík",
+          "role": "Nghiên cứu sinh (động cơ ion VLEO)",
+          "url": "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fekt.vut.cz/pro_studenty/staze_akce/289444"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

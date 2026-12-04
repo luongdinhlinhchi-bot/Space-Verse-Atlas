@@ -38,8 +38,37 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.ff.vu.lt",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo hồ sơ nhà nghiên cứu của Khoa Vật lý.",
+     "units": [
+      {
+       "name": "Nhóm vệ tinh LituanicaSAT",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Vilnius University",
+       "topics": "CubeSat LituanicaSAT-1 (2014, ảnh vũ trụ đầu tiên của Litva) và LituanicaSAT-2 (2017, thử động cơ nhiên liệu xanh); công ty tách ra NanoAvionics.",
+       "url": "https://vu.lt/en/news-events/news/satellite-lituanicasat-1-is-coming-to-an-end-with-its-mission",
+       "researchers": {
+        "people": [
+         {
+          "name": "Liudas Tumonis",
+          "role": "Nghiên cứu viên cao cấp (Viện Vật lý Hóa học); trưởng dự án LituanicaSAT-2",
+          "url": "https://vu.lt/en/news-events/news/investment-of-200-000-eur-goes-to-space-start-up-company-nanoavionics"
+         }
+        ],
+        "external": [
+         {
+          "name": "Vytenis Buzas",
+          "role": "Đồng sáng lập, CEO NanoAvionics (công ty tách ra từ trường)",
+          "url": "https://vu.lt/en/news-events/news/investment-of-200-000-eur-goes-to-space-start-up-company-nanoavionics"
+         }
+        ],
+        "sources": [
+         "https://vu.lt/en/news-events/news/investment-of-200-000-eur-goes-to-space-start-up-company-nanoavionics"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
