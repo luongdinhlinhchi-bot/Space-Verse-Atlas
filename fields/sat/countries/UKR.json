@@ -113,8 +113,31 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://khai.edu",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo cơ sở dữ liệu đề tài nghiên cứu quốc gia Ukraina (cập nhật 03/2026).",
+     "units": [
+      {
+       "name": "Dự án vệ tinh nano KHAI-1KA",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Aerospace University",
+       "topics": "Radar thụ động vi sóng siêu băng rộng (radiometer) cho vệ tinh nano đại học KHAI-1KA; công nghệ vệ tinh, động cơ tên lửa.",
+       "url": "https://nrat.ukrintei.ua/en/searchdoc/0224U002806",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oleksandr Mazurenko",
+          "role": "Trưởng đề tài radar cho vệ tinh KHAI-1KA (Phó tiến sĩ kỹ thuật)",
+          "url": "https://nrat.ukrintei.ua/en/searchdoc/0224U002806"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nrat.ukrintei.ua/en/searchdoc/0224U002806"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

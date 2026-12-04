@@ -16,8 +16,42 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://ktu.edu",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang dự án LitSat-1 (2014) và báo cáo UNISEC; chưa có nguồn mới hơn về nhân sự.",
+     "units": [
+      {
+       "name": "Nhóm vệ tinh LitSat-1",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kaunas University of Technology",
+       "topics": "CubeSat 1U LitSat-1 (2014, cùng Hội Vũ trụ Litva và Viện Khoa học và Công nghệ Vũ trụ), trạm vô tuyến vệ tinh của trường, hệ ổn định tư thế dùng bánh răng áp điện, pin mặt trời mềm chịu bức xạ cho vệ tinh nhỏ.",
+       "url": "https://www.litsat1.eu/en/2014/03/06/litsat-1-space-following-commands-ktu-team/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Darius Gailius",
+          "role": "Giáo sư; thành viên nhóm điều khiển LitSat-1",
+          "url": "https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf"
+         },
+         {
+          "name": "Algis Karpavičius",
+          "role": "Chưa rõ — tác giả báo cáo về sứ mệnh LitSat (KTU)",
+          "url": "https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf"
+         }
+        ],
+        "external": [
+         {
+          "name": "Vidmantas Tomkus",
+          "role": "Đầu mối, Hội Vũ trụ Litva",
+          "url": "https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf"
+         }
+        ],
+        "sources": [
+         "https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
