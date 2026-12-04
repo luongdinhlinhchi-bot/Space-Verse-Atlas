@@ -17,10 +17,20 @@ city: bruxelles
 type: institute
 url: https://www.vki.ac.be
 research: Tái nhập khí quyển, động cơ đẩy, vệ tinh nano (QB50).
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.vki.ac.be
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang Director của VKI và tin bổ nhiệm.
+
+#unit Ban lãnh đạo
+parent: von Karman Institute
+topics: Nghiên cứu động lực học chất lưu cho hàng không, vũ trụ, tuabin; dòng siêu thanh; thạc sĩ nghiên cứu về động lực học chất lưu.
+url: https://www.vki.ac.be/index.php/home-v16/about-vki
+src: https://www.vki.ac.be/index.php/289-about-vki/about-vki/director/866-peter-grognard
+src: https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors
+pp: Giám đốc điều hành (Managing Director) | Peter Grognard
+pp: Giáo sư thỉnh giảng (từ 2026) | Stefano Discetti
+xx: Chủ tịch hội đồng quản trị | Jean-Jacques Dordain
 
 @inst KU Leuven — Department of Mechanical Engineering (Space)
 city: leuven
@@ -30,4 +40,15 @@ research: Kiểm soát tư thế, cấu trúc và robot vũ trụ.
 coverage: partial
 structure: 
 structureUrl: https://www.mech.kuleuven.be
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo bài hội nghị 4S (2024) về CubeSpec và tin ESA; trường không có trang nhóm.
+
+#unit Nhóm vệ tinh CubeSpec (Cơ khí và Viện Thiên văn)
+parent: KU Leuven
+topics: Vệ tinh nhỏ CubeSpec quan sát quang phổ sao (phóng dự kiến 2026), hệ điều khiển tư thế CubeSat độ chính xác cao, nền tảng trỏ siêu chính xác.
+url: https://www.esa.int/media/pointing-in-the-b-right-direction
+src: https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/570d31a6d27c442a8b0aa47407b20fe6
+src: https://www.esa.int/media/pointing-in-the-b-right-direction
+src: https://be.linkedin.com/in/jeroendemaeyer97
+pp: Giáo sư (cơ khí, tổng quan ngành vũ trụ Flanders) | Dirk Vandepitte
+pp: Chưa rõ — thành viên nhóm CubeSpec | Bart Vandenbussche; Jeroen De Maeyer; Tjorven Delabie
+pp: Nghiên cứu sinh | Leonardo Peri

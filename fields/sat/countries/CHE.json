@@ -103,11 +103,44 @@
      "type": "university",
      "research": "Vệ tinh nhỏ sinh viên, hệ thống vũ trụ.",
      "url": "https://www.ethz.ch",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ethz.ch",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo phỏng vấn trên Bilanz và SATW (2025–2026).",
+     "units": [
+      {
+       "name": "ETH Zürich Space — lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ETH Zürich",
+       "topics": "Trung tâm vũ trụ mới của ETH: thạc sĩ Space Systems, vệ tinh thời tiết không gian Ethos (2030), robot Mặt Trăng LunarLeaper, Project and Innovation Hub.",
+       "url": "https://www.swissinfo.ch/eng/science/launch-of-new-space-systems-masters-degree-in-zurich/87685409",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Zurbuchen",
+          "role": "Giáo sư Khoa học và Công nghệ vũ trụ; giám đốc học thuật ETH Zürich Space",
+          "url": "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+         },
+         {
+          "name": "Richard Kornfeld",
+          "role": "Giáo sư; giám đốc điều hành ETH Zürich Space (từ 09/2025)",
+          "url": "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+         },
+         {
+          "name": "Florian Kehl",
+          "role": "Phụ trách nghiên cứu; trưởng Project and Innovation Hub",
+          "url": "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

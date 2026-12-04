@@ -13,11 +13,49 @@
      "type": "university",
      "research": "Vệ tinh nhỏ quan sát đại dương (HYPSO), ảnh siêu phổ.",
      "url": "https://www.ntnu.edu/smallsat",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ntnu.edu/smallsat",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Contacts của phòng thí nghiệm; trang Team không hiển thị tên.",
+     "units": [
+      {
+       "name": "SmallSat Lab — đầu mối",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NTNU",
+       "topics": "Vệ tinh siêu phổ HYPSO-1/2/3 quan sát màu đại dương và tảo nở hoa, vô tuyến định nghĩa bằng phần mềm, xử lý ảnh trên vệ tinh, GNSS-R.",
+       "url": "https://www.ntnu.edu/smallsat",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tor Arne Johansen",
+          "role": "Giáo sư; trưởng dự án HYPSO",
+          "url": "https://www.ntnu.edu/smallsat/contacts"
+         },
+         {
+          "name": "Torleiv Håland Bryne",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/smallsat/contacts"
+         },
+         {
+          "name": "Evelyn Honoré-Livermore",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/smallsat/contacts"
+         },
+         {
+          "name": "Roger Birkeland",
+          "role": "Nghiên cứu viên (PhD)",
+          "url": "https://www.ntnu.edu/smallsat/contacts"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntnu.edu/smallsat/contacts"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +73,49 @@
      "type": "university",
      "research": "Thiết bị vũ trụ, vệ tinh nhỏ (4DSpace).",
      "url": "https://www.uio.no",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.uio.no",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang chủ CENSSS (2026); FFI và EIDEL dẫn các mảng còn lại.",
+     "units": [
+      {
+       "name": "CENSSS — Centre for Space Sensors and Systems",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Oslo",
+       "topics": "Cảm biến cho vệ tinh quan sát Trái Đất nhỏ (camera siêu phổ, nhiệt), radar RIMFAX trên Perseverance và radar cho Mặt Trăng, vệ tinh CENSSAT-1 thời tiết không gian.",
+       "url": "https://mn.uio.no/censss/english",
+       "researchers": {
+        "people": [
+         {
+          "name": "Svein-Erik Hamran",
+          "role": "Giáo sư; trưởng trung tâm; trưởng mảng RIMFAX",
+          "url": "https://www.mn.uio.no/its/english/people/aca/anastafr/"
+         },
+         {
+          "name": "Torbjørn Skauli",
+          "role": "Giáo sư; trưởng mảng cảm biến New-Space",
+          "url": "https://www.mn.uio.no/its/english/people/aca/anastafr/"
+         },
+         {
+          "name": "Anja Kohfeldt",
+          "role": "Trưởng mảng tài nguyên tại chỗ hành tinh",
+          "url": "https://www.mn.uio.no/its/english/people/aca/anastafr/"
+         },
+         {
+          "name": "Anastasios-Faidon Retselis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.mn.uio.no/its/english/people/aca/anastafr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/its/english/people/aca/anastafr/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

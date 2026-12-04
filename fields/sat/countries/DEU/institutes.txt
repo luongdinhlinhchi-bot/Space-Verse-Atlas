@@ -185,7 +185,18 @@ research: Vệ tinh nhỏ (ATHENE-1), định vị vệ tinh, ứng dụng vũ t
 coverage: partial
 structure: 
 structureUrl: https://www.unibw.de/space
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo trang trung tâm SPACE và trang cá nhân (2026); trang Team của LRT 9.1 chưa lấy được.
+
+#unit LRT 9.1 Raumfahrttechnik và trung tâm SPACE
+parent: Universität der Bundeswehr München
+topics: Thiết kế vệ tinh, tự hành tàu vũ trụ và FDIR, bầy vệ tinh, quản lý giao thông vũ trụ, AI trong vũ trụ.
+url: https://www.unibw.de/space-en
+src: https://www.unibw.de/space-en
+src: https://www.unibw.de/lrt/personen/giuseppe-soldati-m-sc
+src: https://www.unibw.de/lrt9/lrt-9.1/team/maren-huelsmann-m-sc
+pp: Giáo sư Raumfahrttechnik; đồng phát ngôn trung tâm SPACE | Roger Förstner
+pp: Giáo sư; đồng phát ngôn trung tâm SPACE | Andreas Knopp
+pp: Chưa rõ — nhân sự khoa học bằng M.Sc. (Wiss. Mitarbeiter) | Giuseppe Soldati; Maren Hülsmann
 
 @inst Universität Stuttgart — Institut für Raumfahrtsysteme (IRS)
 city: stuttgart
@@ -337,4 +348,13 @@ research: Vệ tinh nhỏ (ERNST), va chạm tốc độ cao và bảo vệ vệ
 coverage: partial
 structure: 
 structureUrl: https://www.emi.fraunhofer.de
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo thông cáo của Fraunhofer EMI về nhóm cốt lõi ERNST.
+
+#unit Khối Vũ trụ và nhóm vệ tinh ERNST
+parent: Fraunhofer EMI
+topics: Vệ tinh nhỏ 12U ERNST (vệ tinh đầu tiên của Fraunhofer, chụp hồng ngoại tên lửa đang phóng), camera hồng ngoại cho vệ tinh nhỏ, xử lý dữ liệu trên vệ tinh bằng AI.
+url: https://www.emi.fraunhofer.de/en/business-units/space.html
+src: https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html
+pp: Giáo sư; trưởng khối Vũ trụ | Frank Schäfer
+pp: Trưởng dự án ERNST (Dr.) | Martin Schimmerohn
+pp: Chưa rõ — thành viên nhóm cốt lõi ERNST | Konstantin Schäfer; Noah Ledford; Stephan Busch; Clemens Horch

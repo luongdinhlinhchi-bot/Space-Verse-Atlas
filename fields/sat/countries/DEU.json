@@ -1698,8 +1698,56 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.emi.fraunhofer.de",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo của Fraunhofer EMI về nhóm cốt lõi ERNST.",
+     "units": [
+      {
+       "name": "Khối Vũ trụ và nhóm vệ tinh ERNST",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Fraunhofer EMI",
+       "topics": "Vệ tinh nhỏ 12U ERNST (vệ tinh đầu tiên của Fraunhofer, chụp hồng ngoại tên lửa đang phóng), camera hồng ngoại cho vệ tinh nhỏ, xử lý dữ liệu trên vệ tinh bằng AI.",
+       "url": "https://www.emi.fraunhofer.de/en/business-units/space.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frank Schäfer",
+          "role": "Giáo sư; trưởng khối Vũ trụ",
+          "url": "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+         },
+         {
+          "name": "Martin Schimmerohn",
+          "role": "Trưởng dự án ERNST (Dr.)",
+          "url": "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+         },
+         {
+          "name": "Konstantin Schäfer",
+          "role": "Chưa rõ — thành viên nhóm cốt lõi ERNST",
+          "url": "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+         },
+         {
+          "name": "Noah Ledford",
+          "role": "Chưa rõ — thành viên nhóm cốt lõi ERNST",
+          "url": "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+         },
+         {
+          "name": "Stephan Busch",
+          "role": "Chưa rõ — thành viên nhóm cốt lõi ERNST",
+          "url": "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+         },
+         {
+          "name": "Clemens Horch",
+          "role": "Chưa rõ — thành viên nhóm cốt lõi ERNST",
+          "url": "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.emi.fraunhofer.de/en/news/news-press/fraunhofer-satellite-ernst-monitors-launching-rockets.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1720,8 +1768,46 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.unibw.de/space",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang trung tâm SPACE và trang cá nhân (2026); trang Team của LRT 9.1 chưa lấy được.",
+     "units": [
+      {
+       "name": "LRT 9.1 Raumfahrttechnik và trung tâm SPACE",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität der Bundeswehr München",
+       "topics": "Thiết kế vệ tinh, tự hành tàu vũ trụ và FDIR, bầy vệ tinh, quản lý giao thông vũ trụ, AI trong vũ trụ.",
+       "url": "https://www.unibw.de/space-en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roger Förstner",
+          "role": "Giáo sư Raumfahrttechnik; đồng phát ngôn trung tâm SPACE",
+          "url": "https://www.unibw.de/lrt9/lrt-9.1/team/maren-huelsmann-m-sc"
+         },
+         {
+          "name": "Andreas Knopp",
+          "role": "Giáo sư; đồng phát ngôn trung tâm SPACE",
+          "url": "https://www.unibw.de/lrt9/lrt-9.1/team/maren-huelsmann-m-sc"
+         },
+         {
+          "name": "Giuseppe Soldati",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (Wiss. Mitarbeiter)",
+          "url": "https://www.unibw.de/lrt9/lrt-9.1/team/maren-huelsmann-m-sc"
+         },
+         {
+          "name": "Maren Hülsmann",
+          "role": "Chưa rõ — nhân sự khoa học bằng M.Sc. (Wiss. Mitarbeiter)",
+          "url": "https://www.unibw.de/lrt9/lrt-9.1/team/maren-huelsmann-m-sc"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unibw.de/lrt9/lrt-9.1/team/maren-huelsmann-m-sc"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]

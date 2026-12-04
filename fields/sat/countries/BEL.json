@@ -35,11 +35,45 @@
      "type": "institute",
      "research": "Tái nhập khí quyển, động cơ đẩy, vệ tinh nano (QB50).",
      "url": "https://www.vki.ac.be",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.vki.ac.be",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Director của VKI và tin bổ nhiệm.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "von Karman Institute",
+       "topics": "Nghiên cứu động lực học chất lưu cho hàng không, vũ trụ, tuabin; dòng siêu thanh; thạc sĩ nghiên cứu về động lực học chất lưu.",
+       "url": "https://www.vki.ac.be/index.php/home-v16/about-vki",
+       "researchers": {
+        "people": [
+         {
+          "name": "Peter Grognard",
+          "role": "Giám đốc điều hành (Managing Director)",
+          "url": "https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors"
+         },
+         {
+          "name": "Stefano Discetti",
+          "role": "Giáo sư thỉnh giảng (từ 2026)",
+          "url": "https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors"
+         }
+        ],
+        "external": [
+         {
+          "name": "Jean-Jacques Dordain",
+          "role": "Chủ tịch hội đồng quản trị",
+          "url": "https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors"
+         }
+        ],
+        "sources": [
+         "https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -60,8 +94,51 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.mech.kuleuven.be",
-     "scopeNote": "Cơ quan mới thêm (12/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo bài hội nghị 4S (2024) về CubeSpec và tin ESA; trường không có trang nhóm.",
+     "units": [
+      {
+       "name": "Nhóm vệ tinh CubeSpec (Cơ khí và Viện Thiên văn)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "KU Leuven",
+       "topics": "Vệ tinh nhỏ CubeSpec quan sát quang phổ sao (phóng dự kiến 2026), hệ điều khiển tư thế CubeSat độ chính xác cao, nền tảng trỏ siêu chính xác.",
+       "url": "https://www.esa.int/media/pointing-in-the-b-right-direction",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dirk Vandepitte",
+          "role": "Giáo sư (cơ khí, tổng quan ngành vũ trụ Flanders)",
+          "url": "https://be.linkedin.com/in/jeroendemaeyer97"
+         },
+         {
+          "name": "Bart Vandenbussche",
+          "role": "Chưa rõ — thành viên nhóm CubeSpec",
+          "url": "https://be.linkedin.com/in/jeroendemaeyer97"
+         },
+         {
+          "name": "Jeroen De Maeyer",
+          "role": "Chưa rõ — thành viên nhóm CubeSpec",
+          "url": "https://be.linkedin.com/in/jeroendemaeyer97"
+         },
+         {
+          "name": "Tjorven Delabie",
+          "role": "Chưa rõ — thành viên nhóm CubeSpec",
+          "url": "https://be.linkedin.com/in/jeroendemaeyer97"
+         },
+         {
+          "name": "Leonardo Peri",
+          "role": "Nghiên cứu sinh",
+          "url": "https://be.linkedin.com/in/jeroendemaeyer97"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://be.linkedin.com/in/jeroendemaeyer97"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
      "networks": []
     }
    ]
