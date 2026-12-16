@@ -1,0 +1,108 @@
+@city zielonagora | Zielona Góra | 15.51, 51.94
+@city krakow | Kraków | 19.94, 50.06
+@city warszawa | Warszawa | 21.01, 52.23
+@city szczecin | Szczecin | 14.55, 53.43
+
+@inst University of Zielona Góra — Janusz Gil Institute of Astronomy
+city: zielonagora
+type: university
+url: https://www.ia.uz.zgora.pl/
+research: Sao neutron và pulsar, sao biến quang, vật lý Mặt Trời.
+coverage: limited
+structure: 
+structureUrl: https://www.ia.uz.zgora.pl/
+scope: Không tìm thấy tên viện trưởng hiện tại.
+
+#unit Nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: University of Zielona Góra
+topics: Viện Thiên văn mang tên Janusz Gil (nghiên cứu thiên văn ở Zielona Góra từ 1990): hệ kính robot ROTUZ (2021), giám sát rác vũ trụ và vệ tinh, tham gia LOFAR ERIC.
+url: https://www.ia.uz.zgora.pl/
+src: https://zbc.uz.zgora.pl/muzeum/Content/58615/download
+p: Michał Żejmo | Chưa rõ — nhà quan sát, Đài Đại học Zielona Góra (UZO) | https://zbc.uz.zgora.pl/muzeum/Content/58615/download
+p: Giorgi Melikidze | Giáo sư; cựu phó viện trưởng (2002–2008) | https://zbc.uz.zgora.pl/muzeum/Content/58615/download
+
+@inst IFJ PAN — Institute of Nuclear Physics, Polish Academy of Sciences (vật lý thiên văn hạt)
+city: krakow
+type: institute
+url: https://www.ifj.edu.pl
+research: Tia vũ trụ (Pierre Auger), thiên văn gamma (CTAO).
+coverage: leaders
+structure: 
+structureUrl: https://www.ifj.edu.pl
+scope: Theo bài trình bày của tổng giám đốc (09 và 11/2025).
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: IFJ PAN
+topics: Viện Vật lý hạt nhân Henryk Niewodniczański (khoảng 570 người): có Phòng Vật lý hạt và Vật lý hạt thiên văn.
+url: https://www.ifj.edu.pl
+src: https://indico.ifj.edu.pl/event/1440/contributions/5366/attachments/2373/4521/2025_09_SAB._new.pdf
+p: Tadeusz Lesiak | Tổng giám đốc | https://indico.ifj.edu.pl/event/1440/contributions/5366/attachments/2373/4521/2025_09_SAB._new.pdf
+
+@inst University of the National Education Commission, Kraków — Mt. Suhora Observatory
+city: krakow
+type: university
+url: https://www.uken.krakow.pl
+research: Sao biến quang, sao đôi.
+coverage: limited
+structure: 
+structureUrl: https://www.uken.krakow.pl
+scope: Không tìm thấy tên người phụ trách đài hiện tại.
+
+#unit Người sáng lập
+kind: Nhóm nghiên cứu
+parent: University of the National Education Commission
+topics: Đài thiên văn cao nhất Ba Lan (đỉnh Suhora, khoảng 1.000 m, Vườn quốc gia Gorce; lập 1987), thuộc Viện Khoa học Kỹ thuật của trường; kính Cassegrain 0,6 m; cơ sở dữ liệu O–C của sao đôi che khuất (TIDAK).
+url: https://www.uken.krakow.pl
+src: https://www.as.up.krakow.pl/main
+p: Jerzy M. Kreiner | Người khởi xướng và sáng lập đài | https://www.as.up.krakow.pl/main
+
+@inst NCBJ — National Centre for Nuclear Research, Astrophysics Division
+city: warszawa
+type: institute
+url: https://www.ncbj.gov.pl
+research: Vũ trụ học, thiên hà, sóng hấp dẫn, vụ nổ tia gamma.
+coverage: leaders
+structure: 
+structureUrl: https://www.ncbj.gov.pl
+scope: Theo trang và tin của Ban Vật lý thiên văn NCBJ.
+
+#unit Trưởng ban và nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: NCBJ
+topics: Ban Vật lý thiên văn (BP4): vũ trụ học (nền vi sóng, cấu trúc lớn, vật chất tối), tiến hóa thiên hà, bụi liên sao, sóng hấp dẫn (LVK), điều phối phần Ba Lan trong khảo sát LSST.
+url: https://www.ncbj.gov.pl
+src: https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Agnieszka Pollo | Trưởng ban; quyền giám đốc NCBJ (từ 04/2025, trước đó phó giám đốc khoa học từ 10/2023) | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Katarzyna Małek | Giáo sư; ủy viên Đoàn chủ tịch Ủy ban Thiên văn PAN | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Marek Biesiada | Giáo sư | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Ambra Nanni | Nhà nghiên cứu | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: William James Pearson | Nhà nghiên cứu | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Michael Romano | Nhà nghiên cứu | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Anna Durkalec | Nhà nghiên cứu | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Pratik Dabhade | Nhà nghiên cứu | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+p: Darko Donevski | Nhà nghiên cứu | https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research
+
+@inst University of Szczecin — Institute of Physics (Astrophysics)
+city: szczecin
+type: university
+url: https://usz.edu.pl
+research: Vũ trụ học, hấp dẫn, sao biến quang.
+coverage: full
+structure: 
+structureUrl: https://usz.edu.pl
+scope: Theo trang thành viên Nhóm Vũ trụ học Szczecin.
+
+#unit Trưởng nhóm và thành viên
+kind: Nhóm nghiên cứu
+parent: University of Szczecin
+topics: Nhóm Vũ trụ học Szczecin (lập đầu thập niên 1990): vũ trụ học dựa trên lý thuyết thống nhất, hằng số vật lý thay đổi, vũ trụ học dây và màng, vũ trụ học lượng tử, kỳ dị không–thời gian, vũ trụ học quan sát.
+url: https://usz.edu.pl
+src: https://cosmo.usz.edu.pl/?p=143
+p: Mariusz P. Dąbrowski | Trưởng nhóm | https://cosmo.usz.edu.pl/?p=143
+p: Vincenzo Salzano | Giáo sư | https://cosmo.usz.edu.pl/?p=143
+p: Adam Balcerzak | Giáo sư | https://cosmo.usz.edu.pl/?p=143
+p: Tomasz Denkiewicz | Giáo sư | https://cosmo.usz.edu.pl/?p=143
+p: Hussain Gohar | Trợ lý giáo sư | https://cosmo.usz.edu.pl/?p=143
+p: Janusz Garecki | Giáo sư danh dự | https://cosmo.usz.edu.pl/?p=143

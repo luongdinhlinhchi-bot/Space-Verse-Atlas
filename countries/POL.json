@@ -13,11 +13,39 @@
      "type": "university",
      "research": "Sao neutron và pulsar, sao biến quang, vật lý Mặt Trời.",
      "url": "https://www.ia.uz.zgora.pl/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.ia.uz.zgora.pl/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên viện trưởng hiện tại.",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Zielona Góra",
+       "topics": "Viện Thiên văn mang tên Janusz Gil (nghiên cứu thiên văn ở Zielona Góra từ 1990): hệ kính robot ROTUZ (2021), giám sát rác vũ trụ và vệ tinh, tham gia LOFAR ERIC.",
+       "url": "https://www.ia.uz.zgora.pl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michał Żejmo",
+          "role": "Chưa rõ — nhà quan sát, Đài Đại học Zielona Góra (UZO)",
+          "url": "https://zbc.uz.zgora.pl/muzeum/Content/58615/download"
+         },
+         {
+          "name": "Giorgi Melikidze",
+          "role": "Giáo sư; cựu phó viện trưởng (2002–2008)",
+          "url": "https://zbc.uz.zgora.pl/muzeum/Content/58615/download"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://zbc.uz.zgora.pl/muzeum/Content/58615/download"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +63,34 @@
      "type": "institute",
      "research": "Tia vũ trụ (Pierre Auger), thiên văn gamma (CTAO).",
      "url": "https://www.ifj.edu.pl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ifj.edu.pl",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo bài trình bày của tổng giám đốc (09 và 11/2025).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFJ PAN",
+       "topics": "Viện Vật lý hạt nhân Henryk Niewodniczański (khoảng 570 người): có Phòng Vật lý hạt và Vật lý hạt thiên văn.",
+       "url": "https://www.ifj.edu.pl",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tadeusz Lesiak",
+          "role": "Tổng giám đốc",
+          "url": "https://indico.ifj.edu.pl/event/1440/contributions/5366/attachments/2373/4521/2025_09_SAB._new.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://indico.ifj.edu.pl/event/1440/contributions/5366/attachments/2373/4521/2025_09_SAB._new.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -47,11 +98,34 @@
      "type": "university",
      "research": "Sao biến quang, sao đôi.",
      "url": "https://www.uken.krakow.pl",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.uken.krakow.pl",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên người phụ trách đài hiện tại.",
+     "units": [
+      {
+       "name": "Người sáng lập",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of the National Education Commission",
+       "topics": "Đài thiên văn cao nhất Ba Lan (đỉnh Suhora, khoảng 1.000 m, Vườn quốc gia Gorce; lập 1987), thuộc Viện Khoa học Kỹ thuật của trường; kính Cassegrain 0,6 m; cơ sở dữ liệu O–C của sao đôi che khuất (TIDAK).",
+       "url": "https://www.uken.krakow.pl",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jerzy M. Kreiner",
+          "role": "Người khởi xướng và sáng lập đài",
+          "url": "https://www.as.up.krakow.pl/main"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.as.up.krakow.pl/main"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -69,11 +143,74 @@
      "type": "institute",
      "research": "Vũ trụ học, thiên hà, sóng hấp dẫn, vụ nổ tia gamma.",
      "url": "https://www.ncbj.gov.pl",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ncbj.gov.pl",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang và tin của Ban Vật lý thiên văn NCBJ.",
+     "units": [
+      {
+       "name": "Trưởng ban và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NCBJ",
+       "topics": "Ban Vật lý thiên văn (BP4): vũ trụ học (nền vi sóng, cấu trúc lớn, vật chất tối), tiến hóa thiên hà, bụi liên sao, sóng hấp dẫn (LVK), điều phối phần Ba Lan trong khảo sát LSST.",
+       "url": "https://www.ncbj.gov.pl",
+       "researchers": {
+        "people": [
+         {
+          "name": "Agnieszka Pollo",
+          "role": "Trưởng ban; quyền giám đốc NCBJ (từ 04/2025, trước đó phó giám đốc khoa học từ 10/2023)",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Katarzyna Małek",
+          "role": "Giáo sư; ủy viên Đoàn chủ tịch Ủy ban Thiên văn PAN",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Marek Biesiada",
+          "role": "Giáo sư",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Ambra Nanni",
+          "role": "Nhà nghiên cứu",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "William James Pearson",
+          "role": "Nhà nghiên cứu",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Michael Romano",
+          "role": "Nhà nghiên cứu",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Anna Durkalec",
+          "role": "Nhà nghiên cứu",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Pratik Dabhade",
+          "role": "Nhà nghiên cứu",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         },
+         {
+          "name": "Darko Donevski",
+          "role": "Nhà nghiên cứu",
+          "url": "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ncbj.gov.pl/en/news/change-position-director-national-centre-nuclear-research"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -91,11 +228,59 @@
      "type": "university",
      "research": "Vũ trụ học, hấp dẫn, sao biến quang.",
      "url": "https://usz.edu.pl",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://usz.edu.pl",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang thành viên Nhóm Vũ trụ học Szczecin.",
+     "units": [
+      {
+       "name": "Trưởng nhóm và thành viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Szczecin",
+       "topics": "Nhóm Vũ trụ học Szczecin (lập đầu thập niên 1990): vũ trụ học dựa trên lý thuyết thống nhất, hằng số vật lý thay đổi, vũ trụ học dây và màng, vũ trụ học lượng tử, kỳ dị không–thời gian, vũ trụ học quan sát.",
+       "url": "https://usz.edu.pl",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mariusz P. Dąbrowski",
+          "role": "Trưởng nhóm",
+          "url": "https://cosmo.usz.edu.pl/?p=143"
+         },
+         {
+          "name": "Vincenzo Salzano",
+          "role": "Giáo sư",
+          "url": "https://cosmo.usz.edu.pl/?p=143"
+         },
+         {
+          "name": "Adam Balcerzak",
+          "role": "Giáo sư",
+          "url": "https://cosmo.usz.edu.pl/?p=143"
+         },
+         {
+          "name": "Tomasz Denkiewicz",
+          "role": "Giáo sư",
+          "url": "https://cosmo.usz.edu.pl/?p=143"
+         },
+         {
+          "name": "Hussain Gohar",
+          "role": "Trợ lý giáo sư",
+          "url": "https://cosmo.usz.edu.pl/?p=143"
+         },
+         {
+          "name": "Janusz Garecki",
+          "role": "Giáo sư danh dự",
+          "url": "https://cosmo.usz.edu.pl/?p=143"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cosmo.usz.edu.pl/?p=143"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

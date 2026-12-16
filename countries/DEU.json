@@ -13,11 +13,44 @@
      "type": "institute",
      "research": "Viện nghiên cứu phi lợi nhuận: nhóm vật lý thiên văn lý thuyết và tính toán (TAP, PSO, AIN) về sao, siêu tân tinh, thiên hà, mô phỏng vũ trụ.",
      "url": "https://www.h-its.org/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.h-its.org/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin HITS (01/2025) và trang ban lãnh đạo.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Heidelberger Institut",
+       "topics": "Viện nghiên cứu lý thuyết tư nhân phi lợi nhuận (lập 2010, Quỹ Klaus Tschira).",
+       "url": "https://www.h-its.org/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kai Polsterer",
+          "role": "Giám đốc khoa học (2025–2027)",
+          "url": "https://www.h-its.org/institute/management/"
+         },
+         {
+          "name": "Rebecca Wade",
+          "role": "Phó giám đốc khoa học",
+          "url": "https://www.h-its.org/institute/management/"
+         },
+         {
+          "name": "Gesa Schönberger",
+          "role": "Giám đốc điều hành",
+          "url": "https://www.h-its.org/institute/management/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.h-its.org/institute/management/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +68,49 @@
      "type": "university",
      "research": "Hành tinh học, viễn thám (camera HRSC trên Mars Express).",
      "url": "https://www.geo.fu-berlin.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.geo.fu-berlin.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang chuyên gia FU Berlin và trang nhân sự; không thấy tên trưởng bộ môn.",
+     "units": [
+      {
+       "name": "Giáo sư",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Freie Universität Berlin",
+       "topics": "Hành tinh học và viễn thám: phân tích ảnh camera HRSC (Mars Express), địa chất và địa vật lý hành tinh, va chạm thiên thạch.",
+       "url": "https://www.geo.fu-berlin.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frank Postberg",
+          "role": "Giáo sư Khoa học hành tinh",
+          "url": "https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html"
+         },
+         {
+          "name": "Heike Rauer",
+          "role": "Giáo sư Địa vật lý hành tinh (kiêm DLR)",
+          "url": "https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html"
+         },
+         {
+          "name": "Ralf Jaumann",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html"
+         },
+         {
+          "name": "Kai Wünnemann",
+          "role": "Giáo sư Địa chất (va chạm thiên thạch)",
+          "url": "https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ],
@@ -61,11 +132,34 @@
      "type": "institute",
      "research": "Vật lý thiên văn hạt nhân lý thuyết, sáp nhập sao neutron.",
      "url": "https://fias.institute",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://fias.institute",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin Đại học Frankfurt; giám đốc trước là Eckhard Elsen (2022–04/2025).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FIAS",
+       "topics": "Viện nghiên cứu lý thuyết liên ngành (sinh học, hóa học, khoa học thần kinh, vật lý, toán, tin học).",
+       "url": "https://fias.institute",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Wörner",
+          "role": "Giám đốc khoa học; cựu Tổng giám đốc ESA (2015–2021)",
+          "url": "https://en.wikipedia.org/wiki/Frankfurt_Institute_for_Advanced_Studies"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en.wikipedia.org/wiki/Frankfurt_Institute_for_Advanced_Studies"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ],
@@ -87,11 +181,84 @@
      "type": "university",
      "research": "Neutrino thiên văn (KM3NeT), thiên văn gamma (H.E.S.S., CTAO), sóng hấp dẫn.",
      "url": "https://ecap.nat.fau.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://ecap.nat.fau.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang các nhóm nghiên cứu ECAP; trang chỉ ghi họ của một số giáo sư.",
+     "units": [
+      {
+       "name": "Giáo sư trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Friedrich-Alexander-Universität Erlangen",
+       "topics": "10 giáo sư, hơn 150 nhà khoa học: thiên văn neutrino (KM3NeT, IceCube), tia X và gamma năng lượng rất cao (H.E.S.S., CTA), thiên văn quang học (Đài Remeis), hấp dẫn lượng tử.",
+       "url": "https://ecap.nat.fau.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Heber",
+          "role": "Giáo sư nhóm Thiên văn",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Sasaki",
+          "role": "Giáo sư nhóm Thiên văn",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Wilms",
+          "role": "Giáo sư nhóm Thiên văn",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Uli Katz",
+          "role": "Giáo sư nhóm Vật lý hạt thiên văn",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Christopher van Eldik",
+          "role": "Giáo sư nhóm Vật lý hạt thiên văn",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Funk",
+          "role": "Giáo sư Vật lý thiên văn năng lượng cao",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Nelles",
+          "role": "Giáo sư (phát hiện neutrino bằng sóng vô tuyến)",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Claudio Kopper",
+          "role": "Giáo sư Vật lý hạt thiên văn thực nghiệm",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Thiemann",
+          "role": "Giáo sư nhóm Hấp dẫn lượng tử",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Giesel",
+          "role": "Giáo sư nhóm Hấp dẫn lượng tử",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         },
+         {
+          "name": "Sahlmann",
+          "role": "Giáo sư nhóm Hấp dẫn lượng tử",
+          "url": "https://ecap.nat.fau.de/?p=1149"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ecap.nat.fau.de/?p=1149"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -109,11 +276,64 @@
      "type": "university",
      "research": "Tia vũ trụ (Pierre Auger), khối lượng neutrino (KATRIN), thiên văn vô tuyến tia vũ trụ.",
      "url": "https://www.iap.kit.edu",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.iap.kit.edu",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo sơ đồ tổ chức IAP (03/2026); sơ đồ chỉ ghi chữ cái đầu tên với một số người.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo viện và trưởng ban",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Karlsruher Institut für Technologie",
+       "topics": "Vật lý hạt thiên văn: KATRIN (khối lượng neutrino), Phòng thí nghiệm Triti Karlsruhe, Đài Pierre Auger, IceCube, vật chất tối, lý thuyết hạt thiên văn và vũ trụ học.",
+       "url": "https://www.iap.kit.edu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ralph Engel",
+          "role": "Viện trưởng; trưởng ban Vũ trụ năng lượng cao",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         },
+         {
+          "name": "Kathrin Valerius",
+          "role": "Phó viện trưởng; trưởng ban Vũ trụ năng lượng thấp",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         },
+         {
+          "name": "Thomas Schwetz-Mangold",
+          "role": "Trưởng ban Lý thuyết hạt thiên văn và Vũ trụ học",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         },
+         {
+          "name": "A. Haungs",
+          "role": "Trưởng nhóm Công nghệ tia vũ trụ",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         },
+         {
+          "name": "M. Roth",
+          "role": "Trưởng dự án Pierre Auger",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         },
+         {
+          "name": "T. Huege",
+          "role": "Trưởng nhóm Mô phỏng tia vũ trụ",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         },
+         {
+          "name": "F. Kahlhöfer",
+          "role": "Trưởng nhóm Lý thuyết hạt và Tính toán",
+          "url": "https://www.iap.kit.edu/english/contacts_191.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iap.kit.edu/english/contacts_191.php"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -131,11 +351,49 @@
      "type": "university",
      "research": "Tia vũ trụ (Pierre Auger), IceCube, AMS-02.",
      "url": "https://www.physik.rwth-aachen.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.physik.rwth-aachen.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo danh bạ RWTH và trang cá nhân.",
+     "units": [
+      {
+       "name": "Giáo sư",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "RWTH Aachen",
+       "topics": "Vật lý hạt thiên văn thực nghiệm (Đài Pierre Auger, Kính thiên văn Einstein) và lý thuyết hạt thiên văn và vũ trụ học.",
+       "url": "https://www.physik.rwth-aachen.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Thomas Hebbeker",
+          "role": "Giáo sư, Viện Vật lý III A (CMS, Auger, ET)",
+          "url": "https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW"
+         },
+         {
+          "name": "Philipp Mertsch",
+          "role": "Giáo sư Lý thuyết hạt thiên văn",
+          "url": "https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW"
+         },
+         {
+          "name": "Julien Lesgourgues",
+          "role": "Trưởng viện TTK (Lý thuyết hạt thiên văn và Vũ trụ học)",
+          "url": "https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW"
+         },
+         {
+          "name": "Achim Stahl",
+          "role": "Trưởng Viện Vật lý III B (Einstein Telescope, JUNO)",
+          "url": "https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -153,11 +411,44 @@
      "type": "university",
      "research": "Tia vũ trụ năng lượng cực cao (Pierre Auger), IceCube.",
      "url": "https://www.uni-wuppertal.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.uni-wuppertal.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tài liệu nhóm (12/2025) và trang nhân sự Wuppertal.",
+     "units": [
+      {
+       "name": "Trưởng nhóm và thành viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bergische Universität Wuppertal",
+       "topics": "Khoảng 20 người: tia vũ trụ năng lượng cực cao (Đài Pierre Auger), neutrino (IceCube, KATRIN).",
+       "url": "https://www.uni-wuppertal.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Karl-Heinz Kampert",
+          "role": "Trưởng nhóm (Auger)",
+          "url": "https://at-web.physik.uni-wuppertal.de/~rautenbe/"
+         },
+         {
+          "name": "Klaus Helbing",
+          "role": "Giáo sư, trưởng nhóm Vật lý neutrino thực nghiệm",
+          "url": "https://at-web.physik.uni-wuppertal.de/~rautenbe/"
+         },
+         {
+          "name": "Julian Rautenberg",
+          "role": "Thành viên nhóm (Auger)",
+          "url": "https://at-web.physik.uni-wuppertal.de/~rautenbe/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://at-web.physik.uni-wuppertal.de/~rautenbe/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -175,11 +466,34 @@
      "type": "university",
      "research": "Thiên văn gamma (CTAO), neutrino.",
      "url": "https://www.uni-siegen.de",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.uni-siegen.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang cá nhân; trang không liệt kê thành viên khác.",
+     "units": [
+      {
+       "name": "Trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Siegen",
+       "topics": "Tia vũ trụ (Đài Pierre Auger) trong khoa vật lý hạt thực nghiệm.",
+       "url": "https://www.uni-siegen.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Markus Risse",
+          "role": "Giáo sư, trưởng nhóm Vật lý hạt thiên văn",
+          "url": "https://www.uni-siegen.de/en/news/new-funding-for-research-at-the-pierre-auger-observatory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uni-siegen.de/en/news/new-funding-for-research-at-the-pierre-auger-observatory"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -197,11 +511,44 @@
      "type": "university",
      "research": "Vũ trụ học, neutrino (KATRIN), vật chất tối (XENON).",
      "url": "https://www.uni-muenster.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.uni-muenster.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang các nhóm của Viện Vật lý hạt nhân và Viện Vật lý lý thuyết.",
+     "units": [
+      {
+       "name": "Trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Münster",
+       "topics": "Thiên văn neutrino (IceCube), khối lượng neutrino và vật chất tối (KATRIN, XENON), vũ trụ học hạt và sóng hấp dẫn từ vũ trụ sơ khai.",
+       "url": "https://www.uni-muenster.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexander Kappes",
+          "role": "Giáo sư, trưởng nhóm thiên văn neutrino",
+          "url": "https://www.uni-muenster.de/Physik.TP/research/schmitz"
+         },
+         {
+          "name": "Christian Weinheimer",
+          "role": "Giáo sư, trưởng nhóm KATRIN/XENON",
+          "url": "https://www.uni-muenster.de/Physik.TP/research/schmitz"
+         },
+         {
+          "name": "Kai Schmitz",
+          "role": "Trưởng nhóm Vũ trụ học hạt (từ 2022)",
+          "url": "https://www.uni-muenster.de/Physik.TP/research/schmitz"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uni-muenster.de/Physik.TP/research/schmitz"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -219,11 +566,49 @@
      "type": "university",
      "research": "Vật lý hấp dẫn cơ bản trong không gian, công nghệ vũ trụ.",
      "url": "https://www.zarm.uni-bremen.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.zarm.uni-bremen.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ban giám đốc ZARM.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ZARM",
+       "topics": "Công nghệ vũ trụ ứng dụng và vi trọng lực: tháp rơi Bremen, GraviTower, vệ tinh nhỏ, thám hiểm vũ trụ có người (cụm xuất sắc \"The Martian Mindset\").",
+       "url": "https://www.zarm.uni-bremen.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marc Avila",
+          "role": "Giám đốc (đồng lãnh đạo)",
+          "url": "https://www.zarm.uni-bremen.de/en/about-us"
+         },
+         {
+          "name": "Katharina Brinkert",
+          "role": "Giám đốc (đồng lãnh đạo)",
+          "url": "https://www.zarm.uni-bremen.de/en/about-us"
+         },
+         {
+          "name": "Benny Rievers",
+          "role": "Phó giám đốc; trưởng nhóm Vệ tinh nhỏ",
+          "url": "https://www.zarm.uni-bremen.de/en/about-us"
+         },
+         {
+          "name": "Cyprien Verseux",
+          "role": "Giáo sư (thám hiểm Sao Hỏa bền vững)",
+          "url": "https://www.zarm.uni-bremen.de/en/about-us"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.zarm.uni-bremen.de/en/about-us"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -241,11 +626,39 @@
      "type": "university",
      "research": "Thí nghiệm hình thành hành tinh (bụi, va chạm hạt).",
      "url": "https://www.uni-due.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.uni-due.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nhóm và tin Đại học Duisburg-Essen.",
+     "units": [
+      {
+       "name": "Trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Duisburg-Essen",
+       "topics": "Vật lý thiên văn thực nghiệm trong phòng thí nghiệm (có thí nghiệm vi trọng lực); nhóm Emmy Noether về hóa học thiên văn và hình thành sao.",
+       "url": "https://www.uni-due.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gerhard Wurm",
+          "role": "Giáo sư, trưởng nhóm Vật lý thiên văn",
+          "url": "https://www.uni-due.de/physik/newsarchiv2022.php"
+         },
+         {
+          "name": "Brandt Gaches",
+          "role": "Trưởng nhóm Emmy Noether",
+          "url": "https://www.uni-due.de/physik/newsarchiv2022.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uni-due.de/physik/newsarchiv2022.php"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -263,11 +676,49 @@
      "type": "institute",
      "research": "Vật chất tối (CRESST), thiên văn gamma (MAGIC, CTAO), vũ trụ học.",
      "url": "https://www.mpp.mpg.de",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.mpp.mpg.de",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ban giám đốc MPP và tin của Hội Max Planck.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Max-Planck-Institut für Physik",
+       "topics": "Vật lý hạt cơ bản và hạt thiên văn lý thuyết và thực nghiệm (khoảng 330 người); thí nghiệm AWAKE, Belle II, LEGEND, MADMAX.",
+       "url": "https://www.mpp.mpg.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giulia Zanderighi",
+          "role": "Giám đốc điều hành (Geschäftsführende Direktorin)",
+          "url": "https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf"
+         },
+         {
+          "name": "Allen Caldwell",
+          "role": "Giám đốc",
+          "url": "https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf"
+         },
+         {
+          "name": "Gia Dvali",
+          "role": "Giám đốc",
+          "url": "https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf"
+         },
+         {
+          "name": "Lindley Winslow",
+          "role": "Giám đốc (từ 07/2026)",
+          "url": "https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {

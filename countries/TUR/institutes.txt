@@ -1,19 +1,50 @@
+@city kayseri | Kayseri | 35.49, 38.72
 @city ankara | Ankara | 32.85, 39.93
 @city istanbul | İstanbul | 28.96, 41.01
 @city izmir | İzmir | 27.14, 38.42
-@city antalya | Antalya (TUG) | 30.71, 36.90
-@city erzurum | Erzurum | 41.27, 39.90
+@city antalya | Antalya (TUG) | 30.71, 36.9
+@city erzurum | Erzurum | 41.27, 39.9
 @city canakkale | Çanakkale | 26.41, 40.15
+
+@inst Erciyes University — Department of Astronomy and Space Sciences
+city: kayseri
+type: university
+url: https://www.erciyes.edu.tr
+research: Thiên văn, sao biến quang, vật lý Mặt Trời.
+coverage: leaders
+structure: 
+structureUrl: https://www.erciyes.edu.tr
+scope: Theo thời khóa biểu khoa học kỳ xuân 2024–2025.
+
+#unit Trưởng khoa và giảng viên
+kind: Nhóm nghiên cứu
+parent: Erciyes University
+topics: Khoa Thiên văn và Khoa học Vũ trụ; trung tâm UZAYBİMER vận hành đài quan sát vô tuyến duy nhất của Thổ Nhĩ Kỳ cùng đài quang học, làm phòng thí nghiệm cho sinh viên.
+url: https://www.erciyes.edu.tr
+src: https://www.erciyes.edu.tr/Information_Catalog/files/basic-html/page116.html
+p: İbrahim Küçük | Trưởng khoa (học kỳ xuân 2024–2025) | https://www.erciyes.edu.tr/Information_Catalog/files/basic-html/page116.html
 
 @inst Ankara University — Department of Astronomy and Space Sciences & Kreiken Observatory
 city: ankara
 type: university
 url: https://astronomy.science.ankara.edu.tr/
 research: Khoa thiên văn lâu đời: sao đôi che khuất, sao biến quang, vật lý sao, ngoại hành tinh.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://astronomy.science.ankara.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Không tìm thấy tên trưởng khoa và giám đốc đài hiện tại.
+
+#unit Giảng viên
+kind: Nhóm nghiên cứu
+parent: Ankara University
+topics: Khoa có gốc từ Viện Thiên văn lập năm 1944; Đài Kreiken thuộc Trung tâm Nghiên cứu và Ứng dụng Thiên văn và Khoa học Vũ trụ (lập 1963), khuôn viên mang tên phi hành gia Alper Gezeravcı.
+url: https://astronomy.science.ankara.edu.tr/
+src: https://avesis.ankara.edu.tr/selam
+p: Kutluay Yüce | Chưa rõ — giảng viên (2016) | https://avesis.ankara.edu.tr/selam
+p: Hakan Volkan Şenavcı | Chưa rõ — thành viên dự án máy phổ cho Đài Kreiken (2015–2018) | https://avesis.ankara.edu.tr/selam
+p: Mesut Yılmaz | Chưa rõ — thành viên dự án máy phổ cho Đài Kreiken (2015–2018) | https://avesis.ankara.edu.tr/selam
+p: Özgür Baştürk | Chưa rõ — thành viên dự án máy phổ cho Đài Kreiken (2015–2018) | https://avesis.ankara.edu.tr/selam
+p: Selim Selam | Chưa rõ — giảng viên bộ môn Thiên văn đại cương | https://avesis.ankara.edu.tr/selam
 
 @inst Middle East Technical University (METU) — Department of Physics (Astrophysics)
 city: ankara
@@ -23,65 +54,151 @@ research: Vật lý thiên văn năng lượng cao, sao neutron, vũ trụ học
 coverage: partial
 structure: 
 structureUrl: https://physics.metu.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Theo trang giảng viên của nhóm (cập nhật 08/2025); trang không ghi trưởng nhóm.
+
+#unit Giảng viên nhóm
+kind: Nhóm nghiên cứu
+parent: Middle East Technical University
+topics: Nhóm Nghiên cứu Vật lý thiên văn của Khoa Vật lý ODTÜ (mảng vật lý thiên văn có từ 1970, vật lý thiên văn lý thuyết từ 1973).
+url: https://physics.metu.edu.tr/
+src: https://astro-phys.metu.edu.tr/
+p: Altan Baykal | Giảng viên Nhóm Vật lý thiên văn | https://astro-phys.metu.edu.tr/
+p: Mehmet Atakan Gürkan | Giảng viên Nhóm Vật lý thiên văn | https://astro-phys.metu.edu.tr/
+p: Muhammed Miraç Serim | Giảng viên Nhóm Vật lý thiên văn | https://astro-phys.metu.edu.tr/
+p: Sinan Kaan Yerli | Giảng viên Nhóm Vật lý thiên văn | https://astro-phys.metu.edu.tr/
 
 @inst Istanbul University — Department of Astronomy and Space Sciences & Observatory
 city: istanbul
 type: university
 url: https://astronomi-fen.istanbul.edu.tr/
 research: Đài quan sát hiện đại đầu tiên của Thổ Nhĩ Kỳ (1936): sao, Mặt Trời, thiên hà; kính IST60.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://astronomi-fen.istanbul.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Chức trưởng khoa của Tansel Ak theo bài bianet không ghi năm hiện tại; chưa xác nhận năm 2026.
+
+#unit Trưởng khoa và giảng viên
+kind: Nhóm nghiên cứu
+parent: Istanbul University
+topics: Khoa có gốc từ Viện Thiên văn lập năm 1933 (đổi tên thành Khoa Thiên văn và Khoa học Vũ trụ năm 1982); đài thiên văn mở năm 1936 ở Beyazıt.
+url: https://astronomi-fen.istanbul.edu.tr/
+src: https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
+p: Tansel Ak | Từng là trưởng khoa kiêm Trưởng Khoa Khoa học (Fen Fakültesi Dekanı), theo bianet | https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
+p: Hasan Esenoğlu | Giáo sư | https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
+p: Mevlana Başal | Trợ lý giáo sư | https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
+p: Mehmet Taşkın Çay | Trợ lý giáo sư | https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
+p: İpek Hamami Çay | Trợ lý giáo sư | https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
+p: Can Güngör | Trợ lý giáo sư | https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction
 
 @inst Boğaziçi University — Department of Physics (Astrophysics)
 city: istanbul
 type: university
 url: https://www.phys.boun.edu.tr/
 research: Sao neutron và pulsar, thiên văn tia X, vũ trụ học.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://www.phys.boun.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Không có danh sách nhóm vật lý thiên văn riêng.
+
+#unit Giảng viên
+kind: Nhóm nghiên cứu
+parent: Boğaziçi University
+topics: Khoa Vật lý có các hướng vật lý thiên văn, lý thuyết hấp dẫn, vật lý năng lượng cao; trường quản lý Viện Đài thiên văn Kandilli và Nghiên cứu Động đất (từ 1982).
+url: https://www.phys.boun.edu.tr/
+src: https://bogazici.edu.tr/en/campuses/kandilli-campus/7
+p: E. Nihal Ercan | Chưa rõ — giảng dạy chuyên đề Vật lý thiên văn | https://bogazici.edu.tr/en/campuses/kandilli-campus/7
 
 @inst Ege University — Department of Astronomy and Space Sciences & Observatory
 city: izmir
 type: university
 url: https://astronomi.ege.edu.tr/
 research: Sao đôi, sao biến quang, vật lý Mặt Trời; đài quan sát Ege.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://astronomi.ege.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Theo trang thư của trưởng khoa trên website khoa.
+
+#unit Trưởng khoa và giảng viên
+kind: Nhóm nghiên cứu
+parent: Ege University
+topics: Thiên văn và Khoa học Vũ trụ (30% tiếng Anh): hoạt động sao, sao biến quang dạng xung, sao đôi tia X, lỗ đen, đĩa bồi tụ; Đài thiên văn Ege nay là trung tâm nghiên cứu trực thuộc hiệu trưởng.
+url: https://astronomi.ege.edu.tr/
+src: https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html
+p: Ömer L. Değirmenci | Trưởng khoa | https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html
+p: Kadri Yakut | Giáo sư | https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html
+p: Günay Taş | Chưa rõ — thành viên IAU | https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html
+
+@inst Akdeniz University — Department of Space Sciences and Technologies
+city: antalya
+type: university
+url: https://www.akdeniz.edu.tr
+research: Khoa học vũ trụ, sao đôi, ngoại hành tinh (gần TUG).
+coverage: partial
+structure: 
+structureUrl: https://www.akdeniz.edu.tr
+scope: Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.
 
 @inst TÜBİTAK National Observatory (TUG)
 city: antalya
 type: institute
 url: https://tug.tubitak.gov.tr/
 research: Đài quan sát quốc gia: kính RTT150, T100; quan sát sao, ngoại hành tinh, sự kiện tạm thời.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://tug.tubitak.gov.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Không tìm thấy tên giám đốc hiện tại của TUG/TRGOZ.
+
+#unit Cựu giám đốc và nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: TÜBİTAK National Observatory
+topics: Đài thiên văn quốc gia ở Bakırlıtepe (2.500 m, Saklıkent, Antalya), lập năm 1997; kính RTT150, T100, T60; nay thuộc Türkiye Ulusal Gözlemevleri (TRGOZ).
+url: https://tug.tubitak.gov.tr/
+src: https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
+p: Zeki Eker | Cựu giám đốc (bản tin 2011) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
+p: Halil Kırbıyık | Cựu quyền giám đốc (2012–2013) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
+p: Sacit Özdemir | Chưa rõ — nhân sự TUG (2019) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
+p: Ferhat Fikri Özeren | Chưa rõ — nhân sự TUG (2019) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
+p: İrek Hamitoğlu | Chưa rõ — nhân sự TUG (2019) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
+p: Tuncay Özışık | Chưa rõ — nhân sự TUG (2019) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf
 
 @inst Atatürk University — Eastern Anatolia Observatory (DAG)
 city: erzurum
 type: university
 url: https://www.atauni.edu.tr/
 research: Đài thiên văn Đông Anatolia với kính 4 m DAG (quang học – hồng ngoại); quan sát sao, thiên hà.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.atauni.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Theo tin báo khi gương kính về Erzurum; chưa xác nhận chức năm 2026.
+
+#unit Giám đốc trung tâm
+kind: Nhóm nghiên cứu
+parent: Atatürk University
+topics: Đài Đông Anatolia (DAG) ở Karakaya, Konaklı (3.170 m): kính 4 m, kính hồng ngoại đầu tiên và lớn nhất Thổ Nhĩ Kỳ; do trung tâm ATASAM xây dựng, nay thuộc TRGOZ.
+url: https://www.atauni.edu.tr/
+src: https://atasam.atauni.edu.tr/wp-content/uploads/2024/10/TRGOZ_Teknik_Uzman_Kadro_Ilan_Sartlar_20241004.pdf
+p: Cahit Yeşilyaprak | Giám đốc ATASAM (theo tin 2021–2022) | https://atasam.atauni.edu.tr/wp-content/uploads/2024/10/TRGOZ_Teknik_Uzman_Kadro_Ilan_Sartlar_20241004.pdf
 
 @inst Çanakkale Onsekiz Mart University — Department of Space Sciences and Technologies & Ulupınar Observatory
 city: canakkale
 type: university
 url: https://www.comu.edu.tr/
 research: Sao biến quang, sao đôi, quan sát quang học.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.comu.edu.tr/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Theo báo cáo ÇAAM 2023–2024 và báo cáo tự đánh giá của khoa (2024).
 
+#unit Ban giám đốc và trưởng khoa
+kind: Nhóm nghiên cứu
+parent: Çanakkale Onsekiz Mart
+topics: Khoa Khoa học và Công nghệ Vũ trụ (lập 2011) và Trung tâm Nghiên cứu Vật lý thiên văn ÇAAM với Đài Ulupınar (mở 19/05/2002, 410 m; kính T122).
+url: https://www.comu.edu.tr/
+src: https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: Faruk Soydugan | Giám đốc ÇAAM và Đài Ulupınar | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: Mehmet Tüysüz | Phó giám đốc ÇAAM | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: İbrahim Bulut | Trưởng khoa Khoa học và Công nghệ Vũ trụ | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: Derya Sürgit | Giáo sư | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: Ahmet Erdem | Giáo sư | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: Caner Çiçek | Giáo sư | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf
+p: Burak Ulaş | Phó giáo sư | https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf

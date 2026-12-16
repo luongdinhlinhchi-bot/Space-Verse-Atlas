@@ -13,11 +13,39 @@
      "type": "institute",
      "research": "Vật lý Mặt Trời: phân cực phổ và từ trường Mặt Trời; thuộc Università della Svizzera italiana.",
      "url": "https://www.irsol.usi.ch/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.irsol.usi.ch/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin USI (05/2022) và báo cáo thường niên IRSOL 2025.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRSOL",
+       "topics": "Viện nghiên cứu Mặt Trời ở Locarno (lập 1984, trực thuộc USI): đo phân cực bức xạ Mặt Trời (máy ZIMPOL), quang học thích nghi; hạ tầng nghiên cứu tầm quốc gia.",
+       "url": "https://www.irsol.usi.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Svetlana Berdyugina",
+          "role": "Giám đốc khoa học (từ 05/2022)",
+          "url": "https://irsol.usi.ch/en/institute/history"
+         },
+         {
+          "name": "Michele Bianda",
+          "role": "Cựu giám đốc (35 năm)",
+          "url": "https://irsol.usi.ch/en/institute/history"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://irsol.usi.ch/en/institute/history"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +63,44 @@
      "type": "university",
      "research": "Vật lý thiên văn hạt nhân, siêu tân tinh, nguồn gốc nguyên tố.",
      "url": "https://physik.unibas.ch",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://physik.unibas.ch",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ban chủ nhiệm khoa; không tìm thấy danh sách nhóm vật lý thiên văn hiện tại.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa và giáo sư",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Basel",
+       "topics": "Hai trọng tâm của khoa: Nano–lượng tử và Vũ trụ học–vật lý hạt.",
+       "url": "https://physik.unibas.ch",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Maletinsky",
+          "role": "Trưởng khoa",
+          "url": "https://physik.unibas.ch/de/"
+         },
+         {
+          "name": "Ilaria Zardo",
+          "role": "Phó trưởng khoa",
+          "url": "https://physik.unibas.ch/de/"
+         },
+         {
+          "name": "Stefan Antusch",
+          "role": "Giáo sư Vật lý lý thuyết (vật chất, lực và vũ trụ)",
+          "url": "https://physik.unibas.ch/de/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://physik.unibas.ch/de/"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -57,11 +118,64 @@
      "type": "university",
      "research": "Thiết bị tia X Mặt Trời STIX trên Solar Orbiter.",
      "url": "https://www.fhnw.ch",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.fhnw.ch",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nhân sự và dự án STIX của FHNW.",
+     "units": [
+      {
+       "name": "Trưởng viện và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FHNW",
+       "topics": "Tin học thiên văn và khoa học vũ trụ: kính thiên văn tia X STIX cho Solar Orbiter (ESA), mạng trung tâm dữ liệu SKA, vật lý Mặt Trời và thời tiết không gian.",
+       "url": "https://www.fhnw.ch",
+       "researchers": {
+        "people": [
+         {
+          "name": "André Csillaghy",
+          "role": "Trưởng viện (từ 2018)",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         },
+         {
+          "name": "Samuel Krucker",
+          "role": "Trưởng dự án STIX",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         },
+         {
+          "name": "Marina Battaglia",
+          "role": "Giảng viên; nghiên cứu viên Vật lý nhật quyển",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         },
+         {
+          "name": "Andreas Wassmer",
+          "role": "Thành viên nhóm STIX",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         },
+         {
+          "name": "Pascal Herzog",
+          "role": "Thành viên nhóm STIX",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         },
+         {
+          "name": "Michel Plüss",
+          "role": "Thành viên nhóm STIX",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         },
+         {
+          "name": "Predrag Matavulj",
+          "role": "Thành viên nhóm STIX",
+          "url": "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -79,11 +193,54 @@
      "type": "institute",
      "research": "Viện quốc tế tổ chức nhóm nghiên cứu và hội thảo về khoa học không gian: Mặt Trời, hành tinh, vật lý thiên văn, khoa học Trái Đất.",
      "url": "https://www.issibern.ch/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.issibern.ch/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin và trang quản trị của ISSI (2025–2026); tên giám đốc điều hành lấy từ một thông báo tuyển dụng không ghi rõ năm.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "International Space Science Institute",
+       "topics": "Viện nghiên cứu cao cấp về khoa học vũ trụ (lập 1995 tại Bern): vật lý thiên văn, vật lý Mặt Trời–nhật quyển, khoa học hành tinh, khoa học Trái Đất; hội thảo và nhóm nghiên cứu quốc tế.",
+       "url": "https://www.issibern.ch/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antonella Nota",
+          "role": "Giám đốc điều hành (theo thông báo tuyển dụng)",
+          "url": "https://aas.org/jobregister/ad/185d9644"
+         },
+         {
+          "name": "Elena Sabbi",
+          "role": "Giám đốc (từ 06/2026)",
+          "url": "https://aas.org/jobregister/ad/185d9644"
+         },
+         {
+          "name": "Ben Poulter",
+          "role": "Giám đốc Khoa học Trái Đất (từ 11/2026)",
+          "url": "https://aas.org/jobregister/ad/185d9644"
+         },
+         {
+          "name": "Sabina Răducan",
+          "role": "Quản lý chương trình khoa học",
+          "url": "https://aas.org/jobregister/ad/185d9644"
+         },
+         {
+          "name": "Willy Benz",
+          "role": "Chủ tịch Hội đồng quản trị",
+          "url": "https://aas.org/jobregister/ad/185d9644"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aas.org/jobregister/ad/185d9644"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -1948,11 +2105,79 @@
      "type": "university",
      "research": "Vũ trụ học lý thuyết, sóng hấp dẫn, Euclid.",
      "url": "https://www.unige.ch/dpt",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.unige.ch/dpt",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang chủ nhóm Vũ trụ học Genève; trang không ghi trưởng nhóm.",
+     "units": [
+      {
+       "name": "Thành viên cao cấp nhóm Vũ trụ học",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Université de Genève",
+       "topics": "Nhóm Vũ trụ học Genève (thuộc Trung tâm Vật lý hạt thiên văn CAP): vũ trụ học lý thuyết, cấu trúc quy mô lớn, nền vi sóng vũ trụ, sóng hấp dẫn, năng lượng tối.",
+       "url": "https://www.unige.ch/dpt",
+       "researchers": {
+        "people": [
+         {
+          "name": "Camille Bonvin",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Chiara Caprini",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Julien Carron",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Ruth Durrer",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Stefano Foffa",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Martin Kunz",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Michele Maggiore",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Toni Riotto",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Francesco Riva",
+          "role": "Thành viên cao cấp",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         },
+         {
+          "name": "Lucas Lombriser",
+          "role": "Giáo sư thỉnh giảng (từ 01/2024)",
+          "url": "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cosmology.unige.ch/users/lucas-lombriser?page=2"
+        ],
+        "note": "",
+        "checked": "2026-11-22"
+       }
+      }
+     ],
      "networks": []
     },
     {

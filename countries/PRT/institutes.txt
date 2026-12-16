@@ -1,0 +1,155 @@
+@city coimbra | Coimbra | -8.43, 40.2
+@city aveiro | Aveiro | -8.65, 40.64
+@city lisboa | Lisboa | -9.14, 38.72
+@city porto | Porto | -8.61, 41.15
+
+@inst Universidade de Coimbra — Observatório Geofísico e Astronómico / CFisUC
+city: coimbra
+type: university
+url: https://www.uc.pt/fctuc/dfisica/
+research: Vật lý Mặt Trời và thời tiết không gian, vật lý thiên văn hạt nhân, sao neutron.
+coverage: limited
+structure: 
+structureUrl: https://www.uc.pt/fctuc/dfisica/
+scope: Không tìm thấy tên trưởng nhóm Vật lý thiên văn và Vũ trụ học của CFisUC.
+
+#unit Người được nêu tên
+kind: Nhóm nghiên cứu
+parent: Universidade de Coimbra
+topics: Nhóm Vật lý thiên văn và Vũ trụ học của CFisUC: sao neutron, lỗ đen, sóng hấp dẫn, hố đen nguyên thủy; cùng nút Coimbra của Viện Vật lý thiên văn và Khoa học Vũ trụ (IA).
+url: https://www.uc.pt/fctuc/dfisica/
+src: https://gravitation.web.ua.pt/index.php/outreach?page=5
+p: Teresa Barata | Điều phối nút Coimbra của IA | https://gravitation.web.ua.pt/index.php/outreach?page=5
+p: Alexandre Correia | Giáo sư Đại học Coimbra (cựu điều phối nhóm hấp dẫn Aveiro) | https://gravitation.web.ua.pt/index.php/outreach?page=5
+
+@inst Universidade de Aveiro — Gravitation & Astrophysics (CIDMA)
+city: aveiro
+type: university
+url: https://www.ua.pt
+research: Hấp dẫn, lỗ đen, sóng hấp dẫn.
+coverage: full
+structure: 
+structureUrl: https://www.ua.pt
+scope: Theo trang nhóm Gr@v.
+
+#unit Điều phối nhóm và thành viên
+kind: Nhóm nghiên cứu
+parent: Universidade de Aveiro
+topics: Nhóm Hình học và Động lực học hấp dẫn (Gr@v, lập 2010): lỗ đen, sao boson, sóng hấp dẫn, trường cơ bản và vật thể đặc, tương đối số.
+url: https://www.ua.pt
+src: https://gravitation.web.ua.pt/
+p: Carlos Herdeiro | Điều phối nhóm; điều phối khoa học CIDMA (từ 10/2025) | https://gravitation.web.ua.pt/
+p: P. Cunha | Thành viên | https://gravitation.web.ua.pt/
+p: Eugen Radu | Thành viên | https://gravitation.web.ua.pt/
+p: Miguel Zilhão | Thành viên | https://gravitation.web.ua.pt/
+p: Hector Olivares | Thành viên | https://gravitation.web.ua.pt/
+p: Jordan Nicoules | Thành viên | https://gravitation.web.ua.pt/
+p: Romain Gervalle | Thành viên | https://gravitation.web.ua.pt/
+p: Nenad Manojlović | Thành viên (từ Đại học Algarve, 2025) | https://gravitation.web.ua.pt/
+p: Robertus Potting | Thành viên (từ Đại học Algarve, 2025) | https://gravitation.web.ua.pt/
+p: Paulo Sá | Thành viên (từ Đại học Algarve, 2025) | https://gravitation.web.ua.pt/
+
+@inst CENTRA — Centro de Astrofísica e Gravitação, Instituto Superior Técnico (Universidade de Lisboa)
+city: lisboa
+type: institute
+url: https://centra.tecnico.ulisboa.pt/
+research: Vật lý lỗ đen và sóng hấp dẫn (LIGO-Virgo, LISA, Einstein Telescope), tương đối số, Big Bang và vũ trụ lạm phát, siêu tân tinh, vật lý sao và Mặt Trời, thiên hà và vật chất tối, thiết bị khoa học và không gian.
+coverage: leaders
+structure: Đơn vị nghiên cứu của IST với ba nhóm: Gravitation in Técnico (GRIT), Cosmos and Stars (COSTAR), Scientific and Space Instrumentation and Modeling (SIM); thành viên ở IST và FEUP.
+structureUrl: https://centra.tecnico.ulisboa.pt/about
+scope: Danh sách thành viên trên Técnico Scholar tải bằng JavaScript nên không đọc được (11/2026); chỉ ghi Ban điều hành CENTRA 2022–2025 và trưởng dự án tiêu biểu.
+
+#unit Ban điều hành CENTRA
+kind: Nhóm nghiên cứu
+parent: CENTRA
+topics: GRIT, COSTAR, SIM.
+url: https://centra.tecnico.ulisboa.pt/about
+src: https://centra.tecnico.ulisboa.pt/about
+p: Ilídio Lopes (chủ tịch) | Ban điều hành 2022–2025 | https://centra.tecnico.ulisboa.pt/about
+p: José Pizarro de Sande e Lemos (phó chủ tịch) | Ban điều hành 2022–2025 | https://centra.tecnico.ulisboa.pt/about
+p: David Hilditch (ủy viên) | Ban điều hành 2022–2025 | https://centra.tecnico.ulisboa.pt/about
+p: Vítor Cardoso | GS, điều phối consortium châu Âu về vật lý thiên văn sóng hấp dẫn | https://tecnico.ulisboa.pt/en/tag/consortium
+
+@inst Instituto de Astrofísica e Ciências do Espaço (IA)
+city: porto
+type: institute
+url: https://www.iastro.pt/
+research: Ngoại hành tinh (ESPRESSO, PLATO, CHEOPS, Ariel), địa chấn sao và vật lý sao, thiên hà và vũ trụ học (Euclid, MOONS), vật lý cơ bản và hằng số tự nhiên, Hệ Mặt Trời và khí quyển hành tinh, thiết bị thiên văn và vũ trụ.
+coverage: partial
+structure: Đơn vị nghiên cứu quốc gia hình thành năm 2015 từ việc hợp nhất Centro de Astrofísica da Universidade do Porto (CAUP) và Centro de Astronomia e Astrofísica da Universidade de Lisboa (CAAUL); có các cực ở ĐH Porto, ĐH Lisboa và ĐH Coimbra; nhiều nhóm nghiên cứu theo chủ đề.
+structureUrl: https://www.iastro.pt/research/index.html
+scope: Đủ 67 nhà nghiên cứu tiến sĩ theo trang Team của IA (11/2026); trang không ghi chức danh, cực (Porto/Lisboa/Coimbra) hay nhóm, và không liệt kê postdoc/NCS. Đặt ở Porto vì đây là trụ sở chính, dù nhiều người làm ở Lisboa và Coimbra.
+
+#unit Nhà nghiên cứu (Team)
+kind: Nhóm nghiên cứu
+parent: IA
+topics: Mọi nhóm nghiên cứu của IA: ngoại hành tinh, sao, thiên hà, vũ trụ học, Hệ Mặt Trời, thiết bị.
+url: https://www.iastro.pt/ia/researchers.html
+src: https://www.iastro.pt/ia/researchers.html
+p: Alberto Negrão | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Alexandre Cabral | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Ana S. Paulino Afonso | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: André Miguel A. C. V. Silva | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Andrew R. Liddle | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Anna Morozova | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: António C. da Silva | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Bachar Wehbe | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Cédric P. Pereira | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Carlos J. A. P. Martins | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Catarina Lobo | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Ciro Pappalardo | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Clara Sousa Silva | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Daniel F. M. Folha | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: David Castro Alves | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Eduardo A. S. Cristo | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Elena Duarte | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Francisco S. N. Lobo | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Ilídio André P. M. Costa | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Ismael Tereno | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Israel Matute | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: João Coelho | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: João Dinis | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: João J. G. Lima | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: João L. Yun | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Joana Marques | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Jorge Filipe Gameiro | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Jorge H. C. Martins | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: José Fonseca | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: José Afonso | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: José M. Rebordão | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: José Pedro Mimoso | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Khaled Al Moulla | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Koraljka Muzic | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: L. Filipe Pereira | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Lara G. Sousa | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Mário J. P. F. G. Monteiro | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: M. S. Nanda Kumar | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Manuel Abreu | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Margarida S. Cunha | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Maria Teresa Barata | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Marina Cortês | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Marta Cortesão | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Nelson J. Nunes | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Nuno Barros e Sá | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Nuno Peixinho | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Nuno C. Santos | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Olivier D. S. Demangeon | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Paulo Crawford | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Paulo Maurício de Carvalho | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Pedro Machado | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Pedro Moreno | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Pedro B. Lacerda | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Pedro P. Avelino | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Pedro T. P. Viana | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Polychronis Papaderos | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Raul Cerveira Lima | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Ricardo Jorge Gafeira | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Rui Agostinho | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Sílvia Vicente | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Sérgio A. G. Sousa | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Susana C. C. Barros | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Tiago Barreiro | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Tiago J. L. C. E. Campante | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Vardan Zh. Adibekyan | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: William Dethier | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html
+p: Yolanda Frensch | Nhà nghiên cứu | https://www.iastro.pt/ia/researchers.html

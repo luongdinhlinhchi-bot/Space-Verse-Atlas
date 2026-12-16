@@ -1,0 +1,101 @@
+@city tallinn | Tallinn | 24.75, 59.44
+@city toravere | Tõravere (Tartu) | 26.47, 58.26
+
+@inst NICPB — National Institute of Chemical Physics and Biophysics (High Energy and Computational Physics)
+city: tallinn
+type: institute
+url: https://kbfi.ee
+research: Vũ trụ học, vật chất tối, sóng hấp dẫn.
+coverage: leaders
+structure: 
+structureUrl: https://kbfi.ee
+scope: Theo trang phòng thí nghiệm NICPB/KBFI (2026).
+
+#unit Trưởng phòng và nghiên cứu viên
+kind: Nhóm nghiên cứu
+parent: NICPB
+topics: Phòng Vật lý năng lượng cao và tính toán: phân tích dữ liệu CMS, sóng hấp dẫn, vũ trụ học, hấp dẫn, lý thuyết hạt; trung tâm xuất sắc "Nền tảng của Vũ trụ" cùng Đại học Tartu và TalTech.
+url: https://kbfi.ee
+src: https://hep.kbfi.ee
+p: Martti Raidal | Trưởng phòng | https://hep.kbfi.ee
+p: Kristjan Kannike | Nghiên cứu viên cao cấp | https://hep.kbfi.ee
+p: Luca Marzola | Nghiên cứu viên cao cấp | https://hep.kbfi.ee
+p: Enrico Nardi | Chưa rõ — nhà nghiên cứu lý thuyết hạt | https://hep.kbfi.ee
+
+@inst Tartu Observatory, University of Tartu
+city: toravere
+type: observatory
+url: https://kosmos.ut.ee/en
+research: Vật lý sao và sao đôi, sao biến quang; vật lý thiên hà, cấu trúc quy mô lớn và vũ trụ học (khảo sát 4MOST, Euclid); vật lý thiên văn năng lượng cao; công nghệ vũ trụ (vệ tinh ESTCube, thiết bị cho Comet Interceptor) và viễn thám.
+coverage: full
+structure: Đài thiên văn thuộc Đại học Tartu; giám đốc Antti Tamm; các bộ phận Thiên văn / vật lý thiên văn, Vật lý thiên hà và vũ trụ học (trưởng Elmo Tempel), Công nghệ vũ trụ (trưởng Mihkel Pajusalu), Viễn thám.
+structureUrl: https://kosmos.ut.ee/en/department-physics-galaxies-and-cosmology
+scope: Đủ nhân sự nghiên cứu thiên văn, vật lý thiên văn và công nghệ vũ trụ theo trang liên hệ của đài (11/2026); không gồm bộ phận viễn thám Trái Đất, kỹ sư, nhân viên hành chính và người làm bán thời gian dưới 0,5 vị trí.
+
+#unit Thiên văn và vật lý sao
+kind: Nhóm nghiên cứu
+parent: Tartu Observatory
+topics: Sao, sao đôi, sao biến quang, vật lý thiên văn năng lượng cao.
+url: https://kosmos.ut.ee/en/tartu-observatory
+src: https://kosmos.ut.ee/en/tartu-observatory
+p: Antti Tamm | Giám đốc đài; phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Tiina Liimets | Trưởng văn phòng; nghiên cứu viên vật lý sao | https://kosmos.ut.ee/en/tartu-observatory
+p: Mihkel Kama (giáo sư thỉnh giảng) | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Indrek Kolka | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Anna Aret | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Rain Kipper | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Laurits Leedjärv | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Tõnis Eenmäe | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Heleri Ramler | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Indrek Vurm | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Jakub Cehula | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Colin Peter Folsom (thỉnh giảng) | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Havva Bostan | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Aikaterini Niovi Triantafyllaki | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Ninad Bhagwan Khobrekar | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Vitalii Checha | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Kärt Soieva | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Alexandra Lehtmets | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Veronika Mitrokhina | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+
+#unit Department of Physics of Galaxies and Cosmology
+kind: Nhóm nghiên cứu
+parent: Tartu Observatory
+topics: Thiên hà, cấu trúc quy mô lớn, vũ trụ học, khảo sát 4MOST.
+url: https://kosmos.ut.ee/en/department-physics-galaxies-and-cosmology
+src: https://kosmos.ut.ee/en/tartu-observatory
+p: Elmo Tempel | Trưởng bộ phận; giáo sư thiên văn; viện sĩ | https://ut.ee/en/node/104237
+p: Jaan Einasto (viện sĩ) | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Peeter Tenjes | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Maret Einasto | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Jaan Laur | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Taavi Tuvikene | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Lauri Juhan Liivamägi | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Moorits Mihkel Muru | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Teet Kuutma | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Shishir Sankhyayan | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Boris Zhivkov Deshev (thỉnh giảng) | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Luis Eduardo Suelves (thỉnh giảng) | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Mousumi Mahato | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Jad-Alexandru Mansour | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Kelly Kelder | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Annaliina Sofia Aavik | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Sumedh Ajit Ghamande | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Zoe Rhiannon Jones | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+
+#unit Space Technology
+kind: Nhóm nghiên cứu
+parent: Tartu Observatory
+topics: Vệ tinh nhỏ, thiết bị không gian (Comet Interceptor), thám hiểm vũ trụ.
+url: https://tospexgroup.space/?p=74
+src: https://kosmos.ut.ee/en/tartu-observatory
+p: Mihkel Pajusalu | Trưởng bộ phận; phó giáo sư công nghệ vũ trụ | https://tospexgroup.space/?p=74
+p: Mart Noorma | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Riho Vendt | Giáo sư / phó giáo sư | https://kosmos.ut.ee/en/tartu-observatory
+p: Viktor Vabson | Nghiên cứu viên | https://kosmos.ut.ee/en/tartu-observatory
+p: Ric Dengel | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Mario Fernández Palos | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Laila Kaasik | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Rando Avarmaa | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Silvar Muru | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory
+p: Hans Teras | Nghiên cứu viên trẻ | https://kosmos.ut.ee/en/tartu-observatory

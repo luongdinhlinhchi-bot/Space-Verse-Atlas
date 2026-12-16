@@ -1,0 +1,963 @@
+@city amsterdam | Amsterdam | 4.9, 52.37
+@city dwingeloo | Dwingeloo | 6.4, 52.81
+@city delft | Delft | 4.37, 52.0
+@city noordwijk | Noordwijk | 4.42, 52.22
+@city groningen | Groningen | 6.57, 53.22
+@city leiden | Leiden | 4.49, 52.16
+@city nijmegen | Nijmegen | 5.86, 51.84
+@city utrecht | Utrecht | 5.12, 52.09
+
+@inst Universiteit van Amsterdam — Anton Pannekoek Institute for Astronomy (API)
+city: amsterdam
+type: university
+url: https://api.uva.nl/
+research: Hai chủ đề: Vật lý thiên văn năng lượng cao (bồi tụ và phụt, vật chất đặc trong sao neutron, sự kiện thoáng qua như chớp vô tuyến nhanh, sao nổ, hạt năng lượng cao) và Nguồn gốc (ngoại hành tinh và hình thành hành tinh, sao khối lượng lớn và quần thể sao).
+coverage: full
+structure: Viện thuộc Khoa Khoa học, UvA; hai chủ đề nghiên cứu High Energy Astrophysics và Origins. Là thành viên NOVA và GRAPPA.
+structureUrl: https://api.uva.nl/contact/people
+scope: Đủ danh sách theo các trang People (Scientific staff, Research Associates, PhD Candidates, Other Academic Staff, Emeriti; 11/2026); mỗi người có hồ sơ UvA. Giảng viên chia theo hai chủ đề dựa trên mô tả nhóm; bỏ nhân viên hỗ trợ và học viên thạc sĩ.
+
+#unit High Energy Astrophysics
+kind: Nhóm nghiên cứu
+parent: Anton Pannekoek Institute
+topics: Bồi tụ và dòng phụt quanh lỗ đen và sao neutron, vật chất đặc, chớp vô tuyến nhanh và pulsar (LOFAR, CHIME), sự kiện thoáng qua, tàn dư siêu tân tinh, mô phỏng MHD tương đối tính, X-quang (XRISM, Athena).
+url: https://api.uva.nl/research/research-themes/hea
+src: https://api.uva.nl/contact/people/scientific-staff
+p: Nathalie Degenaar | Giáo sư | https://www.uva.nl/en/profile/n.d.degenaar
+p: Jason Hessels | Giáo sư | https://www.uva.nl/en/profile/j.w.t.hessels
+p: Daniela Huppenkothen | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/d.huppenkothen
+p: Sera Markoff | Giáo sư | https://www.uva.nl/en/profile/s.b.markoff
+p: Philipp Moesta | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/p.moesta
+p: Ziggy Pleunis | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/z.pleunis
+p: Oliver Porth | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/o.j.g.porth
+p: Antonia Rowlinson | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/b.a.rowlinson
+p: Phil Uttley | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/p.uttley
+p: Jacco Vink | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/j.vink
+p: Anna Watts | Giáo sư | https://www.uva.nl/en/profile/a.l.watts
+p: Rudy Wijnands | Giáo sư | https://www.uva.nl/en/profile/r.a.d.wijnands
+
+#unit Origins
+kind: Nhóm nghiên cứu
+parent: Anton Pannekoek Institute
+topics: Ngoại hành tinh và khí quyển, đĩa tiền hành tinh và hình thành hành tinh, hoá học thiên văn (PAH), sao khối lượng lớn, sao đôi và quần thể sao, phát xạ vô tuyến từ sao.
+url: https://api.uva.nl/research/research-themes/ori
+src: https://api.uva.nl/contact/people/scientific-staff
+p: Julia Bodensteiner | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/j.bodensteiner
+p: Joe Callingham | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/j.r.callingham
+p: Alessandra Candian | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/a.candian2
+p: Carsten Dominik | Giáo sư | https://www.uva.nl/en/profile/c.dominik
+p: Lex Kaper | Giáo sư | https://www.uva.nl/en/profile/l.kaper
+p: Alex de Koter | Giáo sư | https://www.uva.nl/en/profile/a.dekoter
+p: Antonija Oklopčić | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/a.oklopcic
+p: Silvia Toonen | Giảng viên (tenure/tenure track) | https://www.uva.nl/en/profile/s.g.m.toonen
+
+#unit Nghiên cứu viên (Research Associates)
+kind: Nhóm nghiên cứu
+parent: Anton Pannekoek Institute
+topics: —
+url: https://api.uva.nl/contact/people/research-associates
+src: https://api.uva.nl/contact/people/research-associates
+p: Robin Baeyens | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/r.l.l.baeyens
+p: Tjarda Boekholt | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/t.c.n.boekholt
+p: Clara Dehman | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/c.dehman
+p: Jakob van den Eijnden | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/a.j.vandeneijnden
+p: Elle Hanson | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/l.e.hanson
+p: Marc Klinger-Plaisier | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/m.klinger
+p: Aylecia Lattimer | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/a.lattimer
+p: Matteo Lucchini | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/m.lucchini
+p: Laura Olivera Nieto | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/l.oliveranieto
+p: Eli Pattie | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/e.c.pattie
+p: Julia Speicher | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/j.i.speicher
+p: Vadym Voitsekhovskyi | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/v.voitsekhovskyi
+p: Michael Wondrak | Nghiên cứu sau tiến sĩ | https://www.uva.nl/en/profile/m.f.wondrak
+
+#unit Nhân sự học thuật khác (kiêm nhiệm, bán thời gian)
+kind: Nhóm nghiên cứu
+parent: Anton Pannekoek Institute
+topics: —
+url: https://api.uva.nl/contact/people/other-academic-staff-lijst
+src: https://api.uva.nl/contact/people/other-academic-staff-lijst
+p: Elisa Costantini | Nhà nghiên cứu | https://www.uva.nl/en/profile/e.costantini
+p: Michiel Hogerheijde | Giáo sư (kiêm nhiệm) | https://www.uva.nl/en/profile/m.r.hogerheijde
+p: Inge Loes ten Kate | Giáo sư (kiêm nhiệm) | https://www.uva.nl/en/profile/i.l.tenkate
+p: Andrew King | Giáo sư (kiêm nhiệm) | https://www.uva.nl/en/profile/a.r.king
+p: Vanna Pugliese | Nhà nghiên cứu | https://www.uva.nl/en/profile/g.pugliese
+p: Rasjied Sloot | Nhà nghiên cứu | https://www.uva.nl/en/profile/m.r.sloot
+p: Michael Wise | Giáo sư (kiêm nhiệm) | https://www.uva.nl/en/profile/m.wise
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Anton Pannekoek Institute
+topics: —
+url: https://api.uva.nl/contact/people/phd-list
+src: https://api.uva.nl/contact/people/phd-list
+p: Manan Agarwal | Nghiên cứu sinh | https://www.uva.nl/en/profile/m.agarwal
+p: Sara Azizi | Nghiên cứu sinh | https://www.uva.nl/en/profile/s.azizi
+p: Eleonora Caruso | Nghiên cứu sinh | https://www.uva.nl/en/profile/e.caruso
+p: Ruby Duncan | Nghiên cứu sinh | https://www.uva.nl/en/profile/r.a.duncan
+p: Mariska Hoogkamer | Nghiên cứu sinh | https://www.uva.nl/en/profile/m.m.hoogkamer
+p: Elise Koo | Nghiên cứu sinh | https://www.uva.nl/en/profile/e.j.m.koo
+p: Dirk Kuiper | Nghiên cứu sinh | https://www.uva.nl/en/profile/d.kuiper
+p: Alexandra Moroianu | Nghiên cứu sinh | https://www.uva.nl/en/profile/a.m.moroianu
+p: Omar Ould Boukattine | Nghiên cứu sinh | https://www.uva.nl/en/profile/o.s.ouldboukattine
+p: Valerio Pandolfi | Nghiên cứu sinh | https://www.uva.nl/en/profile/v.pandolfi
+p: Adam Parkosidis | Nghiên cứu sinh | https://www.uva.nl/en/profile/a.parkosidis
+p: Subhrat Praharaj | Nghiên cứu sinh | https://www.uva.nl/en/profile/s.praharaj
+p: Sylvain Ranguin | Nghiên cứu sinh | https://www.uva.nl/en/profile/s.l.ranguin
+p: Lars Reems | Nghiên cứu sinh | https://www.uva.nl/en/profile/l.s.a.reems
+p: Rittick Roy | Nghiên cứu sinh | https://www.uva.nl/en/profile/r.roy
+p: Anja Schmit | Nghiên cứu sinh | https://www.uva.nl/en/profile/a.schmit
+p: Hinna Shivkumar | Nghiên cứu sinh | https://www.uva.nl/en/profile/h.shivkumar
+p: Katelyn Smith | Nghiên cứu sinh | https://www.uva.nl/en/profile/k.g.smith
+p: Philipp Stöcker | Nghiên cứu sinh | https://www.uva.nl/en/profile/p.o.stoecker
+p: Sebastián Vilaza Dallago | Nghiên cứu sinh | https://www.uva.nl/en/profile/s.j.vilazadallago
+
+#unit Giáo sư danh dự
+kind: Nhóm nghiên cứu
+parent: Anton Pannekoek Institute
+topics: —
+url: https://api.uva.nl/contact/people/emeriti-lijst
+src: https://api.uva.nl/contact/people/emeriti-lijst
+p: Hubertus Henrichs | GS danh dự | https://www.uva.nl/en/profile/h.f.henrichs
+p: Edward van den Heuvel | GS danh dự | https://www.uva.nl/en/profile/e.p.j.vandenheuvel
+p: Teije de Jong | GS danh dự | https://www.uva.nl/en/profile/t.dejong
+p: Henny Lamers | GS danh dự | https://www.uva.nl/en/profile/h.j.g.l.m.lamers
+p: Evert Meurs | GS danh dự | https://www.uva.nl/en/profile/e.j.a.meurs
+
+@inst Nikhef — Nationaal instituut voor subatomaire fysica
+city: amsterdam
+type: institute
+url: https://www.nikhef.nl/
+research: Viện quốc gia (NWO-I) về vật lý hạt; các chương trình gần với thiên văn: sóng hấp dẫn (Virgo, LIGO, KAGRA, Einstein Telescope), thiên văn neutrino (KM3NeT), tia vũ trụ (Pierre Auger) và vật chất tối (XENON).
+coverage: limited
+structure: Viện hợp tác giữa NWO-I và các đại học (UvA, VU, Utrecht, Radboud, Groningen, Maastricht, Twente); mỗi chương trình nghiên cứu có trưởng chương trình riêng.
+structureUrl: https://www.nikhef.nl/en/research/research-themes-nikhef/
+scope: Nikhef không công bố danh sách thành viên theo chương trình; chỉ ghi trưởng chương trình được nêu trên trang chủ đề (11/2026). Không đưa các chương trình máy gia tốc (ATLAS, LHCb, ALICE).
+
+#unit Sóng hấp dẫn
+kind: Nhóm nghiên cứu
+parent: Nikhef
+topics: Phân tích tín hiệu va chạm lỗ đen và sao neutron (Virgo, LIGO, KAGRA), phát triển Einstein Telescope.
+url: https://www.nikhef.nl/en/research/research-themes/learning-from-gravitational-waves/
+src: https://www.nikhef.nl/en/research/research-themes/learning-from-gravitational-waves/
+p: Andreas Freise | Trưởng chương trình (liên hệ) | https://www.nikhef.nl/personnel/andreas-freise/
+p: Chris Van Den Broeck | Trưởng chương trình (liên hệ); GS ĐH Utrecht | https://www.nikhef.nl/personnel/chris-van-den-broeck/
+
+#unit KM3NeT — Neutrino và nguồn của chúng
+kind: Nhóm nghiên cứu
+parent: Nikhef
+topics: Kính thiên văn neutrino dưới đáy Địa Trung Hải (ARCA, ORCA): nguồn neutrino vũ trụ và tính chất neutrino.
+url: https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/
+src: https://www.nikhef.nl/en/research/research-themes/km3net-neutrinos-and-their-sources/
+p: Aart Heijboer | Trưởng chương trình (liên hệ) | https://www.nikhef.nl/personnel/aart-heijboer/
+
+@inst ASTRON — Netherlands Institute for Radio Astronomy
+city: dwingeloo
+type: institute
+url: https://www.astron.nl/
+research: Viện quốc gia về thiên văn vô tuyến (NWO-I): vận hành LOFAR và WSRT-Apertif, tham gia SKA. Nghiên cứu chớp vô tuyến nhanh và pulsar, kỷ nguyên tái ion hoá, khảo sát tần số thấp, khí HI và thiên hà lân cận, AGN, sự kiện thoáng qua, sao phát vô tuyến và ngoại hành tinh, thời tiết không gian.
+coverage: full
+structure: Bốn bộ phận: Astronomy & Operations (A&O), Research & Development, Innovation & Systems và Business Support; giám đốc Jessica Dempsey (Geoffrey Bower từ 1/9/2026).
+structureUrl: https://www.astron.nl/about/organisation/management/
+scope: Bộ phận Astronomy & Operations đủ danh sách theo trang People của ASTRON Science (11/2026), mỗi người có trang riêng. Kỹ sư R&D không đưa vào vì không có danh sách công khai.
+
+#unit Astronomy & Operations (A&O) — nhà khoa học
+kind: Nhóm nghiên cứu
+parent: ASTRON
+topics: Chớp vô tuyến nhanh, pulsar, tái ion hoá (LOFAR-EoR), khảo sát LoTSS, HI và thiên hà lân cận, AGN, sự kiện thoáng qua, sao vô tuyến, thời tiết không gian, hiệu chuẩn và thiết bị vô tuyến.
+url: https://www.astron.nl/about/organisation/astronomy-operations/
+src: https://science.astron.nl/people/
+p: Betsey Adams | Nhà khoa học biên chế | https://science.astron.nl/people/dr-e-a-k-betsey-adams/
+p: Aida Ahmadi | Nhà khoa học biên chế | https://science.astron.nl/people/dr-aida-ahmadi/
+p: Pikky Atri | Nhà khoa học biên chế | https://science.astron.nl/people/dr-p-pikky-atri/
+p: Cees Bassa | Nhà khoa học biên chế | https://science.astron.nl/people/dr-c-g-cees-bassa/
+p: Erwin de Blok | Nhà khoa học biên chế | https://science.astron.nl/people/prof-dr-w-j-g-erwin-de-blok/
+p: Michiel Brentjens | Nhà khoa học biên chế | https://science.astron.nl/people/dr-m-a-michiel-brentjens/
+p: Joe Callingham | Nhà khoa học biên chế | https://science.astron.nl/people/dr-j-r-joe-callingham/
+p: Brian Hare | Nhà khoa học biên chế | https://science.astron.nl/people/dr-b-brian-hare/
+p: Jason Hessels | Nhà khoa học biên chế | https://science.astron.nl/people/prof-dr-j-w-t-jason-hessels/
+p: Marco Iacobelli | Nhà khoa học biên chế | https://science.astron.nl/people/dr-m-marco-iacobelli/
+p: Violette Impellizzeri | Trưởng bộ phận Astronomy & Operations | https://science.astron.nl/people/dr-v-violette-impellizzeri-head-of-astronomy-operations/
+p: Gemma Janssen | Nhà khoa học biên chế | https://science.astron.nl/people/dr-g-h-gemma-janssen/
+p: Vlad Kondratiev | Nhà khoa học biên chế | https://science.astron.nl/people/dr-v-vlad-kondratiev/
+p: Alexander Kutkin | Nhà khoa học biên chế | https://science.astron.nl/people/dr-a-alexander-kutkin/
+p: Joeri van Leeuwen | Nhà khoa học biên chế | https://science.astron.nl/people/dr-a-g-j-joeri-van-leeuwen/
+p: Maaijke Mevius | Nhà khoa học biên chế | https://science.astron.nl/people/dr-m-maaijke-mevius/
+p: Andre Offringa | Nhà khoa học biên chế | https://science.astron.nl/people/ddr-a-r-andre-offringa/
+p: Emanuela Orrù | Nhà khoa học biên chế | https://science.astron.nl/people/emanuela-orru/
+p: Aditya Parthasarathy | Nhà khoa học biên chế | https://science.astron.nl/people/aditya-parthasarathy/
+p: Roberto Pizzo | Nhà khoa học biên chế | https://science.astron.nl/people/dr-r-f-roberto-pizzo/
+p: Antonia Rowlinson | Nhà khoa học biên chế | https://science.astron.nl/people/dr-b-a-antonia-rowlinson/
+p: Tim Shimwell | Nhà khoa học biên chế | https://science.astron.nl/people/dr-t-w-tim-shimwell/
+p: Aleksandar Shulevski | Nhà khoa học biên chế | https://science.astron.nl/people/dr-a-aleksandar-shulevski/
+p: Harish Vedantham | Nhà khoa học biên chế | https://science.astron.nl/people/harish-vedantham/
+p: Sander ter Veen | Nhà khoa học biên chế | https://science.astron.nl/people/dr-s-sander-ter-veen/
+p: Emma van der Wateren | Nhà khoa học biên chế | https://science.astron.nl/people/e-emma-van-der-wateren/
+p: Pietro Zucca | Nhà khoa học biên chế | https://science.astron.nl/people/dr-p-pietro-zucca/
+
+#unit Astronomy & Operations — postdoc và nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: ASTRON
+topics: Chớp vô tuyến nhanh, pulsar, tái ion hoá (LOFAR-EoR), khảo sát LoTSS, HI và thiên hà lân cận, AGN, sự kiện thoáng qua, sao vô tuyến, thời tiết không gian, hiệu chuẩn và thiết bị vô tuyến.
+url: https://www.astron.nl/about/organisation/astronomy-operations/
+src: https://science.astron.nl/people/
+p: Apurba Bera | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/apurba-bera/
+p: Pragya Chawla | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/pragya-chawla/
+p: Abigail Colclasure | Nghiên cứu sinh | https://science.astron.nl/people/abigail-colclasure/
+p: Cristina Cordun | Nghiên cứu sinh | https://science.astron.nl/people/cristina-cordun/
+p: Ivey Davis | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/dr-ivey-davis/
+p: Henrik Edler | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/henrik-edler/
+p: Nina Gusinskaia | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/nina-gusinskaia/
+p: David Konijn | Nghiên cứu sinh | https://science.astron.nl/people/david-konijn/
+p: Marten Lourens | Nghiên cứu sinh | https://science.astron.nl/people/marten-lourens/
+p: David McKenna | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/david-mckenna/
+p: Selah Melfor | Nghiên cứu sinh | https://science.astron.nl/people/selah-melfor/
+p: Tia Nolan | Nghiên cứu sinh | https://science.astron.nl/people/tia-nolan/
+p: Inés Pastor-Marazuela | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/ines-pastor-marazuela/
+p: Lieuwe de Regt | Nghiên cứu sinh | https://science.astron.nl/people/lieuwe-de-regt/
+p: Michele Ronchi | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/dr-michele-ronchi/
+p: Katelyn Smith | Nghiên cứu sinh | https://science.astron.nl/people/katelyn-smith/
+p: Sofia Sosa Fiscella | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/dr-sofia-sosa-fiscella/
+p: Christopher Sterpka | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/christopher-sterpka/
+p: Reshma Anna Thomas | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/reshma-anna-thomas/
+p: Paulina Turekova | Nghiên cứu sinh | https://science.astron.nl/people/paulina-turekova/
+p: Ruggero Valdata | Nghiên cứu sinh | https://science.astron.nl/people/r-ruggero-valdata/
+p: Dany Vohl | Nghiên cứu sau tiến sĩ | https://science.astron.nl/people/dr-dany-vohl/
+
+@inst JIVE — Joint Institute for VLBI ERIC
+city: dwingeloo
+type: institute
+url: https://jive.eu/
+research: Tổ chức quốc tế (ERIC) vận hành bộ tương quan của Mạng VLBI châu Âu (EVN), hỗ trợ người dùng và nghiên cứu bằng giao thoa vô tuyến đường đáy rất dài: chớp vô tuyến nhanh, AGN, sao đôi X-quang, maser, trắc địa không gian.
+coverage: full
+structure: Tổ chức nghiên cứu hạ tầng châu Âu (JIV-ERIC) đặt tại ASTRON, Dwingeloo.
+structureUrl: https://jive.eu/organisation.html
+scope: Đủ danh sách theo trang Staff (11/2026); trang không ghi chức danh nên mọi người được ghi chung là nhân sự JIVE (gồm nhà khoa học, kỹ sư phần mềm/tương quan và hỗ trợ).
+
+#unit JIVE (toàn tổ chức)
+kind: Nhóm nghiên cứu
+parent: JIV-ERIC
+topics: Bộ tương quan EVN (SFXC), hỗ trợ người dùng VLBI, lưu trữ dữ liệu EVN, nghiên cứu bằng VLBI.
+url: https://jive.eu/
+src: https://jive.eu/staff.html
+p: Mislav Balokovic | Nhân sự JIVE | https://jive.eu/balokovic.html
+p: Paul Boven | Nhân sự JIVE | https://jive.eu/boven.html
+p: Wybren Buijs | Nhân sự JIVE | https://jive.eu/buijs.html
+p: Bob Campbell | Nhân sự JIVE | https://jive.eu/campbell.html
+p: Giuseppe Cimò | Nhân sự JIVE | https://jive.eu/cimo.html
+p: Bob Eldering | Nhân sự JIVE | https://jive.eu/eldering.html
+p: Florian Eppel | Nhân sự JIVE | https://jive.eu/eppel.html
+p: Bert Harms | Nhân sự JIVE | https://jive.eu/harms.html
+p: Ioanna Kazakou | Nhân sự JIVE | https://jive.eu/kazakou.html
+p: Aard Keimpema | Nhân sự JIVE | https://jive.eu/keimpema.html
+p: Mark Kettenis | Nhân sự JIVE | https://jive.eu/kettenis.html
+p: Yvonne Kool | Nhân sự JIVE | https://jive.eu/kool.html
+p: Martin Leeuwinga | Nhân sự JIVE | https://jive.eu/leeuwinga.html
+p: Waleed Madkour | Nhân sự JIVE | https://jive.eu/madkour.html
+p: Benito Marcote | Nhân sự JIVE | https://jive.eu/marcote.html
+p: Miriam Nyamai | Nhân sự JIVE | https://jive.eu/nyamai.html
+p: Junghwan Oh | Nhân sự JIVE | https://jive.eu/oh.html
+p: Zsolt Paragi | Nhân sự JIVE | https://jive.eu/paragi.html
+p: Mas Said | Nhân sự JIVE | https://jive.eu/said.html
+p: Agnieszka Slowikowska | Nhân sự JIVE | https://jive.eu/slowikowska.html
+p: Des Small | Nhân sự JIVE | https://jive.eu/small.html
+p: Ilse van Bemmel | Nhân sự JIVE | https://jive.eu/van-bemmel.html
+p: Aukelien van den Poll | Nhân sự JIVE | https://jive.eu/van-den-poll.html
+p: Huib van Langevelde | Nhân sự JIVE | https://jive.eu/van-langevelde.html
+p: Marjolein Verkouter | Nhân sự JIVE | https://jive.eu/verkouter.html
+
+@inst TU Delft — Faculteit Luchtvaart- en Ruimtevaarttechniek (Space Engineering)
+city: delft
+type: university
+url: https://www.tudelft.nl
+research: Kỹ thuật vũ trụ, thiết bị thiên văn, hệ thống vệ tinh nhỏ.
+coverage: leaders
+structure: 
+structureUrl: https://www.tudelft.nl
+scope: Theo trang ban quản lý khoa Hàng không Vũ trụ và trang Viện Vũ trụ TU Delft.
+
+#unit Trưởng khoa và giám đốc viện
+kind: Nhóm nghiên cứu
+parent: TU Delft
+topics: Khoa Kỹ thuật Vũ trụ gồm 4 bộ môn: Động lực học thiên thể và sứ mệnh vũ trụ, Kỹ thuật hệ thống vũ trụ, Thiết bị vũ trụ, Thám hiểm hành tinh; có phòng sạch lắp ráp vệ tinh.
+url: https://www.tudelft.nl
+src: https://spaceinstitute.tudelft.nl/about-us/tu-delft-space-institute/
+p: Pieter Visser | Trưởng khoa Kỹ thuật Vũ trụ | https://spaceinstitute.tudelft.nl/about-us/tu-delft-space-institute/
+p: Eberhard Gill | Giám đốc Viện Vũ trụ TU Delft (DSI) | https://spaceinstitute.tudelft.nl/about-us/tu-delft-space-institute/
+p: F. Paco Lopez | Giám đốc Viện Vũ trụ TU Delft (DSI) | https://spaceinstitute.tudelft.nl/about-us/tu-delft-space-institute/
+p: Henri Werij | Trưởng Khoa Hàng không Vũ trụ (Dean) | https://spaceinstitute.tudelft.nl/about-us/tu-delft-space-institute/
+
+@inst ESA — European Space Research and Technology Centre (ESTEC)
+city: noordwijk
+type: institute
+url: https://www.esa.int/About_Us/ESTEC
+research: Trung tâm lớn nhất của Cơ quan Vũ trụ châu Âu, nơi phát triển và quản lý các sứ mệnh khoa học (Gaia, Euclid, PLATO, LISA, JUICE, Solar Orbiter…). Nhà khoa học ở đây nghiên cứu thiên văn – vật lý thiên văn, khoa học hành tinh, Mặt Trời và vật lý cơ bản; có chương trình Young Graduate Trainee và thực tập cho sinh viên.
+coverage: partial
+structure: Directorate of Science (SCI) của ESA; các nhà khoa học thuộc ESA Science Faculty, cùng các Research Fellow (sau tiến sĩ 2–3 năm).
+structureUrl: https://cosmos.esa.int/web/space-science-faculty/sites/estec
+scope: Chỉ gồm thành viên ESA Science Faculty ghi nơi làm việc là ESTEC theo danh bạ (11/2026); không gồm kỹ sư dự án và nhân sự khác (~2000 người làm ở ESTEC).
+
+#unit ESA Science Faculty tại ESTEC
+kind: Nhóm nghiên cứu
+parent: Directorate of Science, ESA
+topics: Thiên văn – vật lý thiên văn, hành tinh, Mặt Trời – nhật quyển, sóng hấp dẫn và vật lý cơ bản gắn với các sứ mệnh ESA.
+url: https://cosmos.esa.int/web/space-science-faculty/sites/estec
+src: https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Michele Armano | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Stephanie Barron | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Marco Braibanti | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Luigi Cacciapuoti | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Olivier Carraz | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Rodrigo Coutinho de Almeida | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Jos de Bruijne | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Guido De Marchi | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: C. Philippe Escoubet | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Hugh Evans | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Nicolas Floury | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Jan Forbrich | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Giovanna Giardino | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Victoria Grinberg | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Matteo Guainazzi | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Maximilian Günther | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Christiane Hahn | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Adam Hazell | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: David Heather | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Jörn Helbert | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Ana M. Heras | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Gaitee Hussain | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Kate Isaak | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Dario Izzo | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Miho Janvier | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Oliver Jennrich | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Piers Jiggens | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Geraint Jones | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Erik Kuulkers | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Theresa Lueftinger | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Nora Lützgendorf | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Francesca McDonald | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Paul McNamara | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Mark Millinger | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Daniel Müller | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Sami-Matias Niemi | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Csilla Orgel | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Valeria Pettorino | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Tineke Roegiers | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Elliot Sefton-Nash | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Wim Sillekens | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Anamarija Stankov | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Anne Grete Straume-Lindner | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Matt Taylor | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Helena Vicente de Castro | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Sebastien Vincent-Bonnieu | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Colin Wilson | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Olivier Witasse | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Nik Böhm | Nghiên cứu sau tiến sĩ (ESA Research Fellow, Ban Kỹ thuật) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Alexandre Laroche | Nghiên cứu sau tiến sĩ (ESA Research Fellow, Ban Kỹ thuật) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Jo Ann Egger | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Sam Fayolle | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Adam Finley | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Antonio La Marca | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Ioanna Psaradaki | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Matilde Signorini | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Lorenzo Speri | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Bert Vander Meulen | Nghiên cứu sau tiến sĩ (ESA Research Fellow) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Eleni Koutsiona | Thực tập sinh (ESA Intern) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Martin J. Losekamm | Nghiên cứu sau tiến sĩ (ESA Research Fellow, thám hiểm có người lái) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Adel Malatinszky | Thực tập sinh sau đại học (ESA Graduate Trainee) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Alex McNamara | Thực tập sinh sau đại học (ESA Graduate Trainee) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Charlotte Whitworth | Thực tập sinh sau đại học (ESA Graduate Trainee) | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+p: Iris Nijman | Truyền thông khoa học | https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows
+
+@inst Rijksuniversiteit Groningen — Kapteyn Astronomical Institute
+city: groningen
+type: university
+url: https://www.rug.nl/research/kapteyn/
+research: Thiên hà và khảo cổ thiên hà (Gaia, Ngân Hà), vũ trụ học và kỷ nguyên tái ion hoá (LOFAR-EoR), thấu kính hấp dẫn mạnh, khí trong thiên hà (vô tuyến HI), hình thành hành tinh và đĩa tiền hành tinh, vật lý thiên văn năng lượng cao, thiết bị hồng ngoại xa và dưới milimét (cùng SRON và ASTRON).
+coverage: full
+structure: Viện thuộc Khoa Khoa học & Kỹ thuật, ĐH Groningen; giám đốc Inga Kamp. Là thành viên trường nghiên cứu NOVA; nhiều nhà khoa học kiêm nhiệm tại ASTRON và SRON.
+structureUrl: https://www.rug.nl/research/kapteyn/institute/management/management-team
+scope: Đủ danh sách theo các trang Information about staff (Academic Staff, Emeriti, Scientific Support, Computer Group, Postdocs, PhD Students; 11/2026). Link là trang hồ sơ của ĐH Groningen; người chưa có hồ sơ ghi theo nguồn. Bỏ nhân viên hành chính.
+
+#unit Giảng viên (Academic Staff)
+kind: Nhóm nghiên cứu
+parent: Kapteyn Astronomical Institute
+topics: Khảo cổ thiên hà, thiên hà lùn, động lực học khí, vũ trụ học 21-cm, thấu kính mạnh, đĩa tiền hành tinh và khí quyển ngoại hành tinh, sao neutron và lỗ đen (X-quang), thiết bị dưới mm.
+url: https://www.rug.nl/research/kapteyn/
+src: https://www.rug.nl/research/kapteyn/institute/people/vastwp?lang=en
+p: Andrey Baryshev | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/a.barychev/
+p: Karina Caputi | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/k.i.caputi/
+p: Quentin Changeat | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/q.changeat/
+p: Sunny Cheng | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/t.cheng/
+p: Filippo Fraternali | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/f.fraternali/
+p: Amina Helmi | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/a.helmi/
+p: Inga Kamp | Giáo sư; giám đốc viện | https://www.rug.nl/staff/i.e.e.kamp/
+p: Léon Koopmans | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/l.v.e.koopmans/
+p: Tim Lichtenberg | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/tim.lichtenberg/
+p: John McKean | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/j.p.mckean/
+p: Mariano Méndez | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/r.m.mendez/
+p: Reynier Peletier | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/r.f.peletier/
+p: Francesca Rizzo | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/f.rizzo/
+p: Else Starkenburg | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/e.starkenburg/
+p: Eline Tolstoy | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/e.tolstoy/
+p: Scott Trager | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/s.c.trager/
+p: Manuela Vecchi | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/m.vecchi/
+p: Marc Verheijen | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/m.a.w.verheijen/
+p: Rien van de Weijgaert | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/m.a.m.van.de.weygaert/
+p: Saleem Zaroubi | Giảng viên (GS/PGS/tenure track) | https://www.rug.nl/staff/s.zaroubi/
+
+#unit Giáo sư danh dự
+kind: Nhóm nghiên cứu
+parent: Kapteyn Astronomical Institute
+topics: —
+url: https://www.rug.nl/research/kapteyn/
+src: https://www.rug.nl/research/kapteyn/institute/people/emeritus?lang=en
+p: Tjeerd van Albada | GS danh dự | https://www.rug.nl/staff/t.s.van.albada/
+p: Peter Barthel | GS danh dự | https://www.rug.nl/staff/p.d.barthel/
+p: Wim Brouw | GS danh dự | https://www.rug.nl/staff/w.n.brouw/
+p: Bernard Jones | GS danh dự | https://www.rug.nl/staff/b.j.t.jones/
+p: Jan Willem Pel | GS danh dự | https://www.rug.nl/staff/j.w.pel/
+p: Renzo Sancisi | GS danh dự | https://www.rug.nl/staff/r.sancisi/
+p: Bob Sanders | GS danh dự | https://www.rug.nl/staff/r.h.sanders/
+p: Olaf Scholten | GS danh dự | https://www.rug.nl/staff/o.scholten/
+p: Edwin Valentijn | GS danh dự | https://www.rug.nl/staff/e.a.valentijn/
+p: Thijs van der Hulst | GS danh dự | https://www.rug.nl/research/kapteyn/institute/people/emeritus?lang=en
+p: Piet van der Kruit | GS danh dự | https://www.rug.nl/research/kapteyn/institute/people/emeritus?lang=en
+
+#unit Nhân sự hỗ trợ khoa học và nhóm máy tính
+kind: Nhóm nghiên cứu
+parent: Kapteyn Astronomical Institute
+topics: Kỹ thuật thiết bị, phòng thí nghiệm, dữ liệu (OmegaCEN, Euclid, LOFAR) và hạ tầng tính toán.
+url: https://www.rug.nl/research/kapteyn/
+src: https://www.rug.nl/research/kapteyn/institute/people/wetobp?lang=en
+p: Jan Barkhof | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/j.barkhof/
+p: Marielle Bekema | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/m.e.bekema/
+p: Danny Boxhoorn | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/d.r.boxhoorn/
+p: Ronald Hesper | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/r.hesper/
+p: Albert Koops | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/a.koops/
+p: Michiel Kregel | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/m.kregel/
+p: Gijs Verdoes Kleijn | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/g.a.verdoes.kleijn/
+p: Willem Jan Vriend | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/w.vriend/
+p: Jelte de Jong | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/staff/j.t.a.de.jong/
+p: Tom Criens | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/research/kapteyn/institute/people/wetobp?lang=en
+p: Dirk van der Geest | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/research/kapteyn/institute/people/wetobp?lang=en
+p: Martin Vogelaar | Nhân sự khoa học-kỹ thuật | https://www.rug.nl/research/kapteyn/institute/people/wetobp?lang=en
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Kapteyn Astronomical Institute
+topics: —
+url: https://www.rug.nl/research/kapteyn/
+src: https://www.rug.nl/research/kapteyn/institute/people/postdoc?lang=en
+p: Hugo Buddelmeijer | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/h.buddelmeijer/
+p: Edoardo Ceccarelli | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/e.ceccarelli/
+p: Atrideb Chatterjee | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/a.chatterjee/
+p: Kariuki Chege | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/j.k.chege/
+p: Pablo Corcho Caballero | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/p.corcho.caballero/
+p: Guillaume Desprez | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/g.p.a.desprez/
+p: Luca Di Mascolo | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/l.di.mascolo/
+p: Connor Duffy | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/c.a.duffy/
+p: Jennifer Friske | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/j.k.s.friske/
+p: Qiuhan He | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/qiuhan.he/
+p: Gaoxiang Jin | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/g.jin/
+p: Vishambhar Pandey | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/v.n.pandey/
+p: Adam Watson | Nghiên cứu sau tiến sĩ | https://www.rug.nl/staff/a.j.watson/
+p: Gustavo Medina Toledo | Nghiên cứu sau tiến sĩ | https://www.rug.nl/research/kapteyn/institute/people/postdoc?lang=en
+p: Nick Storm | Nghiên cứu sau tiến sĩ | https://www.rug.nl/research/kapteyn/institute/people/postdoc?lang=en
+p: Marissa Vlasblom | Nghiên cứu sau tiến sĩ | https://www.rug.nl/research/kapteyn/institute/people/postdoc?lang=en
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Kapteyn Astronomical Institute
+topics: —
+url: https://www.rug.nl/research/kapteyn/
+src: https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Bram Alferink | Nghiên cứu sinh | https://www.rug.nl/staff/b.d.alferink/
+p: Manuel Bayer | Nghiên cứu sinh | https://www.rug.nl/staff/m.bayer/
+p: Candela Bellavita | Nghiên cứu sinh | https://www.rug.nl/staff/c.a.bellavita/
+p: Ernesto Benitez Walz | Nghiên cứu sinh | https://www.rug.nl/staff/e.benitez.walz/
+p: Jelke Bethlehem | Nghiên cứu sinh | https://www.rug.nl/staff/j.bethlehem/
+p: Daniel Boyea | Nghiên cứu sinh | https://www.rug.nl/staff/d.a.boyea/
+p: Jelena Bošković Pantović | Nghiên cứu sinh | https://www.rug.nl/staff/j.boskovic/
+p: Saphira Brandenberger | Nghiên cứu sinh | https://www.rug.nl/staff/s.n.brandenberger/
+p: Marco Canossa Gosteinski | Nghiên cứu sinh | https://www.rug.nl/staff/m.a.canossa.gosteinski/
+p: Mi Chen | Nghiên cứu sinh | https://www.rug.nl/staff/mi.chen/
+p: Ryan Cooper | Nghiên cứu sinh | https://www.rug.nl/staff/r.a.cooper/
+p: Anna Esselink | Nghiên cứu sinh | https://www.rug.nl/staff/a.f.esselink/
+p: Giacomo Gallina | Nghiên cứu sinh | https://www.rug.nl/staff/g.gallina/
+p: Esan Mouli Ghosh | Nghiên cứu sinh | https://www.rug.nl/staff/e.m.ghosh/
+p: Sonia Ghosh | Nghiên cứu sinh | https://www.rug.nl/staff/sonia.ghosh/
+p: Nadine Hank | Nghiên cứu sinh | https://www.rug.nl/staff/n.a.n.hank/
+p: Linn He | Nghiên cứu sinh | https://www.rug.nl/staff/linn.he/
+p: Celestin Herbe-George | Nghiên cứu sinh | https://www.rug.nl/staff/c.herbe-george/
+p: Eduárd Illés | Nghiên cứu sinh | https://www.rug.nl/staff/e.illes/
+p: Sri Aravind Jaganathan | Nghiên cứu sinh | https://www.rug.nl/staff/S.A.%20Jaganathan/
+p: Pei Jin | Nghiên cứu sinh | https://www.rug.nl/staff/p.jin/
+p: Soumil Kelkar | Nghiên cứu sinh | https://www.rug.nl/staff/s.m.kelkar/
+p: Imre Kisvárdai | Nghiên cứu sinh | https://www.rug.nl/staff/i.g.kisvardai/
+p: David Konijn | Nghiên cứu sinh | https://www.rug.nl/staff/d.c.konijn/
+p: Dennis Koopmans | Nghiên cứu sinh | https://www.rug.nl/staff/d.m.koopmans/
+p: Yusen Li | Nghiên cứu sinh | https://www.rug.nl/staff/yusen.li/
+p: Marten Lourens | Nghiên cứu sinh | https://www.rug.nl/staff/m.a.a.lourens/
+p: Drishika Nadella | Nghiên cứu sinh | https://www.rug.nl/staff/d.nadella/
+p: Rafael Navarro | Nghiên cứu sinh | https://www.rug.nl/staff/r.navarro.carrera/
+p: Sowmya Parthasarathy | Nghiên cứu sinh | https://www.rug.nl/staff/s.parthasarathy/
+p: Emma Postolec | Nghiên cứu sinh | https://www.rug.nl/staff/e.n.postolec/
+p: Archana Purushothaman | Nghiên cứu sinh | https://www.rug.nl/staff/a.purushothaman/
+p: Margherita Revellino | Nghiên cứu sinh | https://www.rug.nl/staff/m.m.revellino/
+p: Samuel Rusterucci | Nghiên cứu sinh | https://www.rug.nl/staff/s.rusterucci/
+p: Martin Schmidt Montelius | Nghiên cứu sinh | https://www.rug.nl/staff/m.b.schmidt.montelius/
+p: Robbert Scholtens | Nghiên cứu sinh | https://www.rug.nl/staff/r.w.scholtens/
+p: Sten Sipma | Nghiên cứu sinh | https://www.rug.nl/staff/s.k.sipma/
+p: Abigail Tumborang | Nghiên cứu sinh | https://www.rug.nl/staff/a.a.tumborang/
+p: Paulína Tureková | Nghiên cứu sinh | https://www.rug.nl/staff/p.turekova/
+p: Juniper Tutterow | Nghiên cứu sinh | https://www.rug.nl/staff/j.t.tutterow/
+p: Francisco Urbina Jiménez | Nghiên cứu sinh | https://www.rug.nl/staff/f.j.urbina.jimenez/
+p: Mariana Villamil Sastre | Nghiên cứu sinh | https://www.rug.nl/staff/m.c.villamil.sastre/
+p: Nynke Visser | Nghiên cứu sinh | https://www.rug.nl/staff/nynke.visser/
+p: Hanneke Woudenberg | Nghiên cứu sinh | https://www.rug.nl/staff/h.c.woudenberg/
+p: Pengcheng Yang | Nghiên cứu sinh | https://www.rug.nl/staff/p.yang/
+p: Sanne Bloot | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Cristina Cordun | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Emeline Decocq | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Haoran Dou | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Shichao Han | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Minh Ngoc Le | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Freja Nørby | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Lucile Rosoli | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Taejas Venkataraman | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Kaihao Wang | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Yifan Wang | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Qirui Yang | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Peiwen Zai | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+p: Chi Zheng | Nghiên cứu sinh | https://www.rug.nl/research/kapteyn/institute/people/promovendus?lang=en
+
+@inst Universiteit Leiden — Instituut-Lorentz (Cosmology)
+city: leiden
+type: university
+url: https://www.lorentz.leidenuniv.nl
+research: Vũ trụ học lý thuyết, sóng hấp dẫn.
+coverage: full
+structure: 
+structureUrl: https://www.lorentz.leidenuniv.nl
+scope: Theo trang nghiên cứu Instituut-Lorentz; trang không ghi trưởng nhóm.
+
+#unit Giảng viên mảng Hạt và Vũ trụ học
+kind: Nhóm nghiên cứu
+parent: Universiteit Leiden
+topics: Viện Vật lý lý thuyết lâu đời nhất Hà Lan (lập 1921): lý thuyết lạm phát, siêu hấp dẫn và lý thuyết dây, vật chất tối và năng lượng tối, vật lý hạt thiên văn; chương trình De Sitter.
+url: https://www.lorentz.leidenuniv.nl
+src: https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+p: Ana Achúcarro | Giảng viên | https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+p: Alexey Boiarskyi | Giảng viên | https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+p: Subodh Patil | Giảng viên | https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+p: Matthieu Schaller | Giảng viên | https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+p: Alessandra Silvestri | Giảng viên | https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+p: Jan-Willem van Holten | Giáo sư danh dự | https://www.universiteitleiden.nl/en/science/physics/cosmological-matter/boiarskyi-group/members
+
+@inst Universiteit Leiden — Sterrewacht Leiden (Leiden Observatory)
+city: leiden
+type: university
+url: https://www.universiteitleiden.nl/en/science/astronomy
+research: Viện thiên văn lớn nhất Hà Lan: hình thành thiên hà và vũ trụ học (thấu kính hấp dẫn yếu, mô phỏng EAGLE/FLAMINGO, LOFAR), sao và hành tinh đang hình thành, hoá học thiên văn và thiên văn phòng thí nghiệm, ngoại hành tinh và thiết bị (METIS cho ELT, quang học thích ứng).
+coverage: full
+structure: Hai chủ đề nghiên cứu lớn (Thiên hà và cấu trúc vũ trụ; Ngoại hành tinh, hình thành sao và hành tinh) cùng nhóm Lịch sử khoa học; giám đốc khoa học Ignas Snellen. Là thành viên trường nghiên cứu NOVA.
+structureUrl: https://www.universiteitleiden.nl/en/science/astronomy/research
+scope: Đủ danh sách theo trang Staff (11/2026), mỗi người có trang cá nhân. Giảng viên được xếp theo hai trang chủ đề của viện; người mới chưa có trên trang chủ đề được xếp theo lĩnh vực ghi trong hồ sơ. Bỏ nhân viên hành chính và quản lý.
+
+#unit Thiên hà và các cấu trúc chứa chúng
+kind: Nhóm nghiên cứu
+parent: Sterrewacht Leiden
+topics: Hình thành và tiến hóa thiên hà, vũ trụ học quan sát (thấu kính yếu KiDS, Euclid), mô phỏng vũ trụ, thiên hà xa (JWST, ALMA), thiên văn vô tuyến tần số thấp (LOFAR), động lực học sao, sự kiện xé sao.
+url: https://www.universiteitleiden.nl/en/science/astronomy/galaxies-and-the-structures-in-which-they-are-embedded
+src: https://www.universiteitleiden.nl/en/science/astronomy/staff
+p: Rychard Bouwens | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/rychard-bouwens
+p: Anthony Brown | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/anthony-brown
+p: Marcel van Daalen | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/marcel-van-daalen
+p: Marijn Franx | GS danh dự | https://www.universiteitleiden.nl/en/staffmembers/marijn-franx
+p: Michael Garrett | Giáo sư — Radio techniques in astronomy | https://www.universiteitleiden.nl/en/staffmembers/michael-garrett
+p: Joe Hennawi | Giáo sư — Cosmology | https://www.universiteitleiden.nl/en/staffmembers/joe-hennawi
+p: Jacqueline Hodge | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/jacqueline-hodge
+p: Henk Hoekstra | Giáo sư — Observational cosmology | https://www.universiteitleiden.nl/en/staffmembers/henk-hoekstra
+p: Vincent Icke | GS danh dự | https://www.universiteitleiden.nl/en/staffmembers/vincent-icke
+p: Walter Jaffe | GS thỉnh giảng | https://www.universiteitleiden.nl/en/staffmembers/walter-jaffe
+p: Jelle Kaastra | GS danh dự High Energy Astrophysics | https://www.universiteitleiden.nl/en/staffmembers/jelle-kaastra
+p: Mariska Kriek | Giáo sư — Astronomy / Associate Director PhD and Postdoc Affairs | https://www.universiteitleiden.nl/en/staffmembers/mariska-kriek
+p: Koen Kuijken | Giáo sư — Galactic astronomy | https://www.universiteitleiden.nl/en/staffmembers/koen-kuijken
+p: George Miley | GS danh dự | https://www.universiteitleiden.nl/en/staffmembers/george-miley
+p: Ana Monreal Ibero | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/ana-monreal-ibero
+p: Simon Portegies Zwart | Giáo sư — Numerical star dynamics | https://www.universiteitleiden.nl/en/staffmembers/simon-portegies-zwart
+p: Elena Rossi | Giáo sư — Theoretical astrophysics | https://www.universiteitleiden.nl/en/staffmembers/elena-rossi
+p: Huub Rottgering | Giáo sư — Observational cosmology | https://www.universiteitleiden.nl/en/staffmembers/huub-rottgering
+p: Matthieu Schaller | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/matthieu-schaller
+p: Joop Schaye | Giáo sư — The formation of galaxies | https://www.universiteitleiden.nl/en/staffmembers/joop-schaye
+p: Elena Sellentin | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/elena-sellentin
+p: Sjoert van Velzen | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/sjoert-van-velzen
+p: Reinout van Weeren | PGS; giám đốc chương trình thạc sĩ | https://www.universiteitleiden.nl/en/staffmembers/reinout-van-weeren
+p: Paul van der Werf | Giáo sư — Extragalactic astrophysics | https://www.universiteitleiden.nl/en/staffmembers/paul-van-der-werf
+
+#unit Ngoại hành tinh, hình thành sao và hành tinh
+kind: Nhóm nghiên cứu
+parent: Sterrewacht Leiden
+topics: Đĩa tiền hành tinh, hoá học thiên văn và băng vũ trụ (JWST), thiên văn phòng thí nghiệm, khí quyển ngoại hành tinh, chụp ảnh trực tiếp và quang học thích ứng, thiết bị METIS/ELT, sinh học vũ trụ.
+url: https://www.universiteitleiden.nl/en/science/astronomy/exo-planets-star-and-planet-formation
+src: https://www.universiteitleiden.nl/en/science/astronomy/staff
+p: Bernhard Brandl | Giáo sư — Infrared astronomy | https://www.universiteitleiden.nl/en/staffmembers/bernhard-brandl
+p: Leonard Burtscher | Nhà nghiên cứu khách mời | https://www.universiteitleiden.nl/en/staffmembers/leonard-burtscher
+p: Ko-Ju Chuang | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/ko-ju-chuang
+p: Ewine van Dishoeck | GS danh dự | https://www.universiteitleiden.nl/en/staffmembers/ewine-van-dishoeck
+p: Pascale Ehrenfreund | Giáo sư — Astrobiology | https://www.universiteitleiden.nl/en/staffmembers/pascale-ehrenfreund
+p: Harm Habing | GS danh dự | https://www.universiteitleiden.nl/en/staffmembers/harm-habing
+p: Sebastiaan Haffert | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/sebastiaan-haffert
+p: Michiel Hogerheijde | PGS; giám đốc đào tạo | https://www.universiteitleiden.nl/en/staffmembers/michiel-hogerheijde
+p: Christoph Keller | GS thỉnh giảng | https://www.universiteitleiden.nl/en/staffmembers/christoph-keller
+p: Matthew Kenworthy | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/matthew-kenworthy
+p: Thanja Lamberts | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/thanja-lamberts
+p: Huib van Langevelde | Giáo sư — Galactic Radio Astronomy | https://www.universiteitleiden.nl/en/staffmembers/huib-van-langevelde
+p: Nienke van der Marel | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/nienke-van-der-marel
+p: Melissa McClure | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/melissa-mcclure
+p: Yamila Miguel | Phó giáo sư | https://www.universiteitleiden.nl/en/staffmembers/yamila-miguel
+p: Ignas Snellen | Giáo sư; giám đốc khoa học | https://www.universiteitleiden.nl/en/staffmembers/ignas-snellen
+p: Frans Snik | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/frans-snik
+p: Tomas Stolker | Trợ lý giáo sư | https://www.universiteitleiden.nl/en/staffmembers/tomas-stolker
+p: Remko Stuik | Nhà nghiên cứu — thiết bị thiên văn | https://www.universiteitleiden.nl/en/staffmembers/remko-stuik
+p: Aline Vidotto | Giáo sư — Astronomy | https://www.universiteitleiden.nl/en/staffmembers/aline-vidotto
+p: Serena Viti | GS thỉnh giảng | https://www.universiteitleiden.nl/en/staffmembers/serena-viti
+
+#unit Lịch sử khoa học
+kind: Nhóm nghiên cứu
+parent: Sterrewacht Leiden
+topics: Di sản vật chất và lịch sử khoa học tự nhiên.
+url: https://www.universiteitleiden.nl/en/science/astronomy/research/history-of-science
+src: https://www.universiteitleiden.nl/en/science/astronomy/staff
+p: Dirk van Delft | GS danh dự Material heritage of the natural sciences | https://www.universiteitleiden.nl/en/staffmembers/dirk-van-delft
+p: Frans van Lunteren | GS danh dự History of the natural sciences | https://www.universiteitleiden.nl/en/staffmembers/frans-van-lunteren
+
+#unit Nghiên cứu sau tiến sĩ, khách mời và nhân sự khoa học-kỹ thuật
+kind: Nhóm nghiên cứu
+parent: Sterrewacht Leiden
+topics: Postdoc (gồm Oort fellows), nhà nghiên cứu khách mời, kỹ sư phần mềm nghiên cứu, nhóm thiết bị NOVA/METIS.
+url: https://www.universiteitleiden.nl/en/science/astronomy/staff
+src: https://www.universiteitleiden.nl/en/science/astronomy/staff
+p: Joshua Albert | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/joshua-albert
+p: Leindert Boogaard | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/leindert-boogaard
+p: Guadalupe Cañas Herrera | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/guadalupe-canas-herrera
+p: Lotfi Chaouach | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/lotfi-chaouach
+p: Louis Desdoigts | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/louis-desdoigts
+p: Katarzyna Dutkowska | Nhà nghiên cứu khách mời | https://www.universiteitleiden.nl/en/staffmembers/katarzyna-dutkowska
+p: Elham Eftekhariardakani | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/elham-eftekhariardakani
+p: Filip Elekes | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/filip-elekes
+p: Albert Elias López | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/albert-elias-lopez
+p: Jules Fowler | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/jules-fowler
+p: Yuming Fu | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/yuming-fu
+p: Filip Husko | Kỹ sư phần mềm nghiên cứu | https://www.universiteitleiden.nl/en/staffmembers/filip-husko
+p: Ryota Ikeda | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/ryota-ikeda
+p: Jurjen de Jong | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/jurjen-de-jong
+p: Pascal Keller | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/pascal-keller
+p: Megan Lewis | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/megan-lewis
+p: Qing Liu | PD (Oort fellow) | https://www.universiteitleiden.nl/en/staffmembers/qing-liu
+p: Xunchuan Liu | Nhà nghiên cứu khách mời | https://www.universiteitleiden.nl/en/staffmembers/xunchuan-liu
+p: Joshiwa van Marrewijk | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/joshiwa-van-marrewijk
+p: Matthijs Mars | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/matthijs-mars
+p: Rob McGibbon | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/rob-mcgibbon
+p: Konstantinos Migkas | PD (Oort fellow, X-ray) | https://www.universiteitleiden.nl/en/staffmembers/konstantinos-migkas
+p: David Navarro Gironés | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/david-navarro-girones
+p: Jannis Necker | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/jannis-necker
+p: Thanh Nguyen | Nghiên cứu viên | https://www.universiteitleiden.nl/en/staffmembers/thanh-nguyen
+p: Samuel Pearson | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/samuel-pearson
+p: Divya Rana | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/divya-rana
+p: Emily Sandford | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/emily-sandford
+p: Iason Skretas | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/iason-skretas
+p: Daniel Smith | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/daniel-smith
+p: Zak Smith | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/zak-smith
+p: Lukasz Tychoniec | Nghiên cứu viên | https://www.universiteitleiden.nl/en/staffmembers/lukasz-tychoniec
+p: Solène Chloé Ulmer-Moll | PD (Oort fellow) | https://www.universiteitleiden.nl/en/staffmembers/solene-chloe-ulmer-moll
+p: Thomas Otto Winterhalder | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/thomas-otto-winterhalder
+p: Yeyuan Xin | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/yeyuan-xin
+p: Yun-Hao Zhang | Nghiên cứu sau tiến sĩ | https://www.universiteitleiden.nl/en/staffmembers/yun-hao-zhang
+p: Liyi Gu | Nhà nghiên cứu khách mời | https://www.universiteitleiden.nl/en/staffmembers/liyi-gu
+p: Violette Impellizzeri | Nhà nghiên cứu khách mời | https://www.universiteitleiden.nl/en/staffmembers/violette-impellizzeri
+p: Dima Titov | Nhà khoa học khách mời | https://www.universiteitleiden.nl/en/staffmembers/dima-titov
+p: Felix Bettonvil | Quản lý dự án thiết bị | https://www.universiteitleiden.nl/en/staffmembers/felix-bettonvil
+p: Ioannis Politopoulos | Trưởng cơ sở tích hợp METIS | https://www.universiteitleiden.nl/en/staffmembers/ioannis-politopoulos
+p: Thomas Wijnen | Điều phối thiết bị NOVA | https://www.universiteitleiden.nl/en/staffmembers/thomas-wijnen
+p: Huib Intema | Phát triển CNTT nghiên cứu & giảng dạy | https://www.universiteitleiden.nl/en/staffmembers/huib-intema
+p: David Jansen | Lập trình viên khoa học | https://www.universiteitleiden.nl/en/staffmembers/david-jansen
+p: Zuzanna Kostrzewa-Rutkowska | Kỹ sư phần mềm nghiên cứu | https://www.universiteitleiden.nl/en/staffmembers/zuzanna-kostrzewa-rutkowska
+p: Bram Venemans | Trưởng nhóm CNTT | https://www.universiteitleiden.nl/en/staffmembers/bram-venemans
+p: Michiel Rodenhuis | Giám đốc điều hành NOVA | https://www.universiteitleiden.nl/en/staffmembers/michiel-rodenhuis
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Sterrewacht Leiden
+topics: Nghiên cứu sinh (gồm NCS khách mời và NCS ngoài).
+url: https://www.universiteitleiden.nl/en/science/astronomy/staff
+src: https://www.universiteitleiden.nl/en/science/astronomy/staff
+p: Lars Abbo | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/lars-abbo
+p: Marco Agolzer | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/marco-agolzer
+p: Zeynab Ashurikisomi | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/zeynab-ashurikisomi
+p: Femke Ballieux | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/femke-ballieux
+p: Ilham Bouisaghouane | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/ilham-bouisaghouane
+p: Paul Boven | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/paul-boven
+p: Jeger Broxterman | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/jeger-broxterman
+p: Nashanty Brunken | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/nashanty-brunken
+p: Victorine Buiten | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/victorine-buiten
+p: Richelle van Capelleveen | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/richelle-van-capelleveen
+p: Manuel Cavieres Carrera | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/manuel-cavieres-carrera
+p: Karin Cescon | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/karin-cescon
+p: Dirk van Dam | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/dirk-van-dam
+p: Michiel Darcis | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/michiel-darcis
+p: Esther van Dijk | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/esther-van-dijk
+p: Tobias Dijkhuis | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/tobias-dijkhuis
+p: Maarten Elion | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/maarten-elion
+p: Omar Espíndola Camacho | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/omar-espindola-camacho
+p: Anselmo Falorca | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/anselmo-falorca
+p: Sonal Garg | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/sonal-garg
+p: Wout Goesaert | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/wout-goesaert
+p: Darío González Picos | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/dario-gonzalez-picos
+p: Natalie Grasser | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/natalie-grasser
+p: Luna van Haastere | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/luna-van-haastere
+p: Yujie He | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/yujie-he
+p: Stephanie Heikamp | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/stephanie-heikamp
+p: Milan Heinsohn Huala | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/milan-heinsohn-huala
+p: Thomas Herard | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/thomas-herard
+p: Aniruddh Herle | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/aniruddh-herle
+p: Emily van Hese | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/emily-van-hese
+p: Erwan Hochart | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/erwan-hochart
+p: Cecilie Holmen | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/cecilie-holmen
+p: Hylke Hoogland | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/hylke-hoogland
+p: Leoni Janssen | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/leoni-janssen
+p: Bin Jia | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/bin-jia
+p: Kaltrina Kajtazi | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/kaltrina-kajtazi
+p: Vasileios Kalaitzidis | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/vasileios-kalaitzidis
+p: Orestis Karapiperis | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/orestis-karapiperis
+p: Lars Klijn | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/lars-klijn
+p: Chen Li | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/1/chen-li
+p: Yifan Li | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/yifan-li
+p: Cheng-Lin Liao | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/cheng-lin-liao
+p: Jinyi Liu | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/jinyi-liu
+p: Anjali Madangarli | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/anjali-madangarli
+p: Mulan Madden | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/mulan-madden
+p: Mariia Marinichenko | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/mariia-marinichenko
+p: Floris Martens | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/floris-martens
+p: Jessica Martin | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/jessica-martin
+p: Paola Martire | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/paola-martire
+p: Gimena Martín Girardi | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/gimena-martin-girardi
+p: Morgan McCabe | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/morgan-mccabe
+p: Will McDonald | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/will-mcdonald
+p: Kutay Nazli | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/kutay-nazli
+p: Dennis Neumann | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/dennis-neumann
+p: Tong Pan | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/tong-pan
+p: Dhwanil Patel | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/dhwanil-patel
+p: Lucas Pouw | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/lucas-pouw
+p: Andrés Presa Villa | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/andres-presa-villa
+p: Brigitte Pruijt | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/brigitte-pruijt
+p: Vysakh Puthusseril Anilkumar | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/vysakh-puthusseril-anilkumar
+p: Vikram Radhakrishnan | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/vikram-radhakrishnan
+p: Axelle Raffin | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/axelle-raffin
+p: Vanesa Ramirez Gomez | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/vanesa-ramirez-gomez
+p: Sam de Regt | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/sam-de-regt
+p: Sander Schouws | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/sander-schouws
+p: Juliana Schujman | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/juliana-schujman
+p: Bianca Sersante | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/bianca-sersante
+p: Nikyta Shchutskyi | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/nikyta-shchutskyi
+p: Louis Siebenaler | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/louis-siebenaler
+p: Martje Slob | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/martje-slob
+p: Laura Stroud | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/laura-stroud
+p: Adam Taras | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/adam-taras
+p: Elena Tonucci | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/elena-tonucci
+p: Casper Vedder | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/casper-vedder
+p: Gijs Vermariën | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/gijs-vermarien
+p: Scott Visser | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/scott-visser
+p: Marissa Vlasblom | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/marissa-vlasblom
+p: Luc Voorend | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/luc-voorend
+p: Ben Wang | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/ben-wang
+p: Shuyu Wang | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/shuyu-wang
+p: Lukas Welzel | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/lukas-welzel
+p: Beth Westoby | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/beth-westoby
+p: Maite Wilhelm | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/maite-wilhelm
+p: Daming Yang | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/daming-yang
+p: Sai Zhai | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/sai-zhai
+p: Yuze Zhang | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/yuze-zhang
+p: Keqin Zhao | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/keqin-zhao
+p: Bas Zoutendijk | Nghiên cứu sinh | https://www.universiteitleiden.nl/en/staffmembers/bas-zoutendijk
+
+@inst SRON — Space Research Organisation Netherlands
+city: leiden
+type: institute
+url: https://www.sron.nl/
+research: Viện quốc gia về nghiên cứu không gian (NWO-I), trụ sở Leiden và cơ sở Groningen: vật lý thiên văn năng lượng cao (XRISM/Resolve, Athena X-IFU), vật lý thiên văn năng lượng thấp và hồng ngoại xa, ngoại hành tinh (Ariel, LIFE), LISA; phát triển detector siêu dẫn (TES, KID). Ngoài ra có chương trình quan sát Trái Đất.
+coverage: partial
+structure: Các chương trình Astrophysics, Exoplanets, Earth Observation và Technology cùng nhóm kỹ thuật; giám đốc Michael Wise.
+structureUrl: https://www.sron.nl/en/pillars/our-people/
+scope: Theo trang Our experts (11/2026), chỉ lấy người thuộc mảng vật lý thiên văn, ngoại hành tinh và khoa học thiết bị cho thiên văn; bỏ chương trình quan sát Trái Đất, kỹ thuật thuần tuý và hành chính. Trang chỉ có khoảng 150 trên hơn 250 nhân viên nên danh sách chưa đầy đủ.
+
+#unit Ban lãnh đạo khoa học
+kind: Nhóm nghiên cứu
+parent: SRON
+topics: Định hướng chương trình vật lý thiên văn và khoa học thiết bị.
+url: https://www.sron.nl/
+src: https://www.sron.nl/en/pillars/our-people/
+p: Michael Wise | Giám đốc SRON | https://www.sron.nl/en/pillars/our-people/
+p: Terri Brandt | Trưởng chương trình Vật lý thiên văn | https://www.sron.nl/en/pillars/our-people/terri-brandt
+p: Elisa Costantini | Nhà khoa học cấp cao; trưởng nhóm năng lượng cao | https://www.sron.nl/en/pillars/our-people/elisa-costantini
+p: Peter Roelfsema | Nhà khoa học cấp cao; phụ trách vật lý thiên văn năng lượng thấp | https://www.sron.nl/en/pillars/our-people/peter-roelfsema
+p: Jan Geralt Bij de Vaate | Trưởng khoa học thiết bị; quản lý SRON Groningen | https://www.sron.nl/en/pillars/our-people/jan-geralt-bij-de-vaate
+
+#unit Chương trình Vật lý thiên văn
+kind: Nhóm nghiên cứu
+parent: SRON
+topics: Plasma cụm thiên hà, sao neutron và lỗ đen (X-quang), môi trường liên sao, tiến hóa thiên hà, sóng hấp dẫn (LISA), phần mềm phổ SPEX.
+url: https://www.sron.nl/
+src: https://www.sron.nl/en/pillars/our-people/
+p: Aurora Simionescu | Nhà khoa học cấp cao — plasma trong cụm thiên hà | https://www.sron.nl/en/pillars/our-people/aurora-simionescu
+p: Floris van der Tak | Nhà khoa học cấp cao; GS ĐH Groningen | https://www.sron.nl/en/pillars/our-people/floris-van-der-tak
+p: Jean in ‘t Zand | Nhà vật lý thiên văn và khoa học thiết bị (năng lượng cao) | https://www.sron.nl/en/pillars/our-people/jean-in-t-zand
+p: Lucien Kuiper | Nhà khoa học cấp cao — X-quang/gamma | https://www.sron.nl/en/pillars/our-people/lucien-kuiper
+p: Liyi Gu | Nhà khoa học — năng lượng cao | https://www.sron.nl/en/pillars/our-people/liyi-gu
+p: Lingyu Wang | Nhà khoa học cấp cao — tiến hóa thiên hà; PGS liên kết ĐH Groningen | https://www.sron.nl/en/pillars/our-people/lingyu-wang
+p: Valeriya Korol | Nhà khoa học LISA | https://www.sron.nl/en/pillars/our-people/valeriya-korol
+p: Jelle de Plaa | Kỹ sư phần mềm nghiên cứu (SPEX) | https://www.sron.nl/en/pillars/our-people/jelle-de-plaa
+p: Benjamin Ricketts | NCS — nhóm vật lý thiên văn | https://www.sron.nl/en/pillars/our-people/benjamin-ricketts-2
+p: Jan-Willem den Herder | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Billy Edwards | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Russell Shipman | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+
+#unit Chương trình Ngoại hành tinh
+kind: Nhóm nghiên cứu
+parent: SRON
+topics: Khí quyển ngoại hành tinh, quang học cho chụp ảnh trực tiếp, sứ mệnh Ariel và LIFE.
+url: https://www.sron.nl/
+src: https://www.sron.nl/en/pillars/our-people/
+p: Michiel Min | Nhà khoa học cấp cao — khí quyển ngoại hành tinh | https://www.sron.nl/en/pillars/our-people/michiel-min
+p: David Doelman-Oldenburger | Nhà khoa học — quang học tinh thể lỏng cho ngoại hành tinh | https://www.sron.nl/en/pillars/our-people/david-doelman
+p: Tim A. van Kempen | Nhà khoa học thiết bị; quản lý dự án sứ mệnh ngoại hành tinh | https://www.sron.nl/en/pillars/our-people/tim-van-kempen
+
+#unit Khoa học thiết bị (Instrument Science)
+kind: Nhóm nghiên cứu
+parent: SRON
+topics: Detector siêu dẫn TES và KID, thiết bị X-quang X-IFU, thiết bị dưới mm/hồng ngoại xa.
+url: https://www.sron.nl/
+src: https://www.sron.nl/en/pillars/our-people/
+p: Jochem Baselmans | Nhà khoa học thiết bị cấp cao; GS TU Delft — detector KID | https://www.sron.nl/en/pillars/our-people/jochem-baselmans
+p: Kenichi Karatsu | Nhà khoa học thiết bị — detector KID | https://www.sron.nl/en/pillars/our-people/kenichi-karatsu
+p: Damian Audley | Nhà khoa học thiết bị — detector siêu dẫn | https://www.sron.nl/en/pillars/our-people/damian-audley
+p: Davide Vaccaro | Nhà khoa học thiết bị — TES/X-IFU | https://www.sron.nl/en/pillars/our-people/davide-vaccaro
+p: Luciano Gottardi | Nhà khoa học thiết bị — detector nhiệt độ thấp | https://www.sron.nl/en/pillars/our-people/luciano-gottardi
+p: Martin de Wit | Nhà khoa học thiết bị — detector siêu dẫn | https://www.sron.nl/en/pillars/our-people/martin-de-wit
+p: Roland den Hartog | Nhà khoa học thiết bị cấp cao — X-IFU | https://www.sron.nl/en/pillars/our-people/roland-den-hartog
+p: Tobias Vos | Kỹ sư phần mềm — X-IFU | https://www.sron.nl/en/pillars/our-people/tobias-vos
+p: Daan Roos | NCS — nhóm khoa học công nghệ | https://www.sron.nl/en/pillars/our-people/daan-roos
+p: Wilbert Ras-Vinke | NCS — detector đơn photon cho ngoại hành tinh | https://www.sron.nl/en/pillars/our-people/wilbert-ras-vinke
+p: Pourya Khosropanah | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Jian-Rong Gao | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Willem Jellema | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Pieter de Visser | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Stephen Yates | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Jan van der Kuur | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Henk Hoevers | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Kenichiro Nagayoshi | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+p: Emanuele Taralli | Nhà khoa học | https://www.sron.nl/en/pillars/our-people/
+
+@inst Radboud Universiteit — Department of Astrophysics (IMAPP)
+city: nijmegen
+type: university
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/astrophysics
+research: Lỗ đen và Kính Thiên văn Chân trời Sự kiện (EHT), vật lý hạt thiên văn (tia vũ trụ vô tuyến, LOFAR, Pierre Auger), sự kiện thoáng qua và chớp gamma, sóng hấp dẫn (LISA, sao đôi trắng), sao đôi và tiến hóa sao, từ trường vũ trụ, kính BlackGEM/MeerLICHT, thiên văn vô tuyến từ Mặt Trăng.
+coverage: partial
+structure: Khoa Vật lý thiên văn thuộc Viện Toán, Vật lý thiên văn và Vật lý hạt (IMAPP), Khoa Khoa học; thành viên NOVA.
+structureUrl: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/astrophysics
+scope: Theo danh bạ nhân viên của trường cho đơn vị Astrophysics (50 người, 11/2026), bỏ trợ lý hành chính và điều phối truyền thông. Danh bạ này thiếu nhiều postdoc và nghiên cứu sinh được trả lương qua dự án nên danh sách chưa đầy đủ.
+
+#unit Giảng viên
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, Radboud
+topics: Lỗ đen siêu nặng (EHT), tia vũ trụ, sự kiện thoáng qua, sóng hấp dẫn, sao đôi, từ trường thiên hà, địa chấn học sao.
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/astrophysics#research
+src: https://www.ru.nl/en/search/scope/staff/staff-department/870
+p: Conny Aerts | Giáo sư (ghế được tài trợ) — địa chấn học sao | https://www.ru.nl/en/people/aerts-c
+p: Heino Falcke | Giáo sư — vật lý hạt thiên văn và thiên văn vô tuyến | https://www.ru.nl/en/people/falcke-h
+p: Paul Groot | Giáo sư — thiên văn học | https://www.ru.nl/en/people/groot-p
+p: Marijke Haverkorn van Rijsewijk | Giáo sư — từ trường vũ trụ | https://www.ru.nl/en/people/haverkorn-van-rijsewijk-m
+p: Jörg Hörandel | Giáo sư — vật lý hạt thiên văn quan sát | https://www.ru.nl/en/people/horandel-j
+p: Gemma Janssen | Trợ lý giáo sư liên kết | https://www.ru.nl/en/people/janssen-g-h-gemma
+p: Michael Janssen | Trợ lý giáo sư | https://www.ru.nl/en/people/janssen-m-michael
+p: Peter Jonker | Giáo sư — vật lý thiên văn năng lượng cao quan sát | https://www.ru.nl/en/people/jonker-p
+p: Marc Klein Wolt | Trợ lý giáo sư; giám đốc Radboud Radio Lab | https://www.ru.nl/en/people/klein-wolt-m
+p: Elmar Körding | Phó giáo sư | https://www.ru.nl/en/people/kording-e
+p: Søren Larsen | Phó giáo sư | https://www.ru.nl/en/people/larsen-s
+p: Andrew Levan | Giáo sư — sự kiện thoáng qua | https://www.ru.nl/en/people/levan-a
+p: Monika Mościbrodzka | Phó giáo sư | https://www.ru.nl/en/people/moscibrodzka-m
+p: Katharine Mulrey | Phó giáo sư | https://www.ru.nl/en/people/mulrey-k
+p: Gijs Nelemans | Giáo sư — vật lý thiên văn sóng hấp dẫn | https://www.ru.nl/en/people/nelemans-g
+p: Onno Pols | Phó giáo sư | https://www.ru.nl/en/people/pols-o
+p: Lieke van Son | Trợ lý giáo sư | https://www.ru.nl/en/people/son-a-van
+
+#unit Nhà nghiên cứu, postdoc và nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, Radboud
+topics: —
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/astrophysics#research
+src: https://www.ru.nl/en/search/scope/staff/staff-department/870
+p: Utkarsh Basu | Nghiên cứu sinh | https://www.ru.nl/en/people/basu-u
+p: Bram van den Berg | Nghiên cứu sinh | https://www.ru.nl/en/people/berg-b-van-den-bram
+p: Zheng Cao | NCS (cùng SRON) | https://www.ru.nl/en/people/cao-z
+p: Joyce van Dalen | Nghiên cứu sinh | https://www.ru.nl/en/people/dalen-j-van
+p: Raquel Fraga Encinas | Nhân viên nghiên cứu | https://www.ru.nl/en/people/fraga-encinas-r
+p: Krishna Gopinath | Nhân viên nghiên cứu | https://www.ru.nl/en/people/gopinath-k
+p: Agnes van Hoof | Nghiên cứu sinh | https://www.ru.nl/en/people/hoof-a-van
+p: Leon Houben | Nhân viên nghiên cứu | https://www.ru.nl/en/people/houben-l
+p: Joris Kersten | Nhân viên nghiên cứu | https://www.ru.nl/en/people/kersten-j
+p: Joost de Kleuver | Nghiên cứu sinh | https://www.ru.nl/en/people/kleuver-j-de
+p: Noemi La Bella | Nhân viên nghiên cứu | https://www.ru.nl/en/people/la-bella-n
+p: Mariya Nizovkina | Nhân viên nghiên cứu | https://www.ru.nl/en/people/nizovkina-m
+p: Katerina Pesini | Nghiên cứu sinh | https://www.ru.nl/en/people/pesini-k
+p: Maaike Pierik | Nghiên cứu sinh | https://www.ru.nl/en/people/pierik-a
+p: Daniëlle Pieterse | Nhân viên nghiên cứu | https://www.ru.nl/en/people/pieterse-d
+p: Jonathan Quirola Vasquez | Nghiên cứu sau tiến sĩ | https://www.ru.nl/en/people/quirola-vasquez-j
+p: Freek Roelofs | Nghiên cứu sau tiến sĩ | https://www.ru.nl/en/people/roelofs-f-j
+
+#unit Nhân sự kỹ thuật-khoa học (Radboud Radio Lab, BlackGEM)
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, Radboud
+topics: Thiết bị vô tuyến, kính BlackGEM/MeerLICHT, phần mềm.
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/astrophysics#research
+src: https://www.ru.nl/en/search/scope/staff/staff-department/870
+p: Annelies Ampe | Kỹ sư hệ thống AMT | https://www.ru.nl/en/people/ampe-a
+p: Harry Balster | Kỹ thuật viên | https://www.ru.nl/en/people/balster-h
+p: Steven Bloemen | Quản lý dự án (BlackGEM/MeerLICHT) | https://www.ru.nl/en/people/bloemen-s
+p: Christiaan Brinkerink | Kỹ sư khoa học (Radboud Radio Lab) | https://www.ru.nl/en/people/brinkerink-c
+p: Roel Jordans | Nhân viên nghiên cứu (Radboud Radio Lab) | https://www.ru.nl/en/people/jordans-r
+p: Daan van Rossum | Nhà nghiên cứu | https://www.ru.nl/en/people/rossum-d-van
+p: Sjoerd Timmer | Nhà nghiên cứu | https://www.ru.nl/en/people/timmer-s
+p: Antonio Vecchio | Nhà nghiên cứu | https://www.ru.nl/en/people/vecchio-a
+
+#unit Giáo sư danh dự
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, Radboud
+topics: —
+url: https://www.ru.nl/en/departments/institute-for-mathematics-astrophysics-and-particle-physics/astrophysics#research
+src: https://www.ru.nl/en/search/scope/staff/staff-department/870
+p: Bram Achterberg | GS danh dự | https://www.ru.nl/en/people/achterberg-a
+p: Jan Kuijpers | GS danh dự — vật lý thiên văn lý thuyết | https://www.ru.nl/en/people/kuijpers-j
+p: Frank Verbunt | GS danh dự — vật lý thiên văn năng lượng cao | https://www.ru.nl/en/people/verbunt-f
+p: Rens Waters | GS danh dự | https://www.ru.nl/en/people/waters-l
+
+@inst Universiteit Utrecht — Institute for Gravitational and Subatomic Physics (GRASP)
+city: utrecht
+type: university
+url: https://www.uu.nl/en/research/institute-for-gravitational-and-subatomic-physics
+research: Sóng hấp dẫn (phân tích dữ liệu Virgo/LIGO, Einstein Telescope, LISA; sao neutron và lỗ đen đôi như phép thử vật lý cơ bản) bên cạnh vật lý ion nặng (ALICE). Utrecht không còn khoa thiên văn riêng.
+coverage: limited
+structure: Viện thuộc Khoa Vật lý, ĐH Utrecht; đối tác của Nikhef; giám đốc học thuật Chris Van Den Broeck.
+structureUrl: https://www.uu.nl/en/research/institute-for-gravitational-and-subatomic-physics/about-us/our-people
+scope: Trang Our people (11/2026) gộp chung nhóm sóng hấp dẫn và nhóm ALICE mà không ghi nhóm cho từng nghiên cứu viên trẻ; chỉ ghi giảng viên thuộc nhóm sóng hấp dẫn.
+
+#unit Gravitational Waves
+kind: Nhóm nghiên cứu
+parent: GRASP, ĐH Utrecht
+topics: Tìm và phân tích tín hiệu sóng hấp dẫn từ sao neutron và lỗ đen đôi, phép thử thuyết tương đối rộng, Einstein Telescope và LISA.
+url: https://www.uu.nl/en/research/institute-for-gravitational-and-subatomic-physics/research
+src: https://www.uu.nl/en/research/institute-for-gravitational-and-subatomic-physics/about-us/our-people
+p: Chris van den Broeck | Giáo sư; giám đốc học thuật GRASP | https://www.uu.nl/staff/CFFvandenBroeck1
+p: Anuradha Samajdar | Trợ lý giáo sư | https://www.uu.nl/staff/ASamajdar
+p: Marc van der Sluijs | Trợ lý giáo sư; tiến hóa sao (cùng Nikhef) | https://www.uu.nl/staff/MVvanderSluijs

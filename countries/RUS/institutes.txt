@@ -1,9 +1,62 @@
+@city nnovgorod | Nizhny Novgorod | 44.0, 56.33
+@city rostov | Rostov-na-Donu | 39.72, 47.23
+@city pushchino | Pushchino | 37.63, 54.82
 @city moscow | Moskva | 37.62, 55.75
 @city spb | Sankt-Peterburg | 30.32, 59.94
 @city arkhyz | Nizhny Arkhyz (SAO RAS) | 41.44, 43.65
 @city kazan | Kazan | 49.12, 55.79
-@city yekaterinburg | Yekaterinburg | 60.60, 56.84
-@city troitsk | Troitsk (Moskva) | 37.30, 55.48 | 12, 10
+@city yekaterinburg | Yekaterinburg | 60.6, 56.84
+@city troitsk | Troitsk (Moskva) | 37.3, 55.48 | 12.0, 10.0
+
+@inst Institute of Applied Physics of the Russian Academy of Sciences (IAP RAS) — Astrophysics and Space Plasma
+city: nnovgorod
+type: institute
+url: https://ipfran.ru
+research: Plasma vũ trụ, thiên văn vô tuyến, vật lý thiên văn lý thuyết.
+coverage: leaders
+structure: 
+structureUrl: https://ipfran.ru
+scope: Theo trang nhân sự cũ của IAP RAS và các bài trên trang VK chính thức của viện.
+
+#unit Trưởng ban và trưởng phòng thí nghiệm
+kind: Nhóm nghiên cứu
+parent: Institute of Applied Physics
+topics: Ban Vật lý thiên văn và Vật lý plasma vũ trụ (ban 130) và Ban Thiết bị thu vô tuyến và Thiên văn vô tuyến bước sóng milimét (ban 180): vùng hình thành sao khối lượng lớn, máy thu milimét.
+url: https://ipfran.ru
+src: https://ru.ruwiki.ru/wiki/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B8_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%90._%D0%92._%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%B0_%D0%A0%D0%90%D0%9D
+p: Vladimir V. Kocharovsky | Trưởng ban Vật lý thiên văn và Vật lý plasma vũ trụ (từ 2011); viện sĩ thông tấn RAN | https://ru.ruwiki.ru/wiki/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B8_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%90._%D0%92._%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%B0_%D0%A0%D0%90%D0%9D
+p: Igor Zinchenko | Trưởng ban Thiên văn vô tuyến milimét | https://ru.ruwiki.ru/wiki/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B8_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%90._%D0%92._%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%B0_%D0%A0%D0%90%D0%9D
+p: Petr Zemlyanukha | Phó trưởng ban Thiên văn vô tuyến milimét (2024) | https://ru.ruwiki.ru/wiki/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B8_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%90._%D0%92._%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%B0_%D0%A0%D0%90%D0%9D
+p: Alexander V. Lapinov | Trưởng phòng thí nghiệm Thiên văn vô tuyến milimét | https://ru.ruwiki.ru/wiki/%D0%98%D0%BD%D1%81%D1%82%D0%B8%D1%82%D1%83%D1%82_%D0%BF%D1%80%D0%B8%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9_%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B8_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%90._%D0%92._%D0%93%D0%B0%D0%BF%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0-%D0%93%D1%80%D0%B5%D1%85%D0%BE%D0%B2%D0%B0_%D0%A0%D0%90%D0%9D
+
+@inst Southern Federal University — Faculty of Physics (Astrophysics)
+city: rostov
+type: university
+url: https://sfedu.ru
+research: Vật lý thiên văn, vũ trụ học.
+coverage: partial
+structure: 
+structureUrl: https://sfedu.ru
+scope: Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.
+
+@inst Pushchino Radio Astronomy Observatory (PRAO, ASC LPI)
+city: pushchino
+type: institute
+url: https://www.prao.ru
+research: Pulsar, kính vô tuyến BSA và RT-22.
+coverage: limited
+structure: 
+structureUrl: https://www.prao.ru
+scope: Không tìm thấy tên người đứng đầu chi nhánh.
+
+#unit Nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: Pushchino Radio Astronomy Observatory
+topics: Đài thiên văn vô tuyến (lập 11/04/1956), chi nhánh của Trung tâm Vũ trụ–Thiên văn FIAN: kính RT-22, DKR-1000, Mảng pha lớn (LPA); khảo sát pulsar và nguồn vô tuyến quay thoáng qua (RRAT).
+url: https://www.prao.ru
+src: https://en.wikipedia.org/wiki/Pushchino_Radio_Astronomy_Observatory
+p: Rustam D. Dagkesamanskii | Chưa rõ — nhà nghiên cứu, tác giả lịch sử đài (2023) | https://en.wikipedia.org/wiki/Pushchino_Radio_Astronomy_Observatory
+p: Sergey A. Tyul'bashev | Chưa rõ — tác giả chính bài khảo sát pulsar trên LPA (2022) | https://en.wikipedia.org/wiki/Pushchino_Radio_Astronomy_Observatory
 
 @inst Sternberg Astronomical Institute, Lomonosov Moscow State University (SAI MSU)
 city: moscow
@@ -16,199 +69,131 @@ structureUrl: http://www.sai.msu.ru/
 scope: Danh sách PDF của bộ môn (không ghi ngày cập nhật).
 
 #unit Relativistic Astrophysics Department
+kind: Nhóm nghiên cứu
 parent: Sternberg Astronomical Institute
 topics: Lỗ đen và đĩa bồi tụ, sao neutron, sóng hấp dẫn, vũ trụ học và lý thuyết hấp dẫn.
 url: https://xray.sai.msu.ru/
 src: https://xray.sai.msu.ru/personal
-pp: Trưởng bộ môn | Nikolai Shakura
-pp: Nghiên cứu viên chính (leading researcher) | Stanislav Alexeyev; Aleksandr Petrov; Sergei Popov; Konstantin Postnov; Olga Sazhina
-pp: Nghiên cứu viên cao cấp | Vyacheslav Zhuravlev; Alexandr Kuranov; Galina Lipunova; Aleksej Toporenskij
-pp: Nghiên cứu viên | Polina Golysheva; Polina Dyadina; Yaroslav Lazovik
-pp: Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm | Bagration Megrelishvili; Kirill Parusov; Natalia Shakura; Dmitri Chirkov; Marina Afonina
-pp: Thành viên (trang không ghi chức danh) | Vlad Revnivtsev
-pp: Nghiên cứu sinh | Elena Emtsova; Vyacheslav Prokopov; Nikita Mitichkin; Danil Lisicin
-pp: Sinh viên | Igor Bulygin
+p: Nikolai Shakura | Trưởng bộ môn | https://xray.sai.msu.ru/personal
+p: Stanislav Alexeyev | Nghiên cứu viên chính (leading researcher) | https://xray.sai.msu.ru/personal
+p: Aleksandr Petrov | Nghiên cứu viên chính (leading researcher) | https://xray.sai.msu.ru/personal
+p: Sergei Popov | Nghiên cứu viên chính (leading researcher) | https://xray.sai.msu.ru/personal
+p: Konstantin Postnov | Nghiên cứu viên chính (leading researcher) | https://xray.sai.msu.ru/personal
+p: Olga Sazhina | Nghiên cứu viên chính (leading researcher) | https://xray.sai.msu.ru/personal
+p: Vyacheslav Zhuravlev | Nghiên cứu viên cao cấp | https://xray.sai.msu.ru/personal
+p: Alexandr Kuranov | Nghiên cứu viên cao cấp | https://xray.sai.msu.ru/personal
+p: Galina Lipunova | Nghiên cứu viên cao cấp | https://xray.sai.msu.ru/personal
+p: Aleksej Toporenskij | Nghiên cứu viên cao cấp | https://xray.sai.msu.ru/personal
+p: Polina Golysheva | Nghiên cứu viên | https://xray.sai.msu.ru/personal
+p: Polina Dyadina | Nghiên cứu viên | https://xray.sai.msu.ru/personal
+p: Yaroslav Lazovik | Nghiên cứu viên | https://xray.sai.msu.ru/personal
+p: Bagration Megrelishvili | Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm | https://xray.sai.msu.ru/personal
+p: Kirill Parusov | Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm | https://xray.sai.msu.ru/personal
+p: Natalia Shakura | Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm | https://xray.sai.msu.ru/personal
+p: Dmitri Chirkov | Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm | https://xray.sai.msu.ru/personal
+p: Marina Afonina | Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm | https://xray.sai.msu.ru/personal
+p: Vlad Revnivtsev | Thành viên (trang không ghi chức danh) | https://xray.sai.msu.ru/personal
+p: Elena Emtsova | Nghiên cứu sinh | https://xray.sai.msu.ru/personal
+p: Vyacheslav Prokopov | Nghiên cứu sinh | https://xray.sai.msu.ru/personal
+p: Nikita Mitichkin | Nghiên cứu sinh | https://xray.sai.msu.ru/personal
+p: Danil Lisicin | Nghiên cứu sinh | https://xray.sai.msu.ru/personal
+p: Igor Bulygin | Sinh viên | https://xray.sai.msu.ru/personal
 
 #unit Department of Galaxy and Variable Stars Studies
+kind: Nhóm nghiên cứu
 parent: Sternberg Astronomical Institute
 topics: Cấu trúc và động học Thiên Hà, sao biến quang (GCVS), cụm sao, Cepheid.
 url: https://www.sai.msu.ru/dept/var/
 src: https://www.sai.msu.ru/dept/var/staff2.pdf
-pp: Trưởng bộ môn | A. S. Rastorguev
-pp: Nghiên cứu viên chính (chief/leading researcher) | Yu. N. Efremov; A. K. Dambis; A. M. Melnik; N. N. Samus; L. N. Berdnikov
-pp: Nghiên cứu viên cao cấp | V. G. Surdin; E. V. Glushkova; S. V. Antipin; I. M. Volkov; V. P. Goranskiy; O. V. Chumak
-pp: Nghiên cứu viên | M. V. Zabolotskikh; A. V. Krylov; A. K. Magnitskiy; O. V. Vozyakova; O. V. Durlevich; A. V. Zharova
-pp: Kỹ sư / lập trình viên | L. V. Mossakovskaya; E. S. Safonova; L. A. Sat; N. S. Volkova; S. E. Koposov; M. P. Galkina; N. A. Gorynya; A. M. Zubareva; M. V. Kuznetsov; S. I. Leonova; K. A. Sokolovskiy
+p: A. S. Rastorguev | Trưởng bộ môn | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: Yu. N. Efremov | Nghiên cứu viên chính (chief/leading researcher) | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: A. K. Dambis | Nghiên cứu viên chính (chief/leading researcher) | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: A. M. Melnik | Nghiên cứu viên chính (chief/leading researcher) | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: N. N. Samus | Nghiên cứu viên chính (chief/leading researcher) | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: L. N. Berdnikov | Nghiên cứu viên chính (chief/leading researcher) | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: V. G. Surdin | Nghiên cứu viên cao cấp | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: E. V. Glushkova | Nghiên cứu viên cao cấp | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: S. V. Antipin | Nghiên cứu viên cao cấp | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: I. M. Volkov | Nghiên cứu viên cao cấp | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: V. P. Goranskiy | Nghiên cứu viên cao cấp | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: O. V. Chumak | Nghiên cứu viên cao cấp | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: M. V. Zabolotskikh | Nghiên cứu viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: A. V. Krylov | Nghiên cứu viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: A. K. Magnitskiy | Nghiên cứu viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: O. V. Vozyakova | Nghiên cứu viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: O. V. Durlevich | Nghiên cứu viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: A. V. Zharova | Nghiên cứu viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: L. V. Mossakovskaya | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: E. S. Safonova | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: L. A. Sat | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: N. S. Volkova | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: S. E. Koposov | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: M. P. Galkina | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: N. A. Gorynya | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: A. M. Zubareva | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: M. V. Kuznetsov | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: S. I. Leonova | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
+p: K. A. Sokolovskiy | Kỹ sư / lập trình viên | https://www.sai.msu.ru/dept/var/staff2.pdf
 
 @inst Space Research Institute of the Russian Academy of Sciences (IKI RAS)
 city: moscow
 type: institute
 url: https://iki.cosmos.ru/
 research: Viện nghiên cứu không gian: vật lý thiên văn năng lượng cao (SRG/ART-XC, INTEGRAL), khoa học hành tinh (ExoMars), plasma không gian.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://iki.cosmos.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Theo Rossiyskaya Gazeta (01/2026) và ComNews (04/2026).
+
+#unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
+parent: Space Research Institute
+topics: Viện Nghiên cứu Vũ trụ (lập 1965, hơn 900 nhân viên năm 2026): chương trình nghiên cứu Mặt Trăng, dự án đài vũ trụ Millimetron.
+url: https://iki.cosmos.ru/
+src: https://www.wikipedia.com/wiki/IKI_RAN
+p: Anatoly Petrukovich | Giám đốc | https://www.wikipedia.com/wiki/IKI_RAN
+p: Lev Zelenyi | Người phụ trách khoa học (научный руководитель) | https://www.wikipedia.com/wiki/IKI_RAN
 
 @inst Institute of Astronomy of the Russian Academy of Sciences (INASAN)
 city: moscow
 type: institute
 url: https://www.inasan.ru/
 research: Sao và môi trường liên sao, thiên văn hoá học, vật thể gần Trái Đất, sứ mệnh tử ngoại Spektr-UF.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://www.inasan.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Không tìm thấy tên đầy đủ của giám đốc hiện tại (Đại bách khoa Nga chỉ ghi chữ cái đầu).
+
+#unit Người phụ trách khoa học và nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: Institute of Astronomy
+topics: Viện Thiên văn (lập 1936 là Hội đồng Thiên văn Viện Hàn lâm Liên Xô, thành viện từ 1990): quan sát vệ tinh và rác vũ trụ, thiên thể nhỏ, nguy cơ tiểu hành tinh–sao chổi, sao biến quang, phổ học sao; chi nhánh Terskol, Simeiz, Zvenigorod, Kislovodsk; Trung tâm Dữ liệu Thiên văn.
+url: https://www.inasan.ru/
+src: https://www.sai.msu.ru/EAAS/rus/astrocourier/21_06.pdf
+p: Boris Shustov | Người phụ trách khoa học; viện sĩ thông tấn RAN | https://www.sai.msu.ru/EAAS/rus/astrocourier/21_06.pdf
+p: Oleg Yu. Malkov | Chưa rõ — nhà nghiên cứu | https://www.sai.msu.ru/EAAS/rus/astrocourier/21_06.pdf
+p: Nikolai N. Samus | Chưa rõ — nhà nghiên cứu | https://www.sai.msu.ru/EAAS/rus/astrocourier/21_06.pdf
+p: Igor S. Savanov | Chưa rõ — nhà nghiên cứu | https://www.sai.msu.ru/EAAS/rus/astrocourier/21_06.pdf
 
 @inst Lebedev Physical Institute — Astro Space Center (ASC LPI)
 city: moscow
 type: institute
 url: https://www.asc.rssi.ru/
 research: Thiên văn vô tuyến và giao thoa vô tuyến cơ sở siêu dài (RadioAstron), pulsar, vũ trụ học lý thuyết.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://www.asc.rssi.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+scope: Không tìm thấy tên người đứng đầu ASC; chỉ có danh sách thành viên hội đồng khoa học.
 
-@inst Institute for Nuclear Research of the Russian Academy of Sciences (INR RAS)
-city: troitsk
-type: institute
-url: https://www.inr.ru/
-research: Vật lý thiên văn hạt: kính neutrino Baikal-GVD, Đài quan sát neutrino Baksan, tia vũ trụ, vũ trụ học lý thuyết.
-coverage: partial
-structure: 
-structureUrl: https://www.inr.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
-
-@inst Central (Pulkovo) Astronomical Observatory of the Russian Academy of Sciences
-city: spb
-type: institute
-url: http://www.gaoran.ru/
-research: Đo sao, cơ học thiên thể, vật lý Mặt Trời, sao đôi, thiên văn vô tuyến.
-coverage: partial
-structure: 
-structureUrl: http://www.gaoran.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
-
-@inst Ioffe Institute — Astrophysics Division
-city: spb
-type: institute
-url: https://www.ioffe.ru/
-research: Vật lý thiên văn lý thuyết: sao neutron, vật lý thiên văn năng lượng cao, tia vũ trụ, plasma Mặt Trời; thiết bị tia gamma (Konus-Wind).
-coverage: full
-structure: 
-structureUrl: https://www.ioffe.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
-
-#unit Department of Theoretical Astrophysics
-parent: Ioffe Institute
-topics: Sao neutron, plasma đặc, vũ trụ học sơ khai và hằng số cơ bản, hoá học thiên văn, pulsar.
-url: https://www.ioffe.ru/astro/DTA/
-src: https://www.ioffe.ru/astro/DTA/staff.html
-pp: Trưởng bộ phận; nghiên cứu viên chính | A. V. Ivanchik
-pp: Nghiên cứu viên chính / cao cấp | A. Y. Potekhin; D. G. Yakovlev; A. D. Kaminker; S. A. Levshakov; V. A. Urpin; D. A. Baiko; D. P. Barsukov; A. I. Chugunov; M. E. Gusakov; K. P. Levenfish; D. D. Ofengeim; D. A. Shalybkov; P. S. Shternin
-pp: Nghiên cứu viên | S. A. Balashev; O. A. Goglichidze; E. M. Kantor; A. A. Kozhberov; A. I. Ryabinkov
-pp: Nghiên cứu viên trẻ (junior research scientist) | A. N. Fursov; D. N. Kosenko; K. Y. Kraav; O. A. Kurichin; I. D. Markozov; L. A. Shleiger; K. N. Telikova; J. S. Vorotyntseva; V. Y. Yurchenko; N. A. Zemlyakov
-pp: Trợ lý nghiên cứu (research assistant) | Ya. O. Ananyev; P. A. Kislitsyn; A. A. Shchepkin
-xx: Thành viên liên kết (Department of Mathematical Physics) | D. M. Beronya; A. V. Bobakov; A. A. Danilenko; A. V. Karpova; A. S. Tanashkin; D. A. Zyuzin
-
-@inst Saint Petersburg State University — Department of Astronomy
-city: spb
-type: university
-url: https://english.spbu.ru/
-research: Cơ học thiên thể, vật lý thiên văn, động lực học thiên hà, thiên văn vô tuyến; đào tạo cử nhân – tiến sĩ thiên văn.
-coverage: partial
-structure: 
-structureUrl: https://english.spbu.ru/
-scope: Trang tiếng Anh cũ của bộ môn; có thể đã lỗi thời. Chưa có bộ môn Vật lý thiên văn và Cơ học thiên thể.
-
-#unit Department of Astronomy (Faculty of Mathematics and Mechanics)
-parent: Saint Petersburg State University
-topics: Đo sao (astrometry), cơ sở dữ liệu thiên văn, phân tích chuỗi thời gian.
-url: https://math.spbu.ru/en/chairs/dep19.html
-src: https://math.spbu.ru/en/chairs/dep19.html
-pp: Trưởng bộ môn; giáo sư | V. V. Vityasev
-pp: Giáo sư | A. A. Nikitin; V. F. Osipov
-pp: Phó giáo sư (associate professor) | A. G. Gubanov; I. S. Guseva; V. I. Kiyaev; E. N. Kopatskaya; M. P. Mishchenko; A. S. Tsvetkov
-pp: Giảng viên (assistant) | S. D. Petrov; O. A. Titov
-
-@inst Institute of Applied Astronomy of the Russian Academy of Sciences (IAA RAS)
-city: spb
-type: institute
-url: https://iaaras.ru/
-research: Lịch thiên văn, đo sao vô tuyến, mạng VLBI Quasar.
-coverage: partial
-structure: 
-structureUrl: https://iaaras.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
-
-@inst Special Astrophysical Observatory of the Russian Academy of Sciences (SAO RAS)
-city: arkhyz
-type: institute
-url: https://www.sao.ru/
-research: Kính quang học 6 m BTA và kính vô tuyến RATAN-600: thiên hà, AGN, sao, thiên văn vô tuyến.
-coverage: partial
-structure: 
-structureUrl: https://www.sao.ru/
-scope: Mới có 3 phòng thí nghiệm có trang danh sách người (11/2026); SAO có hơn 100 nhà nghiên cứu.
-
-#unit Laboratory of Spectroscopy and Photometry of Extragalactic Objects
-parent: Special Astrophysical Observatory
-topics: Phổ và trắc quang thiên hà, AGN, khí ion hoá; thiết bị SCORPIO trên kính 6 m.
-url: https://www.sao.ru/hq/lsfvo
-src: https://www.sao.ru/hq/lsfvo
-pp: Trưởng phòng thí nghiệm | A. V. Moiseev
-pp: Nghiên cứu viên | A. N. Burenkov; S. N. Dodonov; S. S. Kotov; E. A. Malygin; D. V. Oparin; A. A. Smirnova; R. I. Uklein
-pp: Kỹ sư | V. R. Amirkhanyan; E. G. Chmyreva; A. E. Perepelicin
-pp: Nghiên cứu sinh | Arina Arshinova; Sirazieva
-pp: Thực tập sinh nghiên cứu | Yu. A. Galata; A. D. Yarovova
-
-#unit AstroLab — Astrospectroscopy Laboratory
-parent: Special Astrophysical Observatory
-topics: Quang phổ sao độ phân giải cao, sao tiến hóa, thiết bị phổ.
-url: https://www.sao.ru/hq/ssl/
-src: https://www.sao.ru/hq/ssl/we.html
-pp: Nghiên cứu viên chính | Valentina Klochkova; Vladimir Panchuk
-pp: Nghiên cứu viên | Maksim Yushkin; Nonna Tavolganskaya
-pp: Thực tập sinh nghiên cứu | Ekaterina Islentieva; Gleb Zhuklevich
-
-#unit Group of Relativistic Astrophysics
-parent: Special Astrophysical Observatory
-topics: Quan sát độ phân giải thời gian cao, vật thể tương đối tính, sự kiện tạm thời (kính robot Mini-MegaTORTORA).
-url: https://www.sao.ru/lynx/en/
-src: https://www.sao.ru/lynx/en/staff
-pp: Trưởng nhóm | Grigory Beskin
-pp: Nghiên cứu viên cao cấp | Vladimir Plokhotnichenko; Sergey Karpov; Vladimir Sokolov
-pp: Kỹ sư | Tatiana Sokolova; Tatiana Tupolova
-
-@inst Kazan Federal University — Engelhardt Astronomical Observatory
-city: kazan
-type: university
-url: https://kpfu.ru/
-research: Thiên văn và trắc địa vũ trụ: sao, thiên hà, quan sát vật thể gần Trái Đất, vật lý Mặt Trời.
-coverage: partial
-structure: 
-structureUrl: https://kpfu.ru/
-scope: Tên theo hướng nghiên cứu trên trang bộ môn; trang không ghi chức danh.
-
-#unit Department of Astronomy and Space Geodesy
-parent: Kazan Federal University
-topics: Đo sao, sao chổi–sao băng, trắc địa Mặt Trăng, sao đôi gần, khí quyển sao non-LTE, thiên văn ngoài thiên hà, kính RTT150.
-url: https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
-src: https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
-pp: Trưởng bộ môn | I. F. Bikmaev
-pp: Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | A. I. Nefedyeva; V. V. Lapaeva; R. I. Gumerov; O. I. Belkovich; V. V. Andreev; E. D. Kondratyeva; M. G. Ishmukhametova; Yu. A. Nefedyev; N. G. Rizvanov; M. I. Shpekin; N. K. Petrova; G. V. Zhukov; R. Ya. Zhuchkov; V. V. Shimanskiy; V. F. Suleimanov; N. A. Sakhibullin; N. N. Shimanskaya; D. Ivanova; A. I. Galeev
-
-@inst Ural Federal University — Kourovka Astronomical Observatory
-city: yekaterinburg
-type: university
-url: https://urfu.ru/
-research: Sao biến quang, cụm sao, thiên văn hoá học, khảo sát quang học.
-coverage: partial
-structure: 
-structureUrl: https://urfu.ru/
-scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
-
+#unit Thành viên Hội đồng khoa học
+kind: Nhóm nghiên cứu
+parent: Lebedev Physical Institute
+topics: Trung tâm Vũ trụ–Thiên văn của FIAN gồm ba bộ phận: chi nhánh Moskva, Đài thiên văn vô tuyến Pushchino và Kalyazin; trọng tâm là vật lý thiên văn, gồm cả vũ trụ học.
+url: https://www.asc.rssi.ru/
+src: https://tass.com/science/2114541
+p: Alexei Valer'evich Alakoz | Thành viên Hội đồng khoa học ASC | https://tass.com/science/2114541
+p: Igor Vladimirovich Chashei | Thành viên Hội đồng khoa học ASC | https://tass.com/science/2114541
+p: Roman Alekseevich Chernii | Thành viên Hội đồng khoa học ASC | https://tass.com/science/2114541
 
 @inst Moscow Institute of Physics and Technology (MIPT) — Laboratory of Relativistic Astrophysics
 city: moscow
@@ -221,12 +206,292 @@ structureUrl: https://rellab.mipt.ru/en/staff
 scope: Toàn bộ nhân sự phòng thí nghiệm theo trang Staff (11/2026).
 
 #unit Laboratory of Relativistic Astrophysics
+kind: Nhóm nghiên cứu
 parent: Moscow Institute of Physics and Technology
 topics: Tia tương đối tính AGN, pulsar, VLBI.
 url: https://rellab.mipt.ru/en/
 src: https://rellab.mipt.ru/en/staff
-pp: Trưởng nhóm; nghiên cứu viên chính | Elena E. Nokhrina
-pp: Nghiên cứu viên chính / cao cấp | Vasily S. Beskin; Ilya N. Pashchenko
-pp: Nghiên cứu viên | Alexander V. Popkov
-pp: Nghiên cứu viên trẻ (junior researcher) | Timur I. Khalilov
-pp: Trợ lý phòng thí nghiệm (kỹ thuật) | Arseny Y. Istomin; Fedor A. Kniazev; Vladimir V. Voloshinov; Svetlana V. Kapuntsova
+p: Elena E. Nokhrina | Trưởng nhóm; nghiên cứu viên chính | https://rellab.mipt.ru/en/staff
+p: Vasily S. Beskin | Nghiên cứu viên chính / cao cấp | https://rellab.mipt.ru/en/staff
+p: Ilya N. Pashchenko | Nghiên cứu viên chính / cao cấp | https://rellab.mipt.ru/en/staff
+p: Alexander V. Popkov | Nghiên cứu viên | https://rellab.mipt.ru/en/staff
+p: Timur I. Khalilov | Nghiên cứu viên trẻ (junior researcher) | https://rellab.mipt.ru/en/staff
+p: Arseny Y. Istomin | Trợ lý phòng thí nghiệm (kỹ thuật) | https://rellab.mipt.ru/en/staff
+p: Fedor A. Kniazev | Trợ lý phòng thí nghiệm (kỹ thuật) | https://rellab.mipt.ru/en/staff
+p: Vladimir V. Voloshinov | Trợ lý phòng thí nghiệm (kỹ thuật) | https://rellab.mipt.ru/en/staff
+p: Svetlana V. Kapuntsova | Trợ lý phòng thí nghiệm (kỹ thuật) | https://rellab.mipt.ru/en/staff
+
+@inst Central (Pulkovo) Astronomical Observatory of the Russian Academy of Sciences
+city: spb
+type: institute
+url: http://www.gaoran.ru/
+research: Đo sao, cơ học thiên thể, vật lý Mặt Trời, sao đôi, thiên văn vô tuyến.
+coverage: leaders
+structure: 
+structureUrl: http://www.gaoran.ru/
+scope: Giám đốc theo bài của Bộ Giáo dục và Khoa học Nga (không ghi ngày); trưởng phòng theo Delovoy Peterburg (2017).
+
+#unit Giám đốc và trưởng phòng
+kind: Nhóm nghiên cứu
+parent: Central (Pulkovo)
+topics: Đài thiên văn chính của Viện Hàn lâm Nga trên đồi Pulkovo (cách trung tâm Sankt-Peterburg 19 km): đo sao học, xuất bản "Dữ liệu Mặt Trời"; chi nhánh Trạm núi Kislovodsk; khoảng 320 nhân viên (2017).
+url: http://www.gaoran.ru/
+src: https://bigenc.ru/c/glavnaia-astronomicheskaia-observatoriia-ran-201ea2
+p: Nazar Ikhsanov | Giám đốc | https://bigenc.ru/c/glavnaia-astronomicheskaia-observatoriia-ran-201ea2
+p: Elena Roshchina | Trưởng phòng thí nghiệm Đo sao học và Thiên văn sao (2017) | https://bigenc.ru/c/glavnaia-astronomicheskaia-observatoriia-ran-201ea2
+
+@inst Ioffe Institute — Astrophysics Division
+city: spb
+type: institute
+url: https://www.ioffe.ru/
+research: Vật lý thiên văn lý thuyết: sao neutron, vật lý thiên văn năng lượng cao, tia vũ trụ, plasma Mặt Trời; thiết bị tia gamma (Konus-Wind).
+coverage: full
+structure: 
+structureUrl: https://www.ioffe.ru/
+scope: Mới thêm cơ quan (11/2026); chưa lấy danh sách người.
+
+#unit Department of Theoretical Astrophysics
+kind: Nhóm nghiên cứu
+parent: Ioffe Institute
+topics: Sao neutron, plasma đặc, vũ trụ học sơ khai và hằng số cơ bản, hoá học thiên văn, pulsar.
+url: https://www.ioffe.ru/astro/DTA/
+src: https://www.ioffe.ru/astro/DTA/staff.html
+p: A. V. Ivanchik | Trưởng bộ phận; nghiên cứu viên chính | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. Y. Potekhin | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: D. G. Yakovlev | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. D. Kaminker | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: S. A. Levshakov | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: V. A. Urpin | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: D. A. Baiko | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: D. P. Barsukov | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. I. Chugunov | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: M. E. Gusakov | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: K. P. Levenfish | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: D. D. Ofengeim | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: D. A. Shalybkov | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: P. S. Shternin | Nghiên cứu viên chính / cao cấp | https://www.ioffe.ru/astro/DTA/staff.html
+p: S. A. Balashev | Nghiên cứu viên | https://www.ioffe.ru/astro/DTA/staff.html
+p: O. A. Goglichidze | Nghiên cứu viên | https://www.ioffe.ru/astro/DTA/staff.html
+p: E. M. Kantor | Nghiên cứu viên | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. A. Kozhberov | Nghiên cứu viên | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. I. Ryabinkov | Nghiên cứu viên | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. N. Fursov | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: D. N. Kosenko | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: K. Y. Kraav | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: O. A. Kurichin | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: I. D. Markozov | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: L. A. Shleiger | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: K. N. Telikova | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: J. S. Vorotyntseva | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: V. Y. Yurchenko | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: N. A. Zemlyakov | Nghiên cứu viên trẻ (junior research scientist) | https://www.ioffe.ru/astro/DTA/staff.html
+p: Ya. O. Ananyev | Trợ lý nghiên cứu (research assistant) | https://www.ioffe.ru/astro/DTA/staff.html
+p: P. A. Kislitsyn | Trợ lý nghiên cứu (research assistant) | https://www.ioffe.ru/astro/DTA/staff.html
+p: A. A. Shchepkin | Trợ lý nghiên cứu (research assistant) | https://www.ioffe.ru/astro/DTA/staff.html
+x: D. M. Beronya | Thành viên liên kết (Department of Mathematical Physics) | https://www.ioffe.ru/astro/DTA/staff.html
+x: A. V. Bobakov | Thành viên liên kết (Department of Mathematical Physics) | https://www.ioffe.ru/astro/DTA/staff.html
+x: A. A. Danilenko | Thành viên liên kết (Department of Mathematical Physics) | https://www.ioffe.ru/astro/DTA/staff.html
+x: A. V. Karpova | Thành viên liên kết (Department of Mathematical Physics) | https://www.ioffe.ru/astro/DTA/staff.html
+x: A. S. Tanashkin | Thành viên liên kết (Department of Mathematical Physics) | https://www.ioffe.ru/astro/DTA/staff.html
+x: D. A. Zyuzin | Thành viên liên kết (Department of Mathematical Physics) | https://www.ioffe.ru/astro/DTA/staff.html
+
+@inst Saint Petersburg State University — Department of Astronomy
+city: spb
+type: university
+url: https://english.spbu.ru/
+research: Cơ học thiên thể, vật lý thiên văn, động lực học thiên hà, thiên văn vô tuyến; đào tạo cử nhân – tiến sĩ thiên văn.
+coverage: partial
+structure: 
+structureUrl: https://english.spbu.ru/
+scope: Trang tiếng Anh cũ của bộ môn; có thể đã lỗi thời. Chưa có bộ môn Vật lý thiên văn và Cơ học thiên thể.
+
+#unit Department of Astronomy (Faculty of Mathematics and Mechanics)
+kind: Nhóm nghiên cứu
+parent: Saint Petersburg State University
+topics: Đo sao (astrometry), cơ sở dữ liệu thiên văn, phân tích chuỗi thời gian.
+url: https://math.spbu.ru/en/chairs/dep19.html
+src: https://math.spbu.ru/en/chairs/dep19.html
+p: V. V. Vityasev | Trưởng bộ môn; giáo sư | https://math.spbu.ru/en/chairs/dep19.html
+p: A. A. Nikitin | Giáo sư | https://math.spbu.ru/en/chairs/dep19.html
+p: V. F. Osipov | Giáo sư | https://math.spbu.ru/en/chairs/dep19.html
+p: A. G. Gubanov | Phó giáo sư (associate professor) | https://math.spbu.ru/en/chairs/dep19.html
+p: I. S. Guseva | Phó giáo sư (associate professor) | https://math.spbu.ru/en/chairs/dep19.html
+p: V. I. Kiyaev | Phó giáo sư (associate professor) | https://math.spbu.ru/en/chairs/dep19.html
+p: E. N. Kopatskaya | Phó giáo sư (associate professor) | https://math.spbu.ru/en/chairs/dep19.html
+p: M. P. Mishchenko | Phó giáo sư (associate professor) | https://math.spbu.ru/en/chairs/dep19.html
+p: A. S. Tsvetkov | Phó giáo sư (associate professor) | https://math.spbu.ru/en/chairs/dep19.html
+p: S. D. Petrov | Giảng viên (assistant) | https://math.spbu.ru/en/chairs/dep19.html
+p: O. A. Titov | Giảng viên (assistant) | https://math.spbu.ru/en/chairs/dep19.html
+
+@inst Institute of Applied Astronomy of the Russian Academy of Sciences (IAA RAS)
+city: spb
+type: institute
+url: https://iaaras.ru/
+research: Lịch thiên văn, đo sao vô tuyến, mạng VLBI Quasar.
+coverage: leaders
+structure: 
+structureUrl: https://iaaras.ru/
+scope: Theo Wikipedia tiếng Anh (danh sách giám đốc).
+
+#unit Giám đốc
+kind: Nhóm nghiên cứu
+parent: Institute of Applied Astronomy
+topics: Viện Thiên văn Ứng dụng (lập 1987, khoảng 300 người): thiên văn lịch thiên thể, cơ học thiên thể, thiên văn vô tuyến và giao thoa vô tuyến, trắc địa vũ trụ, hệ tọa độ–thời gian.
+url: https://iaaras.ru/
+src: https://iaaras.ru/media/docs/smu/report_2025.doc
+p: Dmitry Viktorovich Ivanov | Giám đốc (từ 2017) | https://iaaras.ru/media/docs/smu/report_2025.doc
+p: Alexander Vasilievich Ipatov | Cựu giám đốc (2011–2017) | https://iaaras.ru/media/docs/smu/report_2025.doc
+p: Andrey Mikhailovich Finkelstein | Cựu giám đốc (1988–2011) | https://iaaras.ru/media/docs/smu/report_2025.doc
+
+@inst Special Astrophysical Observatory of the Russian Academy of Sciences (SAO RAS)
+city: arkhyz
+type: institute
+url: https://www.sao.ru/
+research: Kính quang học 6 m BTA và kính vô tuyến RATAN-600: thiên hà, AGN, sao, thiên văn vô tuyến.
+coverage: partial
+structure: 
+structureUrl: https://www.sao.ru/
+scope: Mới có 3 phòng thí nghiệm có trang danh sách người (11/2026); SAO có hơn 100 nhà nghiên cứu.
+
+#unit Laboratory of Spectroscopy and Photometry of Extragalactic Objects
+kind: Nhóm nghiên cứu
+parent: Special Astrophysical Observatory
+topics: Phổ và trắc quang thiên hà, AGN, khí ion hoá; thiết bị SCORPIO trên kính 6 m.
+url: https://www.sao.ru/hq/lsfvo
+src: https://www.sao.ru/hq/lsfvo
+p: A. V. Moiseev | Trưởng phòng thí nghiệm | https://www.sao.ru/hq/lsfvo
+p: A. N. Burenkov | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: S. N. Dodonov | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: S. S. Kotov | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: E. A. Malygin | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: D. V. Oparin | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: A. A. Smirnova | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: R. I. Uklein | Nghiên cứu viên | https://www.sao.ru/hq/lsfvo
+p: V. R. Amirkhanyan | Kỹ sư | https://www.sao.ru/hq/lsfvo
+p: E. G. Chmyreva | Kỹ sư | https://www.sao.ru/hq/lsfvo
+p: A. E. Perepelicin | Kỹ sư | https://www.sao.ru/hq/lsfvo
+p: Arina Arshinova | Nghiên cứu sinh | https://www.sao.ru/hq/lsfvo
+p: Sirazieva | Nghiên cứu sinh | https://www.sao.ru/hq/lsfvo
+p: Yu. A. Galata | Thực tập sinh nghiên cứu | https://www.sao.ru/hq/lsfvo
+p: A. D. Yarovova | Thực tập sinh nghiên cứu | https://www.sao.ru/hq/lsfvo
+
+#unit AstroLab — Astrospectroscopy Laboratory
+kind: Nhóm nghiên cứu
+parent: Special Astrophysical Observatory
+topics: Quang phổ sao độ phân giải cao, sao tiến hóa, thiết bị phổ.
+url: https://www.sao.ru/hq/ssl/
+src: https://www.sao.ru/hq/ssl/we.html
+p: Valentina Klochkova | Nghiên cứu viên chính | https://www.sao.ru/hq/ssl/we.html
+p: Vladimir Panchuk | Nghiên cứu viên chính | https://www.sao.ru/hq/ssl/we.html
+p: Maksim Yushkin | Nghiên cứu viên | https://www.sao.ru/hq/ssl/we.html
+p: Nonna Tavolganskaya | Nghiên cứu viên | https://www.sao.ru/hq/ssl/we.html
+p: Ekaterina Islentieva | Thực tập sinh nghiên cứu | https://www.sao.ru/hq/ssl/we.html
+p: Gleb Zhuklevich | Thực tập sinh nghiên cứu | https://www.sao.ru/hq/ssl/we.html
+
+#unit Group of Relativistic Astrophysics
+kind: Nhóm nghiên cứu
+parent: Special Astrophysical Observatory
+topics: Quan sát độ phân giải thời gian cao, vật thể tương đối tính, sự kiện tạm thời (kính robot Mini-MegaTORTORA).
+url: https://www.sao.ru/lynx/en/
+src: https://www.sao.ru/lynx/en/staff
+p: Grigory Beskin | Trưởng nhóm | https://www.sao.ru/lynx/en/staff
+p: Vladimir Plokhotnichenko | Nghiên cứu viên cao cấp | https://www.sao.ru/lynx/en/staff
+p: Sergey Karpov | Nghiên cứu viên cao cấp | https://www.sao.ru/lynx/en/staff
+p: Vladimir Sokolov | Nghiên cứu viên cao cấp | https://www.sao.ru/lynx/en/staff
+p: Tatiana Sokolova | Kỹ sư | https://www.sao.ru/lynx/en/staff
+p: Tatiana Tupolova | Kỹ sư | https://www.sao.ru/lynx/en/staff
+
+@inst Kazan Federal University — Engelhardt Astronomical Observatory
+city: kazan
+type: university
+url: https://kpfu.ru/
+research: Thiên văn và trắc địa vũ trụ: sao, thiên hà, quan sát vật thể gần Trái Đất, vật lý Mặt Trời.
+coverage: partial
+structure: 
+structureUrl: https://kpfu.ru/
+scope: Tên theo hướng nghiên cứu trên trang bộ môn; trang không ghi chức danh.
+
+#unit Department of Astronomy and Space Geodesy
+kind: Nhóm nghiên cứu
+parent: Kazan Federal University
+topics: Đo sao, sao chổi–sao băng, trắc địa Mặt Trăng, sao đôi gần, khí quyển sao non-LTE, thiên văn ngoài thiên hà, kính RTT150.
+url: https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+src: https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: I. F. Bikmaev | Trưởng bộ môn | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: A. I. Nefedyeva | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: V. V. Lapaeva | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: R. I. Gumerov | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: O. I. Belkovich | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: V. V. Andreev | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: E. D. Kondratyeva | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: M. G. Ishmukhametova | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: Yu. A. Nefedyev | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: N. G. Rizvanov | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: M. I. Shpekin | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: N. K. Petrova | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: G. V. Zhukov | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: R. Ya. Zhuchkov | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: V. V. Shimanskiy | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: V. F. Suleimanov | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: N. A. Sakhibullin | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: N. N. Shimanskaya | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: D. Ivanova | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+p: A. I. Galeev | Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu) | https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy
+
+@inst Ural Federal University — Kourovka Astronomical Observatory
+city: yekaterinburg
+type: university
+url: https://urfu.ru/
+research: Sao biến quang, cụm sao, thiên văn hoá học, khảo sát quang học.
+coverage: limited
+structure: 
+structureUrl: https://urfu.ru/
+scope: Trang UrFU ghi P.E. Zakharova là giám đốc đài nhưng không ghi thời điểm.
+
+#unit Người được nêu tên
+kind: Nhóm nghiên cứu
+parent: Ural Federal University
+topics: Đài Kourovka mang tên K. A. Barkhatova (lập 1965, cách Yekaterinburg 85 km): đài thiên văn cực đông của châu Âu; quan sát cụm sao, Mặt Trời, sao chổi, hành tinh, vùng hình thành sao, ngoại hành tinh; kính robot RoboPhot 60 cm.
+url: https://urfu.ru/
+src: https://astro.insma.urfu.ru/sites/default/files/school/y2015/Abstract_2015.pdf
+p: P.E. Zakharova | Giám đốc đài (theo trang UrFU, không ghi năm) | https://astro.insma.urfu.ru/sites/default/files/school/y2015/Abstract_2015.pdf
+p: E. D. Kuznetsov | Chưa rõ — ban biên tập hội nghị "Vật lý Vũ trụ" (2015) | https://astro.insma.urfu.ru/sites/default/files/school/y2015/Abstract_2015.pdf
+p: A. M. Sobolev | Chưa rõ — ban biên tập hội nghị "Vật lý Vũ trụ" (2015) | https://astro.insma.urfu.ru/sites/default/files/school/y2015/Abstract_2015.pdf
+p: S. V. Salii | Chưa rõ — ban biên tập hội nghị "Vật lý Vũ trụ" (2015) | https://astro.insma.urfu.ru/sites/default/files/school/y2015/Abstract_2015.pdf
+
+@inst IZMIRAN — Pushkov Institute of Terrestrial Magnetism, Ionosphere and Radio Wave Propagation
+city: troitsk
+type: institute
+url: https://www.izmiran.ru
+research: Vật lý Mặt Trời, thời tiết không gian, tia vũ trụ.
+coverage: leaders
+structure: 
+structureUrl: https://www.izmiran.ru
+scope: Theo CV trên trang IZMIRAN; chưa xác nhận năm 2026.
+
+#unit Giám đốc
+kind: Nhóm nghiên cứu
+parent: IZMIRAN
+topics: Viện Từ trường Trái Đất, Tầng điện ly và Truyền sóng vô tuyến (lập 1939): vật lý Mặt Trời, vật lý Mặt Trời–Trái Đất; các chương trình vệ tinh CORONAS, Kompas.
+url: https://www.izmiran.ru
+src: https://ufn.ru/en/authors/1620/kuznetsov-vladimir-d/
+p: Vladimir D. Kuznetsov | Giám đốc (từ 2004) | https://ufn.ru/en/authors/1620/kuznetsov-vladimir-d/
+
+@inst Institute for Nuclear Research of the Russian Academy of Sciences (INR RAS)
+city: troitsk
+type: institute
+url: https://www.inr.ru/
+research: Vật lý thiên văn hạt: kính neutrino Baikal-GVD, Đài quan sát neutrino Baksan, tia vũ trụ, vũ trụ học lý thuyết.
+coverage: leaders
+structure: 
+structureUrl: https://www.inr.ru/
+scope: Theo ban tổ chức hội nghị trên Uspekhi Fizicheskikh Nauk (02/2025).
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: Institute for Nuclear Research
+topics: Viện Nghiên cứu Hạt nhân (lập 24/12/1970, Troitsk): vật lý neutrino, vật lý thiên văn hạt và tia vũ trụ, vũ trụ học, vật lý năng lượng cao.
+url: https://www.inr.ru/
+src: https://en.wikipedia.org/wiki/Institute_for_Nuclear_Research
+p: Maxim V. Libanov | Giám đốc; viện sĩ thông tấn RAN | https://en.wikipedia.org/wiki/Institute_for_Nuclear_Research
+p: Grigory I. Rubtsov | Phó giám đốc phụ trách nghiên cứu; giáo sư RAN | https://en.wikipedia.org/wiki/Institute_for_Nuclear_Research

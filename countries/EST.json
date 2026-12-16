@@ -13,11 +13,49 @@
      "type": "institute",
      "research": "Vũ trụ học, vật chất tối, sóng hấp dẫn.",
      "url": "https://kbfi.ee",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://kbfi.ee",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang phòng thí nghiệm NICPB/KBFI (2026).",
+     "units": [
+      {
+       "name": "Trưởng phòng và nghiên cứu viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NICPB",
+       "topics": "Phòng Vật lý năng lượng cao và tính toán: phân tích dữ liệu CMS, sóng hấp dẫn, vũ trụ học, hấp dẫn, lý thuyết hạt; trung tâm xuất sắc \"Nền tảng của Vũ trụ\" cùng Đại học Tartu và TalTech.",
+       "url": "https://kbfi.ee",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martti Raidal",
+          "role": "Trưởng phòng",
+          "url": "https://hep.kbfi.ee"
+         },
+         {
+          "name": "Kristjan Kannike",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://hep.kbfi.ee"
+         },
+         {
+          "name": "Luca Marzola",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://hep.kbfi.ee"
+         },
+         {
+          "name": "Enrico Nardi",
+          "role": "Chưa rõ — nhà nghiên cứu lý thuyết hạt",
+          "url": "https://hep.kbfi.ee"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hep.kbfi.ee"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

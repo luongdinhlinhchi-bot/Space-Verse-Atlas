@@ -1,0 +1,445 @@
+@city heidelberg | Heidelberg | 8.69, 49.4
+@city berlin | Berlin | 13.4, 52.52 | 10.0, -24.0
+@city frankfurt | Frankfurt am Main | 8.68, 50.11 | 10.0, -22.0
+@city erlangen | Erlangen | 11.0, 49.59
+@city karlsruhe | Karlsruhe | 8.42, 49.1
+@city aachen | Aachen | 6.08, 50.78
+@city wuppertal | Wuppertal | 7.15, 51.25
+@city siegen | Siegen | 8.03, 50.88
+@city muenster | Münster | 7.63, 51.96
+@city bremen | Bremen | 8.81, 53.08
+@city essen | Duisburg-Essen | 6.9, 51.45
+@city garching | Garching | 11.65, 48.25
+@city darmstadt | Darmstadt | 8.65, 49.87
+
+@inst Heidelberger Institut für Theoretische Studien (HITS)
+city: heidelberg
+type: institute
+url: https://www.h-its.org/
+research: Viện nghiên cứu phi lợi nhuận: nhóm vật lý thiên văn lý thuyết và tính toán (TAP, PSO, AIN) về sao, siêu tân tinh, thiên hà, mô phỏng vũ trụ.
+coverage: leaders
+structure: 
+structureUrl: https://www.h-its.org/
+scope: Theo tin HITS (01/2025) và trang ban lãnh đạo.
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: Heidelberger Institut
+topics: Viện nghiên cứu lý thuyết tư nhân phi lợi nhuận (lập 2010, Quỹ Klaus Tschira).
+url: https://www.h-its.org/
+src: https://www.h-its.org/institute/management/
+p: Kai Polsterer | Giám đốc khoa học (2025–2027) | https://www.h-its.org/institute/management/
+p: Rebecca Wade | Phó giám đốc khoa học | https://www.h-its.org/institute/management/
+p: Gesa Schönberger | Giám đốc điều hành | https://www.h-its.org/institute/management/
+
+@inst Freie Universität Berlin — Planetologie und Fernerkundung
+city: berlin
+type: university
+url: https://www.geo.fu-berlin.de
+research: Hành tinh học, viễn thám (camera HRSC trên Mars Express).
+coverage: leaders
+structure: 
+structureUrl: https://www.geo.fu-berlin.de
+scope: Theo trang chuyên gia FU Berlin và trang nhân sự; không thấy tên trưởng bộ môn.
+
+#unit Giáo sư
+kind: Nhóm nghiên cứu
+parent: Freie Universität Berlin
+topics: Hành tinh học và viễn thám: phân tích ảnh camera HRSC (Mars Express), địa chất và địa vật lý hành tinh, va chạm thiên thạch.
+url: https://www.geo.fu-berlin.de
+src: https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html
+p: Frank Postberg | Giáo sư Khoa học hành tinh | https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html
+p: Heike Rauer | Giáo sư Địa vật lý hành tinh (kiêm DLR) | https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html
+p: Ralf Jaumann | Giáo sư danh dự | https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html
+p: Kai Wünnemann | Giáo sư Địa chất (va chạm thiên thạch) | https://www.tagesspiegel.de/in-3d-und-farbe-warum-das-neue-mars-bildmosaik-so-besonders-ist-10126585.html
+
+@inst FIAS — Frankfurt Institute for Advanced Studies
+city: frankfurt
+type: institute
+url: https://fias.institute
+research: Vật lý thiên văn hạt nhân lý thuyết, sáp nhập sao neutron.
+coverage: leaders
+structure: 
+structureUrl: https://fias.institute
+scope: Theo tin Đại học Frankfurt; giám đốc trước là Eckhard Elsen (2022–04/2025).
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: FIAS
+topics: Viện nghiên cứu lý thuyết liên ngành (sinh học, hóa học, khoa học thần kinh, vật lý, toán, tin học).
+url: https://fias.institute
+src: https://en.wikipedia.org/wiki/Frankfurt_Institute_for_Advanced_Studies
+p: Jan Wörner | Giám đốc khoa học; cựu Tổng giám đốc ESA (2015–2021) | https://en.wikipedia.org/wiki/Frankfurt_Institute_for_Advanced_Studies
+
+@inst Friedrich-Alexander-Universität Erlangen-Nürnberg — Erlangen Centre for Astroparticle Physics (ECAP)
+city: erlangen
+type: university
+url: https://ecap.nat.fau.de
+research: Neutrino thiên văn (KM3NeT), thiên văn gamma (H.E.S.S., CTAO), sóng hấp dẫn.
+coverage: leaders
+structure: 
+structureUrl: https://ecap.nat.fau.de
+scope: Theo trang các nhóm nghiên cứu ECAP; trang chỉ ghi họ của một số giáo sư.
+
+#unit Giáo sư trưởng nhóm
+kind: Nhóm nghiên cứu
+parent: Friedrich-Alexander-Universität Erlangen
+topics: 10 giáo sư, hơn 150 nhà khoa học: thiên văn neutrino (KM3NeT, IceCube), tia X và gamma năng lượng rất cao (H.E.S.S., CTA), thiên văn quang học (Đài Remeis), hấp dẫn lượng tử.
+url: https://ecap.nat.fau.de
+src: https://ecap.nat.fau.de/?p=1149
+p: Heber | Giáo sư nhóm Thiên văn | https://ecap.nat.fau.de/?p=1149
+p: Sasaki | Giáo sư nhóm Thiên văn | https://ecap.nat.fau.de/?p=1149
+p: Wilms | Giáo sư nhóm Thiên văn | https://ecap.nat.fau.de/?p=1149
+p: Uli Katz | Giáo sư nhóm Vật lý hạt thiên văn | https://ecap.nat.fau.de/?p=1149
+p: Christopher van Eldik | Giáo sư nhóm Vật lý hạt thiên văn | https://ecap.nat.fau.de/?p=1149
+p: Funk | Giáo sư Vật lý thiên văn năng lượng cao | https://ecap.nat.fau.de/?p=1149
+p: Nelles | Giáo sư (phát hiện neutrino bằng sóng vô tuyến) | https://ecap.nat.fau.de/?p=1149
+p: Claudio Kopper | Giáo sư Vật lý hạt thiên văn thực nghiệm | https://ecap.nat.fau.de/?p=1149
+p: Thiemann | Giáo sư nhóm Hấp dẫn lượng tử | https://ecap.nat.fau.de/?p=1149
+p: Giesel | Giáo sư nhóm Hấp dẫn lượng tử | https://ecap.nat.fau.de/?p=1149
+p: Sahlmann | Giáo sư nhóm Hấp dẫn lượng tử | https://ecap.nat.fau.de/?p=1149
+
+@inst Karlsruher Institut für Technologie — Institut für Astroteilchenphysik (IAP)
+city: karlsruhe
+type: university
+url: https://www.iap.kit.edu
+research: Tia vũ trụ (Pierre Auger), khối lượng neutrino (KATRIN), thiên văn vô tuyến tia vũ trụ.
+coverage: leaders
+structure: 
+structureUrl: https://www.iap.kit.edu
+scope: Theo sơ đồ tổ chức IAP (03/2026); sơ đồ chỉ ghi chữ cái đầu tên với một số người.
+
+#unit Ban lãnh đạo viện và trưởng ban
+kind: Nhóm nghiên cứu
+parent: Karlsruher Institut für Technologie
+topics: Vật lý hạt thiên văn: KATRIN (khối lượng neutrino), Phòng thí nghiệm Triti Karlsruhe, Đài Pierre Auger, IceCube, vật chất tối, lý thuyết hạt thiên văn và vũ trụ học.
+url: https://www.iap.kit.edu
+src: https://www.iap.kit.edu/english/contacts_191.php
+p: Ralph Engel | Viện trưởng; trưởng ban Vũ trụ năng lượng cao | https://www.iap.kit.edu/english/contacts_191.php
+p: Kathrin Valerius | Phó viện trưởng; trưởng ban Vũ trụ năng lượng thấp | https://www.iap.kit.edu/english/contacts_191.php
+p: Thomas Schwetz-Mangold | Trưởng ban Lý thuyết hạt thiên văn và Vũ trụ học | https://www.iap.kit.edu/english/contacts_191.php
+p: A. Haungs | Trưởng nhóm Công nghệ tia vũ trụ | https://www.iap.kit.edu/english/contacts_191.php
+p: M. Roth | Trưởng dự án Pierre Auger | https://www.iap.kit.edu/english/contacts_191.php
+p: T. Huege | Trưởng nhóm Mô phỏng tia vũ trụ | https://www.iap.kit.edu/english/contacts_191.php
+p: F. Kahlhöfer | Trưởng nhóm Lý thuyết hạt và Tính toán | https://www.iap.kit.edu/english/contacts_191.php
+
+@inst RWTH Aachen — Physikalisches Institut III A/B (Astroteilchenphysik)
+city: aachen
+type: university
+url: https://www.physik.rwth-aachen.de
+research: Tia vũ trụ (Pierre Auger), IceCube, AMS-02.
+coverage: leaders
+structure: 
+structureUrl: https://www.physik.rwth-aachen.de
+scope: Theo danh bạ RWTH và trang cá nhân.
+
+#unit Giáo sư
+kind: Nhóm nghiên cứu
+parent: RWTH Aachen
+topics: Vật lý hạt thiên văn thực nghiệm (Đài Pierre Auger, Kính thiên văn Einstein) và lý thuyết hạt thiên văn và vũ trụ học.
+url: https://www.physik.rwth-aachen.de
+src: https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW
+p: Thomas Hebbeker | Giáo sư, Viện Vật lý III A (CMS, Auger, ET) | https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW
+p: Philipp Mertsch | Giáo sư Lý thuyết hạt thiên văn | https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW
+p: Julien Lesgourgues | Trưởng viện TTK (Lý thuyết hạt thiên văn và Vũ trụ học) | https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW
+p: Achim Stahl | Trưởng Viện Vật lý III B (Einstein Telescope, JUNO) | https://rwthcontacts.rwth-aachen.de/organization/ORG-95PPW
+
+@inst Bergische Universität Wuppertal — Astroteilchenphysik
+city: wuppertal
+type: university
+url: https://www.uni-wuppertal.de
+research: Tia vũ trụ năng lượng cực cao (Pierre Auger), IceCube.
+coverage: leaders
+structure: 
+structureUrl: https://www.uni-wuppertal.de
+scope: Theo tài liệu nhóm (12/2025) và trang nhân sự Wuppertal.
+
+#unit Trưởng nhóm và thành viên
+kind: Nhóm nghiên cứu
+parent: Bergische Universität Wuppertal
+topics: Khoảng 20 người: tia vũ trụ năng lượng cực cao (Đài Pierre Auger), neutrino (IceCube, KATRIN).
+url: https://www.uni-wuppertal.de
+src: https://at-web.physik.uni-wuppertal.de/~rautenbe/
+p: Karl-Heinz Kampert | Trưởng nhóm (Auger) | https://at-web.physik.uni-wuppertal.de/~rautenbe/
+p: Klaus Helbing | Giáo sư, trưởng nhóm Vật lý neutrino thực nghiệm | https://at-web.physik.uni-wuppertal.de/~rautenbe/
+p: Julian Rautenberg | Thành viên nhóm (Auger) | https://at-web.physik.uni-wuppertal.de/~rautenbe/
+
+@inst Universität Siegen — Experimentelle Astroteilchenphysik
+city: siegen
+type: university
+url: https://www.uni-siegen.de
+research: Thiên văn gamma (CTAO), neutrino.
+coverage: limited
+structure: 
+structureUrl: https://www.uni-siegen.de
+scope: Theo trang cá nhân; trang không liệt kê thành viên khác.
+
+#unit Trưởng nhóm
+kind: Nhóm nghiên cứu
+parent: Universität Siegen
+topics: Tia vũ trụ (Đài Pierre Auger) trong khoa vật lý hạt thực nghiệm.
+url: https://www.uni-siegen.de
+src: https://www.uni-siegen.de/en/news/new-funding-for-research-at-the-pierre-auger-observatory
+p: Markus Risse | Giáo sư, trưởng nhóm Vật lý hạt thiên văn | https://www.uni-siegen.de/en/news/new-funding-for-research-at-the-pierre-auger-observatory
+
+@inst Universität Münster — Institut für Theoretische Physik / Institut für Kernphysik (Kosmologie, Astroteilchen)
+city: muenster
+type: university
+url: https://www.uni-muenster.de
+research: Vũ trụ học, neutrino (KATRIN), vật chất tối (XENON).
+coverage: leaders
+structure: 
+structureUrl: https://www.uni-muenster.de
+scope: Theo trang các nhóm của Viện Vật lý hạt nhân và Viện Vật lý lý thuyết.
+
+#unit Trưởng nhóm
+kind: Nhóm nghiên cứu
+parent: Universität Münster
+topics: Thiên văn neutrino (IceCube), khối lượng neutrino và vật chất tối (KATRIN, XENON), vũ trụ học hạt và sóng hấp dẫn từ vũ trụ sơ khai.
+url: https://www.uni-muenster.de
+src: https://www.uni-muenster.de/Physik.TP/research/schmitz
+p: Alexander Kappes | Giáo sư, trưởng nhóm thiên văn neutrino | https://www.uni-muenster.de/Physik.TP/research/schmitz
+p: Christian Weinheimer | Giáo sư, trưởng nhóm KATRIN/XENON | https://www.uni-muenster.de/Physik.TP/research/schmitz
+p: Kai Schmitz | Trưởng nhóm Vũ trụ học hạt (từ 2022) | https://www.uni-muenster.de/Physik.TP/research/schmitz
+
+@inst ZARM — Zentrum für angewandte Raumfahrttechnologie und Mikrogravitation, Universität Bremen
+city: bremen
+type: university
+url: https://www.zarm.uni-bremen.de
+research: Vật lý hấp dẫn cơ bản trong không gian, công nghệ vũ trụ.
+coverage: leaders
+structure: 
+structureUrl: https://www.zarm.uni-bremen.de
+scope: Theo trang ban giám đốc ZARM.
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: ZARM
+topics: Công nghệ vũ trụ ứng dụng và vi trọng lực: tháp rơi Bremen, GraviTower, vệ tinh nhỏ, thám hiểm vũ trụ có người (cụm xuất sắc "The Martian Mindset").
+url: https://www.zarm.uni-bremen.de
+src: https://www.zarm.uni-bremen.de/en/about-us
+p: Marc Avila | Giám đốc (đồng lãnh đạo) | https://www.zarm.uni-bremen.de/en/about-us
+p: Katharina Brinkert | Giám đốc (đồng lãnh đạo) | https://www.zarm.uni-bremen.de/en/about-us
+p: Benny Rievers | Phó giám đốc; trưởng nhóm Vệ tinh nhỏ | https://www.zarm.uni-bremen.de/en/about-us
+p: Cyprien Verseux | Giáo sư (thám hiểm Sao Hỏa bền vững) | https://www.zarm.uni-bremen.de/en/about-us
+
+@inst Universität Duisburg-Essen — Experimentelle Astrophysik
+city: essen
+type: university
+url: https://www.uni-due.de
+research: Thí nghiệm hình thành hành tinh (bụi, va chạm hạt).
+coverage: leaders
+structure: 
+structureUrl: https://www.uni-due.de
+scope: Theo trang nhóm và tin Đại học Duisburg-Essen.
+
+#unit Trưởng nhóm
+kind: Nhóm nghiên cứu
+parent: Universität Duisburg-Essen
+topics: Vật lý thiên văn thực nghiệm trong phòng thí nghiệm (có thí nghiệm vi trọng lực); nhóm Emmy Noether về hóa học thiên văn và hình thành sao.
+url: https://www.uni-due.de
+src: https://www.uni-due.de/physik/newsarchiv2022.php
+p: Gerhard Wurm | Giáo sư, trưởng nhóm Vật lý thiên văn | https://www.uni-due.de/physik/newsarchiv2022.php
+p: Brandt Gaches | Trưởng nhóm Emmy Noether | https://www.uni-due.de/physik/newsarchiv2022.php
+
+@inst Max-Planck-Institut für Physik (Werner-Heisenberg-Institut)
+city: garching
+type: institute
+url: https://www.mpp.mpg.de
+research: Vật chất tối (CRESST), thiên văn gamma (MAGIC, CTAO), vũ trụ học.
+coverage: leaders
+structure: 
+structureUrl: https://www.mpp.mpg.de
+scope: Theo trang ban giám đốc MPP và tin của Hội Max Planck.
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: Max-Planck-Institut für Physik
+topics: Vật lý hạt cơ bản và hạt thiên văn lý thuyết và thực nghiệm (khoảng 330 người); thí nghiệm AWAKE, Belle II, LEGEND, MADMAX.
+url: https://www.mpp.mpg.de
+src: https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf
+p: Giulia Zanderighi | Giám đốc điều hành (Geschäftsführende Direktorin) | https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf
+p: Allen Caldwell | Giám đốc | https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf
+p: Gia Dvali | Giám đốc | https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf
+p: Lindley Winslow | Giám đốc (từ 07/2026) | https://www.mpp.mpg.de/fileadmin/user_upload/Stellenanzeigen_PDF-Dateien/Abteilungsleitung_Mechanik_08.2020final.pdf
+
+@inst ESO — European Southern Observatory (trụ sở Garching)
+city: garching
+type: institute
+url: https://www.eso.org/
+research: Tổ chức liên chính phủ vận hành VLT, VLTI, ALMA (đối tác), APEX và đang xây ELT. Tại Garching có các nhà thiên văn (ESO Faculty) nghiên cứu vũ trụ học, thiên hà, sao, hình thành sao – hành tinh; có chương trình ESO Studentship cho nghiên cứu sinh, ESO Fellowship và thực tập.
+coverage: full
+structure: Office for Science quản lý ESO Faculty, Fellow, Student và khách; nhà thiên văn kiêm nhiệm vận hành kính và phát triển thiết bị.
+structureUrl: https://eso.org/sci/activities/Science_in_GAR_and_SCL/ofs-garching.html
+scope: Toàn bộ danh sách nhà khoa học tại Garching trên trang Science in Garching (11/2026), gồm nhãn FACULTY / FELLOW / STUDENT / PENSIONER của ESO; nhân sự ở Chile không tính.
+
+#unit Nhà khoa học ESO tại Garching
+kind: Nhóm nghiên cứu
+parent: ESO Office for Science
+topics: Vũ trụ học và vũ trụ xa, thiên hà và AGN, Ngân Hà và nhóm Địa phương, sao, hình thành sao – hành tinh, thiết bị thiên văn.
+url: https://eso.org/sci/activities/garching.html
+src: https://eso.org/sci/activities/garching/personnel.html
+p: Lodovico Coccato | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Carlos De Breuck | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Eric Emsellem | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Olivier Hainaut | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Michael Hilker | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Valentin Ivanov | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Giacomo Beccari | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Harald Kuntschner | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Vincenzo Mainieri | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Maria Diaz Trigo | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Chiara Spiniello | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Anna Francesca Pala | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Ferdinando Patat | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Monika Petr-Gotzens | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Francesca Primas | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Suzanne Ramsay | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Marina Rejkuba | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Martino Romaniello | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Markus Schöller | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Ralf Siebenmorgen | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Jason Spyromilio | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Michael Sterzik | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Elena Valenti | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Mario van den Ancker | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Eelco van Kampen | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Joël Vernet | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Markus Wittkowski | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Martin Zwaan | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Evanthia Hatziminaoglou | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Henri Boffin | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Michele Cirasuolo | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Mariya Lyubenova | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Antoine Mérand | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Carlo Manara | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Anna Miotello | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Fernando Comerón | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Neil Matthew Phillips | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Celine Peroux | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Paola Popesso | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Gergely Popping | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Enrique Macias | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Paula Sánchez Sáez | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Annalisa De Cia | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Amelia Bayo | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Marta De Simone | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Ashley Barnes | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Katharina Immer | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Jens Kammerer | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Hannah Stacey | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Amit Vishwas | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Johan Olofsson | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Miguel Vioque | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Rob Ivison | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Jarle Brinchmann | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Stéphane Blondin | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Michaël Marsset | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Morten Andersen | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Francesco Belfiore | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Rosita Paladino | Nhà thiên văn ESO (Faculty) | https://eso.org/sci/activities/garching/personnel.html
+p: Hans-Ulrich Käufl | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Bruno Leibundgut | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Palle Møller | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Jeremy Walsh | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Sandro D'Odorico | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Roberto Gilmozzi | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Dietrich Baade | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Rein Warmels | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Paola Andreani | Đã nghỉ hưu (ESO pensioner) | https://eso.org/sci/activities/garching/personnel.html
+p: Labanya Kumar Guha | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Augusto Eduardo Lassen | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Romain Laugier | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Julien Wolf | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Dinko Milaković | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Caeley Pittman | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Viola Gelli | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Matthew Birney | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Stefanie Fijma | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Jochen Stadler | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Victoria Fawcett | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Payel Nandi | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Leonard Romano | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Lucie Rowland | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Emily Kerrison | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Hannah Bish | Nghiên cứu sau tiến sĩ (ESO Fellow) | https://eso.org/sci/activities/garching/personnel.html
+p: Ali Assadollah | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Francesco Maio | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Fernanda Muñoz-Olivares | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Lara Pietsch | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Lavinia Delfini | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: David Vizgan | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Anna Richterková | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Laslo Erik Ruhberg | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Cristine Koelln | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Sara Peluso | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Akshay Robert | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Caterina Bracci | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Bianca Moreschini | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Cynthia Feil | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Alexia Anguera Gonzalez | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Rebecca Szabo | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Konstantinos Bouvis | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Golta Safari | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Jose Antonio Alcolea López | Nghiên cứu sinh (ESO Studentship) | https://eso.org/sci/activities/garching/personnel.html
+p: Fabrizia Guglielmetti | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Florian Kerber | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Mark Neeser | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Daudi Mazengo | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Khushboo | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Sydney Vach | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Tamsyn O'Beirne | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Adam Rubin | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Lennart Boehm | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Thomas Vannieuwenhuyse | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Alejandra Melo | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Ilaria Marini | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Lukas Neumann | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Victoria Toptun | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Felipe Lohmann | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Lara Piscarreta | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Elena Viscardi | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Sreejita Das | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Giulia Ricciardi | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Hala Alqubelat | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Martyna Chruslinska | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Amelia Fraser-McKelvie | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Geza Csörnyei | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Juliana Ehrhardt | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Natanael de Isídio | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Martin Schlecker | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Elena Redaelli | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Silvia Rueda Vargas | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Teresa Valdivia Mena | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Nicolás Guerra Varas | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Teresa Sicignano | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Quincy Bosschaart | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Nikki Geesink | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Maximilian Haeberle | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Bibiana Prinoth | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Markus Bonse | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Sarah Mavie Metz | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Niamh Newman | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Radek Privara | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+p: Rajesh Potlia | Thành viên (trang ESO không ghi loại) | https://eso.org/sci/activities/garching/personnel.html
+
+@inst ESA — European Space Operations Centre (ESOC)
+city: darmstadt
+type: institute
+url: https://www.esa.int/About_Us/ESOC
+research: Trung tâm điều khiển sứ mệnh của ESA; nơi đặt Văn phòng Phòng vệ hành tinh (vật thể gần Trái Đất), Văn phòng Rác vũ trụ và Thời tiết không gian. Có nhiều vị trí Graduate Trainee và thực tập về rác vũ trụ, động lực học quỹ đạo, vận hành.
+coverage: leaders
+structure: Directorate of Operations (OPS) — Space Safety Programme Office (Space Debris, Planetary Defence, Space Weather), Flight Dynamics, Mission Operations.
+structureUrl: https://www.esa.int/About_Us/ESOC
+scope: Chỉ gồm thành viên ESA Science Faculty ghi nơi làm việc là ESOC (11/2026); phần lớn nhân sự ESOC là kỹ sư vận hành không có trong danh bạ khoa học.
+
+#unit ESA Science Faculty tại ESOC
+kind: Nhóm nghiên cứu
+parent: Directorate of Operations, ESA
+topics: Vật thể gần Trái Đất và phòng vệ hành tinh, cơ học thiên thể, động lực học quỹ đạo (LISA), thiên văn tia X.
+url: https://www.esa.int/About_Us/ESOC
+src: https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Ross Brandon | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Juan Luis Cano | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Waldemar Martens | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/directory
+p: Richard Moissl | Nhà khoa học ESA (thành viên Science Faculty) | https://www.cosmos.esa.int/web/space-science-faculty/members/directory

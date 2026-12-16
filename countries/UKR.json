@@ -13,11 +13,44 @@
      "type": "university",
      "research": "Đài quan sát đại học: thiên hà và vũ trụ học, sao chổi và vật thể nhỏ, vật lý Mặt Trời; đào tạo thiên văn.",
      "url": "https://observ.univ.kiev.ua/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://observ.univ.kiev.ua/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên giám đốc đài hiện tại.",
+     "units": [
+      {
+       "name": "Người được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Taras Shevchenko National University of Kyiv",
+       "topics": "Đài thiên văn đại học (175 năm năm 2019; 48 nhân viên năm 2019): đo sao học và các thiên thể nhỏ của hệ Mặt Trời, vật lý thiên văn.",
+       "url": "https://observ.univ.kiev.ua/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nataliya Kovalenko",
+          "role": "Điều phối viên Giáo dục Thiên văn Quốc gia (IAU)",
+          "url": "https://space.knu.ua/Choliy/"
+         },
+         {
+          "name": "Volodymyr Efimenko",
+          "role": "Chưa rõ — nhà nghiên cứu, tác giả lịch sử đài",
+          "url": "https://space.knu.ua/Choliy/"
+         },
+         {
+          "name": "Choliy",
+          "role": "Phó giáo sư, Khoa Thiên văn và Vật lý vũ trụ",
+          "url": "https://space.knu.ua/Choliy/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.knu.ua/Choliy/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -25,11 +58,49 @@
      "type": "institute",
      "research": "Vũ trụ học, vật lý thiên văn lý thuyết.",
      "url": "https://bitp.kiev.ua",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://bitp.kiev.ua",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ban của BITP; trang danh sách nhân sự ghi Shtanov là trưởng ban, trang giới thiệu ghi Gusynin.",
+     "units": [
+      {
+       "name": "Trưởng ban và nghiên cứu viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Bogolyubov Institute",
+       "topics": "Lý thuyết trường lượng tử, vật lý thiên văn, vũ trụ học và lý thuyết hấp dẫn, vật lý chất ngưng tụ (graphene, siêu dẫn); có Phòng thí nghiệm Vật lý thiên văn và Vũ trụ học.",
+       "url": "https://bitp.kiev.ua",
+       "researchers": {
+        "people": [
+         {
+          "name": "Valery P. Gusynin",
+          "role": "Trưởng ban; viện sĩ NAS Ukraine",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         },
+         {
+          "name": "Yuri V. Shtanov",
+          "role": "Trưởng Phòng thí nghiệm Vật lý thiên văn và Vũ trụ học",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         },
+         {
+          "name": "Yuri I. Izotov",
+          "role": "Nghiên cứu viên chính; viện sĩ NAS Ukraine",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         },
+         {
+          "name": "Eduard V. Gorbar",
+          "role": "Nghiên cứu viên chủ chốt",
+          "url": "https://bitp.kiev.ua/en/staff/letter/6"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bitp.kiev.ua/en/staff/letter/6"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -47,11 +118,39 @@
      "type": "university",
      "research": "Quan sát vệ tinh nhân tạo và tiểu hành tinh.",
      "url": "https://www.uzhnu.edu.ua",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.uzhnu.edu.ua",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Trưởng phòng theo bài năm 2016; chưa xác nhận năm 2026.",
+     "units": [
+      {
+       "name": "Trưởng phòng và chủ nhiệm đề tài",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uzhhorod National University",
+       "topics": "Phòng thí nghiệm lập từ năm 1957 (quan sát vệ tinh nhân tạo đầu tiên): đánh giá đặc tính bề mặt và quỹ đạo của vệ tinh nhân tạo, hợp tác với Trung tâm Quốc gia Điều khiển và Thử nghiệm Phương tiện Vũ trụ; có hai điểm quan sát.",
+       "url": "https://www.uzhnu.edu.ua",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vitaliy Yepishev",
+          "role": "Trưởng phòng thí nghiệm (theo bài phỏng vấn 2016)",
+          "url": "https://nrat.ukrintei.ua/en/searchdoc/0120U102237"
+         },
+         {
+          "name": "Victor I. Kudak",
+          "role": "Chủ nhiệm đề tài xác định hướng vật thể vũ trụ (2020)",
+          "url": "https://nrat.ukrintei.ua/en/searchdoc/0120U102237"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nrat.ukrintei.ua/en/searchdoc/0120U102237"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

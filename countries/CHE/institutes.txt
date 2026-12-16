@@ -1,0 +1,822 @@
+@city locarno | Locarno | 8.79, 46.17
+@city basel | Basel | 7.59, 47.56
+@city windisch | Windisch (FHNW) | 8.22, 47.48
+@city bern | Bern | 7.44, 46.95
+@city lausanne | Lausanne | 6.57, 46.52
+@city zurich | Zürich | 8.51, 47.41
+@city geneve | Genève (Sauverny) | 6.14, 46.31
+@city davos | Davos | 9.84, 46.8
+
+@inst IRSOL — Istituto Ricerche Solari Aldo e Cele Daccò
+city: locarno
+type: institute
+url: https://www.irsol.usi.ch/
+research: Vật lý Mặt Trời: phân cực phổ và từ trường Mặt Trời; thuộc Università della Svizzera italiana.
+coverage: leaders
+structure: 
+structureUrl: https://www.irsol.usi.ch/
+scope: Theo tin USI (05/2022) và báo cáo thường niên IRSOL 2025.
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: IRSOL
+topics: Viện nghiên cứu Mặt Trời ở Locarno (lập 1984, trực thuộc USI): đo phân cực bức xạ Mặt Trời (máy ZIMPOL), quang học thích nghi; hạ tầng nghiên cứu tầm quốc gia.
+url: https://www.irsol.usi.ch/
+src: https://irsol.usi.ch/en/institute/history
+p: Svetlana Berdyugina | Giám đốc khoa học (từ 05/2022) | https://irsol.usi.ch/en/institute/history
+p: Michele Bianda | Cựu giám đốc (35 năm) | https://irsol.usi.ch/en/institute/history
+
+@inst Universität Basel — Departement Physik (Astrophysik)
+city: basel
+type: university
+url: https://physik.unibas.ch
+research: Vật lý thiên văn hạt nhân, siêu tân tinh, nguồn gốc nguyên tố.
+coverage: limited
+structure: 
+structureUrl: https://physik.unibas.ch
+scope: Theo trang ban chủ nhiệm khoa; không tìm thấy danh sách nhóm vật lý thiên văn hiện tại.
+
+#unit Ban chủ nhiệm khoa và giáo sư
+kind: Nhóm nghiên cứu
+parent: Universität Basel
+topics: Hai trọng tâm của khoa: Nano–lượng tử và Vũ trụ học–vật lý hạt.
+url: https://physik.unibas.ch
+src: https://physik.unibas.ch/de/
+p: Patrick Maletinsky | Trưởng khoa | https://physik.unibas.ch/de/
+p: Ilaria Zardo | Phó trưởng khoa | https://physik.unibas.ch/de/
+p: Stefan Antusch | Giáo sư Vật lý lý thuyết (vật chất, lực và vũ trụ) | https://physik.unibas.ch/de/
+
+@inst FHNW — Institute for Data Science (vật lý Mặt Trời)
+city: windisch
+type: university
+url: https://www.fhnw.ch
+research: Thiết bị tia X Mặt Trời STIX trên Solar Orbiter.
+coverage: leaders
+structure: 
+structureUrl: https://www.fhnw.ch
+scope: Theo trang nhân sự và dự án STIX của FHNW.
+
+#unit Trưởng viện và nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: FHNW
+topics: Tin học thiên văn và khoa học vũ trụ: kính thiên văn tia X STIX cho Solar Orbiter (ESA), mạng trung tâm dữ liệu SKA, vật lý Mặt Trời và thời tiết không gian.
+url: https://www.fhnw.ch
+src: https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: André Csillaghy | Trưởng viện (từ 2018) | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: Samuel Krucker | Trưởng dự án STIX | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: Marina Battaglia | Giảng viên; nghiên cứu viên Vật lý nhật quyển | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: Andreas Wassmer | Thành viên nhóm STIX | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: Pascal Herzog | Thành viên nhóm STIX | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: Michel Plüss | Thành viên nhóm STIX | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+p: Predrag Matavulj | Thành viên nhóm STIX | https://www.fhnw.ch/en/computer-science/research-services/research/projects/stix-fur-solar-orbiter
+
+@inst International Space Science Institute (ISSI)
+city: bern
+type: institute
+url: https://www.issibern.ch/
+research: Viện quốc tế tổ chức nhóm nghiên cứu và hội thảo về khoa học không gian: Mặt Trời, hành tinh, vật lý thiên văn, khoa học Trái Đất.
+coverage: leaders
+structure: 
+structureUrl: https://www.issibern.ch/
+scope: Theo tin và trang quản trị của ISSI (2025–2026); tên giám đốc điều hành lấy từ một thông báo tuyển dụng không ghi rõ năm.
+
+#unit Ban giám đốc
+kind: Nhóm nghiên cứu
+parent: International Space Science Institute
+topics: Viện nghiên cứu cao cấp về khoa học vũ trụ (lập 1995 tại Bern): vật lý thiên văn, vật lý Mặt Trời–nhật quyển, khoa học hành tinh, khoa học Trái Đất; hội thảo và nhóm nghiên cứu quốc tế.
+url: https://www.issibern.ch/
+src: https://aas.org/jobregister/ad/185d9644
+p: Antonella Nota | Giám đốc điều hành (theo thông báo tuyển dụng) | https://aas.org/jobregister/ad/185d9644
+p: Elena Sabbi | Giám đốc (từ 06/2026) | https://aas.org/jobregister/ad/185d9644
+p: Ben Poulter | Giám đốc Khoa học Trái Đất (từ 11/2026) | https://aas.org/jobregister/ad/185d9644
+p: Sabina Răducan | Quản lý chương trình khoa học | https://aas.org/jobregister/ad/185d9644
+p: Willy Benz | Chủ tịch Hội đồng quản trị | https://aas.org/jobregister/ad/185d9644
+
+@inst Universität Bern — Physikalisches Institut, Space Research & Planetary Sciences (WP)
+city: bern
+type: university
+url: https://www.space.unibe.ch/
+research: Hình thành và tiến hóa hành tinh (mô hình quần thể Bern), ngoại hành tinh (CHEOPS — trung tâm vận hành khoa học, PLATO), khí quyển ngoại hành tinh, sao chổi và thiên thể băng (Rosetta/ROSINA, Comet Interceptor), quang phổ khối và thiết bị bay (JUICE/NIM, BepiColombo), thiên thạch, camera hành tinh (CaSSIS), quang học thiên văn.
+coverage: full
+structure: Bộ phận Nghiên cứu Không gian và Khoa học Hành tinh (WP) của Viện Vật lý, ĐH Bern; trưởng bộ phận Christoph Mordasini. Liên kết với Center for Space and Habitability (CSH) và NCCR PlanetS.
+structureUrl: https://www.space.unibe.ch/about_us/team/index_eng.html
+scope: Đủ danh sách theo các trang Team (Senior, Scientific, Technical Staff, Emeriti; 11/2026), mỗi người có trang riêng. Bỏ nhân viên hành chính, IT, xưởng cơ khí, kỹ thuật viên phòng thí nghiệm và các giáo sư danh dự đã mất.
+
+#unit Trưởng nhóm (Senior Staff)
+kind: Nhóm nghiên cứu
+parent: Physikalisches Institut, Universität Bern
+topics: Hình thành hành tinh, ngoại hành tinh, sao chổi, quang phổ khối không gian, thiên thạch, chụp ảnh ngoại hành tinh.
+url: https://www.space.unibe.ch/
+src: https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Christoph Mordasini | Giáo sư; trưởng bộ phận | https://www.space.unibe.ch/about_us/personen/prof_dr_mordasini_christoph/index_eng.html
+p: Yann Alibert | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_alibert_yann/index_eng.html
+p: Brice-Olivier Demory | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_demory_brice_olivier/index_eng.html
+p: Nora Hänni | Trợ lý giáo sư | https://www.space.unibe.ch/about_us/personen/ass_prof_dr_haenni_nora/index_eng.html
+p: Jonas G. Kühn | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_kuehn_jonas_g/index_eng.html
+p: Daniel Kitzmann | PD (Privatdozent) | https://www.space.unibe.ch/about_us/personen/pd_dr_kitzmann_daniel/index_eng.html
+p: Martin Jutzi | PD (Privatdozent) | https://www.space.unibe.ch/about_us/personen/pd_dr_jutzi_martin/index_eng.html
+p: Ingo Leya | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_leya_ingo/index_eng.html
+p: Raphael Marschall | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_marschall_raphael/index_eng.html
+p: Hugh Osborn | Trợ lý giáo sư | https://www.space.unibe.ch/about_us/personen/ass_prof_dr_osborn_hugh/index_eng.html
+p: Antoine Pommerol | PD (Privatdozent) | https://www.space.unibe.ch/about_us/personen/pd_dr_pommerol_antoine/index_eng.html
+p: Martin Rubin | PD (Privatdozent) | https://www.space.unibe.ch/about_us/personen/pd_dr_rubin_martin/index_eng.html
+p: Marek Tulej | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_tulej_marek/index_eng.html
+p: Audrey Vorburger | Trợ lý giáo sư | https://www.space.unibe.ch/about_us/personen/audreyvorburger/index_eng.html
+p: Peter Wurz | Giáo sư | https://www.space.unibe.ch/about_us/personen/prof_dr_wurz_peter/index_eng.html
+
+#unit Nhà khoa học và khách mời
+kind: Nhóm nghiên cứu
+parent: Physikalisches Institut, Universität Bern
+topics: —
+url: https://www.space.unibe.ch/
+src: https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Alizée Amsler Moulanier | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_amsler_moulanier_alize/index_eng.html
+p: Liliane Burkhard | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_burkhard_liliane/index_eng.html
+p: Holly Capelo | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_capelo_holly/index_eng.html
+p: Rico Fausch | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_fausch_rico/index_eng.html
+p: Fabio Ferrari | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_ferrari_fabio/index_eng.html
+p: André Galli | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/pd_dr_galli_andr/index_eng.html
+p: Janis Hagelberg | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_hagelberg_janis/index_eng.html
+p: Tadahiro Kimura | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_kimura_tadahiro/index_eng.html
+p: Helena Lecoq Molinos | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_lecoq_molinos_helena/index_eng.html
+p: Lucas Marquis | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_marquis_lucas/index_eng.html
+p: Filip Matuszewski | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_matuszewski_filip/index_eng.html
+p: Christian Reinhardt | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_reinhardt_christian/index_eng.html
+p: Andreas Riedo | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/pd_dr_riedo_andreas/index_eng.html
+p: Timm-Emanuel Riesen | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_riesen_timm_emanuel/index_eng.html
+p: Linus Stöckli | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_stoeckli_linus/index_eng.html
+p: Joost Wardenier | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_wardenier_joost/index_eng.html
+p: Jesse Weder | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_weder_jesse/index_eng.html
+p: Emily Wong | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_wong_emily/index_eng.html
+p: John Wimarsson | Nhà khoa học | https://www.space.unibe.ch/about_us/personen/dr_wimarsson_john/index_eng.html
+p: Xiumin Huang | Nhà khoa học khách mời | https://www.space.unibe.ch/about_us/personen/dr_huang_xiumin/index_eng.html
+p: Daniel Mege | Nhà khoa học khách mời | https://www.space.unibe.ch/about_us/personen/prof_dr_mege_daniel/index_eng.html
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Physikalisches Institut, Universität Bern
+topics: —
+url: https://www.space.unibe.ch/
+src: https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Dominik Belousov | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/belousov_dominik/index_eng.html
+p: Robin Bonny | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/bonny_robin/index_eng.html
+p: Drinor Cacaj | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/cacaj_drinor/index_eng.html
+p: Damian Duss | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/duss_damian/index_eng.html
+p: Tim Mosimann | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/mosimann_tim/index_eng.html
+p: Antea Doriot | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/doriot_antea/index_eng.html
+p: Taha El Moudden | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/el_moudden_taha/index_eng.html
+p: Romain Eltschinger | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/eltschinger_romain/index_eng.html
+p: Viktória Fröhlich | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/froehlich_viktria/index_eng.html
+p: Benedikt Gottstein | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/gottstein_benedikt/index_eng.html
+p: Luca Knecht | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/knecht_luca/index_eng.html
+p: Liurong Lin | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/lin_liurong/index_eng.html
+p: Brian Magee | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/magee_brian/index_eng.html
+p: Sara Marques | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/marques_sara/index_eng.html
+p: Onė Mikulskytė | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/mikulskyt_on/index_eng.html
+p: Farshid Nozarian | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/nozarian_farshid/index_eng.html
+p: Lorenzo Obersnel | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/obersnel_lorenzo/index_eng.html
+p: Eros Reij | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/reij_eros/index_eng.html
+p: Jamila Scammell | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/scammell_jamila/index_eng.html
+p: Ruben Tandon | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/tandon_ruben/index_eng.html
+p: Esther Wang | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/wang_esther/index_eng.html
+p: Samuel Wyler | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/personen/wyler_samuel/index_eng.html
+
+#unit Kỹ sư và quản lý dự án thiết bị bay
+kind: Nhóm nghiên cứu
+parent: Physikalisches Institut, Universität Bern
+topics: Thiết kế, chế tạo và thử nghiệm thiết bị không gian (CHEOPS, CaSSIS, NIM/JUICE, BELA).
+url: https://www.space.unibe.ch/
+src: https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Timothy Bandy | Kỹ sư | https://www.space.unibe.ch/about_us/personen/bandy_timothy/index_eng.html
+p: Matthias Blaukovitsch | Kỹ sư | https://www.space.unibe.ch/about_us/personen/blaukovitsch_matthias/index_eng.html
+p: Mathias Brändli | Kỹ sư | https://www.space.unibe.ch/about_us/personen/braendli_mathias/index_eng.html
+p: Virginie Cessa | Kỹ sư | https://www.space.unibe.ch/about_us/personen/cessa_virginie/index_eng.html
+p: Antonio Costanzo | Kỹ sư | https://www.space.unibe.ch/about_us/personen/costanzo_antonio/index_eng.html
+p: Ebru Dagtekin | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dagtekin_ebru/index_eng.html
+p: Thierry De Roche | Kỹ sư | https://www.space.unibe.ch/about_us/personen/de_roche_thierry/index_eng.html
+p: Joackim De Figueiredo | Kỹ sư | https://www.space.unibe.ch/about_us/personen/de_figueiredo_joackim/index_eng.html
+p: Miguel Dias Almeida | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dias_almeida_miguel/index_eng.html
+p: Vincent Dor | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dor_vincent/index_eng.html
+p: Davide Frey | Kỹ sư | https://www.space.unibe.ch/about_us/personen/frey_davide/index_eng.html
+p: Joël Fritschi | Kỹ sư | https://www.space.unibe.ch/about_us/personen/fritschi_jol/index_eng.html
+p: Otso Gächter | Kỹ sư | https://www.space.unibe.ch/about_us/personen/gaechter_otso/index_eng.html
+p: Martin Gäumann | Kỹ sư | https://www.space.unibe.ch/about_us/personen/gaeumann_martin/index_eng.html
+p: Edward Haynes | Kỹ sư | https://www.space.unibe.ch/about_us/personen/haynes_edward/index_eng.html
+p: Cornelia Heid | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dr_heid_cornelia/index_eng.html
+p: Vitus Hodel | Kỹ sư | https://www.space.unibe.ch/about_us/personen/vitus_hodel/index_eng.html
+p: Victor Huarcaya | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dr_huarcaya_victor/index_eng.html
+p: Alex Iseli | Kỹ sư | https://www.space.unibe.ch/about_us/personen/iseli_alex/index_eng.html
+p: Peter Keresztes Schmidt | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dr_keresztes_schmidt_peter/index_eng.html
+p: Thomas Lema | Kỹ sư | https://www.space.unibe.ch/about_us/personen/lema_thomas/index_eng.html
+p: Kimberley Mason-Piercy | Kỹ sư | https://www.space.unibe.ch/about_us/personen/mason_piercy_kimberley/index_eng.html
+p: Fabian Mast | Kỹ sư | https://www.space.unibe.ch/about_us/personen/mast_fabian/index_eng.html
+p: Neville Mehta | Kỹ sư | https://www.space.unibe.ch/about_us/personen/mehta_neville/index_eng.html
+p: Martin Monney | Kỹ sư | https://www.space.unibe.ch/about_us/personen/monney_martin/index_eng.html
+p: Daniele Piazza | Kỹ sư | https://www.space.unibe.ch/about_us/personen/dr_piazza_daniele/index_eng.html
+p: Martin Rieder | Kỹ sư | https://www.space.unibe.ch/about_us/personen/rieder_martin/index_eng.html
+p: Mirsad Sarajlic | Kỹ sư | https://www.space.unibe.ch/about_us/personen/sarajlic_mirsad/index_eng.html
+p: Simon Studer | Kỹ sư | https://www.space.unibe.ch/about_us/personen/studer_simon/index_eng.html
+p: Nico Sutter | Kỹ sư | https://www.space.unibe.ch/about_us/personen/sutter_nico/index_eng.html
+p: Sebastian Wolf | Kỹ sư | https://www.space.unibe.ch/about_us/personen/wolf_sebastian/index_eng.html
+p: Tiziano Zarro | Kỹ sư | https://www.space.unibe.ch/about_us/personen/zarro_tiziano/index_eng.html
+p: Andrew Acciardo | Quản lý dự án | https://www.space.unibe.ch/about_us/personen/dr_acciardo_andrew/index_eng.html
+p: Patricio Becerra | Quản lý dự án | https://www.space.unibe.ch/about_us/personen/dr_becerra_patricio/index_eng.html
+p: Christopher Broeg | Quản lý dự án | https://www.space.unibe.ch/about_us/personen/dr_broeg_christopher/index_eng.html
+p: Benoit Plet | Quản lý dự án | https://www.space.unibe.ch/about_us/personen/dr_plet_benoit/index_eng.html
+p: Anthony Servonet | Quản lý dự án | https://www.space.unibe.ch/about_us/personen/servonet_anthony/index_eng.html
+
+#unit Giáo sư danh dự
+kind: Nhóm nghiên cứu
+parent: Physikalisches Institut, Universität Bern
+topics: —
+url: https://www.space.unibe.ch/
+src: https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Kathrin Altwegg | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_altwegg_kathrin/index_eng.html
+p: Willy Benz | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_benz_willy/index_eng.html
+p: Peter Bochsler | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_bochsler_peter/index_eng.html
+p: Otto Eugster | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_eugster_otto/index_eng.html
+p: Erwin Flückiger | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_flueckiger_erwin/index_eng.html
+p: Ernest Kopp | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_kopp_ernest/index_eng.html
+p: Nicolas Thomas | GS danh dự | https://www.space.unibe.ch/about_us/personen/prof_em_dr_thomas_nicolas/index_eng.html
+
+@inst EPFL — Laboratoire d'Astrophysique (LASTRO) và các nhóm vật lý thiên văn
+city: lausanne
+type: university
+url: https://www.epfl.ch/research/domains/astrophysics/
+research: Vũ trụ học và năng lượng tối (DESI, Euclid, 4MOST, robot sợi quang Astrobots), thấu kính hấp dẫn, tiến hóa thiên hà và mô phỏng (mã GEAR), quang phổ thiên hà (GALSPEC), thước đo khoảng cách vũ trụ (Cepheid), vật lý hạt thiên văn, vũ trụ học vô tuyến (SKA), vật chất tối (DARKSKIES), bụi liên hành tinh.
+coverage: full
+structure: Mảng Vật lý thiên văn EPFL (giám đốc khoa học Andrii Neronov) gồm 7 nhóm: LASTRO (Kneib), GALSPEC (Hirschmann), Jablonka, Anderson, Revaz, Vật lý hạt thiên văn (Neronov), Vũ trụ học vô tuyến (Tolley), DARKSKIES (Harvey). Làm việc ở hai nơi: campus Lausanne và Đài thiên văn Sauverny (Versoix).
+structureUrl: https://www.epfl.ch/research/domains/astrophysics/home/research-groups/
+scope: Đủ danh sách theo trang Members (11/2026), mỗi người có trang people.epfl.ch; bỏ trợ lý hành chính, sinh viên dự án, quản lý sự kiện và báo chí. Trang không ghi nhóm cho từng nhà khoa học trẻ.
+
+#unit Giảng viên và trưởng nhóm
+kind: Nhóm nghiên cứu
+parent: Astrophysics @ EPFL
+topics: Năng lượng tối, thấu kính, thiên hà, khoảng cách vũ trụ, vật lý hạt thiên văn, vũ trụ học vô tuyến.
+url: https://www.epfl.ch/research/domains/astrophysics/home/research-groups/
+src: https://www.epfl.ch/research/domains/astrophysics/home/members/
+p: Andrii Neronov | GS; giám đốc khoa học mảng Vật lý thiên văn EPFL | https://people.epfl.ch/andrii.neronov
+p: Jean-Paul Kneib | Giáo sư chính thức; giám đốc LASTRO | https://people.epfl.ch/jean-paul.kneib
+p: Michaela Hirschmann | Giáo sư (host professor); nhóm GALSPEC | https://people.epfl.ch/michaela.hirschmann
+p: Pascale Jablonka | Giáo sư kiêm nhiệm | https://people.epfl.ch/pascale.jablonka
+p: Emma Tolley | Trợ lý giáo sư; vũ trụ học vô tuyến | https://people.epfl.ch/emma.tolley
+p: Georges Meylan | Giáo sư (host professor) | https://people.epfl.ch/georges.meylan
+p: Pierre North | Giáo sư (host professor) | https://people.epfl.ch/pierre.north
+p: Yves Revaz | Nhà khoa học cấp cao (MER) | https://people.epfl.ch/yves.revaz
+p: Richard Anderson | Khách mời; trưởng nhóm Thước đo khoảng cách (ERC) | https://people.epfl.ch/richard.anderson
+
+#unit Nhà khoa học, postdoc và khách mời
+kind: Nhóm nghiên cứu
+parent: Astrophysics @ EPFL
+topics: —
+url: https://www.epfl.ch/research/domains/astrophysics/home/research-groups/
+src: https://www.epfl.ch/research/domains/astrophysics/home/members/
+p: Hakim Atek | Nghiên cứu sau tiến sĩ | https://people.epfl.ch/hakim.atek
+p: Avraham Binnenfeld | Nhà khoa học | https://people.epfl.ch/avraham.binnenfeld
+p: Nicolas Cerardi | Nhà khoa học | https://people.epfl.ch/nicolas.cerardi
+p: Chin-Shin Chang | Nhà khoa học | https://people.epfl.ch/chin-shin.chang
+p: Rafaela Gsponer | Nhà khoa học | https://people.epfl.ch/rafaela.gsponer
+p: David Harvey | Nhà khoa học; trưởng nhóm DARKSKIES | https://people.epfl.ch/david.harvey
+p: Stephan Hellmich | Nhà khoa học | https://people.epfl.ch/stephan.hellmich
+p: Berry Holl | Nhà khoa học | https://people.epfl.ch/berry.holl
+p: Yu Liu | Nhà khoa học | https://people.epfl.ch/y.liu
+p: Srikanth Nagesh | Nhà khoa học | https://people.epfl.ch/srikanth.nagesh
+p: Christian Partmann | Nhà khoa học | https://people.epfl.ch/christian.partmann
+p: Adèle Plat | Nhà khoa học | https://people.epfl.ch/adele.plat
+p: Antoine Rocher | Nhà khoa học | https://people.epfl.ch/antoine.rocher
+p: Mark Sargent | Nhà khoa học | https://people.epfl.ch/mark.sargent
+p: Ronald Scaria | Nhà khoa học | https://people.epfl.ch/ronald.scaria
+p: Veerle Sterken | Nhà khoa học | https://people.epfl.ch/veerle.sterken
+p: Florian Cabot | Trợ lý khoa học | https://people.epfl.ch/florian.cabot
+p: Volodymyr Savchenko | Chuyên gia ứng dụng HPC | https://people.epfl.ch/volodymyr.savchenko
+p: Mauricio Cruz Reyes | Khách mời | https://people.epfl.ch/mauricio.cruzreyes
+p: Marion Farcy | Khách mời | https://people.epfl.ch/marion.farcy
+p: Belén Irureta-Goyena Chang | Khách mời | https://people.epfl.ch/belen.irureta
+p: Bastian Lengen | Khách mời | https://people.epfl.ch/bastian.lengen
+p: Oliver Müller | Khách mời | https://people.epfl.ch/oliver.muller
+p: Rémi Poitevineau | Khách mời | https://people.epfl.ch/remi.poitevineau
+p: Robin Tress | Khách mời | https://people.epfl.ch/robin.tress
+p: Giordano Viviani | Khách mời | https://people.epfl.ch/giordano.viviani
+p: Aurélien Verdier | Nhân sự nghiên cứu | https://people.epfl.ch/aurelien.verdier
+
+#unit Kỹ sư (Astrobots và hạ tầng)
+kind: Nhóm nghiên cứu
+parent: Astrophysics @ EPFL
+topics: Robot định vị sợi quang cho khảo sát quang phổ (DESI, 4MOST, MegaMapper), hạ tầng tính toán.
+url: https://www.epfl.ch/research/domains/astrophysics/home/research-groups/
+src: https://www.epfl.ch/research/domains/astrophysics/home/members/
+p: Diane Chapuis | Kỹ sư | https://people.epfl.ch/diane.chapuis
+p: Gloria Mellinand | Kỹ sư | https://people.epfl.ch/gloria.mellinand
+p: Etienne Orliac | Kỹ sư hệ thống | https://people.epfl.ch/etienne.orliac
+p: Sébastien Pernecker | Kỹ sư | https://people.epfl.ch/sebastien.pernecker
+p: Maxime Rombach | Kỹ sư | https://people.epfl.ch/maxime.rombach
+p: Lucas Sasaki Pereira | Kỹ sư | https://people.epfl.ch/lucas.sasakipereira
+p: Eirini Tagkoudi | Kỹ sư | https://people.epfl.ch/eirini.tagkoudi
+p: Jonathan Wei | Kỹ sư | https://people.epfl.ch/jonathan.wei
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Astrophysics @ EPFL
+topics: —
+url: https://www.epfl.ch/research/domains/astrophysics/home/research-groups/
+src: https://www.epfl.ch/research/domains/astrophysics/home/members/
+p: Markus Bredberg | Nghiên cứu sinh | https://people.epfl.ch/markus.bredberg
+p: Shengyu He | Nghiên cứu sinh | https://people.epfl.ch/shengyu.he
+p: Patrick Hirling | Nghiên cứu sinh | https://people.epfl.ch/patrick.hirling
+p: Timour Jestin | Nghiên cứu sinh | https://people.epfl.ch/timour.jestin
+p: Robert Kincaid | Nghiên cứu sinh | https://people.epfl.ch/robert.kincaid
+p: Ashutosh Kumar Mishra | Nghiên cứu sinh | https://people.epfl.ch/ashutosh.mishra
+p: Jonathan Petersson | Nghiên cứu sinh | https://people.epfl.ch/jonathan.petersson
+p: Oliver Pineda Suarez | Nghiên cứu sinh | https://people.epfl.ch/oliver.pinedasuarez
+p: Darwin Roduit | Nghiên cứu sinh | https://people.epfl.ch/darwin.roduit
+p: Lucie Scharré | Nghiên cứu sinh | https://people.epfl.ch/lucie.scharre
+p: Ethan Tregidga | Nghiên cứu sinh | https://people.epfl.ch/ethan.tregidga
+p: Felix Vecchi | Nghiên cứu sinh | https://people.epfl.ch/felix.vecchi
+p: Xie Yushan | Nghiên cứu sinh | https://people.epfl.ch/xie.yushan
+p: Yiwen Wu | NCS khách mời | https://people.epfl.ch/yiwen.wu
+
+@inst ETH Zürich — Institute for Particle Physics and Astrophysics (IPA)
+city: zurich
+type: university
+url: https://ipa.phys.ethz.ch/
+research: Ngoại hành tinh và khả năng sống (LIFE, METIS), cấu trúc trong ngoại hành tinh, vật lý Mặt Trời, vũ trụ học (Euclid, SKA), sóng hấp dẫn (LISA, NANOGrav), thiên văn gamma năng lượng rất cao (MAGIC, CTA). Viện còn các nhóm vật lý hạt không đưa vào đây.
+coverage: full
+structure: Viện thuộc Khoa Vật lý ETH Zürich, khoảng 200 người trong 18 nhóm; 7 nhóm làm vật lý thiên văn.
+structureUrl: https://ipa.phys.ethz.ch/research-groups.html
+scope: Lấy 7 nhóm vật lý thiên văn; danh sách theo trang People của từng nhóm (11/2026), mỗi người có trang riêng. Trang ETH không ghi chức danh nên vai trò suy từ học vị (Prof./Dr.); người làm ở hai nhóm chỉ ghi một lần. Bỏ trợ lý hành chính.
+
+#unit Ngoại hành tinh và khả năng sống (Quanz)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Chụp ảnh trực tiếp ngoại hành tinh, sứ mệnh giao thoa kế không gian LIFE, khí quyển và dấu hiệu sinh học, thiết bị (METIS/ELT, ERIS).
+url: https://quanz-group.ethz.ch/quanz-group/
+src: https://quanz-group.ethz.ch/quanz-group/people.html
+p: Christina Agyemang | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MzY3NzAy.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Lia Aleksandrovic-Sartori | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MTY0MTUx.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Thomas Birbacher | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjIzODU5.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Jacopo Bottoni | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjYwODUw.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Emilie Bouzerand | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjY0OTkw.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Zach Burr | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MzYzMjgy.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Blanca Crazzolara | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjU5OTky.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Felix Dannert | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjUzNzY3.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: David Eglin | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjU4MjE5.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Lee Daniel Feinberg | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.Mzc4NDE5.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Germain Garreau | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.Mzc0MjU4.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Emily Garvin | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjU2OTMw.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Adrian Michael Glauser | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MTE3NzEz.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Jonah Timothy Hansen | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MzQxMDAy.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Philipp Huber | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjA4ODg4.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Sean Alexander Jordan | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MzUyNzc5.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Caroline Keufer-Platz | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjIzNjE0.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Maximilian Kirchhoff | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MTcxNDU0.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Helena Kühnle | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjI0NzM5.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Ryan Meierhofer | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MjQ3NTc1.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Julio Pino Jiménez | NCS / nhân sự nghiên cứu | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MzU4MTU2.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+p: Sascha Patrick Quanz | Giáo sư; trưởng nhóm | https://quanz-group.ethz.ch/quanz-group/people.html
+p: Eckhart Arthur Spalding | Nhà khoa học (tiến sĩ) | https://quanz-group.ethz.ch/quanz-group/people/person-detail.MzY2NDI1.TGlzdC80OTI0LC02MTUwNjA4NDM=.html
+
+#unit Ngoại hành tinh (Queloz)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Phát hiện và đặc trưng ngoại hành tinh, vận tốc xuyên tâm, nguồn gốc sự sống (Centre for Origin and Prevalence of Life).
+url: https://queloz-group.ethz.ch/
+src: https://queloz-group.ethz.ch/people.html
+p: Didier Queloz | Giáo sư; trưởng nhóm | https://queloz-group.ethz.ch/people/person-detail.MjgzOTU3.TGlzdC80NTc2LC0yNjk4NjczNzI=.html
+p: Clark Edward Baker | Nhà khoa học (tiến sĩ) | https://queloz-group.ethz.ch/people/person-detail.Mzc3MDgy.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Melissa Hellen Bendixen | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.MzgzMDgy.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Nadine Denise Bircher | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.Mzg2MTk4.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: David Degen | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.MjM3NTMw.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Clàudia Janó Muñoz | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.MzkzMTU4.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Florian Lienhard | Nhà khoa học (tiến sĩ) | https://queloz-group.ethz.ch/people/person-detail.MTk3OTU5.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Yara Luginbühl | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.MzU0OTA4.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Corinna Dorit Renée Marchand | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.MzA4NTA0.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Peter Pihlmann Pedersen | Nhà khoa học (tiến sĩ) | https://queloz-group.ethz.ch/people/person-detail.MzEwOTEw.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+p: Merlin Zgraggen | NCS / nhân sự nghiên cứu | https://queloz-group.ethz.ch/people/person-detail.Mzg4NjI3.TGlzdC80MjQxLC0yNjk4NjczNzI=.html
+
+#unit Cấu trúc trong và khí quyển ngoại hành tinh (Dorn)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Siêu Trái Đất và tiểu Hải Vương tinh: cấu trúc trong, khí quyển, mô hình suy luận.
+url: https://dorn-group.ethz.ch/
+src: https://dorn-group.ethz.ch/people.html
+p: Komal Bali | NCS / nhân sự nghiên cứu | https://dorn-group.ethz.ch/people/person-detail.MzM2MjIy.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+p: Caroline Dorn | Giáo sư; trưởng nhóm | https://dorn-group.ethz.ch/people/person-detail.MTQ4ODgy.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+p: Sarah Eva A Joiret | Nhà khoa học (tiến sĩ) | https://dorn-group.ethz.ch/people/person-detail.MzgzNTc1.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+p: Céline Nussbaumer | NCS / nhân sự nghiên cứu | https://dorn-group.ethz.ch/people/person-detail.Mjc0NDE2.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+p: Annika Salmi | NCS / nhân sự nghiên cứu | https://dorn-group.ethz.ch/people/person-detail.Mzc1Nzgw.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+p: Marie-Luise Steinmeyer | Nhà khoa học (tiến sĩ) | https://dorn-group.ethz.ch/people/person-detail.MzQxOTgx.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+p: Marilina Valatsou | NCS / nhân sự nghiên cứu | https://dorn-group.ethz.ch/people/person-detail.Mjk5NDM4.TGlzdC80ODQxLDEyMzUwMDgyOTM=.html
+
+#unit Vật lý thiên văn Mặt Trời (Harra)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Bùng nổ Mặt Trời, phun trào vật chất vành nhật hoa, gió Mặt Trời; Solar Orbiter, Hinode; hợp tác PMOD/WRC Davos.
+url: https://sun.ethz.ch/
+src: https://sun.ethz.ch/people.html
+p: Adriana De-Sassi | NCS / nhân sự nghiên cứu | https://sun.ethz.ch/people/person-detail.MjM3MDcw.TGlzdC8zNDI5LDEzMDEwMzEzNzg=.html
+p: Louise Harra | Giáo sư; trưởng nhóm | https://sun.ethz.ch/people/person-detail.lharra.html
+p: Stefan Johann Hofmeister | Nhà khoa học (tiến sĩ) | https://sun.ethz.ch/people/person-detail.Mzg4MTY2.TGlzdC8zNDI5LDEzMDEwMzEzNzg=.html
+p: Fabrizio Vignali | NCS / nhân sự nghiên cứu | https://sun.ethz.ch/people/person-detail.Mjc3MjIx.TGlzdC8zNDI5LDEzMDEwMzEzNzg=.html
+p: Yingjie Zhu | Nhà khoa học (tiến sĩ) | https://sun.ethz.ch/people/person-detail.MzQ0Mzgx.TGlzdC8zNDI5LDEzMDEwMzEzNzg=.html
+
+#unit Vũ trụ học (Refregier)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Vật chất tối và năng lượng tối, thấu kính yếu, Euclid, SKA, mô phỏng và phương pháp suy luận.
+url: https://cosmology.ethz.ch/
+src: https://cosmology.ethz.ch/People.html
+p: Alexandre Refregier | Giáo sư; trưởng nhóm | https://cosmology.ethz.ch/People/person-details.refregier.html
+p: Nicola Lo Russo | Quản lý dự án | https://www.phys.ethz.ch/the-department/people/person-detail.Mjc1MzM5.TGlzdC81MTUsMTE3MjU5OTI5OQ==.html
+p: Julian Adamek | Kỹ sư | https://cosmology.ethz.ch/People/person-details.Mzc3MDgz.TGlzdC8zNTk0LC0xMzgyOTQ3MjAz.html
+p: John Hennig | Kỹ sư | https://ethz.ch/en/the-eth-zurich/organisation/departments/informatikdienste/personen/person-detail.MzA4NjA5.TGlzdC80NDMwLDQ0MTE5MDAyNQ==.html
+p: Uwe Schmitt | Kỹ sư | https://ethz.ch/staffnet/de/organisation/abteilungen/informatikdienste/personen/person-detail.uwe-schmitt.html
+p: Tommaso Boschi | Kỹ sư | https://cosmology.ethz.ch/People/person-details.MzY5NDgz.TGlzdC8zNTk0LC0xMzgyOTQ3MjAz.html
+p: Marianna Papadionysiou | Kỹ sư | https://ethz.ch/en/the-eth-zurich/organisation/departments/informatikdienste/personen/person-detail.MjIyMDg2.TGlzdC80NDMwLDQ0MTE5MDAyNQ==.html
+p: Thierry Viant | Kỹ sư | https://www.phys.ethz.ch/de/das-departement/personen/person-detail.MTIxMzE5.TGlzdC81MTUsMTE3MjU5OTI5OQ==.html
+p: Michele Bianco | Nghiên cứu sau tiến sĩ | https://cosmology.ethz.ch/People/person-details.MzQwMjU4.TGlzdC8zNzA4LC0xMzgyOTQ3MjAz.html
+p: Devin Crichton | Nghiên cứu sau tiến sĩ | https://cosmology.ethz.ch/People/person-details.dcrichton.html
+p: Jozef Bucko | Nghiên cứu sau tiến sĩ | https://cosmology.ethz.ch/People/person-details.MjUzNDAx.TGlzdC8zNzA4LC0xMzgyOTQ3MjAz.html
+p: Pascal Hitz | Nghiên cứu sinh | https://cosmology.ethz.ch/People/person-details.MjI2MTMz.TGlzdC8zNzA2LC0xMzgyOTQ3MjAz.html
+p: Joël Mayor | Nghiên cứu sinh | https://cosmology.ethz.ch/People/person-details.Mjc5NDI2.TGlzdC8zNzA2LC0xMzgyOTQ3MjAz.html
+p: Jennifer Studer | Nghiên cứu sinh | https://cosmology.ethz.ch/People/person-details.MjI1MDY1.TGlzdC8zNzA2LC0xMzgyOTQ3MjAz.html
+p: Veronika Oehl | Nghiên cứu sinh | https://cosmology.ethz.ch/People/person-details.MzEwMDU5.TGlzdC8zNzA2LC0xMzgyOTQ3MjAz.html
+p: Laura Reymond | Nghiên cứu sinh | https://cosmology.ethz.ch/People/person-details.MjQ2NzIw.TGlzdC8zNzA2LC0xMzgyOTQ3MjAz.html
+p: Arne Thomsen | Nghiên cứu sinh | https://cosmology.ethz.ch/People/person-details.MjMwMzU1.TGlzdC8zNzA2LC0xMzgyOTQ3MjAz.html
+
+#unit Vật lý hấp dẫn (Vallisneri)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Sứ mệnh LISA (Swiss LISA Data Center), mảng định thời pulsar NANOGrav.
+url: https://vallisneri-group.ethz.ch/
+src: https://vallisneri-group.ethz.ch/people.html
+p: Giada Badaracco | NCS / nhân sự nghiên cứu | https://vallisneri-group.ethz.ch/people/person-detail.MjU5NjYz.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Uddipta Bhardwaj | Nhà khoa học (tiến sĩ) | https://vallisneri-group.ethz.ch/people/person-detail.MzY3OTI1.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Giovanni Giarda | NCS / nhân sự nghiên cứu | https://vallisneri-group.ethz.ch/people/person-detail.MzY2MDYx.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Simon Grimm | Nhà khoa học (tiến sĩ) | https://vallisneri-group.ethz.ch/people/person-detail.MTI3ODk4.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Niklas Houba | Nhà khoa học (tiến sĩ) | https://vallisneri-group.ethz.ch/people/person-detail.MzI0ODcz.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Patrick Michael Meyers | Nhà khoa học (tiến sĩ) | https://vallisneri-group.ethz.ch/people/person-detail.MzY3MTgy.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Davide Piras | Nhà khoa học (tiến sĩ) | https://vallisneri-group.ethz.ch/people/person-detail.MzgxNDIy.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Maria Radisch | NCS / nhân sự nghiên cứu | https://vallisneri-group.ethz.ch/people/person-detail.MjQ5NjY2.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Arianna Renzini | Nhà khoa học (tiến sĩ) | https://vallisneri-group.ethz.ch/people/person-detail.MzY0ODg2.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+p: Michele Vallisneri | Giáo sư; trưởng nhóm | https://vallisneri-group.ethz.ch/people/person-detail.MzU1OTIy.TGlzdC81Mjk3LC0xNzMwMTc0NjIz.html
+
+#unit Thiên văn gamma năng lượng rất cao (Biland)
+kind: Nhóm nghiên cứu
+parent: IPA, ETH Zürich
+topics: Kính Cherenkov khí quyển MAGIC, FACT, chuẩn bị CTA; nguồn gamma trên 100 GeV.
+url: https://biland-group.ethz.ch/
+src: https://biland-group.ethz.ch/the-group.html
+p: Adrian Biland | Giáo sư; trưởng nhóm | https://biland-group.ethz.ch/the-group.html
+
+@inst Universität Zürich — Department of Astrophysics
+city: zurich
+type: university
+url: https://www.astro.uzh.ch/en.html
+research: Vật lý thiên văn lý thuyết và tính toán: hình thành thiên hà và cấu trúc vũ trụ, vật chất tối, lỗ đen và sóng hấp dẫn, khoa học hành tinh (hành tinh khổng lồ, va chạm), thấu kính hấp dẫn, mô phỏng quy mô lớn.
+coverage: full
+structure: Khoa Vật lý thiên văn thuộc Khoa Toán và Khoa học tự nhiên, UZH; 9 nhóm nghiên cứu.
+structureUrl: https://www.astro.uzh.ch/en/research/research-groups.html
+scope: Đủ theo trang Faculty & Staff và trang thành viên của từng nhóm (11/2026). Nhóm Harald Ita (vật lý hạt, cùng PSI) không đưa vào. Phần lớn nghiên cứu sinh chỉ có email nên ghi theo trang nhóm.
+
+#unit Nhóm Robert Feldmann
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Hình thành thiên hà, mô phỏng (FIRE), học máy.
+url: https://www.astro.uzh.ch/en/research/research-groups/Robert-Feldmann.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Robert-Feldmann.html
+p: Robert Feldmann | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1115201
+p: Rebekka Coles-Bieri | Nhà khoa học (tiến sĩ) | https://www.astro.uzh.ch/en/research/research-groups/Robert-Feldmann.html
+p: Siyu Bian | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Robert-Feldmann.html
+
+#unit Nhóm Ravit Helled
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Khoa học hành tinh: cấu trúc trong của hành tinh khổng lồ (Sao Mộc, Sao Thổ) và ngoại hành tinh, vật lý Mặt Trời.
+url: https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Ravit Helled | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1181501
+p: Simon Müller | Nhà khoa học biên chế | https://tiny-hippo.github.io/
+p: Jean-Noël Mettler | Nhà khoa học; điều phối UZH Space | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Jérôme Bétrisey | Nhà khoa học (tiến sĩ) — vật lý Mặt Trời | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Gabriele Cugno | Nhà khoa học (tiến sĩ) | https://gcugno.github.io/
+p: Oliver Schib | Nhà khoa học (tiến sĩ) | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Mirco Bussmann | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Cesare Cozza | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Thomas Douçot | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Mark Eberlein | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Clément Lindner | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Luca Morf | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+p: Lorenzo Peerani | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Ravit-Helled.html
+
+#unit Nhóm Lucio Mayer
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Lỗ đen khối lượng lớn, sóng hấp dẫn, hình thành thiên hà và hành tinh, vũ trụ sơ khai.
+url: https://www.astro.uzh.ch/en/research/research-groups/Lucio-Mayer.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Lucio-Mayer.html
+p: Lucio Mayer | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1183001
+p: Pedro R. Capelo | Nhà khoa học (tiến sĩ) | http://www.astro.uzh.ch/~pcapelo
+p: Nils Vu | Nghiên cứu viên độc lập (SNSF Ambizione) | https://nilsvu.de/
+p: Tamar Meshveliani | Nhà khoa học (tiến sĩ) | https://www.astro.uzh.ch/en/research/research-groups/Lucio-Mayer.html
+p: Angel Bashyal | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Lucio-Mayer.html
+p: Noemi Fabri | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Lucio-Mayer.html
+
+#unit Nhóm Ben Moore
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Hình thành cấu trúc vũ trụ, vật chất tối, hình thành hành tinh; Center for Theoretical Astrophysics and Cosmology (CTAC).
+url: https://www.astro.uzh.ch/en/research/research-groups/Ben-Moore.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Ben-Moore.html
+p: Ben Moore | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1131301
+p: Valentina Tamburello | Nhà khoa học (tiến sĩ) | https://www.astro.uzh.ch/en/research/research-groups/Ben-Moore.html
+p: Dan Tye | Nhà khoa học (tiến sĩ) | https://www.astro.uzh.ch/en/research/research-groups/Ben-Moore.html
+p: Florian Wirz | NCS / nhân sự nghiên cứu | https://www.phonebook.uzh.ch/index.html?ID=2988004
+
+#unit Nhóm Prasenjit Saha
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Thấu kính hấp dẫn, giao thoa cường độ quang học.
+url: https://www.astro.uzh.ch/en/research/research-groups/Prasenjit-Saha.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Prasenjit-Saha.html
+p: Prasenjit Saha | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1182801
+p: Lucijana Stanic | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Prasenjit-Saha.html
+
+#unit Nhóm Aurel Schneider
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Vũ trụ học: vật chất tối, baryon trong cấu trúc lớn, học máy.
+url: https://www.astro.uzh.ch/en/research/research-groups/Aurel-Schneider.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Aurel-Schneider.html
+p: Aurel Schneider | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1872901
+p: Andreas Nygaard | Nhà khoa học (tiến sĩ) | https://andreasnygaard.github.io/
+
+#unit Nhóm Joachim Stadel
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Mô phỏng quy mô lớn (PKDGRAV), va chạm hành tinh, khoa học dữ liệu.
+url: https://www.astro.uzh.ch/en/research/research-groups/Joachim-Stadel.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Joachim-Stadel.html
+p: Joachim Stadel | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1131401
+p: Christian Reinhardt | Nhà khoa học (tiến sĩ); cùng ĐH Bern | https://www.astro.uzh.ch/en/research/research-groups/Joachim-Stadel.html
+
+#unit Nhóm Jaiyul Yoo
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Vũ trụ học lý thuyết, hiệu ứng tương đối tính trong cấu trúc lớn.
+url: https://www.astro.uzh.ch/en/research/research-groups/Jaiyul-Yoo.html
+src: https://www.astro.uzh.ch/en/research/research-groups/Jaiyul-Yoo.html
+p: Jaiyul Yoo | Giáo sư; trưởng nhóm | https://www.phonebook.uzh.ch/?ID=1132401
+p: Giovanni Piccoli | NCS / nhân sự nghiên cứu | https://www.astro.uzh.ch/en/research/research-groups/Jaiyul-Yoo.html
+
+#unit Nhà khoa học biên chế
+kind: Nhóm nghiên cứu
+parent: Department of Astrophysics, UZH
+topics: Hạ tầng mô phỏng và tính toán hiệu năng cao.
+url: https://www.astro.uzh.ch/en/aboutus/Faculty--Staff.html
+src: https://www.astro.uzh.ch/en/aboutus/Faculty--Staff.html
+p: Doug Potter | Nhà khoa học | https://www.phonebook.uzh.ch/?ID=1148401
+p: Darren Reed | Nhà khoa học | https://www.phonebook.uzh.ch/?ID=2206201
+
+@inst Université de Genève — Département de Physique Théorique (Cosmologie)
+city: geneve
+type: university
+url: https://www.unige.ch/dpt
+research: Vũ trụ học lý thuyết, sóng hấp dẫn, Euclid.
+coverage: full
+structure: 
+structureUrl: https://www.unige.ch/dpt
+scope: Theo trang chủ nhóm Vũ trụ học Genève; trang không ghi trưởng nhóm.
+
+#unit Thành viên cao cấp nhóm Vũ trụ học
+kind: Nhóm nghiên cứu
+parent: Université de Genève
+topics: Nhóm Vũ trụ học Genève (thuộc Trung tâm Vật lý hạt thiên văn CAP): vũ trụ học lý thuyết, cấu trúc quy mô lớn, nền vi sóng vũ trụ, sóng hấp dẫn, năng lượng tối.
+url: https://www.unige.ch/dpt
+src: https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Camille Bonvin | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Chiara Caprini | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Julien Carron | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Ruth Durrer | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Stefano Foffa | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Martin Kunz | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Michele Maggiore | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Toni Riotto | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Francesco Riva | Thành viên cao cấp | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+p: Lucas Lombriser | Giáo sư thỉnh giảng (từ 01/2024) | https://cosmology.unige.ch/users/lucas-lombriser?page=2
+
+@inst Université de Genève — Département d'Astronomie (Observatoire de Genève)
+city: geneve
+type: university
+url: https://www.unige.ch/sciences/astro/
+research: Ngoại hành tinh (HARPS, ESPRESSO, CHEOPS, NIRPS; nơi phát hiện 51 Pegasi b), tiến hóa sao và tổng hợp hạt nhân, sao biến quang và Gaia (CU7), hình thành sao, thiên hà bùng nổ sao và thiên hà ở bình minh vũ trụ (JWST), tái ion hoá, vũ trụ cực đoan (trung tâm dữ liệu ISDC, X-quang/gamma).
+coverage: full
+structure: Khoa Thiên văn thuộc Khoa Khoa học, ĐH Genève, với hai địa điểm Sauverny và Ecogia (Versoix); 4 trục nghiên cứu (Hệ ngoại hành tinh; Hình thành và tiến hóa sao; Thiên hà và Vũ trụ; Vũ trụ cực đoan) chia thành 8 nhóm.
+structureUrl: https://www.unige.ch/sciences/astro/recherche
+scope: Đủ thành viên hiện tại theo trang thành viên của 8 nhóm (11/2026); bỏ thành viên cũ và học viên thạc sĩ. Người thuộc nhiều nhóm chỉ ghi một lần. Trang nhóm Vũ trụ cực đoan không ghi chức danh.
+
+#unit Hệ ngoại hành tinh (Exoplanets)
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Phát hiện bằng vận tốc xuyên tâm (HARPS, ESPRESSO, NIRPS), quang trắc (CHEOPS, PLATO), khí quyển ngoại hành tinh, động lực học và khả năng sống, thiết bị.
+url: https://www.unige.ch/sciences/astro/exoplanets/team
+src: https://www.unige.ch/sciences/astro/exoplanets/team
+p: Émeline Bolmont | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/emeline-bolmont
+p: François Bouchy | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/francois-bouchy
+p: Vincent Bourrier | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/vincent-bourrier
+p: Jean-Baptiste Delisle | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/jean-baptiste-delisle
+p: Xavier Dumusque | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/xavier-dumusque
+p: David Ehrenreich | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/ehrenreich-david
+p: Adrien Leleu | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/leleu-adrien
+p: Monika Lendl | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/monika-lendl
+p: Christophe Lovis | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/christophe-lovis
+p: Michel Mayor | GS danh dự; Nobel Vật lý 2019 | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/michel-mayor
+p: Francesco Pepe | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/francesco-pepe
+p: Damien Ségransan | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/damien-segransan
+p: Stéphane Udry | Giảng viên | https://www.unige.ch/sciences/astro/exoplanets/team/faculty-members/stephane-udry
+p: Aaron Bello Arufe | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/bello-arufe-aaron
+p: Siddharth Bhatnagar | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/bhatnagar-siddharth
+p: Maddalena Bugatti | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/bugatti-maddalena
+p: Charles Cadieux | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/cadieux-charles
+p: Carles Cantero Mitjans | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/cantero-mitjans-carles
+p: Yann Carteret | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/carteret-yann
+p: Amadeo Castro González | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/castro-gonzalez-amadeo
+p: William Ceva | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/ceva-will
+p: Jérémy Couturier | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/couturier-jeremy
+p: Guglielmo De Toma | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/guglielmo-de-toma
+p: Adrien Deline | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/adrien-deline
+p: Yannick Eyholzer | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/eyholzer-yannick
+p: João Faria | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/faria-joao
+p: Casper Farret Jentink | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/farret-jentink-casper
+p: Émile Fontanet | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/fontanet-emile
+p: Erik Fridén | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/friden-erik
+p: Rosa Hoogenboom | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/rosa-hoogenboom
+p: Mathilde Houelle | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/houelle-mathilde
+p: Asena Kuzucan | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/kuzucan-asena
+p: Leon Kwok | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/kwok-leon
+p: Baptiste Lavie | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/baptiste-lavie
+p: Lina Messamah | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/messamah-lina
+p: Arianna Nigioni | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/nigioni-arianna
+p: Sophie Saesen | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/sophie-saesen
+p: Muskan Shinde | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/shinde-muskan
+p: Sara Tavella | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/tavella-sara
+p: Luis Thomas | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/thomas-luis
+p: Tenzin Tsultrim | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/tsultrim-tenzin
+p: Julia Venturini | Nhà nghiên cứu (postdoc/NCS/cộng tác viên) | https://www.unige.ch/sciences/astro/exoplanets/team/scientific-collaborators/venturini-julia
+p: Fabien Alesina | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/alesina-fabien
+p: Anja Bekkelien | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/anja-bekkelien
+p: Nicolas Billot | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/nicolas-billot
+p: Nicolas Blind | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/nicolas-blind
+p: Isaac Dinis | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/dinis-isaac
+p: Yevgeniy Ivanisenko | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/ivanisenko-yevgeniy
+p: Tim Kallioinen | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/kallioinen-tim
+p: Audrey Lanotte | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/lanotte-audrey
+p: Mohamed Meharga | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/mohamed-tahar-meharga
+p: Nathanaël Restori | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/restori-nathanael
+p: Pablo Santos Díaz | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/santos-diaz-pablo
+p: Danuta Sosnowska | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/danuta-sosnowska
+p: Nicolas Unger | Nhân sự kỹ thuật dự án | https://www.unige.ch/sciences/astro/exoplanets/team/project-staff/unger-nicolas
+p: Nicolas Buchschacher | Nhân sự kỹ thuật biên chế | https://www.unige.ch/sciences/astro/exoplanets/team/permanent-staff/nicolas-buchschacher
+p: Bruno Chazelas | Nhân sự kỹ thuật biên chế | https://www.unige.ch/sciences/astro/exoplanets/team/permanent-staff/chazelas-bruno
+p: Michaël Sordet | Nhân sự kỹ thuật biên chế | https://www.unige.ch/sciences/astro/exoplanets/team/permanent-staff/michael-sordet
+p: François Wildi | Nhân sự kỹ thuật biên chế | https://www.unige.ch/sciences/astro/exoplanets/team/permanent-staff/wildi-francois
+p: Rosemary Mardling | Khách mời dài hạn | https://www.unige.ch/sciences/astro/exoplanets/team/long-term-visitors/mardling-rosemary
+
+#unit Tiến hóa sao, tổng hợp hạt nhân và tiến hóa hoá học thiên hà
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Mô hình tiến hóa sao có quay (mã Geneva), sao khối lượng lớn, sao đôi, tổng hợp hạt nhân.
+url: https://www.unige.ch/sciences/astro/evolution/membres
+src: https://www.unige.ch/sciences/astro/evolution/membres
+p: Georges Meynet | GS danh dự | https://www.unige.ch/sciences/astro/evolution/membres/georges-meynet
+p: Corinne Charbonnel | Giáo sư | https://www.unige.ch/sciences/astro/evolution/membres/corinne-charbonnel
+p: André Maeder | GS danh dự | https://www.unige.ch/sciences/astro/evolution/membres/andre-maeder
+p: Anastasios Fragkos | Phó giáo sư | https://www.unige.ch/sciences/astro/evolution/membres/anastasios-fragkos
+p: Sylvia Ekström | Phó giáo sư | https://www.unige.ch/sciences/astro/evolution/membres/sylvia-ekstrom
+p: Patrick Eggenberger | Giảng viên-nghiên cứu (MER) | https://www.unige.ch/sciences/astro/evolution/membres/patrick-eggenberger
+p: Cyril Georgy | Cộng tác viên khoa học | https://www.unige.ch/sciences/astro/evolution/membres/cyril-georgy
+p: Max Briel | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/evolution/membres/max-briel
+p: Sophie Rosu | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/evolution/membres/dr-sophie-rosu
+p: Luca Sciarini | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/evolution/membres/luca-sciarini
+p: Maxime Marchand | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/evolution/membres/maxime-marchand
+p: André Oliva | Cộng tác viên ngoài | https://www.unige.ch/sciences/astro/evolution/membres/andre-oliva
+
+#unit Sao biến quang — sứ mệnh Gaia (CU7)
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Xử lý và phân loại dữ liệu biến quang của Gaia (Coordination Unit 7, DPCG).
+url: https://www.unige.ch/sciences/astro/variability/fr/equipe
+src: https://www.unige.ch/sciences/astro/variability/fr/equipe
+p: Laurent Eyer | Giảng viên-nghiên cứu (MER); trưởng Gaia CU7 | https://www.unige.ch/sciences/astro/variability/en/people/laurent-eyer
+p: Krzysztof Nienartowicz | Quản lý DPCG; kiến trúc dữ liệu CU7 | https://www.unige.ch/sciences/astro/variability/en/people/krzysztof-nienartowicz
+p: Claude Chaudet | Nhà nghiên cứu — xử lý dữ liệu GPU | https://www.unige.ch/sciences/astro/variability/en/people/claude-chaudet
+p: Nick Chornay | PD — phân loại | https://www.unige.ch/sciences/astro/variability/en/people/nick-chornay
+p: Berry Holl | Phó nhà khoa học (adjoint scientifique) | https://www.unige.ch/sciences/astro/variability/en/people/berry-holl
+p: Grégory Jevardat De Fombelle | Kỹ sư phần mềm; phó quản lý DPCG | https://www.unige.ch/sciences/astro/variability/en/people/gregory-jevardat-de-fombelle
+p: Daniel Krefl | Nhà nghiên cứu — cơ sở dữ liệu GPU | https://www.unige.ch/sciences/astro/variability/en/people/daniel-krefl
+p: Nami Mowlavi | Nhà nghiên cứu — nghiên cứu đối tượng đặc biệt | https://www.unige.ch/sciences/astro/variability/en/people/nami-mowlavi
+p: Lorenzo Rimoldini | Phó nhà khoa học — phát triển phân loại | https://www.unige.ch/sciences/astro/variability/en/people/lorenzo-rimoldini
+p: Michel Grenon | GS danh dự | https://www.unige.ch/sciences/astro/variability/en/people/michel-grenon
+
+#unit Hình thành sao
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Sao trẻ, hoạt động từ và X-quang của sao trẻ.
+url: https://www.unige.ch/sciences/astro/youngstars/fr/members
+src: https://www.unige.ch/sciences/astro/youngstars/fr/members
+p: Marc Audard | Giảng viên-nghiên cứu (MER); trưởng nhóm; phó trưởng Gaia CU7; thư ký điều hành EAS | https://www.unige.ch/sciences/astro/youngstars/members/marc-audard
+p: Loris Berthelot | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/youngstars/members/loris-berthelot
+p: Maddalena Benedet | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/youngstars/members/maddalena-benedet
+
+#unit Starbursts trong vũ trụ
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Thiên hà bùng nổ sao, quần thể sao trẻ, quan sát mm (ALMA, IRAM).
+url: https://www.unige.ch/sciences/astro/starbursts/fr/equipe
+src: https://www.unige.ch/sciences/astro/starbursts/fr/equipe
+p: Daniel Schaerer | Giáo sư; trưởng nhóm | https://www.unige.ch/sciences/astro/starbursts/fr/equipe/daniel-schaerer
+p: Miroslava Dessauges-Zavadsky | Cộng tác viên khoa học; điều phối dự án mm (IRAM, ALMA) | https://www.unige.ch/sciences/astro/starbursts/fr/equipe/miroslava-dessauges
+
+#unit Thiên hà ở bình minh vũ trụ
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Thiên hà xa nhất với JWST và HST.
+url: https://www.unige.ch/sciences/astro/cosmicdawn/team/
+src: https://www.unige.ch/sciences/astro/cosmicdawn/team/
+p: Pascal Oesch | PGS; trưởng nhóm | https://www.unige.ch/sciences/astro/cosmicdawn/team/pascal-oesch
+p: Mahsa Sanati | PD (SNSF) | https://www.unige.ch/sciences/astro/cosmicdawn/team/mahsa-sanati
+p: Romain Meyer | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/cosmicdawn/team/romain-meyer
+p: Mengyuan Xiao | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/cosmicdawn/team/mengyuan-xiao
+p: Emma Giovinazzo | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/cosmicdawn/team/Emma-Giovinazzo
+p: Corentin Meuwly | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/cosmicdawn/team/Corentin-Meuwly
+
+#unit Nguồn của tái ion hoá vũ trụ
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Truyền bức xạ Lyman-alpha, thoát photon ion hoá, mô phỏng tái ion hoá.
+url: https://www.unige.ch/sciences/astro/reionization/fr/team
+src: https://www.unige.ch/sciences/astro/reionization/fr/team
+p: Anne Verhamme | Giáo sư; trưởng nhóm | https://www.unige.ch/sciences/astro/reionization/team/anne-verhamme
+p: Thibault Garel | Maître assistant | https://www.unige.ch/sciences/astro/reionization/team/thibault-garel
+p: Moupiya Maji | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/reionization/team/moupiya-maji
+p: Floriane Leclercq | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/reionization/team/floriane-leclercq
+p: Haruka Kusakabe | Nghiên cứu sau tiến sĩ | https://www.unige.ch/sciences/astro/reionization/team/haruka-kusakabe
+p: Valentin Mauerhofer | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/reionization/team/valentin-mauerhofer
+p: Charlotte Simmonds | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/reionization/team/charlotte-simmonds
+p: Mladen Ivkovic | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/reionization/team/mladen-ivkovic
+p: Eloïse Vitte | Nghiên cứu sinh | https://www.unige.ch/sciences/astro/reionization/team/eloise-vitte
+
+#unit Vũ trụ cực đoan (ISDC)
+kind: Nhóm nghiên cứu
+parent: Département d'Astronomie, UNIGE
+topics: Lỗ đen và AGN, cụm thiên hà, X-quang và gamma (INTEGRAL, Euclid, Athena), trung tâm dữ liệu ISDC tại Ecogia.
+url: https://www.unige.ch/sciences/astro/research-groups/compacts-objects-hot-universe
+src: https://www.unige.ch/sciences/astro/research-groups/compacts-objects-hot-universe
+p: Stephane Paltani | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/stephane-paltani
+p: Roland Walter | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/roland-walter
+p: Melanie Habouzit | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/melanie-habouzit
+p: Claudio Ricci | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/claudio-ricci
+p: Dominique Eckert | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/dominique-eckert
+p: Carlo Ferrigno | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/carlo-ferrigno
+p: Enrico Bozzo | Thành viên nhóm | https://www.unige.ch/sciences/astro/extreme-universe/members/enrico-bozzo
+
+@inst PMOD/WRC — Physikalisch-Meteorologisches Observatorium Davos / World Radiation Center
+city: davos
+type: institute
+url: https://www.pmodwrc.ch/
+research: Vật lý Mặt Trời và đo bức xạ Mặt Trời: thiết bị bay đo tổng bức xạ Mặt Trời (TSI) và chụp ảnh EUV (Solar Orbiter/EUI, PROBA-3/DARA), chuẩn bức xạ thế giới (WRC). Ngoài ra có mô hình khí hậu và đo ozon.
+coverage: full
+structure: Viện tư nhân liên kết ETH Zürich; giám đốc Louise Harra (kiêm GS ETH). Các bộ phận: nhóm Vật lý Mặt Trời, Trung tâm Bức xạ Thế giới (WRC: SRS, IRS, WORCC, WCC-UV), nhóm Mô hình khí hậu, Phòng Kỹ thuật.
+structureUrl: https://www.pmodwrc.ch/en/institute/employees/
+scope: Theo trang Employees (11/2026), chỉ lấy nhóm Vật lý Mặt Trời, Phòng Đo bức xạ Mặt Trời (WRC-SRS) và kỹ sư dự án không gian; bỏ nhóm khí hậu, ozon, đo quang khí quyển và hành chính. Trang không có hồ sơ cá nhân riêng.
+
+#unit Nhóm Vật lý Mặt Trời và Đo bức xạ Mặt Trời (SRS)
+kind: Nhóm nghiên cứu
+parent: PMOD/WRC
+topics: Hoạt động Mặt Trời, tổng bức xạ Mặt Trời, thiết bị bay (Solar Orbiter EUI, PROBA-3 DARA).
+url: https://www.pmodwrc.ch/
+src: https://www.pmodwrc.ch/en/institute/employees/
+p: Louise Harra | Giám đốc PMOD/WRC; trưởng nhóm Vật lý Mặt Trời; GS liên kết ETH | https://www.pmodwrc.ch/en/institute/employees/
+p: Wolfgang Finsterle | Trưởng phòng WRC-SRS | https://www.pmodwrc.ch/en/institute/employees/
+p: Werner Schmutz | Nhà khoa học cấp cao; PI DARA/PROBA-3; nguyên giám đốc | https://www.pmodwrc.ch/en/institute/employees/
+p: Margit Haberreiter | Quản lý dự án và nhà khoa học thiết bị không gian | https://www.pmodwrc.ch/en/institute/employees/
+p: Jean-Philippe Montillet | Nhà khoa học thiết bị — tổng bức xạ Mặt Trời | https://www.pmodwrc.ch/en/institute/employees/
+p: Krzysztof Barczynski | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/en/institute/employees/
+p: Yingjie Zhu | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/en/institute/employees/
+
+#unit Phòng Kỹ thuật — dự án không gian
+kind: Nhóm nghiên cứu
+parent: PMOD/WRC
+topics: Thiết kế và chế tạo thiết bị bay đo bức xạ Mặt Trời.
+url: https://www.pmodwrc.ch/
+src: https://www.pmodwrc.ch/en/institute/employees/
+p: Daniel Pfiffner | Đồng trưởng phòng kỹ thuật; kỹ sư hệ thống | https://www.pmodwrc.ch/en/institute/employees/
+p: Valeria Büchel | Đồng trưởng phòng kỹ thuật; quản lý dự án không gian | https://www.pmodwrc.ch/en/institute/employees/
+p: Andri Morandi | Quản lý dự án không gian | https://www.pmodwrc.ch/en/institute/employees/
+p: Florian Reinhard | Quản lý dự án không gian | https://www.pmodwrc.ch/en/institute/employees/
+p: Etienne De Coulon | Kỹ sư điện tử | https://www.pmodwrc.ch/en/institute/employees/
+p: Matthias Gander | Kỹ sư điện tử | https://www.pmodwrc.ch/en/institute/employees/
+p: Manfred Gyo | Kỹ sư điện tử | https://www.pmodwrc.ch/en/institute/employees/
+p: Christian Marty | Kỹ sư điện tử | https://www.pmodwrc.ch/en/institute/employees/
+p: Jan Niklas Valär | Kỹ sư điện tử | https://www.pmodwrc.ch/en/institute/employees/
+p: Markus Heim | Kỹ sư cơ khí | https://www.pmodwrc.ch/en/institute/employees/
+p: Patrik Langer | Kỹ sư cơ khí | https://www.pmodwrc.ch/en/institute/employees/

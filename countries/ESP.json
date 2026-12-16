@@ -13,11 +13,34 @@
      "type": "institute",
      "research": "Đài thiên văn quốc gia: thiên văn vô tuyến (kính 40 m Yebes, VLBI), hình thành sao, sao tiến hóa, hoá học thiên văn.",
      "url": "https://astronomia.ign.es/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://astronomia.ign.es/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin của Hội Thiên văn Tây Ban Nha (03/2026).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatorio Astronómico Nacional",
+       "topics": "Đài thiên văn quốc gia và Đài Yebes thuộc Viện Địa lý Quốc gia (IGN): thiên văn vô tuyến, phát triển công nghệ thiên văn vô tuyến, trắc địa VLBI.",
+       "url": "https://astronomia.ign.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rafael Bachiller",
+          "role": "Giám đốc OAN; chủ tịch Ủy ban Thiên văn Quốc gia",
+          "url": "https://www.sea-astronomia.es/sites/default/files/bv2026_yebes.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sea-astronomia.es/sites/default/files/bv2026_yebes.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +58,34 @@
      "type": "institute",
      "research": "Đài quan sát quang học – hồng ngoại lớn nhất lục địa châu Âu (kính 3,5 m, CARMENES); có chương trình hỗ trợ quan sát.",
      "url": "https://www.caha.es/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.caha.es/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin IAA-CSIC (03/2024).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Observatorio de Calar Alto",
+       "topics": "Đài thiên văn lớn nhất lục địa châu Âu (độ cao 2.168 m), kính 3,5 m và 2,2 m; do Junta de Andalucía và IAA-CSIC đồng quản lý.",
+       "url": "https://www.caha.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jesús Aceituno",
+          "role": "Giám đốc CAHA",
+          "url": "https://www.ciencia.gob.es/en/Organismos-y-Centros/ICTS/AstronomiaAstrofisica/CAHA.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ciencia.gob.es/en/Organismos-y-Centros/ICTS/AstronomiaAstrofisica/CAHA.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -57,11 +103,44 @@
      "type": "institute",
      "research": "Vật lý thiên văn hạt, neutrino (KM3NeT), vũ trụ học lý thuyết, sóng hấp dẫn.",
      "url": "https://webific.ific.uv.es/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://webific.ific.uv.es/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin IFIC (01–05/2026); giám đốc trước là Nuria Rius.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituto de Física Corpuscular",
+       "topics": "Trung tâm CSIC–Đại học Valencia: vật lý hạt, hạt thiên văn và hạt nhân, ứng dụng vật lý y khoa; trung tâm xuất sắc Severo Ochoa.",
+       "url": "https://webific.ific.uv.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergio Pastor",
+          "role": "Giám đốc (từ 2026)",
+          "url": "https://indico.ific.uv.es/event/8430/contributions/29890/attachments/14946/21948/IFIC_Intro_2026.pdf"
+         },
+         {
+          "name": "Javier Vijande",
+          "role": "Phó giám đốc",
+          "url": "https://indico.ific.uv.es/event/8430/contributions/29890/attachments/14946/21948/IFIC_Intro_2026.pdf"
+         },
+         {
+          "name": "Emma Torró Pastor",
+          "role": "Phó giám đốc kỹ thuật",
+          "url": "https://indico.ific.uv.es/event/8430/contributions/29890/attachments/14946/21948/IFIC_Intro_2026.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://indico.ific.uv.es/event/8430/contributions/29890/attachments/14946/21948/IFIC_Intro_2026.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -79,11 +158,64 @@
      "type": "university",
      "research": "Sao neutron, vật lý thiên văn năng lượng cao.",
      "url": "https://www.ua.es",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.ua.es",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang thành viên hiện tại của nhóm; trang không ghi trưởng nhóm.",
+     "units": [
+      {
+       "name": "Giảng viên và nghiên cứu viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Alicante",
+       "topics": "Hơn 20 năm: cấu trúc và tiến hóa sao neutron và hố đen, sóng hấp dẫn, thủy động lực học từ số, lý thuyết hấp dẫn, vật lý vượt Mô hình Chuẩn.",
+       "url": "https://www.ua.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "José A. Pons",
+          "role": "Giáo sư",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         },
+         {
+          "name": "Juan Antonio Miralles",
+          "role": "Giáo sư",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         },
+         {
+          "name": "Pedro Bargueño",
+          "role": "Phó giáo sư",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         },
+         {
+          "name": "Pantelis Pnigouras",
+          "role": "Giảng viên",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         },
+         {
+          "name": "Ernesto Contreras",
+          "role": "Nghiên cứu viên Beatriz Galindo",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         },
+         {
+          "name": "Víctor Miralles Aznar",
+          "role": "Nghiên cứu viên Beatriz Galindo",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         },
+         {
+          "name": "Clara Dehman",
+          "role": "Nghiên cứu sau tiến sĩ Juan de la Cierva",
+          "url": "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://web.ua.es/en/grupo-de-astrofisica-relativista/relativistic-astrophysics-and-theoretical-physics-group.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -101,11 +233,49 @@
      "type": "university",
      "research": "Vũ trụ học (CMB), thiên văn vô tuyến.",
      "url": "https://www.uniovi.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.uniovi.es",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo cổng nghiên cứu Đại học Oviedo và tài liệu ICTEA (12/2025).",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Oviedo",
+       "topics": "Viện đại học lập năm 2019, hơn 80 nhà nghiên cứu: vật lý thiên văn, địa chất hành tinh, trí tuệ nhân tạo, vật lý hạt; vận hành cung thiên văn Gijón.",
+       "url": "https://www.uniovi.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francisco Javier de Cos Juez",
+          "role": "Giám đốc",
+          "url": "https://www.hep.uniovi.es/iglez/Feria/Poster%20ICTEA.pdf"
+         },
+         {
+          "name": "Isidro González Caballero",
+          "role": "Thư ký viện",
+          "url": "https://www.hep.uniovi.es/iglez/Feria/Poster%20ICTEA.pdf"
+         },
+         {
+          "name": "Enrique Díez Alonso",
+          "role": "Chưa rõ — nhà nghiên cứu vật lý thiên văn",
+          "url": "https://www.hep.uniovi.es/iglez/Feria/Poster%20ICTEA.pdf"
+         },
+         {
+          "name": "María Luisa Sánchez Rodríguez",
+          "role": "Chưa rõ — nhà nghiên cứu vật lý thiên văn",
+          "url": "https://www.hep.uniovi.es/iglez/Feria/Poster%20ICTEA.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.hep.uniovi.es/iglez/Feria/Poster%20ICTEA.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -123,11 +293,39 @@
      "type": "university",
      "research": "Vật chất tối, axion (IAXO), vật lý thiên văn hạt.",
      "url": "https://capa.unizar.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://capa.unizar.es",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin khánh thành viện CAPA (10/2025).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Zaragoza",
+       "topics": "Viện nghiên cứu đại học (từ 06/2025): vật lý hạt thiên văn, vật chất tối dạng axion (dự án ERC Synergy DarkQuantum), neutrino; gắn với Phòng thí nghiệm ngầm Canfranc.",
+       "url": "https://capa.unizar.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Igor García Irastorza",
+          "role": "Giám đốc",
+          "url": "https://capa.unizar.es/wp-content/uploads/2025/02/memoriaCAPA20.pdf"
+         },
+         {
+          "name": "Manuel Asorey",
+          "role": "Cựu giám đốc",
+          "url": "https://capa.unizar.es/wp-content/uploads/2025/02/memoriaCAPA20.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://capa.unizar.es/wp-content/uploads/2025/02/memoriaCAPA20.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -145,11 +343,34 @@
      "type": "institute",
      "research": "Vũ trụ học, cấu trúc lớn của vũ trụ.",
      "url": "https://dipc.ehu.eus",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://dipc.ehu.eus",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin DIPC (12/2025).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DIPC",
+       "topics": "Trung tâm nghiên cứu vật lý (lập 2000): lượng tử, nano, sự sống và vũ trụ; trung tâm siêu máy tính; tòa nhà mới khánh thành 06/2026.",
+       "url": "https://dipc.ehu.eus",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ricardo Díez Muiño",
+          "role": "Giám đốc",
+          "url": "https://dipc.ehu.eus/en/dipc/people/administration-services/ane-del-campo-lizarraga"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dipc.ehu.eus/en/dipc/people/administration-services/ane-del-campo-lizarraga"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -167,11 +388,69 @@
      "type": "university",
      "research": "Khí quyển hành tinh khổng lồ, Sao Hoả.",
      "url": "https://www.ehu.eus",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.ehu.eus",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nhóm GCP và cổng doanh nghiệp UPV/EHU (8 tiến sĩ).",
+     "units": [
+      {
+       "name": "Trưởng nhóm và thành viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad del País Vasco",
+       "topics": "Nhóm Khoa học hành tinh: vật lý khí quyển các hành tinh (Sao Kim, Sao Hỏa, Sao Mộc, Sao Thổ, Titan, Sao Thiên Vương, Sao Hải Vương), truyền bức xạ; thiết bị cho sứ mệnh không gian; cơ sở dữ liệu ảnh PVOL.",
+       "url": "https://www.ehu.eus",
+       "researchers": {
+        "people": [
+         {
+          "name": "Agustín Sánchez-Lavega",
+          "role": "Trưởng nhóm (nghiên cứu viên chính)",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "Ricardo Hueso",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "Teresa del Río Gaztelurrutia",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "Santiago Pérez-Hoyos",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "Jon Legarreta",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "José Félix Rojas",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "Naiara Barrado Izagirre",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         },
+         {
+          "name": "Itziar Garate López",
+          "role": "Thành viên biên chế",
+          "url": "https://ajax.ehu.es/members.en.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ajax.ehu.es/members.en.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -189,11 +468,34 @@
      "type": "institute",
      "research": "Thiết bị vũ trụ, khoa học hành tinh; đồng quản lý CAB.",
      "url": "https://www.inta.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.inta.es",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo Công báo Nhà nước BOE (08/2025); người tiền nhiệm là Julio Ayuso Miguel.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INTA",
+       "topics": "Viện Kỹ thuật Hàng không Vũ trụ Quốc gia (Bộ Quốc phòng): chương trình không gian, quan sát Trái Đất, đồng sở hữu Trung tâm Sinh học vũ trụ (CAB) với CSIC.",
+       "url": "https://www.inta.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Enrique Campo Loarte",
+          "role": "Tổng giám đốc (từ 08/2025)",
+          "url": "https://www.inta.es/export/sites/default/.galleries/Galeria-pdfs-Noticias/2022/Entrevista-Director-INTA.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inta.es/export/sites/default/.galleries/Galeria-pdfs-Noticias/2022/Entrevista-Director-INTA.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1083,11 +1385,59 @@
      "type": "university",
      "research": "Vũ trụ học, thiên hà, vật lý thiên văn lý thuyết.",
      "url": "https://www.ugr.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ugr.es",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang Tổng thư ký Đại học Granada (2025) và danh sách nhân sự khoa (2026).",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa và giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Granada",
+       "topics": "Hai mảng Thiên văn – Vật lý thiên văn và Vật lý lý thuyết.",
+       "url": "https://www.ugr.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Ignacio Illana",
+          "role": "Trưởng khoa",
+          "url": "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+         },
+         {
+          "name": "Elvira Gámiz",
+          "role": "Thư ký khoa",
+          "url": "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+         },
+         {
+          "name": "Carlos Abia",
+          "role": "Giáo sư (mảng Thiên văn và Vật lý thiên văn)",
+          "url": "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+         },
+         {
+          "name": "Mar Bastero Gil",
+          "role": "Giáo sư (mảng Vật lý lý thuyết)",
+          "url": "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+         },
+         {
+          "name": "Antonio Bueno",
+          "role": "Giáo sư (mảng Vật lý lý thuyết)",
+          "url": "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+         },
+         {
+          "name": "Tomás Ruiz Lara",
+          "role": "Nghiên cứu viên Ramón y Cajal",
+          "url": "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ugr.es/personal/5dd2952813bfcfe92b70fa1baa68cef5"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -1224,11 +1574,44 @@
      "type": "university",
      "research": "Đào tạo và nghiên cứu thiên văn cùng IAC.",
      "url": "https://www.ull.es",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ull.es",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang tổ chức của khoa (Đại học La Laguna).",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de La Laguna",
+       "topics": "Khoa Thiên văn và Vật lý thiên văn, gắn chặt với Viện Vật lý thiên văn Canarias (IAC).",
+       "url": "https://www.ull.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pablo Rodríguez Gil",
+          "role": "Trưởng khoa",
+          "url": "https://www.ull.es/la-universidad/?p=15355"
+         },
+         {
+          "name": "Arianna Di Cintio",
+          "role": "Thư ký khoa",
+          "url": "https://www.ull.es/la-universidad/?p=15355"
+         },
+         {
+          "name": "Antonio Aparicio",
+          "role": "Giáo sư Vật lý thiên văn (cựu trưởng khoa)",
+          "url": "https://www.ull.es/la-universidad/?p=15355"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ull.es/la-universidad/?p=15355"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -2285,11 +2668,34 @@
      "type": "institute",
      "research": "Viện nghiên cứu không gian Catalonia: vũ trụ học, sao, ngoại hành tinh, thiết bị và vệ tinh nhỏ; điều hành đài Montsec.",
      "url": "https://www.ieec.cat/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ieec.cat/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin ICCUB/IEEC (09/2025); giám đốc trước là Ignasi Ribas (2017–2025).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut d'Estudis Espacials de Catalunya",
+       "topics": "Viện nghiên cứu không gian Catalonia (UB, UAB, UPC, CSIC): vật lý thiên văn, vũ trụ học, khoa học hành tinh, quan sát Trái Đất, kỹ thuật không gian; trạm mặt đất Montsec.",
+       "url": "https://www.ieec.cat/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xavier Luri",
+          "role": "Giám đốc (từ 09/2025)",
+          "url": "https://www.ieec.cat/en/ieec/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ieec.cat/en/ieec/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -2297,11 +2703,44 @@
      "type": "institute",
      "research": "Vật lý thiên văn hạt và vũ trụ học: MAGIC, CTAO, DES, Euclid, PAU Survey.",
      "url": "https://www.ifae.es/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ifae.es/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông báo bổ nhiệm của IFAE (09/2026).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut de Física d'Altes Energies",
+       "topics": "Vật lý hạt, hạt thiên văn và vũ trụ học; đồng vận hành trung tâm dữ liệu PIC (Tier 1 của LHC) với CIEMAT.",
+       "url": "https://www.ifae.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mario Martínez",
+          "role": "Giám đốc (từ 01/11/2026; phó giám đốc từ 2023)",
+          "url": "https://www.ifae.es/careers/jobs/2026/02/call-for-applications-director-of-ifae/"
+         },
+         {
+          "name": "Eugenio Coccia",
+          "role": "Giám đốc (11/2022–10/2026)",
+          "url": "https://www.ifae.es/careers/jobs/2026/02/call-for-applications-director-of-ifae/"
+         },
+         {
+          "name": "Ramon Miquel",
+          "role": "Trưởng nhóm vũ trụ học quan sát; cựu giám đốc",
+          "url": "https://www.ifae.es/careers/jobs/2026/02/call-for-applications-director-of-ifae/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifae.es/careers/jobs/2026/02/call-for-applications-director-of-ifae/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -2309,11 +2748,54 @@
      "type": "university",
      "research": "Sao lùn trắng, thiên văn tính toán, Gaia.",
      "url": "https://www.upc.edu",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.upc.edu",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang ChETEC giới thiệu GAA (không ghi năm).",
+     "units": [
+      {
+       "name": "Điều phối nhóm và thành viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universitat Politècnica de Catalunya",
+       "topics": "Nhóm Thiên văn và Vật lý thiên văn (GAA, lập 1995): mô hình siêu tân tinh Ia, sao mới cổ điển, chớp tia X loại I, mô phỏng sáp nhập sao, vật lý thiên văn hạt nhân và phòng thí nghiệm, sứ mệnh vũ trụ.",
+       "url": "https://www.upc.edu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jordi José",
+          "role": "Giáo sư; điều phối GAA",
+          "url": "https://gaa.upc.edu/en"
+         },
+         {
+          "name": "Manuel Linares",
+          "role": "Phó giáo sư",
+          "url": "https://gaa.upc.edu/en"
+         },
+         {
+          "name": "Glòria Sala",
+          "role": "Phó giáo sư",
+          "url": "https://gaa.upc.edu/en"
+         },
+         {
+          "name": "Santiago Torres",
+          "role": "Phó giáo sư",
+          "url": "https://gaa.upc.edu/en"
+         },
+         {
+          "name": "Alberto Rebassa-Mansergas",
+          "role": "Nghiên cứu viên Ramón y Cajal",
+          "url": "https://gaa.upc.edu/en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gaa.upc.edu/en"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -3086,11 +3568,39 @@
      "type": "institute",
      "research": "Vũ trụ học lý thuyết, vật chất tối, sóng hấp dẫn, vật lý hạt thiên văn.",
      "url": "https://www.ift.uam-csic.es/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ift.uam-csic.es/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin IFT (07/2024).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituto de Física Teórica",
+       "topics": "Viện Vật lý lý thuyết UAM–CSIC (lập 2003): lý thuyết dây, vũ trụ học, vật lý vượt Mô hình Chuẩn; trung tâm Severo Ochoa.",
+       "url": "https://www.ift.uam-csic.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Agustín Sabio Vera",
+          "role": "Giám đốc khoa học (từ 07/2024)",
+          "url": "https://somma.es/?p=1134"
+         },
+         {
+          "name": "José L. F. Barbón",
+          "role": "Giám đốc trước",
+          "url": "https://somma.es/?p=1134"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://somma.es/?p=1134"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -3098,11 +3608,34 @@
      "type": "institute",
      "research": "Vật lý thiên văn hạt: CTAO, MAGIC, AMS-02, DES/DESI, vật chất tối.",
      "url": "https://www.ciemat.es/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.ciemat.es/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên trưởng phân ban Vật lý hạt thiên văn.",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CIEMAT",
+       "topics": "Thuộc Khoa Nghiên cứu Cơ bản: vật lý hạt, hạt thiên văn và vũ trụ học quan sát (AMS trên ISS, CTA, neutrino).",
+       "url": "https://www.ciemat.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Inés Gil Botella",
+          "role": "Nghiên cứu viên chính nhóm Neutrino",
+          "url": "https://sciencemediacentre.es/autor/ines-gil-botella"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sciencemediacentre.es/autor/ines-gil-botella"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {

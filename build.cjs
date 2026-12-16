@@ -147,6 +147,10 @@ for(const [iso, prefix, title, reportFile] of [
 ]){
  if(!countryData[iso]) countryData[iso] = loadStandardCountry(prefix, title, reportFile);
 }
+// Bổ sung trường research/coverage cho cơ quan thuộc dữ liệu cũ (astro-overrides.json: ISO -> tên cơ quan -> trường).
+if(fs.existsSync('astro-overrides.json')){const ov=JSON.parse(fs.readFileSync('astro-overrides.json','utf8'));
+ for(const [iso,m] of Object.entries(ov)){const c=countryData[iso];if(!c)throw new Error('override: no country '+iso);
+  for(const [name,fields] of Object.entries(m)){const inst=c.cities.flatMap(x=>x.institutions).find(x=>x.name===name);if(!inst)throw new Error('override: no institution '+name);Object.assign(inst,fields)}}}
 // Các nước dạng DSL (và phần bổ sung cho nước có dữ liệu cũ) nạp sau cùng.
 if(fs.existsSync('countries')) for(const f of fs.readdirSync('countries').filter(f=>/^[A-Z]{3}\.json$/.test(f))){
  const c=JSON.parse(fs.readFileSync('countries/'+f,'utf8'));

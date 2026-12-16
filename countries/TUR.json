@@ -13,11 +13,34 @@
      "type": "university",
      "research": "Thiên văn, sao biến quang, vật lý Mặt Trời.",
      "url": "https://www.erciyes.edu.tr",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.erciyes.edu.tr",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thời khóa biểu khoa học kỳ xuân 2024–2025.",
+     "units": [
+      {
+       "name": "Trưởng khoa và giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Erciyes University",
+       "topics": "Khoa Thiên văn và Khoa học Vũ trụ; trung tâm UZAYBİMER vận hành đài quan sát vô tuyến duy nhất của Thổ Nhĩ Kỳ cùng đài quang học, làm phòng thí nghiệm cho sinh viên.",
+       "url": "https://www.erciyes.edu.tr",
+       "researchers": {
+        "people": [
+         {
+          "name": "İbrahim Küçük",
+          "role": "Trưởng khoa (học kỳ xuân 2024–2025)",
+          "url": "https://www.erciyes.edu.tr/Information_Catalog/files/basic-html/page116.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.erciyes.edu.tr/Information_Catalog/files/basic-html/page116.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +58,54 @@
      "type": "university",
      "research": "Khoa thiên văn lâu đời: sao đôi che khuất, sao biến quang, vật lý sao, ngoại hành tinh.",
      "url": "https://astronomy.science.ankara.edu.tr/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://astronomy.science.ankara.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên trưởng khoa và giám đốc đài hiện tại.",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ankara University",
+       "topics": "Khoa có gốc từ Viện Thiên văn lập năm 1944; Đài Kreiken thuộc Trung tâm Nghiên cứu và Ứng dụng Thiên văn và Khoa học Vũ trụ (lập 1963), khuôn viên mang tên phi hành gia Alper Gezeravcı.",
+       "url": "https://astronomy.science.ankara.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kutluay Yüce",
+          "role": "Chưa rõ — giảng viên (2016)",
+          "url": "https://avesis.ankara.edu.tr/selam"
+         },
+         {
+          "name": "Hakan Volkan Şenavcı",
+          "role": "Chưa rõ — thành viên dự án máy phổ cho Đài Kreiken (2015–2018)",
+          "url": "https://avesis.ankara.edu.tr/selam"
+         },
+         {
+          "name": "Mesut Yılmaz",
+          "role": "Chưa rõ — thành viên dự án máy phổ cho Đài Kreiken (2015–2018)",
+          "url": "https://avesis.ankara.edu.tr/selam"
+         },
+         {
+          "name": "Özgür Baştürk",
+          "role": "Chưa rõ — thành viên dự án máy phổ cho Đài Kreiken (2015–2018)",
+          "url": "https://avesis.ankara.edu.tr/selam"
+         },
+         {
+          "name": "Selim Selam",
+          "role": "Chưa rõ — giảng viên bộ môn Thiên văn đại cương",
+          "url": "https://avesis.ankara.edu.tr/selam"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://avesis.ankara.edu.tr/selam"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -50,8 +116,46 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://physics.metu.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang giảng viên của nhóm (cập nhật 08/2025); trang không ghi trưởng nhóm.",
+     "units": [
+      {
+       "name": "Giảng viên nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Middle East Technical University",
+       "topics": "Nhóm Nghiên cứu Vật lý thiên văn của Khoa Vật lý ODTÜ (mảng vật lý thiên văn có từ 1970, vật lý thiên văn lý thuyết từ 1973).",
+       "url": "https://physics.metu.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Altan Baykal",
+          "role": "Giảng viên Nhóm Vật lý thiên văn",
+          "url": "https://astro-phys.metu.edu.tr/"
+         },
+         {
+          "name": "Mehmet Atakan Gürkan",
+          "role": "Giảng viên Nhóm Vật lý thiên văn",
+          "url": "https://astro-phys.metu.edu.tr/"
+         },
+         {
+          "name": "Muhammed Miraç Serim",
+          "role": "Giảng viên Nhóm Vật lý thiên văn",
+          "url": "https://astro-phys.metu.edu.tr/"
+         },
+         {
+          "name": "Sinan Kaan Yerli",
+          "role": "Giảng viên Nhóm Vật lý thiên văn",
+          "url": "https://astro-phys.metu.edu.tr/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro-phys.metu.edu.tr/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -69,11 +173,59 @@
      "type": "university",
      "research": "Đài quan sát hiện đại đầu tiên của Thổ Nhĩ Kỳ (1936): sao, Mặt Trời, thiên hà; kính IST60.",
      "url": "https://astronomi-fen.istanbul.edu.tr/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://astronomi-fen.istanbul.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chức trưởng khoa của Tansel Ak theo bài bianet không ghi năm hiện tại; chưa xác nhận năm 2026.",
+     "units": [
+      {
+       "name": "Trưởng khoa và giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Istanbul University",
+       "topics": "Khoa có gốc từ Viện Thiên văn lập năm 1933 (đổi tên thành Khoa Thiên văn và Khoa học Vũ trụ năm 1982); đài thiên văn mở năm 1936 ở Beyazıt.",
+       "url": "https://astronomi-fen.istanbul.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tansel Ak",
+          "role": "Từng là trưởng khoa kiêm Trưởng Khoa Khoa học (Fen Fakültesi Dekanı), theo bianet",
+          "url": "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+         },
+         {
+          "name": "Hasan Esenoğlu",
+          "role": "Giáo sư",
+          "url": "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+         },
+         {
+          "name": "Mevlana Başal",
+          "role": "Trợ lý giáo sư",
+          "url": "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+         },
+         {
+          "name": "Mehmet Taşkın Çay",
+          "role": "Trợ lý giáo sư",
+          "url": "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+         },
+         {
+          "name": "İpek Hamami Çay",
+          "role": "Trợ lý giáo sư",
+          "url": "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+         },
+         {
+          "name": "Can Güngör",
+          "role": "Trợ lý giáo sư",
+          "url": "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fenbilimleri.istanbul.edu.tr/en/content/astronomy-and-space-sciences/introduction"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -81,11 +233,34 @@
      "type": "university",
      "research": "Sao neutron và pulsar, thiên văn tia X, vũ trụ học.",
      "url": "https://www.phys.boun.edu.tr/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.phys.boun.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không có danh sách nhóm vật lý thiên văn riêng.",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Boğaziçi University",
+       "topics": "Khoa Vật lý có các hướng vật lý thiên văn, lý thuyết hấp dẫn, vật lý năng lượng cao; trường quản lý Viện Đài thiên văn Kandilli và Nghiên cứu Động đất (từ 1982).",
+       "url": "https://www.phys.boun.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "E. Nihal Ercan",
+          "role": "Chưa rõ — giảng dạy chuyên đề Vật lý thiên văn",
+          "url": "https://bogazici.edu.tr/en/campuses/kandilli-campus/7"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bogazici.edu.tr/en/campuses/kandilli-campus/7"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -103,11 +278,44 @@
      "type": "university",
      "research": "Sao đôi, sao biến quang, vật lý Mặt Trời; đài quan sát Ege.",
      "url": "https://astronomi.ege.edu.tr/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://astronomi.ege.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang thư của trưởng khoa trên website khoa.",
+     "units": [
+      {
+       "name": "Trưởng khoa và giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ege University",
+       "topics": "Thiên văn và Khoa học Vũ trụ (30% tiếng Anh): hoạt động sao, sao biến quang dạng xung, sao đôi tia X, lỗ đen, đĩa bồi tụ; Đài thiên văn Ege nay là trung tâm nghiên cứu trực thuộc hiệu trưởng.",
+       "url": "https://astronomi.ege.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ömer L. Değirmenci",
+          "role": "Trưởng khoa",
+          "url": "https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html"
+         },
+         {
+          "name": "Kadri Yakut",
+          "role": "Giáo sư",
+          "url": "https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html"
+         },
+         {
+          "name": "Günay Taş",
+          "role": "Chưa rõ — thành viên IAU",
+          "url": "https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tyc.gov.tr/yeterlilik/astronomi-ve-uzay-bilimleri-lisans-diplomasi-TR00315016.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -137,11 +345,59 @@
      "type": "institute",
      "research": "Đài quan sát quốc gia: kính RTT150, T100; quan sát sao, ngoại hành tinh, sự kiện tạm thời.",
      "url": "https://tug.tubitak.gov.tr/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://tug.tubitak.gov.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên giám đốc hiện tại của TUG/TRGOZ.",
+     "units": [
+      {
+       "name": "Cựu giám đốc và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TÜBİTAK National Observatory",
+       "topics": "Đài thiên văn quốc gia ở Bakırlıtepe (2.500 m, Saklıkent, Antalya), lập năm 1997; kính RTT150, T100, T60; nay thuộc Türkiye Ulusal Gözlemevleri (TRGOZ).",
+       "url": "https://tug.tubitak.gov.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zeki Eker",
+          "role": "Cựu giám đốc (bản tin 2011)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+         },
+         {
+          "name": "Halil Kırbıyık",
+          "role": "Cựu quyền giám đốc (2012–2013)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+         },
+         {
+          "name": "Sacit Özdemir",
+          "role": "Chưa rõ — nhân sự TUG (2019)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+         },
+         {
+          "name": "Ferhat Fikri Özeren",
+          "role": "Chưa rõ — nhân sự TUG (2019)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+         },
+         {
+          "name": "İrek Hamitoğlu",
+          "role": "Chưa rõ — nhân sự TUG (2019)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+         },
+         {
+          "name": "Tuncay Özışık",
+          "role": "Chưa rõ — nhân sự TUG (2019)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://atasam.atauni.edu.tr/wp-content/uploads/2024/12/TRGOZ-LEA-00-00-001_YillikIzinFormu_v1.0-1.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -159,11 +415,34 @@
      "type": "university",
      "research": "Đài thiên văn Đông Anatolia với kính 4 m DAG (quang học – hồng ngoại); quan sát sao, thiên hà.",
      "url": "https://www.atauni.edu.tr/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.atauni.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin báo khi gương kính về Erzurum; chưa xác nhận chức năm 2026.",
+     "units": [
+      {
+       "name": "Giám đốc trung tâm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Atatürk University",
+       "topics": "Đài Đông Anatolia (DAG) ở Karakaya, Konaklı (3.170 m): kính 4 m, kính hồng ngoại đầu tiên và lớn nhất Thổ Nhĩ Kỳ; do trung tâm ATASAM xây dựng, nay thuộc TRGOZ.",
+       "url": "https://www.atauni.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cahit Yeşilyaprak",
+          "role": "Giám đốc ATASAM (theo tin 2021–2022)",
+          "url": "https://atasam.atauni.edu.tr/wp-content/uploads/2024/10/TRGOZ_Teknik_Uzman_Kadro_Ilan_Sartlar_20241004.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://atasam.atauni.edu.tr/wp-content/uploads/2024/10/TRGOZ_Teknik_Uzman_Kadro_Ilan_Sartlar_20241004.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -181,11 +460,64 @@
      "type": "university",
      "research": "Sao biến quang, sao đôi, quan sát quang học.",
      "url": "https://www.comu.edu.tr/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.comu.edu.tr/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo báo cáo ÇAAM 2023–2024 và báo cáo tự đánh giá của khoa (2024).",
+     "units": [
+      {
+       "name": "Ban giám đốc và trưởng khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Çanakkale Onsekiz Mart",
+       "topics": "Khoa Khoa học và Công nghệ Vũ trụ (lập 2011) và Trung tâm Nghiên cứu Vật lý thiên văn ÇAAM với Đài Ulupınar (mở 19/05/2002, 410 m; kính T122).",
+       "url": "https://www.comu.edu.tr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Faruk Soydugan",
+          "role": "Giám đốc ÇAAM và Đài Ulupınar",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         },
+         {
+          "name": "Mehmet Tüysüz",
+          "role": "Phó giám đốc ÇAAM",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         },
+         {
+          "name": "İbrahim Bulut",
+          "role": "Trưởng khoa Khoa học và Công nghệ Vũ trụ",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         },
+         {
+          "name": "Derya Sürgit",
+          "role": "Giáo sư",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         },
+         {
+          "name": "Ahmet Erdem",
+          "role": "Giáo sư",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         },
+         {
+          "name": "Caner Çiçek",
+          "role": "Giáo sư",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         },
+         {
+          "name": "Burak Ulaş",
+          "role": "Phó giáo sư",
+          "url": "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cdn.comu.edu.tr/cms/caam/files/62-caam-stratejik-plani-2024-2028.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

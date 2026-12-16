@@ -13,11 +13,39 @@
      "type": "institute",
      "research": "Hai cơ sở Milano và Merate: vũ trụ học và thiên hà, AGN, lỗ đen, chớp gamma, ngoại hành tinh; mạnh về quang học tia X (ATHENA, BEaTriX) và thiết bị cho ELT (MORFEO).",
      "url": "https://brera.inaf.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://brera.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chưa tìm được danh bạ công khai của OAB; mới có giám đốc và người được nêu tên trong tin của viện.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – Osservatorio Astronomico di Brera",
+       "topics": "Vũ trụ học, AGN, chớp gamma, ngoại hành tinh, quang học tia X (BEaTriX, ATHENA), thiết bị ELT.",
+       "url": "https://brera.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roberto Della Ceca",
+          "role": "Giám đốc (theo Media INAF, 08/2024)",
+          "url": "https://brera.inaf.it/en/category/news-en/"
+         },
+         {
+          "name": "Giancarlo Ghirlanda",
+          "role": "Dirigente di ricerca (Merate) — chớp tia gamma",
+          "url": "https://brera.inaf.it/en/category/news-en/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://brera.inaf.it/en/category/news-en/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -28,8 +56,76 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.iasf-milano.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Ghép từ quyết định của viện (2020–2025); viện không có danh bạ công khai.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – IASF Milano",
+       "topics": "Euclid, Solar Orbiter/Metis, LBT, thiết bị vũ trụ.",
+       "url": "https://www.iasf-milano.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrea De Luca",
+          "role": "Giám đốc (từ 01/2024, nhiệm kỳ 3 năm)",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Silvano Molendi",
+          "role": "Dirigente di ricerca",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Sandro Mereghetti",
+          "role": "Dirigente di ricerca",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Carmelita Carbone",
+          "role": "Primo ricercatore",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Marco Scodeggio",
+          "role": "Primo ricercatore",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Nicola La Palombara",
+          "role": "Primo tecnologo",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Adriana Gargiulo",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Michela Uslenghi",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Mauro Fiorini",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         },
+         {
+          "name": "Marco Fumana",
+          "role": "Tecnologo",
+          "url": "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iasf-milano.inaf.it/wp-content/uploads/2020/10/DD055-20-Sostituzione_membro_commissione_esaminatrice.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -442,8 +538,56 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.oapd.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Ghép từ văn bản INAF và trang dự án MICADO; viện không có danh bạ công khai.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – Osservatorio Astronomico di Padova",
+       "topics": "Quần thể sao, ngoại hành tinh, quang học thích ứng (MAORY, MICADO).",
+       "url": "https://www.oapd.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bianca Maria Poggianti",
+          "role": "Giám đốc (theo quyết định INAF 06/2025)",
+          "url": "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+         },
+         {
+          "name": "Carmelo Arcidiacono",
+          "role": "Nhà nghiên cứu biên chế (staff researcher)",
+          "url": "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+         },
+         {
+          "name": "Andrea Grazian",
+          "role": "Nhà nghiên cứu biên chế (staff researcher)",
+          "url": "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+         },
+         {
+          "name": "Marco Gullieuszik",
+          "role": "Nhà nghiên cứu biên chế (staff researcher)",
+          "url": "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+         },
+         {
+          "name": "Valentina D'Orazi",
+          "role": "Nhà nghiên cứu biên chế (staff researcher)",
+          "url": "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+         },
+         {
+          "name": "Simonetta Chinellato",
+          "role": "Tecnologa di ricerca",
+          "url": "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unipd.it/sites/unipd.it/files/2022/11%20nomina%20commissione%202022N35_albo.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -612,11 +756,34 @@
      "type": "institute",
      "research": "Cơ sở Monte Porzio Catone: thiên hà và vũ trụ học, sao, Mặt Trời, vật lý năng lượng cao, quang học thích ứng (phòng thí nghiệm ADONI).",
      "url": "https://www.oa-roma.inaf.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.oa-roma.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định bổ nhiệm 09/2024; giám đốc trước là Lucio Angelo Antonelli (2018–2024).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – Osservatorio Astronomico di Roma",
+       "topics": "Viện INAF tại Monte Porzio Catone; điều phối Bảo tàng Thiên văn Copernico và Tháp Mặt Trời ở Monte Mario; khoảng 40 nhà nghiên cứu và 38 nhân viên kỹ thuật–hành chính.",
+       "url": "https://www.oa-roma.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ilaria Ermolli",
+          "role": "Giám đốc (Quyết định 42/2024)",
+          "url": "https://italia.it/en/lazio/monte-porzio-catone/monuments/inaf-astronomical-observatory-of-rome"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://italia.it/en/lazio/monte-porzio-catone/monuments/inaf-astronomical-observatory-of-rome"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -627,8 +794,102 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.iaps.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Ghép từ quyết định thành lập hội đồng tuyển dụng (2024–2026); viện không có danh bạ công khai.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – Istituto di Astrofisica e Planetologia Spaziali",
+       "topics": "Khoa học hành tinh, vật lý thiên văn tia X (IXPE), thời tiết vũ trụ, thiết bị cho sứ mệnh vũ trụ.",
+       "url": "https://www.iaps.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Feroci",
+          "role": "Giám đốc (Quyết định 64/2024)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Ernesto Palomba",
+          "role": "Dirigente di ricerca",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Paolo Soffitta",
+          "role": "Dirigente di ricerca",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Alessandro Mura",
+          "role": "Dirigente di ricerca",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Elisabetta De Angelis",
+          "role": "Primo ricercatore",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Sergio Fabiani",
+          "role": "Primo ricercatore",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Christina Plainaki",
+          "role": "Primo ricercatore",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Davide Grassi",
+          "role": "Primo ricercatore",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Yuri Evangelista",
+          "role": "Primo ricercatore",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Eugenio Schisano",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Simone Benella",
+          "role": "Nghiên cứu viên (Ricercatore)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Roberto Sordini",
+          "role": "Primo tecnologo",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Monia Rossi",
+          "role": "Primo tecnologo",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         },
+         {
+          "name": "Gabriele Minervini",
+          "role": "Tecnologo",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         }
+        ],
+        "external": [
+         {
+          "name": "Stefano Bianchi",
+          "role": "Phó giáo sư Đại học Roma Tre (liên kết IAPS)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+         }
+        ],
+        "sources": [
+         "https://www.iaps.inaf.it/storage/app/uploads/public/674/6cc/924/6746cc9246d69433369443.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -639,8 +900,141 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.phys.uniroma1.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Danh sách giảng viên lấy từ trang khóa học (2024, 2026) không ghi chức danh; không phải ai cũng làm thiên văn.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm và giảng viên chương trình thiên văn",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sapienza Università di Roma",
+       "topics": "Vũ trụ học quan sát (bức xạ nền vi sóng, Planck), vật lý plasma thiên văn; hợp tác chặt với INAF-OAR.",
+       "url": "https://www.phys.uniroma1.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniele del Re",
+          "role": "Giáo sư; trưởng khoa (Direttore del Dipartimento)",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Alessandro Melchiorri",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Paolo de Bernardis",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Francesco Piacentini",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Giampaolo Pisano",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Paolo Pani",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Raffaella Schneider",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Roberto Maoli",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Silvia Masi",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Luca Graziani",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Luca Lamagna",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Marco De Petris",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Paola Leaci",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Irene Di Palma",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Dominik Schleicher",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Enzo Pascale",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Marco Merafina",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Giancarlo De Gasperis",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Andrea Pelissetto",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Angelo Esposito",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Antonio Davide Polosa",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Cesare Bini",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         },
+         {
+          "name": "Ettore Majorana",
+          "role": "Chưa rõ — giảng viên trong danh sách giảng viên khóa học của khoa",
+          "url": "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.phys.uniroma1.it/fisica/sites/default/files/pianiformativi2223/AstronomiaeAstrofisica.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -743,11 +1137,59 @@
      "type": "university",
      "research": "Vật lý thiên văn năng lượng cao, phân cực tia X (IXPE), vũ trụ học.",
      "url": "https://www.matfis.uniroma3.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.matfis.uniroma3.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo nghị quyết hội đồng khoa 2025–2026.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa và giảng viên vật lý được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università Roma Tre",
+       "topics": "Khoa Toán và Vật lý (từ 2013); tổ chức hội thảo cơ học thiên thể; có giảng viên liên kết INAF-IAPS.",
+       "url": "https://matematicafisica.uniroma3.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pietro Caputo",
+          "role": "Giáo sư; trưởng khoa",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+         },
+         {
+          "name": "Vittorio Lubicz",
+          "role": "Giáo sư; giảng dạy khóa đào tạo giáo viên Vật lý (PLS 2025/2026)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+         },
+         {
+          "name": "Marcello Petitta",
+          "role": "Giáo sư; giảng dạy khóa đào tạo giáo viên Vật lý (PLS 2025/2026)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+         },
+         {
+          "name": "Dario Francia",
+          "role": "Giáo sư; giảng dạy khóa đào tạo giáo viên Vật lý (PLS 2025/2026)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+         },
+         {
+          "name": "Biagio di Micco",
+          "role": "Giáo sư; thành viên Ban đào tạo Vật lý",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+         },
+         {
+          "name": "Stefano Bianchi",
+          "role": "Phó giáo sư (liên kết INAF-IAPS)",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iaps.inaf.it/storage/app/uploads/public/68d/d3e/a32/68dd3ea32dda4335168165.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -755,11 +1197,39 @@
      "type": "institute",
      "research": "Cơ quan vũ trụ Ý; trung tâm dữ liệu khoa học SSDC.",
      "url": "https://www.asi.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.asi.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chủ tịch Teodoro Valente qua đời 07/2026; ASI do uỷ viên đặc biệt điều hành tới khi có chủ tịch mới (cùng nguồn với mảng Công nghệ vệ tinh).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ASI",
+       "topics": "Cơ quan vũ trụ Ý: COSMO-SkyMed, quan sát Trái Đất, khoa học vũ trụ, trung tâm NEO.",
+       "url": "https://www.asi.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mario Cospito",
+          "role": "Uỷ viên đặc biệt (Commissario straordinario), điều hành tạm thời",
+          "url": "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+         },
+         {
+          "name": "Maria Salamone",
+          "role": "Tổng giám đốc (Direttore Generale)",
+          "url": "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -780,8 +1250,36 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.astropa.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chưa tìm được tên giám đốc hiện tại; Fabrizio Bocchino giữ chức theo quyết định 2021.",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – Osservatorio Astronomico di Palermo",
+       "topics": "Đài thiên văn lịch sử (thành lập 1790), trạm quan trắc khí tượng trăm năm, di sản dụng cụ khoa học.",
+       "url": "https://www.astropa.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giuseppina Micela",
+          "role": "Dirigente di ricerca; nguyên giám đốc (2011–2018)",
+          "url": "https://www.media.inaf.it/2024/09/19/ileana-chinnici-presidente-sic/"
+         },
+         {
+          "name": "Ileana Chinnici",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.media.inaf.it/2024/09/19/ileana-chinnici-presidente-sic/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.media.inaf.it/2024/09/19/ileana-chinnici-presidente-sic/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -792,8 +1290,31 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.iasf-palermo.inaf.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chưa tìm được tên giám đốc hiện tại; chỉ có một nhà nghiên cứu được nêu tên trong văn bản INAF (06/2025).",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – IASF Palermo",
+       "topics": "Vật lý thiên văn năng lượng cao, thiết bị tia X và gamma.",
+       "url": "https://www.iasf-palermo.inaf.it",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giancarlo Cusumano",
+          "role": "Dirigente di ricerca",
+          "url": "https://www.iaps.inaf.it/storage/app/uploads/public/685/3bd/725/6853bd725587d466725922.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iaps.inaf.it/storage/app/uploads/public/685/3bd/725/6853bd725587d466725922.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -801,11 +1322,39 @@
      "type": "university",
      "research": "Vật lý Mặt Trời và vành nhật hoa, sao trẻ, plasma thiên văn (cùng INAF-OAPa).",
      "url": "https://www.unipa.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.unipa.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định bổ nhiệm 10/2024 và danh sách cử tri 03/2025.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Palermo",
+       "topics": "Khoa Vật lý và Hóa học \"Emilio Segrè\": có cơ sở tại Đài thiên văn Palermo (Palazzo dei Normanni); thử nghiệm bộ lọc cho thiết bị sứ mệnh vũ trụ.",
+       "url": "https://www.unipa.it/dipartimenti/difc/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gioacchino Massimo Palma",
+          "role": "Giáo sư; trưởng khoa (2024–2027)",
+          "url": "https://www.unipa.it/dipartimenti/difc/struttura/presentazione.html"
+         },
+         {
+          "name": "Leonardo Abbene",
+          "role": "Phó giáo sư (thành viên hội đồng khoa)",
+          "url": "https://www.unipa.it/dipartimenti/difc/struttura/presentazione.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unipa.it/dipartimenti/difc/struttura/presentazione.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -823,11 +1372,44 @@
      "type": "institute",
      "research": "Thiên văn vô tuyến với Sardinia Radio Telescope (SRT 64 m): pulsar, chớp vô tuyến nhanh, thiết bị thu vô tuyến.",
      "url": "https://www.oa-cagliari.inaf.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.oa-cagliari.inaf.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin bổ nhiệm giám đốc và trang cá nhân trên web viện.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAF – Osservatorio Astronomico di Cagliari",
+       "topics": "Kính thiên văn vô tuyến Sardinia (SRT), cụm thiên hà và sợi vũ trụ, sinh học và hóa học thiên văn.",
+       "url": "https://www.oa-cagliari.inaf.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Federica Govoni",
+          "role": "Giám đốc",
+          "url": "https://www.oa-cagliari.inaf.it/en/?p=5302"
+         },
+         {
+          "name": "Silvia Casu",
+          "role": "Nghiên cứu viên cao cấp; trưởng mảng phổ biến khoa học",
+          "url": "https://www.oa-cagliari.inaf.it/en/?p=5302"
+         },
+         {
+          "name": "Simone Secchi",
+          "role": "Nghiên cứu viên hợp đồng (OACa Research Fellow)",
+          "url": "https://www.oa-cagliari.inaf.it/en/?p=5302"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.oa-cagliari.inaf.it/en/?p=5302"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -835,11 +1417,49 @@
      "type": "university",
      "research": "Thiên văn vô tuyến, pulsar, sóng hấp dẫn (Einstein Telescope).",
      "url": "https://www.unica.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.unica.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định của khoa (04–05/2026); trưởng khoa trước là Gianluca Usai.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm và nhóm vật lý thiên văn được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Cagliari",
+       "topics": "Khoa Vật lý, Monserrato: sao xung, chớp gamma, Sgr A* (dự án SMART-TIME), vật lý hạt.",
+       "url": "https://www.unica.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Saba",
+          "role": "Giáo sư; trưởng khoa",
+          "url": "https://phd-datascience.unica.it/unica/protected/535524/0/def/ref/DOC533000/"
+         },
+         {
+          "name": "Andrea Sanna",
+          "role": "Giáo sư; phụ trách khoa học dự án SMART-TIME (sao xung, GRB, Sgr A*)",
+          "url": "https://phd-datascience.unica.it/unica/protected/535524/0/def/ref/DOC533000/"
+         },
+         {
+          "name": "Luciano Burderi",
+          "role": "Giáo sư (hội đồng tuyển chọn 2026)",
+          "url": "https://phd-datascience.unica.it/unica/protected/535524/0/def/ref/DOC533000/"
+         },
+         {
+          "name": "Alessandro Riggio",
+          "role": "Giáo sư (hội đồng tuyển chọn 2026)",
+          "url": "https://phd-datascience.unica.it/unica/protected/535524/0/def/ref/DOC533000/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://phd-datascience.unica.it/unica/protected/535524/0/def/ref/DOC533000/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1002,11 +1622,49 @@
      "type": "university",
      "research": "Vũ trụ học, sóng hấp dẫn (Virgo), vật lý thiên văn.",
      "url": "https://www.df.unipi.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.df.unipi.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang tổ chức của trường và các thông báo 2026.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Pisa",
+       "topics": "Khoa Vật lý \"Enrico Fermi\": có kính thiên văn vô tuyến riêng; INFN Pisa đặt tại khoa; tham gia Einstein Telescope.",
+       "url": "https://www.df.unipi.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chiara Maria Angela Roda",
+          "role": "Trưởng khoa (từ 06/2024)",
+          "url": "https://www.df.unipi.it/wp-content/uploads/2026/02/Bando-logo-e-nome-telescopio.pdf"
+         },
+         {
+          "name": "Maria Giuseppina Bisogni",
+          "role": "Phó trưởng khoa",
+          "url": "https://www.df.unipi.it/wp-content/uploads/2026/02/Bando-logo-e-nome-telescopio.pdf"
+         },
+         {
+          "name": "Massimo D'Elia",
+          "role": "Giáo sư; điều phối chương trình tiến sĩ Vật lý",
+          "url": "https://www.df.unipi.it/wp-content/uploads/2026/02/Bando-logo-e-nome-telescopio.pdf"
+         },
+         {
+          "name": "Francesco Forti",
+          "role": "Giáo sư chính thức; phó giám đốc hạ tầng Einstein Telescope",
+          "url": "https://www.df.unipi.it/wp-content/uploads/2026/02/Bando-logo-e-nome-telescopio.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.df.unipi.it/wp-content/uploads/2026/02/Bando-logo-e-nome-telescopio.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1239,11 +1897,34 @@
      "type": "university",
      "research": "Thiên hà và AGN, hình thành sao, vật lý Mặt Trời, vật lý plasma; liên kết chặt với INAF-Arcetri.",
      "url": "https://www.fisica.unifi.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.fisica.unifi.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định của khoa (06/2026).",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università degli Studi di Firenze",
+       "topics": "Khoa Vật lý và Thiên văn, Sesto Fiorentino.",
+       "url": "https://www.fisica.unifi.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Duccio Fanelli",
+          "role": "Giáo sư; trưởng khoa",
+          "url": "https://www.fisica.unifi.it/upload/sub/dottorato/2026/Decreto%20eletti%20dottorandi%2016-06-2026_prot.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fisica.unifi.it/upload/sub/dottorato/2026/Decreto%20eletti%20dottorandi%2016-06-2026_prot.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -1676,11 +2357,34 @@
      "type": "university",
      "research": "Vũ trụ học (CMB), vụ nổ tia gamma, thiết bị vũ trụ.",
      "url": "https://fst.unife.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://fst.unife.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo Kế hoạch khoa 2026–2028; trưởng khoa trước là Vincenzo Guidi.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Ferrara",
+       "topics": "Vật lý thiên văn tương đối tính, vật lý hạt thiên văn (có Phân viện ICRANet tại khoa), tương tác cơ bản.",
+       "url": "https://fst.unife.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paolo Natoli",
+          "role": "Giáo sư; trưởng khoa (kế hoạch 2026–2028)",
+          "url": "https://www.icranet.org/documents/renewal_conv_icranet-unife.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icranet.org/documents/renewal_conv_icranet-unife.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1698,11 +2402,44 @@
      "type": "university",
      "research": "Vật lý thiên văn năng lượng cao, quasar, lỗ đen.",
      "url": "https://www.uninsubria.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.uninsubria.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định bổ nhiệm 2023 và văn bản khoa 2026.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università dell'Insubria",
+       "topics": "Khoa Khoa học và Công nghệ cao (DiSAT), Como: vật lý, hóa học, toán học.",
+       "url": "https://www.uninsubria.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michela Prest",
+          "role": "Giáo sư; trưởng khoa (từ 09/2023)",
+          "url": "https://www.uninsubria.it/sites/default/files/2026-04/3.%20Decreto%20-%20Nomina%20Commissione%20Borsa%20-%20Artuso.pdf"
+         },
+         {
+          "name": "Giorgio Mantica",
+          "role": "Giáo sư chính thức (Vật lý toán)",
+          "url": "https://www.uninsubria.it/sites/default/files/2026-04/3.%20Decreto%20-%20Nomina%20Commissione%20Borsa%20-%20Artuso.pdf"
+         },
+         {
+          "name": "Alessia Allevi",
+          "role": "Phó giáo sư (Vật lý thực nghiệm vật chất)",
+          "url": "https://www.uninsubria.it/sites/default/files/2026-04/3.%20Decreto%20-%20Nomina%20Commissione%20Borsa%20-%20Artuso.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uninsubria.it/sites/default/files/2026-04/3.%20Decreto%20-%20Nomina%20Commissione%20Borsa%20-%20Artuso.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1723,8 +2460,51 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.fisica.unisa.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Chỉ có biên bản hội đồng khoa năm 2021; chưa tìm được trưởng khoa hiện tại.",
+     "units": [
+      {
+       "name": "Giảng viên được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Salerno",
+       "topics": "Khoa Vật lý \"E. R. Caianiello\" (thành lập đầu thập niên 1970).",
+       "url": "https://www.fisica.unisa.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Valerio Bozza",
+          "role": "Phó giáo sư (theo biên bản hội đồng khoa 05/2021)",
+          "url": "https://dfweb.phys.unisa.it/Dipartimento/Consiglio/Archivio/2021/2021-07-01/Verbale6_19maggio2021.pdf"
+         },
+         {
+          "name": "Silvia Scarpetta",
+          "role": "Phó giáo sư (theo biên bản hội đồng khoa 05/2021)",
+          "url": "https://dfweb.phys.unisa.it/Dipartimento/Consiglio/Archivio/2021/2021-07-01/Verbale6_19maggio2021.pdf"
+         },
+         {
+          "name": "Massimo Blasone",
+          "role": "Phó giáo sư (theo biên bản hội đồng khoa 05/2021)",
+          "url": "https://dfweb.phys.unisa.it/Dipartimento/Consiglio/Archivio/2021/2021-07-01/Verbale6_19maggio2021.pdf"
+         },
+         {
+          "name": "Fabrizio Bobba",
+          "role": "Phó giáo sư (theo biên bản hội đồng khoa 05/2021)",
+          "url": "https://dfweb.phys.unisa.it/Dipartimento/Consiglio/Archivio/2021/2021-07-01/Verbale6_19maggio2021.pdf"
+         },
+         {
+          "name": "Gaetano Lambiase",
+          "role": "Chưa rõ — thành viên hội đồng khoa (biên bản 05/2021)",
+          "url": "https://dfweb.phys.unisa.it/Dipartimento/Consiglio/Archivio/2021/2021-07-01/Verbale6_19maggio2021.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dfweb.phys.unisa.it/Dipartimento/Consiglio/Archivio/2021/2021-07-01/Verbale6_19maggio2021.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1742,11 +2522,44 @@
      "type": "university",
      "research": "Vật lý thiên văn hạt (Fermi-LAT, AMS-02), sóng hấp dẫn.",
      "url": "https://www.fisgeo.unipg.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.fisgeo.unipg.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định bầu cử của khoa (10–12/2025).",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Perugia",
+       "topics": "Khoa Vật lý và Địa chất: vật lý, ottica–optometria, khoa học Trái Đất.",
+       "url": "https://www.fisgeo.unipg.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alessandro Paciaroni",
+          "role": "Giáo sư; trưởng khoa (2025–2028)",
+          "url": "https://pim.fisica.unipg.it/cgi-bin/downloads.py?id=2523"
+         },
+         {
+          "name": "Helios Vocca",
+          "role": "Giáo sư chính thức; thành viên Ban điều hành khoa (Giunta 2025–2028)",
+          "url": "https://pim.fisica.unipg.it/cgi-bin/downloads.py?id=2523"
+         },
+         {
+          "name": "Paola Comodi",
+          "role": "Giáo sư chính thức; thành viên Ban điều hành khoa (Giunta 2025–2028)",
+          "url": "https://pim.fisica.unipg.it/cgi-bin/downloads.py?id=2523"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://pim.fisica.unipg.it/cgi-bin/downloads.py?id=2523"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1764,11 +2577,34 @@
      "type": "university",
      "research": "Tia vũ trụ, vi thấu kính hấp dẫn, vũ trụ học.",
      "url": "https://www.unisalento.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.unisalento.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định của khoa (02/2024).",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università del Salento",
+       "topics": "Khoa Toán và Vật lý \"Ennio De Giorgi\", Lecce; khoảng 80 nhân viên kỹ thuật–hành chính.",
+       "url": "https://www.matfis.unisalento.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Campiti",
+          "role": "Giáo sư; trưởng khoa (theo quyết định 02/2024)",
+          "url": "https://www.matfis.unisalento.it/documents/3563214/11349155/DD_42-+2024_+22_02+-+PTA+Consiglio+di+Dipartimento+scorrimento+graduatoria++s.pdf/f5711f8f-0c07-ab95-03dc-abc4a5515beb"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.matfis.unisalento.it/documents/3563214/11349155/DD_42-+2024_+22_02+-+PTA+Consiglio+di+Dipartimento+scorrimento+graduatoria++s.pdf/f5711f8f-0c07-ab95-03dc-abc4a5515beb"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1786,11 +2622,39 @@
      "type": "university",
      "research": "Sóng hấp dẫn, vật lý thiên văn hạt.",
      "url": "https://www.difi.unige.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.difi.unige.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định bổ nhiệm 05/2024 và văn bản khoa 2026.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Genova",
+       "topics": "Khoa Vật lý (DIFI, khoảng 65 giảng viên) hợp tác chặt với INFN Genova.",
+       "url": "https://www.difi.unige.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Riccardo Ferrando",
+          "role": "Giáo sư chính thức; trưởng khoa (2024–2027)",
+          "url": "https://corsi.unige.it/sites/corsi.unige.it/files/2026-09/Laurea%20FISICA%20LM%2016-09-2026%20h14%2C30.pdf"
+         },
+         {
+          "name": "Carlo Schiavi",
+          "role": "Phó giáo sư; phó trưởng khoa (đến 31/10/2027)",
+          "url": "https://corsi.unige.it/sites/corsi.unige.it/files/2026-09/Laurea%20FISICA%20LM%2016-09-2026%20h14%2C30.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://corsi.unige.it/sites/corsi.unige.it/files/2026-09/Laurea%20FISICA%20LM%2016-09-2026%20h14%2C30.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -1808,11 +2672,39 @@
      "type": "institute",
      "research": "Phòng thí nghiệm dưới lòng đất: vật chất tối, neutrino, vật lý thiên văn hạt nhân (LUNA).",
      "url": "https://www.lngs.infn.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.lngs.infn.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo Wikipedia, bài trình bày 02/2026 và tin 06/2026.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INFN",
+       "topics": "Phòng thí nghiệm ngầm lớn nhất thế giới: vật lý hạt thiên văn, neutrino, vật chất tối, quá trình hạt nhân hiếm.",
+       "url": "https://www.lngs.infn.it/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ezio Previtali",
+          "role": "Giám đốc (từ 10/2020)",
+          "url": "https://www.meteoweb.eu/2026/06/sicurezza-nucleare-e-ricerca-scientifica-il-direttore-dellisin-campanella-in-visita-ai-laboratori-del-gran-sasso/1001946727/"
+         },
+         {
+          "name": "Carlo Bucci",
+          "role": "Trưởng Ban Nghiên cứu (Divisione Ricerca)",
+          "url": "https://www.meteoweb.eu/2026/06/sicurezza-nucleare-e-ricerca-scientifica-il-direttore-dellisin-campanella-in-visita-ai-laboratori-del-gran-sasso/1001946727/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.meteoweb.eu/2026/06/sicurezza-nucleare-e-ricerca-scientifica-il-direttore-dellisin-campanella-in-visita-ai-laboratori-del-gran-sasso/1001946727/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -2055,11 +2947,34 @@
      "type": "university",
      "research": "Vũ trụ học, thiên hà, sóng hấp dẫn (Virgo), vật lý thiên văn hạt.",
      "url": "https://www.fisica.unina.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.fisica.unina.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo quyết định của khoa (05–07/2026).",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Napoli Federico II",
+       "topics": "Khoa Vật lý \"Ettore Pancini\", một trong những khoa Vật lý lớn nhất Ý (khoảng 150 giảng viên–nghiên cứu viên).",
+       "url": "https://www.fisica.unina.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gennaro Miele",
+          "role": "Giáo sư; trưởng khoa (nhiệm kỳ 2025–2027)",
+          "url": "https://www.fisica.unina.it/documents/12375590/43757358/PIANO+TRIENNALE+DI+SVILUPPO+E+PROGRAMMAZIONE+DipFis2023.pdf/9fb2f6a1-b9d3-478d-9b0d-50a23d4b79d4"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fisica.unina.it/documents/12375590/43757358/PIANO+TRIENNALE+DI+SVILUPPO+E+PROGRAMMAZIONE+DipFis2023.pdf/9fb2f6a1-b9d3-478d-9b0d-50a23d4b79d4"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -2182,11 +3097,34 @@
      "type": "university",
      "research": "Vật lý sao và sao biến quang, Mặt Trời, vật lý thiên văn hạt nhân; liên kết INAF-Catania.",
      "url": "https://www.dfa.unict.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.dfa.unict.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang giới thiệu khoa.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Catania",
+       "topics": "Khoa Vật lý và Thiên văn \"Ettore Majorana\": Đài thiên văn INAF-OACT trực thuộc khoa; vật lý hạt nhân và thiên văn.",
+       "url": "https://www.dfa.unict.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefano Romano",
+          "role": "Giáo sư; trưởng khoa (từ 01/11/2023)",
+          "url": "https://dfa.unict.it/sites/default/files/upload/vademecum20242025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://dfa.unict.it/sites/default/files/upload/vademecum20242025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -2332,8 +3270,56 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.difa.unibo.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang giảng viên và quyết định hội đồng (2026); chưa lấy danh sách đầy đủ của nhóm thiên văn.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm và giảng viên thiên văn được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Bologna",
+       "topics": "Khoa Vật lý và Thiên văn \"Augusto Righi\": cử nhân Thiên văn học, vật lý thiên văn năng lượng cao, nhóm ngành vật lý thiên văn–vũ trụ học–khoa học vũ trụ.",
+       "url": "https://physics-astronomy.unibo.it/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrea Cimatti",
+          "role": "Giáo sư; trưởng khoa (dạy Thiên văn học, 2026)",
+          "url": "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+         },
+         {
+          "name": "Marcella Brusa",
+          "role": "Giáo sư; đại diện được khoa uỷ nhiệm (Delegata)",
+          "url": "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+         },
+         {
+          "name": "Annalisa Bonafede",
+          "role": "Giáo sư; đại diện được khoa uỷ nhiệm (Delegata)",
+          "url": "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+         },
+         {
+          "name": "Franco Vazza",
+          "role": "Phó giáo sư (Astrofisica, cosmologia e scienza dello spazio)",
+          "url": "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+         },
+         {
+          "name": "Sirio Belli",
+          "role": "Phó giáo sư (Docente di II fascia)",
+          "url": "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+         },
+         {
+          "name": "Silvia Pellegrini",
+          "role": "Giáo sư",
+          "url": "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bandi.unibo.it/s/apos7/procedura-di-valutazione-comparativa-per-titoli-e-colloquio-per-il-conferimento-di-n-1-contratto-di-ricerca-presso-il-dipartimento-di-fisica-e-astronomia-augusto-righi-ssd-phys-05-a-gsd-02-phys-05-cod-pica-contratti2026-3/documenti/nomina-nuova-commissione_difa.pdf/@@download/file/Nomina nuova commissione_DIFA.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -3676,11 +4662,34 @@
      "type": "university",
      "research": "Vũ trụ học, vật chất tối, vật lý thiên văn hạt, thấu kính hấp dẫn.",
      "url": "https://www.fisica.unito.it/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.fisica.unito.it/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo danh sách trưởng khoa 2024–2027 của trường.",
+     "units": [
+      {
+       "name": "Ban chủ nhiệm khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Torino",
+       "topics": "Khoa Vật lý Đại học Torino.",
+       "url": "https://www.df.unito.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paolo Gambino",
+          "role": "Giáo sư; trưởng khoa (2024–2027)",
+          "url": "https://www.unito.it/node/22084"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unito.it/node/22084"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -4108,11 +5117,49 @@
      "type": "institute",
      "research": "Vũ trụ học và vật lý thiên văn lý thuyết (nhóm HECAP).",
      "url": "https://www.ictp.it",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ictp.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang HECAP và báo cáo thường niên 2025.",
+     "units": [
+      {
+       "name": "Ban giám đốc và mảng HECAP",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICTP",
+       "topics": "Mảng Năng lượng cao, Vũ trụ học và Vật lý hạt thiên văn (HECAP): lý thuyết dây, vũ trụ học, hiện tượng học hạt; trường học và học bổng cho nhà khoa học các nước đang phát triển.",
+       "url": "https://www.ictp.it/hecap",
+       "researchers": {
+        "people": [
+         {
+          "name": "Atish Dabholkar",
+          "role": "Giám đốc ICTP",
+          "url": "https://www.ictp.it/hecap?page=13"
+         },
+         {
+          "name": "Paolo Creminelli",
+          "role": "Nhà khoa học nghiên cứu cao cấp; điều phối mảng HECAP",
+          "url": "https://www.ictp.it/hecap?page=13"
+         },
+         {
+          "name": "Joan Elias Miro",
+          "role": "Chưa rõ — nhà khoa học biên chế mảng HECAP",
+          "url": "https://www.ictp.it/hecap?page=13"
+         },
+         {
+          "name": "Alexei Smirnov",
+          "role": "Nhà khoa học danh dự (Emeritus Scientist)",
+          "url": "https://www.ictp.it/hecap?page=13"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ictp.it/hecap?page=13"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -4123,8 +5170,66 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.ifpu.it",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Danh bạ SISSA ghi 15 thành viên nhưng kết quả tìm kiếm chỉ hiện 5 tên đầu.",
+     "units": [
+      {
+       "name": "Ban giám đốc và thành viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFPU",
+       "topics": "Viện liên kết SISSA, ICTP, INAF, INFN (từ 2018): vũ trụ học, vật chất tối, năng lượng tối, vũ trụ sơ khai, vật lý cơ bản qua quan sát vũ trụ.",
+       "url": "https://www.ifpu.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stefano Liberati",
+          "role": "Giáo sư Vật lý hạt thiên văn (SISSA); giám đốc IFPU",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Andrea Bracco",
+          "role": "Chưa rõ — thành viên IFPU theo danh bạ SISSA",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Andrea Ferrara",
+          "role": "Chưa rõ — thành viên IFPU theo danh bạ SISSA",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Andrea Muñoz Gutiérrez",
+          "role": "Chưa rõ — thành viên IFPU theo danh bạ SISSA",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Annalisa Bonafede",
+          "role": "Chưa rõ — thành viên IFPU theo danh bạ SISSA",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Axel Brandenburg",
+          "role": "Chưa rõ — thành viên IFPU theo danh bạ SISSA",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Alessandro Lupi",
+          "role": "Khách mời (Visitor)",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         },
+         {
+          "name": "Francesco Di Filippo",
+          "role": "Cộng tác có nhiệm vụ (Collaboration with charge)",
+          "url": "https://idman.web-services.sissa.it/personDetails/9698"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://idman.web-services.sissa.it/personDetails/9698"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {

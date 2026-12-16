@@ -13,11 +13,49 @@
      "type": "institute",
      "research": "Đài thiên văn quốc gia Armenia do V. Ambartsumian lập năm 1946: thiên hà Markarian và AGN, sao trẻ, khảo sát phổ, thiên văn ảo.",
      "url": "https://www.bao.am/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.bao.am/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo tin Bộ Ngoại giao Armenia (06/2026) và Armenpress (09/2026).",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "NAS RA V. Ambartsumian Byurakan",
+       "topics": "Đài thiên văn Viện Hàn lâm Armenia (lập 1946, kỷ niệm 80 năm năm 2026): kính 2,6 m, các Khảo sát Byurakan (tấm ảnh của Khảo sát Byurakan Thứ nhất được UNESCO ghi danh).",
+       "url": "https://www.bao.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Areg Mickaelian",
+          "role": "Giám đốc",
+          "url": "https://astro4edu.org/naec-network/AM/"
+         },
+         {
+          "name": "Hayk Abrahamyan",
+          "role": "Phó giám đốc",
+          "url": "https://astro4edu.org/naec-network/AM/"
+         },
+         {
+          "name": "Vladimir Airapetian",
+          "role": "Cố vấn nước ngoài (NASA Goddard)",
+          "url": "https://astro4edu.org/naec-network/AM/"
+         },
+         {
+          "name": "Marietta Gyulzadyan",
+          "role": "Trưởng nhóm giáo dục thiên văn quốc gia (NAEC)",
+          "url": "https://astro4edu.org/naec-network/AM/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro4edu.org/naec-network/AM/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +73,39 @@
      "type": "university",
      "research": "Vật lý thiên văn lý thuyết, vũ trụ học, tia vũ trụ.",
      "url": "https://www.ysu.am/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.ysu.am/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên trưởng bộ môn hiện tại.",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Yerevan State University",
+       "topics": "Bộ môn Vật lý đại cương và Vật lý thiên văn mang tên viện sĩ V. Hambardzumyan (bộ môn Vật lý thiên văn lập 1945 do Hambardzumyan đứng đầu đến 1994); đào tạo thạc sĩ chuyên ngành Vật lý thiên văn.",
+       "url": "https://www.ysu.am/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Davit Sedrakyan",
+          "role": "Trưởng bộ môn danh dự; viện sĩ",
+          "url": "https://sites.google.com/view/arturhakobyan/full-cv"
+         },
+         {
+          "name": "Artur Hakobyan",
+          "role": "Trợ lý giáo sư (từ 02/2023)",
+          "url": "https://sites.google.com/view/arturhakobyan/full-cv"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sites.google.com/view/arturhakobyan/full-cv"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -47,11 +113,39 @@
      "type": "institute",
      "research": "Vật lý thiên văn tương đối tính, chớp gamma, vũ trụ học (mạng ICRANet).",
      "url": "https://www.icranet.org/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.icranet.org/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo thông cáo ICRANet (06/2016) và Armenpress.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICRANet-Armenia",
+       "topics": "Trụ sở Armenia của Mạng Trung tâm Quốc tế Vật lý thiên văn tương đối tính (từ 2014, đặt tại Viện Hàn lâm Armenia): vật lý thiên văn năng lượng cao và tương đối tính.",
+       "url": "https://www.icranet.org/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Narek Sahakyan",
+          "role": "Giám đốc ICRANet-Armenia (từ 06/2016)",
+          "url": "https://www.icranet.org/report2022/encl2.pdf"
+         },
+         {
+          "name": "Remo Ruffini",
+          "role": "Giám đốc ICRANet (trụ sở chính Pescara)",
+          "url": "https://www.icranet.org/report2022/encl2.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icranet.org/report2022/encl2.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

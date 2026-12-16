@@ -58,11 +58,44 @@
      "type": "observatory",
      "research": "Thiên văn vô tuyến quan sát: kính vô tuyến RT-32 và RT-16 ở Irbene, trạm LOFAR, VLBI (thành viên JIVE); vật lý thiên văn lý thuyết, công nghệ vũ trụ và liên lạc không gian sâu.",
      "url": "https://en.venta.lv/virac",
-     "coverage": "limited",
+     "coverage": "leaders",
      "structure": "Viện nghiên cứu kỹ thuật thuộc Đại học Khoa học Ứng dụng Ventspils; hơn 75 chuyên gia; trung tâm thiên văn vô tuyến duy nhất ở các nước Baltic.",
      "structureUrl": "https://latviaspace.gov.lv/en/directory/ventspils-international-radio-astronomy-centre/",
-     "scopeNote": "Chưa có danh sách nhân sự; website không công bố danh bạ nhà nghiên cứu.",
-     "units": [],
+     "scopeNote": "Theo tin VIRAC/Đại học Ventspils (11/2025); giám đốc trước là Aleksejs Klokovs.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ventspils International Radio Astronomy Centre",
+       "topics": "Trung tâm thiên văn vô tuyến duy nhất ở các nước Baltic (lập 1994 trên cơ sở trạm tình báo Liên Xô cũ ở Irbene): kính vô tuyến RT-32, RT-16, trạm LOFAR; mạng VLBI châu Âu.",
+       "url": "https://en.venta.lv/virac",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mārcis Donerblics",
+          "role": "Giám đốc",
+          "url": "https://en.venta.lv/science/ventspils-international-radio-astronomy-centre"
+         },
+         {
+          "name": "Vladislavs Bezrukovs",
+          "role": "Nhà nghiên cứu",
+          "url": "https://en.venta.lv/science/ventspils-international-radio-astronomy-centre"
+         },
+         {
+          "name": "Ivars Šmelds",
+          "role": "Nhà nghiên cứu",
+          "url": "https://en.venta.lv/science/ventspils-international-radio-astronomy-centre"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://en.venta.lv/science/ventspils-international-radio-astronomy-centre"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

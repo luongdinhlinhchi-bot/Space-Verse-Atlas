@@ -13,11 +13,39 @@
      "type": "university",
      "research": "Vật lý Mặt Trời và thời tiết không gian, vật lý thiên văn hạt nhân, sao neutron.",
      "url": "https://www.uc.pt/fctuc/dfisica/",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.uc.pt/fctuc/dfisica/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy tên trưởng nhóm Vật lý thiên văn và Vũ trụ học của CFisUC.",
+     "units": [
+      {
+       "name": "Người được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de Coimbra",
+       "topics": "Nhóm Vật lý thiên văn và Vũ trụ học của CFisUC: sao neutron, lỗ đen, sóng hấp dẫn, hố đen nguyên thủy; cùng nút Coimbra của Viện Vật lý thiên văn và Khoa học Vũ trụ (IA).",
+       "url": "https://www.uc.pt/fctuc/dfisica/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Teresa Barata",
+          "role": "Điều phối nút Coimbra của IA",
+          "url": "https://gravitation.web.ua.pt/index.php/outreach?page=5"
+         },
+         {
+          "name": "Alexandre Correia",
+          "role": "Giáo sư Đại học Coimbra (cựu điều phối nhóm hấp dẫn Aveiro)",
+          "url": "https://gravitation.web.ua.pt/index.php/outreach?page=5"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gravitation.web.ua.pt/index.php/outreach?page=5"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +63,79 @@
      "type": "university",
      "research": "Hấp dẫn, lỗ đen, sóng hấp dẫn.",
      "url": "https://www.ua.pt",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.ua.pt",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nhóm Gr@v.",
+     "units": [
+      {
+       "name": "Điều phối nhóm và thành viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidade de Aveiro",
+       "topics": "Nhóm Hình học và Động lực học hấp dẫn (Gr@v, lập 2010): lỗ đen, sao boson, sóng hấp dẫn, trường cơ bản và vật thể đặc, tương đối số.",
+       "url": "https://www.ua.pt",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Herdeiro",
+          "role": "Điều phối nhóm; điều phối khoa học CIDMA (từ 10/2025)",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "P. Cunha",
+          "role": "Thành viên",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Eugen Radu",
+          "role": "Thành viên",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Miguel Zilhão",
+          "role": "Thành viên",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Hector Olivares",
+          "role": "Thành viên",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Jordan Nicoules",
+          "role": "Thành viên",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Romain Gervalle",
+          "role": "Thành viên",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Nenad Manojlović",
+          "role": "Thành viên (từ Đại học Algarve, 2025)",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Robertus Potting",
+          "role": "Thành viên (từ Đại học Algarve, 2025)",
+          "url": "https://gravitation.web.ua.pt/"
+         },
+         {
+          "name": "Paulo Sá",
+          "role": "Thành viên (từ Đại học Algarve, 2025)",
+          "url": "https://gravitation.web.ua.pt/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://gravitation.web.ua.pt/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

@@ -13,11 +13,34 @@
      "type": "university",
      "research": "Vật lý thiên văn, vũ trụ học.",
      "url": "https://www.df.uns.ac.rs",
-     "coverage": "partial",
+     "coverage": "limited",
      "structure": "",
      "structureUrl": "https://www.df.uns.ac.rs",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Không tìm thấy nhóm thiên văn riêng; chỉ ghi người có vai trò liên quan trong nguồn.",
+     "units": [
+      {
+       "name": "Người được nêu tên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Novi Sad",
+       "topics": "Khoa Vật lý (Khoa Khoa học tự nhiên) có chương trình Vật lý – Thiên văn và Vật lý thiên văn ở bậc cử nhân và thạc sĩ.",
+       "url": "https://www.df.uns.ac.rs",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dušan Mrđa",
+          "role": "Phó trưởng khoa phụ trách khoa học (vật lý hạt nhân); chủ tịch Hội Thiên văn ADNOS",
+          "url": "https://www.pmf.uns.ac.rs/en/about-us/management/vice-dean-science/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.pmf.uns.ac.rs/en/about-us/management/vice-dean-science/"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]

@@ -13,11 +13,54 @@
      "type": "university",
      "research": "Quang học terahertz cho thiên văn vũ trụ và CMB.",
      "url": "https://www.maynoothuniversity.ie",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://www.maynoothuniversity.ie",
-     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nghiên cứu Khoa Vật lý thực nghiệm Maynooth.",
+     "units": [
+      {
+       "name": "Giảng viên các nhóm thiên văn",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Maynooth University",
+       "topics": "Quang học terahertz cho vũ trụ (Herschel, Planck), thiên văn hồng ngoại xa, vũ trụ học nền vi sóng, tính toán terahertz, hình thành sao và hành tinh.",
+       "url": "https://www.maynoothuniversity.ie",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Anthony Murphy",
+          "role": "Giáo sư, Quang học terahertz cho vũ trụ",
+          "url": "https://maynoothuniversity.ie/node/198282"
+         },
+         {
+          "name": "Neil Trappe",
+          "role": "Thiên văn hồng ngoại xa",
+          "url": "https://maynoothuniversity.ie/node/198282"
+         },
+         {
+          "name": "Créidhe O'Sullivan",
+          "role": "Vũ trụ học (nền vi sóng)",
+          "url": "https://maynoothuniversity.ie/node/198282"
+         },
+         {
+          "name": "Marcin Gradziel",
+          "role": "Tính toán hiệu năng cao trong quang học terahertz",
+          "url": "https://maynoothuniversity.ie/node/198282"
+         },
+         {
+          "name": "Emma Whelan",
+          "role": "Hình thành sao và tia phản lực tiền sao",
+          "url": "https://maynoothuniversity.ie/node/198282"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://maynoothuniversity.ie/node/198282"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     }
    ]
@@ -35,11 +78,64 @@
      "type": "university",
      "research": "Vật lý Mặt Trời và thời tiết không gian, hình thành sao, ngoại hành tinh.",
      "url": "https://www.tcd.ie/Physics/research/groups/astrophysics/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.tcd.ie/Physics/research/groups/astrophysics/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang chủ đề Vật lý thiên văn của Trường Vật lý TCD; trang không ghi trưởng nhóm chung.",
+     "units": [
+      {
+       "name": "Giáo sư",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Trinity College Dublin",
+       "topics": "Ngoại hành tinh, đĩa mảnh vụn, sao lùn nâu, siêu tân tinh, chớp vô tuyến nhanh, hiện tượng bùng nổ ngoài thiên hà; Đài quan sát Rosse ở lâu đài Birr.",
+       "url": "https://www.tcd.ie/Physics/research/groups/astrophysics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luciano Rezzolla",
+          "role": "Andrews Professor of Astronomy",
+          "url": "https://www.dias.ie/petertgallagher"
+         },
+         {
+          "name": "Kate Maguire",
+          "role": "Giáo sư, trưởng nhóm Siêu tân tinh và hiện tượng bùng nổ",
+          "url": "https://www.dias.ie/petertgallagher"
+         },
+         {
+          "name": "Neale Gibson",
+          "role": "Giáo sư, nhóm Khí quyển ngoại hành tinh",
+          "url": "https://www.dias.ie/petertgallagher"
+         },
+         {
+          "name": "Brian Espey",
+          "role": "Giáo sư",
+          "url": "https://www.dias.ie/petertgallagher"
+         },
+         {
+          "name": "Peter Gallagher",
+          "role": "Giáo sư kiêm nhiệm (DIAS)",
+          "url": "https://www.dias.ie/petertgallagher"
+         },
+         {
+          "name": "Tom Ray",
+          "role": "Giáo sư kiêm nhiệm (DIAS)",
+          "url": "https://www.dias.ie/petertgallagher"
+         },
+         {
+          "name": "Simon Jeffery",
+          "role": "Giáo sư kiêm nhiệm (Đài thiên văn Armagh)",
+          "url": "https://www.dias.ie/petertgallagher"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dias.ie/petertgallagher"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
@@ -47,11 +143,44 @@
      "type": "university",
      "research": "Vật lý thiên văn năng lượng cao, chớp gamma, vũ trụ học, vệ tinh nhỏ (EIRSAT-1).",
      "url": "https://www.ucd.ie/physics/",
-     "coverage": "partial",
+     "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.ucd.ie/physics/",
-     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
-     "units": [],
+     "scopeNote": "Theo trang nhân sự C-Space và Trường Vật lý UCD.",
+     "units": [
+      {
+       "name": "Giám đốc trung tâm và trưởng mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University College Dublin",
+       "topics": "Trung tâm Nghiên cứu Vũ trụ C-Space (lập 2020): vật lý thiên văn năng lượng cao, chớp tia gamma, đầu dò tia gamma, vệ tinh nano (EIRSAT-1, vệ tinh đầu tiên của Ireland), quan sát Trái Đất.",
+       "url": "https://www.ucd.ie/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lorraine Hanlon",
+          "role": "Giáo sư Thiên văn; giám đốc C-Space",
+          "url": "https://www.ucd.ie/newsandopinion/news/2020/december/15/c-spaceirelandsfirsthubforcollaborativespaceresearchandinnovationlaunchesatucd"
+         },
+         {
+          "name": "Sheila McBreen",
+          "role": "Trưởng mảng Đầu dò tia gamma",
+          "url": "https://www.ucd.ie/newsandopinion/news/2020/december/15/c-spaceirelandsfirsthubforcollaborativespaceresearchandinnovationlaunchesatucd"
+         },
+         {
+          "name": "Morgan Fraser",
+          "role": "Trưởng mảng Vật lý thiên văn",
+          "url": "https://www.ucd.ie/newsandopinion/news/2020/december/15/c-spaceirelandsfirsthubforcollaborativespaceresearchandinnovationlaunchesatucd"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucd.ie/newsandopinion/news/2020/december/15/c-spaceirelandsfirsthubforcollaborativespaceresearchandinnovationlaunchesatucd"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
      "networks": []
     },
     {
