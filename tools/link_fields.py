@@ -14,6 +14,7 @@ from apply_links import keys
 
 field = sys.argv[1]
 root = pathlib.Path('.')
+base = root / 'countries' if field == 'astro' else root / 'fields' / field / 'countries'
 
 def load(d, tag=''):
     out = []
@@ -40,7 +41,8 @@ srcs = load(root / 'link-sources') + load(root / 'link-sources' / field, field +
 def kk(n): return [k for k in keys(n) if not k.startswith('il:')]
 
 changed = Counter()
-for f in sorted((root / 'fields' / field / 'countries').glob('*/institutes.txt')):
+for f in sorted(base.glob('*/*.txt')):
+    if f.name == '_country.txt': continue
     lines = f.read_text(encoding='utf8').split('\n')
     urlcount = Counter(m.group(1) for l in lines for m in [re.match(r'^[px]: .*\|\s*(\S+)\s*$', l)] if m)
     active, shared = [], set()
@@ -51,6 +53,19 @@ for f in sorted((root / 'fields' / field / 'countries').glob('*/institutes.txt')
         elif line.startswith('#unit '): shared = set()
         elif line.startswith('src: '): shared |= {s.strip() for s in line[5:].split(' ; ')}
         elif line.startswith('url: '): shared.add(line[5:].strip())
+        mm = re.match(r'^(pp|xx): (.*?)\|(.*)$', line)
+        if mm and active:
+            tag, role, names = mm.group(1), mm.group(2).strip(), mm.group(3)
+            keep, linked = [], []
+            for nm in [x.strip() for x in names.split(';') if x.strip()]:
+                hit = None
+                for fn, idx in active:
+                    hit = next((next(iter(idx[k])) for k in kk(nm) if len(idx.get(k, ())) == 1), None)
+                    if hit: changed[fn] += 1; break
+                if hit: linked.append(f'{tag[0]}: {nm} | {role} | {hit}')
+                else: keep.append(nm)
+            lines[i] = '\n'.join(([f'{tag}: {role} | ' + '; '.join(keep)] if keep else []) + linked)
+            continue
         m = re.match(r'^([px]): (.*?) \| (.*?) \| (\S+)$', line)
         if m and active:
             tag, nm, role, url = m.groups()
