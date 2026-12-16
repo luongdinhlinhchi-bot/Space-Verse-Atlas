@@ -1,5 +1,11 @@
 @city espoo | Espoo | 24.66, 60.21
 @city helsinki | Helsinki | 24.94, 60.17
+@city turku | Turku | 22.27, 60.45
+@city oulu | Oulu | 25.47, 65.01
+@city sodankyla | Sodankylä | 26.59, 67.42
+@city jyvaskyla | Jyväskylä | 25.75, 62.24
+@city tampere | Tampere | 23.76, 61.50
+@city vaasa | Vaasa | 21.62, 63.10
 
 @inst Aalto University — Department of Electronics and Nanoengineering (Space)
 city: espoo
@@ -155,3 +161,262 @@ x: Jaan Praks | Trưởng nhóm Nền tảng / Công nghệ vũ trụ — Đại
 x: Pekka Janhunen | Quản lý nghiên cứu; trưởng nhóm Động cơ đẩy — Viện Khí tượng Phần Lan | https://space.fmi.fi/~pjanhune/
 x: Anita Aikio | Phó giám đốc Trung tâm Space Resilience; trưởng nhóm Tầng điện ly – nhiệt quyển — Đại học Oulu | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
 x: Liisa Juusola | Trưởng nhóm Tầng điện ly – mặt đất — Viện Khí tượng Phần Lan | https://en.ilmatieteenlaitos.fi/cv-liisa-juusola
+
+@inst University of Turku — Space Research Laboratory (SRL)
+city: turku
+type: university
+url: https://srl.utu.fi/
+research: Phòng thí nghiệm Nghiên cứu Vũ trụ thuộc Khoa Vật lý và Thiên văn: thiết kế, chế tạo máy dò bức xạ và hạt cho vệ tinh nhỏ (RADMON trên Aalto-1, kính hạt PATE trên Foresail-1/1p, ESA HENON) và nghiên cứu hạt năng lượng Mặt Trời.
+coverage: full
+structure: 
+structureUrl: https://srl.utu.fi/
+scope: Theo danh bạ nhân sự chính thức của Khoa Vật lý và Thiên văn, Đại học Turku (tháng 12/2026).
+
+#unit Nhân sự Phòng thí nghiệm Nghiên cứu Vũ trụ
+kind: Nhóm nghiên cứu
+parent: University of Turku
+topics: Thiết bị đo bức xạ cho CubeSat (Aalto-1, Foresail), hạt năng lượng Mặt Trời, thời tiết vũ trụ.
+url: https://srl.utu.fi/
+src: https://www.utu.fi/en/university/faculty-of-science/physics-and-astronomy/contact
+p: Rami Vainio | Giáo sư; trưởng Phòng thí nghiệm Nghiên cứu Vũ trụ (SRL) | https://www.utu.fi/en/people/rami-vainio
+p: Nina Gieseler | Nghiên cứu viên Viện Hàn lâm (Academy Research Fellow) | https://www.utu.fi/en/people/nina-gieseler
+p: Alexandr Afanasiev | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://www.utu.fi/en/people/alexandr-afanasiev
+p: Jan Gieseler | Nghiên cứu viên cao cấp | https://www.utu.fi/en/people/jan-gieseler
+p: Tero Säntti | Nghiên cứu viên cao cấp | https://www.utu.fi/en/people/tero-santti
+p: Immanuel Jeba Raj | Nghiên cứu viên Viện Hàn lâm (Academy Research Fellow) | https://www.utu.fi/en/people/immanuel-jeba-raj
+p: Diana Morosan | Nghiên cứu viên Viện Hàn lâm (Academy Research Fellow) | https://www.utu.fi/en/people/diana-morosan
+p: Philipp Oleynik | Kỹ sư phòng thí nghiệm (Foresail) | https://www.utu.fi/en/people/philipp-oleynik
+p: Eeli Kinnunen | Nghiên cứu viên dự án; nghiên cứu sinh | https://www.utu.fi/en/people/eeli-kinnunen
+p: Christian Palmroos | Nghiên cứu viên dự án; nghiên cứu sinh | https://www.utu.fi/en/people/christian-palmroos
+p: Arttu Punkkinen | Nhân viên dự án | https://www.utu.fi/en/people/arttu-punkkinen
+p: Esa Riihonen | Nghiên cứu viên dự án; nghiên cứu sinh | https://www.utu.fi/en/people/esa-riihonen
+p: Pasi Virtanen | Nhân viên dự án | https://www.utu.fi/en/people/pasi-virtanen
+p: Lidiya Annie John | Nghiên cứu sinh | https://www.utu.fi/en/people/lidiya-annie-john
+p: Annamaria Fedeli | Nghiên cứu sinh | https://www.utu.fi/en/people/annamaria-fedeli
+p: Jaclyn Tayla Lang | Nghiên cứu sinh | https://www.utu.fi/en/people/jaclyn-tayla-lang
+p: Sanna Normo | Nghiên cứu sinh | https://www.utu.fi/en/people/sanna-normo
+p: Seve Nyberg | Nghiên cứu sinh | https://www.utu.fi/en/people/seve-nyberg
+p: Karthik Satish Bhandari | Nghiên cứu sinh | https://www.utu.fi/en/people/karthik-satish-bhandari
+p: Timo Eronen | Nhân viên kỹ thuật | https://www.utu.fi/en/people/timo-eronen
+p: Ghulam Farwa | Nghiên cứu viên sau tiến sĩ | https://www.utu.fi/en/people/ghulam-farwa
+p: Aneesh Nadiger Ramesh | Nghiên cứu sinh | https://www.utu.fi/en/people/aneesh-nadiger-ramesh
+
+@inst University of Jyväskylä — RADiation Effects Facility (RADEF), Accelerator Laboratory
+city: jyvaskyla
+type: university
+url: https://www.jyu.fi/en/research-groups/radiation-effects-and-industrial-applications
+research: Cơ sở chiếu xạ thử độ bền bức xạ của linh kiện điện tử cho vệ tinh bằng chùm ion nặng, proton và electron (cyclotron K-130, LINAC); là cơ sở chiếu xạ linh kiện châu Âu được ESA hỗ trợ (ECIF) từ năm 2005.
+coverage: partial
+structure: 
+structureUrl: https://www.jyu.fi/en/research-groups/radiation-effects-and-industrial-applications
+scope: Theo trang nhóm Radiation Effects and Industrial Applications; trang không ghi chức danh từng người.
+
+#unit Nhóm Hiệu ứng bức xạ và Ứng dụng công nghiệp (RADEF)
+kind: Nhóm nghiên cứu
+parent: University of Jyväskylä
+topics: Hiệu ứng bức xạ trong vi mạch và linh kiện cho vũ trụ, hàng không.
+url: https://www.jyu.fi/en/research-groups/radiation-effects-and-industrial-applications
+src: https://www.jyu.fi/en/research-groups/radiation-effects-and-industrial-applications
+p: Heikki Kettunen | Chưa rõ — thành viên nhóm, trang nhóm không ghi chức danh | https://www.jyu.fi/en/people/heikki-kettunen
+p: Arto Javanainen | Chưa rõ — thành viên nhóm, trang nhóm không ghi chức danh | https://www.jyu.fi/en/people/arto-javanainen
+p: Mikko Rossi | Chưa rõ — thành viên nhóm, trang nhóm không ghi chức danh | https://www.jyu.fi/en/people/mikko-rossi
+p: Jukka Jaatinen | Chưa rõ — thành viên nhóm, trang nhóm không ghi chức danh | https://www.jyu.fi/en/people/jukka-jaatinen
+p: Kimmo Niskanen | Chưa rõ — thành viên nhóm, trang nhóm không ghi chức danh | https://www.jyu.fi/en/people/kimmo-niskanen
+
+@inst Tampere University — Satellite Navigation and Positioning (Electrical Engineering)
+city: tampere
+type: university
+url: https://www.tuni.fi/en/news/satellite-technology-rapidly-expanding-field-tampere-university-leads-way-education-and
+research: Định vị vệ tinh (GNSS: GPS/Galileo), phát hiện nhiễu và giả mạo tín hiệu, định vị bằng vệ tinh quỹ đạo thấp (LEO-PNT), kiến trúc máy thu GNSS.
+coverage: leaders
+structure: 
+structureUrl: https://www.tuni.fi/en/news/satellite-technology-rapidly-expanding-field-tampere-university-leads-way-education-and
+scope: Theo tin của Đại học Tampere (11/2025) và trang cá nhân; chưa có danh sách nhóm đầy đủ.
+
+#unit Nhóm định vị vệ tinh và xử lý tín hiệu
+kind: Nhóm nghiên cứu
+parent: Tampere University
+topics: GNSS, chống nhiễu, LEO-PNT, xử lý tín hiệu định vị.
+url: https://www.tuni.fi/en/news/satellite-technology-rapidly-expanding-field-tampere-university-leads-way-education-and
+src: https://www.tuni.fi/en/news/satellite-technology-rapidly-expanding-field-tampere-university-leads-way-education-and
+p: Heidi Kuusniemi | Giáo sư; dẫn dắt nghiên cứu định vị vệ tinh | https://www.tuni.fi/en/news/satellite-technology-rapidly-expanding-field-tampere-university-leads-way-education-and
+p: Jari Nurmi | Giáo sư; hệ thống xử lý nhúng và kiến trúc máy thu GNSS | https://www.tuni.fi/en/news/satellite-technology-rapidly-expanding-field-tampere-university-leads-way-education-and
+p: Elena Simona Lohan | Giáo sư; trưởng nhóm Xử lý tín hiệu cho định vị không dây | https://www.tuni.fi/en/elena-simona-lohan
+
+@inst University of Vaasa — Kvarken Space Center / Vaasa Space Avenue
+city: vaasa
+type: university
+url: https://sites.uwasa.fi/vaasaspaceavenue/about-us/
+research: Trung tâm Không gian Kvarken: trạm mặt đất, vệ tinh KvarkenSat, phòng dữ liệu vũ trụ; GNSS, định vị LEO, viễn thám vệ tinh và kinh tế không gian.
+coverage: full
+structure: 
+structureUrl: https://sites.uwasa.fi/vaasaspaceavenue/about-us/
+scope: Theo trang "Meet the Team" của Vaasa Space Avenue (tháng 12/2026).
+
+#unit Đội ngũ không gian Vaasa
+kind: Nhóm nghiên cứu
+parent: University of Vaasa
+topics: GNSS và định vị LEO, thông tin vệ tinh nhỏ, trạm mặt đất, kinh tế không gian.
+url: https://sites.uwasa.fi/vaasaspaceavenue/contact/
+src: https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Arto Ojala | Giáo sư điều phối nền tảng Kinh tế số; giáo sư Kinh doanh quốc tế | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Ali Nadir Arslan | Giáo sư Xử lý dữ liệu vũ trụ | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Petri Välisuo | Giáo sư | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Riccardo Notarangelo | Nghiên cứu viên dự án; quản lý ESA BIC Finland | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Elham Ahmadi | Phó giáo sư (tenure track) Khoa học máy tính | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Susanna Litmanen | Nghiên cứu viên dự án; biên tập VSA | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Cem Özcan | Kỹ sư phần mềm; nghiên cứu sinh | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Jyri Nieminen | Lập trình viên; biên tập VSA | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Mahmoud Elsanhoury | Nghiên cứu viên sau tiến sĩ (định vị bằng vệ tinh quỹ đạo thấp) | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Philipp Holtkamp | Chuyên gia cao cấp, Văn phòng Đổi mới | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Kannan Selvan | Nghiên cứu viên dự án; nghiên cứu sinh | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Akpojoto Siemuri | Nghiên cứu viên dự án; nghiên cứu sinh | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Jari Ratilainen | Quản lý dự án ORBIT và ESA BIC Finland | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Eldrige Melo | Nghiên cứu sinh | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Rakibul Hasan | Nghiên cứu sinh Kinh doanh quốc tế | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Heidi Kuusniemi | Giáo sư thỉnh giảng (Adjunct Professor) | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Sema Cil | Nghiên cứu viên dự án; nhà khí tượng; nghiên cứu sinh | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Vaiva Stanisauskaite | Nghiên cứu viên dự án | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Jani Boutellier | Phó giáo sư | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+p: Pawan Kapur | Nghiên cứu sinh | https://sites.uwasa.fi/vaasaspaceavenue/contact/
+
+@inst University of Oulu — Sodankylä Geophysical Observatory (SGO)
+city: sodankyla
+type: university
+url: https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+research: Đài quan trắc địa vật lý thuộc Đại học Oulu: đo đạc dài hạn khí quyển tầng cao và không gian gần Trái Đất; phòng thí nghiệm vô tuyến, công nghệ và an ninh, dự án radar theo dõi rác vũ trụ.
+coverage: leaders
+structure: 
+structureUrl: https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+scope: Theo mục nhân sự trên trang SGO của Đại học Oulu.
+
+#unit Ban lãnh đạo SGO
+kind: Nhóm nghiên cứu
+parent: Sodankylä Geophysical Observatory
+topics: Quan trắc, phòng thí nghiệm vô tuyến, dữ liệu, công nghệ và an ninh.
+url: https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+src: https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+p: Arto Vaarala | Quyền giám đốc; trưởng phòng thí nghiệm Công nghệ và An ninh | https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+p: Jyrki Manninen | Phó giám đốc; trưởng phòng thí nghiệm Quan trắc | https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+p: Tomi Teppo | Trưởng phòng thí nghiệm Vô tuyến | https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+p: Hanna Silvennoinen | Trưởng phòng thí nghiệm Dữ liệu và Phân tích | https://www.oulu.fi/en/university/sodankyla-geophysical-observatory
+
+@inst Finnish Meteorological Institute — Arctic Space Centre (FMI-ARC)
+city: sodankyla
+type: institute
+url: https://nsdc.fmi.fi/data/ground_station
+research: Trạm mặt đất thu dữ liệu vệ tinh quỹ đạo cực (ăng-ten SOD01–SOD04), Trung tâm Dữ liệu Vệ tinh Quốc gia, siêu điểm hiệu chuẩn và kiểm định vệ tinh Bắc Cực cùng ESA.
+coverage: leaders
+structure: 
+structureUrl: https://nsdc.fmi.fi/data/ground_station
+scope: Theo trang tổ chức FMI Space and Earth Observation Centre và tin của FMI.
+
+#unit Trung tâm Vũ trụ Bắc Cực
+kind: Nhóm nghiên cứu
+parent: Finnish Meteorological Institute
+topics: Thu nhận và xử lý dữ liệu vệ tinh, vận hành quan trắc.
+url: https://space.fmi.fi/?p=230
+src: https://space.fmi.fi/?p=230 ; https://en.ilmatieteenlaitos.fi/article/37muEv120h41dajVIgqdS8
+p: Jyri Heilimo | Trưởng đơn vị Trung tâm Vũ trụ Bắc Cực | https://space.fmi.fi/?p=230
+p: Timo Ryyppö | Trưởng nhóm Vệ tinh và Vận hành quan trắc | https://en.ilmatieteenlaitos.fi/article/37muEv120h41dajVIgqdS8
+
+@inst University of Oulu — Space Physics and Astronomy (Cosmic Rays / Space Climate)
+city: oulu
+type: university
+url: https://cosmicrays.oulu.fi/rg/index.php/team/
+research: Nhóm tia vũ trụ (Space Climate): bức xạ vũ trụ, thời tiết vũ trụ, phân tích dữ liệu thí nghiệm trên vệ tinh và mạng trạm đo neutron.
+coverage: partial
+structure: 
+structureUrl: https://cosmicrays.oulu.fi/rg/index.php/team/
+scope: Theo trang đội ngũ của nhóm tia vũ trụ Oulu.
+
+#unit Nhóm tia vũ trụ Oulu
+kind: Nhóm nghiên cứu
+parent: University of Oulu
+topics: Tia vũ trụ, môi trường bức xạ, dữ liệu vệ tinh.
+url: https://cosmicrays.oulu.fi/rg/index.php/team/
+src: https://cosmicrays.oulu.fi/rg/index.php/team/
+p: Ilya Usoskin | Giáo sư; trưởng nhóm tia vũ trụ Oulu | https://www.oulu.fi/university/researcher/ilya-usoskin
+p: Alexandar Mishev | Nghiên cứu viên cao cấp; Docent | https://www.researchgate.net/profile/Alexander_Mishev
+p: Shipra Sinha | Nghiên cứu viên sau tiến sĩ | https://cosmicrays.oulu.fi/rg/index.php/team/
+p: Stepan Poluianov | Nghiên cứu viên cao cấp; Docent | https://www.researchgate.net/profile/Stepan_Poluianov
+p: Sergey Koldobskiy | Nghiên cứu viên; Docent | https://www.researchgate.net/profile/Sergey_Koldobskiy
+p: Kseniia Golubenko | Nghiên cứu viên sau tiến sĩ | https://www.oulu.fi/en/researchers/kseniia-golubenko
+p: Timo Qvick | Nghiên cứu viên sau tiến sĩ | https://www.oulu.fi/fi/tutkijat/timo-qvick
+p: Pauli Väisänen | Nghiên cứu viên sau tiến sĩ | https://www.researchgate.net/profile/Pauli_Vaeisaenen
+p: Bertalan Csapó | Nghiên cứu sinh | https://cosmicrays.oulu.fi/rg/index.php/team/
+p: Markus Similä | Nghiên cứu sinh | https://cosmicrays.oulu.fi/rg/index.php/team/
+p: Anuroop Chelekkandi Kuniyil | Nghiên cứu sinh | https://cosmicrays.oulu.fi/rg/index.php/team/
+
+@inst Finnish Geospatial Research Institute (FGI) — National Land Survey of Finland
+city: espoo
+type: institute
+url: https://www.maanmittauslaitos.fi/en/research
+research: Viện nghiên cứu thông tin địa lý: định vị và dẫn đường vệ tinh (GNSS, trạm giám sát EGNOS, chống nhiễu), trắc địa vũ trụ tại trạm Metsähovi (đo laser vệ tinh, mạng GNSS FinnRef).
+coverage: full
+structure: 
+structureUrl: https://www.maanmittauslaitos.fi/en/research
+scope: Theo trang nhân sự hai ban Định vị và Dẫn đường, Trắc địa và Địa động lực của FGI (tháng 12/2026).
+
+#unit Ban Định vị và Dẫn đường
+kind: Nhóm nghiên cứu
+parent: Finnish Geospatial Research Institute
+topics: GNSS, dẫn đường, chống nhiễu và giả mạo tín hiệu, định vị Bắc Cực.
+url: https://www.maanmittauslaitos.fi/en/research/departments/navigation-and-positioning
+src: https://www.maanmittauslaitos.fi/en/research/contact-information/staff/navigation-and-positioning
+p: Zahidul Bhuiyan | Giáo sư nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/zahidul-bhuiyan
+p: Mathias Castrén | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/mathias-castren
+p: Fabricio dos Santos Prol | Quản lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/fabricio-dos-santos-prol
+p: Toni Hammarberg | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/toni-hammarberg
+p: Veli Hytönen | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/veli-hytonen
+p: Henri Högström | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/henri-hogstrom
+p: Saiful Islam | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/saiful-islam
+p: Sanna Kaasalainen | Giám đốc ban | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/sanna-kaasalainen
+p: Ziad Khalil | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/ziad-khalil
+p: Heidi Kuusniemi | Giáo sư nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/heidi-kuusniemi
+p: Kalle Kyöstiö | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/kalle-kyostio
+p: Leo Laitinen | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/leo-laitinen
+p: Muwahida Liaquat | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/muwahida-liaquat
+p: Tuomo Malkamäki | Trưởng nhóm nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/tuomo-malkamaki
+p: Emma Mannfors | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/emma-mannfors
+p: Matias Mikkonen | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/matias-mikkonen
+p: Maija Mäkelä | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/maija-makela
+p: Lauri Oksanen | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/lauri-oksanen
+p: Martta-Kaisa Olkkonen | Trưởng nhóm nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/martta-kaisa-olkkonen
+p: Mika Saajasto | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/mika-saajasto
+p: Jaakko Saano | Trợ lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/jaakko-saano
+p: Leena Sukselainen | Chuyên gia trưởng | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/leena-sukselainen
+p: José Vallet | Quản lý nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/jose-vallet
+p: Cheng-Wei Wang | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/cheng-wei-wang
+
+#unit Ban Trắc địa và Địa động lực (trắc địa vũ trụ, Metsähovi)
+kind: Nhóm nghiên cứu
+parent: Finnish Geospatial Research Institute
+topics: Trắc địa vũ trụ, hệ quy chiếu, đo laser vệ tinh, mạng GNSS.
+url: https://www.maanmittauslaitos.fi/en/research/contact-information/staff/geodesy-and-geodynamics
+src: https://www.maanmittauslaitos.fi/en/research/contact-information/staff/geodesy-and-geodynamics
+p: Julio Arias Gallegos | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/julio-arias-gallegos
+p: Mirjam Bilker-Koivula | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/mirjam-bilker-koivula
+p: Yohannes Ejigu | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/yohannes-ejigu
+p: David Galeano | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/david-galeano
+p: Pasi Häkli | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/pasi-hakli
+p: Ahmad Jaradat | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/ahmad-jaradat
+p: Safa Kamran | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/safa-kamran
+p: Niko Kareinen | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/niko-kareinen
+p: Eetu Keinänen | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/eetu-keinanen
+p: Hannu Koivula | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/hannu-koivula
+p: Claudia Krohn | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/claudia-krohn
+p: Hugo Lecomte | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/hugo-lecomte
+p: Karri Muinonen | Giáo sư nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/karri-muinonen
+p: Jaakko Mäkinen | Giáo sư nghiên cứu danh dự | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/jaakko-makinen
+p: Eliisa Nylén | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/eliisa-nylen
+p: Jyri Näränen | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/jyri-naranen
+p: Jouni Peltoniemi | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/jouni-peltoniemi
+p: Markku Poutanen | Giáo sư nghiên cứu danh dự | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/markku-poutanen
+p: Arttu Raja-Halli | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/arttu-raja-halli
+p: Elisabeth Rancken | Nhà khoa học nghiên cứu | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/elisabeth-rancken
+p: Timo Saari | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/timo-saari
+p: Heli Suurmäki | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/heli-suurmaki
+p: Renne Vantola | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/renne-vantola
+p: Jingdong Zhang | Nhà khoa học nghiên cứu cao cấp | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/jingdong-zhang
+p: Nataliya Zubko | Chưa rõ — trang nhân sự FGI không ghi chức danh | https://www.maanmittauslaitos.fi/en/research/contact-information/staff/nataliya-zubko
