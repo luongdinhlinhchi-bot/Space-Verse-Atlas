@@ -1,6 +1,6 @@
 @city liege | Liège | 5.57, 50.63
-@city bruxelles | Bruxelles / Rhode-Saint-Genèse | 4.37, 50.80
-@city leuven | Leuven | 4.70, 50.88
+@city bruxelles | Bruxelles / Rhode-Saint-Genèse | 4.37, 50.8
+@city leuven | Leuven | 4.7, 50.88
 
 @inst Centre Spatial de Liège (CSL)
 city: liege
@@ -10,17 +10,38 @@ research: Thiết kế và thử nghiệm thiết bị quang học vũ trụ; bu
 coverage: leaders
 structure: 
 structureUrl: https://www.csl.uliege.be
-scope: Theo trang CSL Team.
+scope: Theo trang CSL Team (lưu ngày 06/10/2026): ban điều hành và trưởng các mảng.
 
 #unit Ban điều hành CSL
+kind: Nhóm nghiên cứu
 parent: Centre Spatial de Liège
 topics: Thiết kế, tích hợp, kiểm định và hiệu chuẩn thiết bị quan sát vũ trụ; buồng chân không FOCAL thử nghiệm vệ tinh cho ESA; quang học, xử lý bề mặt, nhiệt-cơ, đông lạnh, laser, xử lý tín hiệu.
 url: https://www.csl.uliege.be/cms/c_10318682/en/csl-team
 src: https://www.csl.uliege.be/cms/c_10318682/en/csl-team
-pp: Chủ tịch hội đồng quản trị; giám đốc học thuật và khoa học | Serge Habraken
-pp: Giám đốc thương mại | Christophe Grodent
-pp: Giám đốc vận hành | Benoît Marquet
-pp: Giám đốc tài chính và nhân sự | Yvan Michelson
+p: Serge Habraken | Chủ tịch hội đồng quản trị; giám đốc học thuật và khoa học | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Christophe Grodent | Giám đốc thương mại | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Benoît Marquet | Giám đốc vận hành | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Yvan Michelson | Giám đốc tài chính và nhân sự | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+
+#unit Ban điều hành và trưởng các mảng CSL
+kind: Nhóm nghiên cứu
+parent: Centre Spatial de Liège
+topics: Chương trình đối tác công nghệ, thử nghiệm môi trường, hệ thống vũ trụ; kỹ thuật nhiệt – cơ, quang học, bề mặt, điện tử, xử lý tín hiệu, cơ sở thử nghiệm.
+url: https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+src: https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Delphine Belkacemi | Giám đốc nhân sự | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Karl Fleury | Trưởng chương trình Đối tác công nghệ | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Jérôme Jacobs | Trưởng chương trình Hệ thống vũ trụ | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Jean-Yves Plesseria | Điều phối phòng thí nghiệm; trưởng mảng Kỹ thuật nhiệt và cơ khí | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Marc Georges | Trưởng mảng Thiết kế quang học và đo lường | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Cédric Lenaerts | Trưởng mảng Kỹ thuật bề mặt | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Christophe Guibert | Trưởng mảng Điện tử | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Anne Orban | Trưởng mảng Xử lý tín hiệu | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Isabelle Tychon | Trưởng mảng Cơ sở thử nghiệm | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: François Allegro | Trưởng mảng An ninh và An toàn | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Véronique Descamps | Trưởng mảng Đảm bảo chất lượng | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Marc Guiot | Trưởng bộ phận Kỹ thuật và bảo trì | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
+p: Fabian Languy | Trưởng bộ phận CNTT | https://www.csl.uliege.be/cms/c_10318682/en/csl-team
 
 @inst von Karman Institute for Fluid Dynamics (Space)
 city: bruxelles
@@ -33,14 +54,14 @@ structureUrl: https://www.vki.ac.be
 scope: Theo trang Director của VKI và tin bổ nhiệm.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: von Karman Institute
 topics: Nghiên cứu động lực học chất lưu cho hàng không, vũ trụ, tuabin; dòng siêu thanh; thạc sĩ nghiên cứu về động lực học chất lưu.
 url: https://www.vki.ac.be/index.php/home-v16/about-vki
-src: https://www.vki.ac.be/index.php/289-about-vki/about-vki/director/866-peter-grognard
 src: https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors
-pp: Giám đốc điều hành (Managing Director) | Peter Grognard
-pp: Giáo sư thỉnh giảng (từ 2026) | Stefano Discetti
-xx: Chủ tịch hội đồng quản trị | Jean-Jacques Dordain
+p: Peter Grognard | Giám đốc điều hành (Managing Director) | https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors
+p: Stefano Discetti | Giáo sư thỉnh giảng (từ 2026) | https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors
+x: Jean-Jacques Dordain | Chủ tịch hội đồng quản trị | https://www.vki.ac.be/index.php/news-topmenu-238/news/538-the-von-karman-institute-for-fluid-dynamics-announces-the-nomination-of-the-new-chairman-of-the-board-of-directors
 
 @inst KU Leuven — Department of Mechanical Engineering (Space)
 city: leuven
@@ -53,12 +74,13 @@ structureUrl: https://www.mech.kuleuven.be
 scope: Theo bài hội nghị 4S (2024) về CubeSpec và tin ESA; trường không có trang nhóm.
 
 #unit Nhóm vệ tinh CubeSpec (Cơ khí và Viện Thiên văn)
+kind: Nhóm nghiên cứu
 parent: KU Leuven
 topics: Vệ tinh nhỏ CubeSpec quan sát quang phổ sao (phóng dự kiến 2026), hệ điều khiển tư thế CubeSat độ chính xác cao, nền tảng trỏ siêu chính xác.
 url: https://www.esa.int/media/pointing-in-the-b-right-direction
-src: https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/570d31a6d27c442a8b0aa47407b20fe6
-src: https://www.esa.int/media/pointing-in-the-b-right-direction
 src: https://be.linkedin.com/in/jeroendemaeyer97
-pp: Giáo sư (cơ khí, tổng quan ngành vũ trụ Flanders) | Dirk Vandepitte
-pp: Chưa rõ — thành viên nhóm CubeSpec | Bart Vandenbussche; Jeroen De Maeyer; Tjorven Delabie
-pp: Nghiên cứu sinh | Leonardo Peri
+p: Dirk Vandepitte | Giáo sư (cơ khí, tổng quan ngành vũ trụ Flanders) | https://be.linkedin.com/in/jeroendemaeyer97
+p: Bart Vandenbussche | Chưa rõ — thành viên nhóm CubeSpec | https://be.linkedin.com/in/jeroendemaeyer97
+p: Jeroen De Maeyer | Chưa rõ — thành viên nhóm CubeSpec | https://be.linkedin.com/in/jeroendemaeyer97
+p: Tjorven Delabie | Chưa rõ — thành viên nhóm CubeSpec | https://be.linkedin.com/in/jeroendemaeyer97
+p: Leonardo Peri | Nghiên cứu sinh | https://be.linkedin.com/in/jeroendemaeyer97

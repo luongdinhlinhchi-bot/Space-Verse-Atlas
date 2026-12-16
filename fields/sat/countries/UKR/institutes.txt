@@ -12,41 +12,50 @@ structureUrl: https://kpi.ua
 scope: Theo trang bộ môn và chương trình đào tạo 2026.
 
 #unit Nhóm vệ tinh nano PolyITAN
+kind: Nhóm nghiên cứu
 parent: Igor Sikorsky
 topics: Vệ tinh nano PolyITAN-1 (kỷ lục bay lâu nhất của Ukraine), PolyITAN-2-SAU, PolyITAN-3-PUT (cùng Poznań), hệ nguồn, điều khiển nhiệt và tư thế, trạm mặt đất.
 url: https://kpi.ua/en/space-programm
-src: https://kpi.ua/en/1733-3
-src: https://kpi.ua/en/space-programm
 src: https://scipark.kpi.ua/?p=159
-pp: Nghiên cứu viên cao cấp; trưởng nhóm kỹ sư phát triển | Borys Rassamakin
-pp: Viện sĩ; giám đốc Chương trình Vũ trụ | Michael Ilchenko
-pp: Nghiên cứu viên cao cấp | Yevgen Solodkyy
-pp: Phó giáo sư; trợ lý trưởng Trung tâm Điều khiển và Thử nghiệm Hệ thống Vũ trụ | Sergiy Kapshtyk
+p: Borys Rassamakin | Nghiên cứu viên cao cấp; trưởng nhóm kỹ sư phát triển | https://scipark.kpi.ua/?p=159
+p: Michael Ilchenko | Viện sĩ; giám đốc Chương trình Vũ trụ | https://scipark.kpi.ua/?p=159
+p: Yevgen Solodkyy | Nghiên cứu viên cao cấp | https://scipark.kpi.ua/?p=159
+p: Sergiy Kapshtyk | Phó giáo sư; trợ lý trưởng Trung tâm Điều khiển và Thử nghiệm Hệ thống Vũ trụ | https://scipark.kpi.ua/?p=159
 
 #unit Bộ môn Kỹ thuật vũ trụ (Viện Công nghệ Hàng không vũ trụ)
+kind: Nhóm nghiên cứu
 parent: Igor Sikorsky Kyiv Polytechnic
 topics: Bộ môn lập năm 2019 cùng Viện Công nghệ Hàng không vũ trụ; đào tạo kỹ thuật vũ trụ và tên lửa.
 url: https://kpi.ua/en/iat-kki
-src: https://kpi.ua/en/iat-kki
 src: https://osvita.kpi.ua/sites/default/files/oop/g12_oppm_iarks_2026.pdf
-pp: Phó giáo sư; trưởng Bộ môn Kỹ thuật vũ trụ | Oleksandr Marynoshenko
-pp: Giáo sư, Bộ môn Kỹ thuật vũ trụ | Oleksandr Arhipov
-pp: Giáo sư, Bộ môn Kỹ thuật hàng không và tên lửa | Volodymyr Kabaniachyi
-pp: Giảng viên chính, Bộ môn Kỹ thuật vũ trụ | Svitlana Tkachenko
+p: Oleksandr Marynoshenko | Phó giáo sư; trưởng Bộ môn Kỹ thuật vũ trụ | https://osvita.kpi.ua/sites/default/files/oop/g12_oppm_iarks_2026.pdf
+p: Oleksandr Arhipov | Giáo sư, Bộ môn Kỹ thuật vũ trụ | https://osvita.kpi.ua/sites/default/files/oop/g12_oppm_iarks_2026.pdf
+p: Volodymyr Kabaniachyi | Giáo sư, Bộ môn Kỹ thuật hàng không và tên lửa | https://osvita.kpi.ua/sites/default/files/oop/g12_oppm_iarks_2026.pdf
+p: Svitlana Tkachenko | Giảng viên chính, Bộ môn Kỹ thuật vũ trụ | https://osvita.kpi.ua/sites/default/files/oop/g12_oppm_iarks_2026.pdf
 
 @inst National Aerospace University "Kharkiv Aviation Institute"
 city: kharkiv
 type: university
 url: https://khai.edu
 research: Kỹ thuật hàng không vũ trụ, vệ tinh nhỏ.
-coverage: partial
+coverage: limited
 structure: 
 structureUrl: https://khai.edu
-scope: Theo cơ sở dữ liệu đề tài nghiên cứu quốc gia Ukraina (cập nhật 03/2026).
+scope: Không tìm thấy trang nhóm vệ tinh của trường.
 
 #unit Dự án vệ tinh nano KHAI-1KA
+kind: Nhóm nghiên cứu
 parent: National Aerospace University
 topics: Radar thụ động vi sóng siêu băng rộng (radiometer) cho vệ tinh nano đại học KHAI-1KA; công nghệ vệ tinh, động cơ tên lửa.
 url: https://nrat.ukrintei.ua/en/searchdoc/0224U002806
 src: https://nrat.ukrintei.ua/en/searchdoc/0224U002806
-pp: Trưởng đề tài radar cho vệ tinh KHAI-1KA (Phó tiến sĩ kỹ thuật) | Oleksandr Mazurenko
+p: Oleksandr Mazurenko | Trưởng đề tài radar cho vệ tinh KHAI-1KA (Phó tiến sĩ kỹ thuật) | https://nrat.ukrintei.ua/en/searchdoc/0224U002806
+
+#unit Lãnh đạo trường và thành viên đề tài
+kind: Nhóm nghiên cứu
+parent: National Aerospace University
+topics: Trường Hàng không Vũ trụ Kharkiv (lập 1930): kỹ thuật hàng không và vũ trụ, nano-vệ tinh KHAI-1KA với radar thụ động băng siêu rộng.
+url: https://khai.edu
+src: https://nrat.ukrintei.ua/en/searchdoc/0224U002806
+p: Mykola Nechyporuk | Hiệu trưởng | https://nrat.ukrintei.ua/en/searchdoc/0224U002806
+p: Hlib S. Cherepnin | Chưa rõ — có tên trong hồ sơ đề tài radar cho KHAI-1KA (2024) | https://nrat.ukrintei.ua/en/searchdoc/0224U002806

@@ -2,7 +2,7 @@
 @city harwell | Harwell (Oxfordshire) | -1.31, 51.57
 @city glasgow | Glasgow | -4.25, 55.86
 @city cranfield | Cranfield | -0.63, 52.07
-@city southampton | Southampton | -1.40, 50.90
+@city southampton | Southampton | -1.4, 50.9
 @city leicester | Leicester | -1.13, 52.64
 @city london | London | -0.13, 51.51
 @city swindon | Swindon | -1.78, 51.56
@@ -18,19 +18,62 @@ structureUrl: https://www.surrey.ac.uk/surrey-space-centre
 scope: Giảng viên và nghiên cứu viên theo hai trang danh sách (12/2026); chưa có nghiên cứu sinh.
 
 #unit Surrey Space Centre
+kind: Nhóm nghiên cứu
 parent: University of Surrey
 topics: Vệ tinh nhỏ, xử lý dữ liệu trên vệ tinh, cơ học quỹ đạo, viễn thám vệ tinh, động cơ đẩy điện, môi trường bức xạ vũ trụ.
 url: https://www.surrey.ac.uk/surrey-space-centre
-src: https://www.surrey.ac.uk/surrey-space-centre/people/academic-staff
 src: https://surrey.ac.uk/surrey-space-centre/people/research-staff
-pp: Trưởng trung tâm; giáo sư kỹ thuật vũ trụ | Keith Ryden
-pp: Giáo sư xuất sắc (Distinguished Professor) kỹ thuật vũ trụ | Martin Sweeting
-pp: Phó giáo sư (Reader / Associate Professor) | Christopher Bridges; Raffaella Guida; Andrea Lucca Fabris
-pp: Giảng viên cao cấp (Senior Lecturer) | Nicola Baresi; Sungwoo Lim
-pp: Nghiên cứu viên (Research Fellow) | Ben Clewer; Christopher Davis; Alesia Herasimenka
-pp: Nghiên cứu viên cao cấp (Senior Research Fellow) | Fan Lei
-pp: Giáo sư danh dự (Emeritus Professor) | Craig Underwood
-xx: Giáo sư thỉnh giảng (Visiting Professor) | Clive Dyer
+p: Keith Ryden | Trưởng trung tâm; giáo sư kỹ thuật vũ trụ | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Martin Sweeting | Giáo sư xuất sắc (Distinguished Professor) kỹ thuật vũ trụ | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Christopher Bridges | Phó giáo sư (Reader / Associate Professor) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Raffaella Guida | Phó giáo sư (Reader / Associate Professor) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Andrea Lucca Fabris | Phó giáo sư (Reader / Associate Professor) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Nicola Baresi | Giảng viên cao cấp (Senior Lecturer) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Sungwoo Lim | Giảng viên cao cấp (Senior Lecturer) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Ben Clewer | Nghiên cứu viên (Research Fellow) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Christopher Davis | Nghiên cứu viên (Research Fellow) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Alesia Herasimenka | Nghiên cứu viên (Research Fellow) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Fan Lei | Nghiên cứu viên cao cấp (Senior Research Fellow) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+p: Craig Underwood | Giáo sư danh dự (Emeritus Professor) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+x: Clive Dyer | Giáo sư thỉnh giảng (Visiting Professor) | https://surrey.ac.uk/surrey-space-centre/people/research-staff
+
+#unit Cán bộ học thuật Surrey Space Centre
+kind: Nhóm nghiên cứu
+parent: University of Surrey
+topics: Kỹ thuật vũ trụ, cơ học quỹ đạo, xử lý dữ liệu trên tàu, viễn thám vệ tinh, đẩy điện.
+url: https://www.surrey.ac.uk/surrey-space-centre/people/academic-staff
+src: https://www.surrey.ac.uk/surrey-space-centre/people/academic-staff
+
+#unit Nhân sự nghiên cứu Surrey Space Centre
+kind: Nhóm nghiên cứu
+parent: University of Surrey
+topics: Thời tiết vũ trụ và bức xạ khí quyển, robot vũ trụ.
+url: https://surrey.ac.uk/surrey-space-centre/people/research-staff
+src: https://www.surrey.ac.uk/people/sam-simaei
+p: Rachel Moloney | Nghiên cứu viên (research fellow) | https://www.surrey.ac.uk/people/sam-simaei
+p: Sam Simaei | Nghiên cứu viên robot vũ trụ | https://www.surrey.ac.uk/people/sam-simaei
+
+#unit Nghiên cứu sinh Surrey Space Centre
+kind: Nhóm nghiên cứu
+parent: University of Surrey
+topics: Rác vũ trụ và lập kế hoạch gắp, động cơ đẩy điện, cơ học quỹ đạo, môi trường bức xạ vũ trụ.
+url: https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+src: https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Al Adil Al Hinai | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Thomas Barbier | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Colin Chau | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Chedi Chedi | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Wojciech Kalinowski | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Silvia Masillo | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Caroline O'Connell | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: John Papoudos | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Chris Rees | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Robert Skilton | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Phillip Thomas | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Mansur Tisaev | Nghiên cứu sinh | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Matthew Barker | Nghiên cứu viên môi trường bức xạ vũ trụ (trong danh sách nghiên cứu sinh) | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Hamza Eren Gunaltay | Nghiên cứu viên động cơ đẩy điện (trong danh sách nghiên cứu sinh) | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
+p: Oliver Hitchens | Chưa rõ — có tên trong danh sách nghiên cứu sinh, trang không ghi vai trò | https://surrey.ac.uk/surrey-space-centre/people/postgraduate-research-students
 
 @inst ESA ECSAT — European Centre for Space Applications and Telecommunications
 city: harwell
@@ -40,14 +83,31 @@ research: Trung tâm ESA về viễn thông vệ tinh, ứng dụng và khí h�
 coverage: leaders
 structure: 
 structureUrl: https://www.esa.int/About_Us/ECSAT
-scope: Theo trang tiểu sử của ESA.
+scope: Theo chú thích ảnh của ESA, 07/2023.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: ESA ECSAT
 topics: Trung tâm ứng dụng và viễn thông của ESA (Harwell): viễn thông vệ tinh, định vị, khả năng chống chịu.
 url: https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity
 src: https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity
-pp: Giám đốc Khả năng chống chịu, Định vị và Kết nối (từ 02/2026); trưởng ECSAT | Laurent Jaffart
+p: Laurent Jaffart | Giám đốc Khả năng chống chịu, Định vị và Kết nối (từ 02/2026); trưởng ECSAT | https://www.esa.int/About_Us/Laurent_Jaffart_br_Director_of_Resilience_Navigation_and_Connectivity
+
+#unit Lãnh đạo trước đây
+kind: Nhóm nghiên cứu
+parent: ESA ECSAT
+topics: Trung tâm của ESA ở Harwell (khánh thành 2015): viễn thông vệ tinh, khí hậu, Trung tâm 5G/6G, ươm tạo doanh nghiệp (BIC UK), chương trình Moonlight.
+url: https://www.esa.int/About_Us/ECSAT
+src: https://esa.int/Space_in_Member_States/United_Kingdom/Ambitious_10-year_vision_for_ESA_s_facility_in_the_UK
+p: Magali Vaissiere | Cựu trưởng ECSAT; Giám đốc Viễn thông và Ứng dụng tích hợp của ESA | https://esa.int/Space_in_Member_States/United_Kingdom/Ambitious_10-year_vision_for_ESA_s_facility_in_the_UK
+
+#unit Quyền trưởng trung tâm (2023)
+kind: Nhóm nghiên cứu
+parent: ESA ECSAT
+topics: Trước khi Laurent Jaffart nhận chức (05/2024).
+url: https://www.esa.int/About_Us/ECSAT
+src: https://www.esa.int/ESA_Multimedia/Images/2023/07/ESA_unveils_its_Magali_Vaissiere_Conference_Centre
+p: Nick Appleyard | Quyền trưởng ECSAT (chú thích ảnh 07/2023) | https://www.esa.int/ESA_Multimedia/Images/2023/07/ESA_unveils_its_Magali_Vaissiere_Conference_Centre
 
 @inst STFC RAL Space
 city: harwell
@@ -60,18 +120,15 @@ structureUrl: https://www.ralspace.stfc.ac.uk
 scope: Theo các trang ban lãnh đạo của RAL Space. Giám đốc Sarah Beardsley rời chức cuối 10/2026 để sang Surrey Space Institute.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: STFC RAL Space
 topics: Phòng thí nghiệm vũ trụ quốc gia của Anh (khoảng 350 người): thiết bị bay quan sát Trái Đất và khoa học vũ trụ, thử nghiệm môi trường, dữ liệu CEDA, đài Chilbolton.
 url: https://www.ralspace.stfc.ac.uk
-src: https://www.ralspace.stfc.ac.uk/news/dr-sarah-beardsley-to-move-on
-src: https://www.ralspace.stfc.ac.uk/?p=321
-src: https://www.ralspace.stfc.ac.uk/?p=324
-src: https://www.ralspace.stfc.ac.uk/?p=325
 src: https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx
-pp: Trưởng Vận hành; thay giám đốc khi vắng | Brian Moyna
-pp: Trưởng Danh mục dự án (Head of Portfolio) | Zoe Snelling
-pp: Trưởng Phát triển kinh doanh | Charlie Haire
-pp: Trưởng chủ đề Khoa học và Thám hiểm vũ trụ | Paul Eccleston
+p: Brian Moyna | Trưởng Vận hành; thay giám đốc khi vắng | https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx
+p: Zoe Snelling | Trưởng Danh mục dự án (Head of Portfolio) | https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx
+p: Charlie Haire | Trưởng Phát triển kinh doanh | https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx
+p: Paul Eccleston | Trưởng chủ đề Khoa học và Thám hiểm vũ trụ | https://ralspace.stfc.ac.uk/pages/contact-ral-space.aspx
 
 @inst University of Strathclyde — Aerospace Centre of Excellence
 city: glasgow
@@ -84,16 +141,33 @@ structureUrl: https://www.strath.ac.uk
 scope: Theo trang People của trung tâm (12/2026). Trang có vẻ lâu chưa cập nhật: ghi 26 nghiên cứu viên nhưng chỉ liệt kê 12 nghiên cứu sinh, một số có thể đã tốt nghiệp.
 
 #unit Aerospace Centre of Excellence
+kind: Nhóm nghiên cứu
 parent: University of Strathclyde
 topics: Quản lý giao thông vũ trụ và rác vũ trụ, tối ưu thiết kế đa ngành, phương tiện tiếp cận không gian, khí động lực học khi tái nhập, điều khiển thông minh trên tàu.
 url: https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/
 src: https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
-pp: Giáo sư; giám đốc trung tâm | Massimiliano Vasile
-pp: Giáo sư | Matthew Cartmell
-pp: Phó giáo sư (Reader) | Marcello Lappa
-pp: Giảng viên chính (Senior Lecturer) | Marco Fossati; Edmondo Minisci
-pp: Giảng viên (Lecturer) | Christie Maddock; Annalisa Riccardi; Mohammed Afsar; Jinglang Feng; Jie Yuan
-pp: Nghiên cứu sinh | Deep Bandivadekar; Luis Sanchez Fernandez-Mellado; Olga Ganilova; Ana Catarina Garbacz Gomes; Robert Garner; Giuseppe Fortunato; Francesco Marchetti; Fabio Morgado; Carlos Ortega; Francesco Torre; Federico Toso; Callum Wilson
+p: Massimiliano Vasile | Giáo sư; giám đốc trung tâm | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Matthew Cartmell | Giáo sư | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Marcello Lappa | Phó giáo sư (Reader) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Marco Fossati | Giảng viên chính (Senior Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Edmondo Minisci | Giảng viên chính (Senior Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Christie Maddock | Giảng viên (Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Annalisa Riccardi | Giảng viên (Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Mohammed Afsar | Giảng viên (Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Jinglang Feng | Giảng viên (Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Jie Yuan | Giảng viên (Lecturer) | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Deep Bandivadekar | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Luis Sanchez Fernandez-Mellado | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Olga Ganilova | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Ana Catarina Garbacz Gomes | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Robert Garner | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Giuseppe Fortunato | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Francesco Marchetti | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Fabio Morgado | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Carlos Ortega | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Francesco Torre | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Federico Toso | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
+p: Callum Wilson | Nghiên cứu sinh | https://www.strath.ac.uk/engineering/mechanicalaerospaceengineering/aerospacecentreofexcellence/people
 
 @inst University of Glasgow — Space Glasgow / Space and Exploration Technology Group
 city: glasgow
@@ -106,14 +180,60 @@ structureUrl: https://www.gla.ac.uk
 scope: Trợ lý nghiên cứu và nghiên cứu sinh đủ theo trang nhóm (12/2026); mục giảng viên trên trang để trống nên chỉ có ba đầu mối ở trang liên hệ.
 
 #unit Space and Exploration Technology (SET)
+kind: Nhóm nghiên cứu
 parent: University of Glasgow
 topics: Tiếp cận không gian, công nghệ trên quỹ đạo và thám hiểm hành tinh, động lực học quỹ đạo và tư thế, năng lượng từ không gian, khoan trong vi trọng lực.
 url: https://www.gla.ac.uk/research/az/space-exploration-technology
-src: https://www.gla.ac.uk/research/az/space-exploration-technology
+src: https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Patrick Harkness | Giáo sư; đầu mối chủ đề Tiếp cận không gian và thám hiểm bề mặt | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Colin McInnes | Giáo sư Khoa học Kỹ thuật (James Watt Chair); đầu mối chủ đề Công nghệ vũ trụ mới và năng lượng từ không gian | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Matteo Ceriotti | Giảng viên chính (Senior Lecturer) kỹ thuật hệ thống vũ trụ; đầu mối chủ đề Động lực học quỹ đạo và tư thế | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: James Beeley | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Litesh Sulbhewar | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Iain Moore | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Satyam Bhatti | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Vaibhav Somaji Anuse | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Khaldon Al-Areqi | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Robbie Gordon | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Jonathan Draper | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Alicia Gardiner | Trợ lý nghiên cứu (Research Assistant) | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Luca Löttgen | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Christopher Teale | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Majid Alhajeri | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Jack Tufft | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Zitong Lin | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Claudia Jimenez Cuesta | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Matthew Deans | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Edward Tomanek-Volynets | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Jack Davies | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Abdullah Akdogan | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Miguel Rosa Morales | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Fabienne Seibert | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+p: Alexander Lake | Nghiên cứu sinh | https://quantic.ac.uk/research/az/spaceglasgow/researcherprofiles
+
+#unit Nhóm Công nghệ Vũ trụ và Thám hiểm (SET) và thành viên Space Glasgow
+kind: Nhóm nghiên cứu
+parent: University of Glasgow
+topics: Tiếp cận vũ trụ, công nghệ mới, động lực học quỹ đạo, năng lượng từ không gian, hạ cánh và khoan thăm dò.
+url: https://www.gla.ac.uk/research/az/space-exploration-technology
 src: https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
-pp: Chưa rõ — đầu mối chủ đề nghiên cứu (trang liên hệ) | Patrick Harkness; Colin McInnes; Matteo Ceriotti
-pp: Trợ lý nghiên cứu (Research Assistant) | James Beeley; Litesh Sulbhewar; Iain Moore; Satyam Bhatti; Vaibhav Somaji Anuse; Khaldon Al-Areqi; Robbie Gordon; Jonathan Draper; Alicia Gardiner
-pp: Nghiên cứu sinh | Luca Löttgen; Christopher Teale; Majid Alhajeri; Jack Tufft; Zitong Lin; Claudia Jimenez Cuesta; Matthew Deans; Edward Tomanek-Volynets; Jack Davies; Abdullah Akdogan; Miguel Rosa Morales; Fabienne Seibert; Alexander Lake
+p: Gilles Bailet | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Lee Cronin | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Lyndsay Fletcher | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Duncan Gregory | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Iain Hannah | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Eduard Kontar | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Martin Lee | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Euan McGookin | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Darren Mark | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: David Moran | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Paul Siebert | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Radostin Simitev | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Finlay Stuart | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Douglas Thomson | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Harry Ward | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: Ian Watson | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
+p: David MacTaggart | Thành viên Space Glasgow (trang không ghi chức vụ) | https://www.gla.ac.uk/research/az/space-exploration-technology/contact/
 
 @inst Cranfield University — Centre for Autonomous and Cyberphysical Systems (Space)
 city: cranfield
@@ -126,16 +246,15 @@ structureUrl: https://www.cranfield.ac.uk
 scope: Theo tài liệu năng lực vũ trụ và trang cá nhân của trường (2026).
 
 #unit Centre for Space Systems
+kind: Nhóm nghiên cứu
 parent: Cranfield University
 topics: Thiết kế vệ tinh nhỏ, thiết bị tăng lực cản để rời quỹ đạo (buồm hãm), kỹ thuật hệ thống vũ trụ, động lực học quỹ đạo, robot vũ trụ; khoá thạc sĩ Astronautics lâu đời nhất ở Anh.
 url: https://www.cranfield.ac.uk/centres/centre-for-space-systems
-src: https://www.cranfield.ac.uk/-/media/files/brochure/space-capabilities-brochure.ashx
-src: https://www.cranfield.ac.uk/People/Dr-Jennifer-Kingston-766615
-src: https://www.cranfield.ac.uk/people/professor-stephen-hobbs-303515
 src: https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
-pp: Giảng viên chính (Senior Lecturer) hệ thống vũ trụ; giám đốc khoá thạc sĩ Astronautics | Jennifer Kingston
-pp: Giáo sư (hệ thống vũ trụ, thiết bị rời quỹ đạo) | Stephen Hobbs
-pp: Giảng viên (Lecturer) kỹ thuật vũ trụ | Leonard Felicetti; Nicola Garzaniti
+p: Jennifer Kingston | Giảng viên chính (Senior Lecturer) hệ thống vũ trụ; giám đốc khoá thạc sĩ Astronautics | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
+p: Stephen Hobbs | Giáo sư (hệ thống vũ trụ, thiết bị rời quỹ đạo) | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
+p: Leonard Felicetti | Giảng viên (Lecturer) kỹ thuật vũ trụ | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
+p: Nicola Garzaniti | Giảng viên (Lecturer) kỹ thuật vũ trụ | https://www.cranfield.ac.uk/people/dr-nicola-garzaniti-33852352
 
 @inst University of Southampton — Astronautics Research Group
 city: southampton
@@ -148,15 +267,37 @@ structureUrl: https://www.southampton.ac.uk
 scope: Giảng viên đủ theo trang nhóm (12/2026); trang không liệt kê nghiên cứu sau tiến sĩ và nghiên cứu sinh.
 
 #unit Astronautics Research Group
+kind: Nhóm nghiên cứu
 parent: University of Southampton
 topics: Môi trường vũ trụ và rác vũ trụ, động cơ đẩy điện, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, tự hành và điều khiển tàu vũ trụ.
 url: https://www.southampton.ac.uk/research/groups/astronautics-group
-src: https://www.southampton.ac.uk/research/groups/astronautics-group
 src: https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
-pp: Giáo sư; trưởng nhóm | Andrea Cammarano
-pp: Giáo sư | Charlie Ryan; Minkwan Kim; Scott Walker
-pp: Phó giáo sư (Associate Professor) | Alexander Wittig; Hanna Sykulska-Lawrence
-pp: Giảng viên (Lecturer) | Cristiano Martinelli; Isha Gupta; Susmita Naskar; Taiwo Raphael Tejumola
+p: Andrea Cammarano | Giáo sư; trưởng nhóm | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Charlie Ryan | Giáo sư | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Minkwan Kim | Giáo sư | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Scott Walker | Giáo sư | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Alexander Wittig | Phó giáo sư (Associate Professor) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Hanna Sykulska-Lawrence | Phó giáo sư (Associate Professor) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Cristiano Martinelli | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Isha Gupta | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Susmita Naskar | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+p: Taiwo Raphael Tejumola | Giảng viên (Lecturer) | https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
+
+#unit Thành viên nhóm Du hành vũ trụ (Astronautics)
+kind: Nhóm nghiên cứu
+parent: University of Southampton
+topics: Động lực học quỹ đạo, rác vũ trụ, cấu trúc tàu vũ trụ, đẩy, thiết bị khoa học thu nhỏ.
+url: https://cdn.southampton.ac.uk/research/groups/astronautics-group?page=0
+src: https://cdn.southampton.ac.uk/research/groups/astronautics-group
+p: Hugh Lewis | Giáo sư Du hành vũ trụ | https://cdn.southampton.ac.uk/research/groups/astronautics-group
+p: Nina Vaidya | Giảng viên Du hành vũ trụ và Kỹ thuật tàu vũ trụ | https://cdn.southampton.ac.uk/research/groups/astronautics-group
+
+#unit Thành viên nhóm Astronautics (trang nhóm)
+kind: Nhóm nghiên cứu
+parent: University of Southampton
+topics: Môi trường vũ trụ và rác vũ trụ, viễn thám, kết cấu tàu vũ trụ, kỹ thuật hệ thống vũ trụ, động cơ đẩy, AI và tự hành cho tàu vũ trụ.
+url: https://www.southampton.ac.uk/research/groups/astronautics-group
+src: https://www.southampton.ac.uk/people/65cs99/professor-andrea-cammarano
 
 @inst University of Leicester — Space Park Leicester
 city: leicester
@@ -169,15 +310,76 @@ structureUrl: https://www.spaceparkleicester.co.uk
 scope: Đủ theo trang liên hệ của nhóm (12/2026); bỏ hành chính. Trang không ghi chức danh của giảng viên có học vị Dr. nên để là giảng viên.
 
 #unit Space Projects and Instrumentation
+kind: Nhóm nghiên cứu
 parent: University of Leicester
 topics: Thiết bị bay cho sứ mệnh vũ trụ (tia X, hành tinh, Mặt Trăng), nguồn năng lượng hạt nhân cho tàu vũ trụ, Trung tâm Không gian sâu Wolfson.
 url: https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
 src: https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
-pp: Giáo sư | Richard Ambrosi; Nigel Bannister; Martin Barstow; John Bridges; Emma Bunce; Jon Lapington; Mark Sims
-pp: Giảng viên (Dr.) | John Pye; Emily Jane Watkinson
-pp: Nghiên cứu viên (Research staff) | Eleanor Armstrong; Alessandra Barco; Kris Bell; Julia Cartwright; Rebecca Cordell; Charly Feldman; Adam Fox; Graeme Hall; Graeme Hansford; Kaori Hirata; Kjell Koch-Mehrin; Steve Leach; Hongyu Li; Simon Lindsay; Ramy Mesalam; Ivan Reading; Sam Roberts; Piyal Samara-Ratna; Hannah Sargeant; Steve Sembay; Vassilia Spathis; Roisin Speight; Tuomo Tikkanen; Rob Tute; Hina Verma; Jack Wright; Guoyu Yu
-pp: Nghiên cứu sinh | Francis Bell; Kieran Bujdoso; Tom Buteux; Natasha Carr; Alec McCrea; Jose Martinez Varela; Jazmin Stewart; Niamh Topping; Francesca Willcocks
-pp: Kỹ thuật viên | Chris Bicknell; Oliver Blake; Charlotte Bouldin; Gareth Bustin; Andy Cheney; Tony Crawford; Alex Davies; Richard Hampson; John Holt; Paul Houghton; Matthew Jones; Cassie Lakin; Anna Maskolenko; Bhargav Narasimha Swamy; Will Oughton; Parthil Patel; Duncan Ross; Chris Saunders; Johnathan Sykes; Adam White
+p: Richard Ambrosi | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Nigel Bannister | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Martin Barstow | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: John Bridges | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Emma Bunce | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Jon Lapington | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Mark Sims | Giáo sư | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: John Pye | Giảng viên (Dr.) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Emily Jane Watkinson | Giảng viên (Dr.) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Eleanor Armstrong | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Alessandra Barco | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Kris Bell | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Julia Cartwright | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Rebecca Cordell | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Charly Feldman | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Adam Fox | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Graeme Hall | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Graeme Hansford | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Kaori Hirata | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Kjell Koch-Mehrin | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Steve Leach | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Hongyu Li | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Simon Lindsay | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Ramy Mesalam | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Ivan Reading | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Sam Roberts | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Piyal Samara-Ratna | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Hannah Sargeant | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Steve Sembay | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Vassilia Spathis | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Roisin Speight | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Tuomo Tikkanen | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Rob Tute | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Hina Verma | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Jack Wright | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Guoyu Yu | Nghiên cứu viên (Research staff) | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Francis Bell | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Kieran Bujdoso | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Tom Buteux | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Natasha Carr | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Alec McCrea | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Jose Martinez Varela | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Jazmin Stewart | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Niamh Topping | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Francesca Willcocks | Nghiên cứu sinh | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Chris Bicknell | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Oliver Blake | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Charlotte Bouldin | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Gareth Bustin | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Andy Cheney | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Tony Crawford | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Alex Davies | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Richard Hampson | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: John Holt | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Paul Houghton | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Matthew Jones | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Cassie Lakin | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Anna Maskolenko | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Bhargav Narasimha Swamy | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Will Oughton | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Parthil Patel | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Duncan Ross | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Chris Saunders | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Johnathan Sykes | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
+p: Adam White | Kỹ thuật viên | https://le.ac.uk/physics/research/space-projects-instrumentation/contacts
 
 @inst Imperial College London — Space Lab / Department of Aeronautics
 city: london
@@ -190,27 +392,149 @@ structureUrl: https://www.imperial.ac.uk
 scope: Toàn bộ Ban chỉ đạo Space Lab theo trang About us.
 
 #unit Ban điều hành Space Lab
+kind: Nhóm nghiên cứu
 parent: Imperial College London
 topics: Mạng lưới xuất sắc gom mọi hoạt động vũ trụ của trường: phân hệ và cơ cấu triển khai vệ tinh, thiết kế sứ mệnh và tàu vũ trụ, kết cấu hàng không vũ trụ, định vị–dẫn đường, quan sát Trái Đất, viễn thông, vật lý không gian.
 url: https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
 src: https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
-pp: Giáo sư Vật lý không gian; giám đốc Space Lab | Jonathan Eastwood
-pp: Giáo sư Quan sát Trái Đất | Helen Brindley
-pp: Giáo sư Vật lý laser thực nghiệm | Michael Damzen
-pp: Giáo sư Xử lý thông tin | Deniz Gunduz
-pp: Giáo sư Hệ thống định vị và dẫn đường | Washington Ochieng
-pp: Giáo sư Kết cấu hàng không vũ trụ | Matthew Santer
-pp: Giáo sư Địa hóa hữu cơ | Mark Sephton
-pp: Giáo sư Tài chính bảo hiểm | Enrico Biffis
-pp: Giáo sư, Trường Kinh doanh | Deeph Chana
-pp: Phó giáo sư Kỹ thuật tàu vũ trụ | Aaron Knoll
-pp: Phó giáo sư Thiết kế hệ thống kỹ thuật | Michel Alexandre Cardin
-pp: Phó giáo sư Vật lý khí quyển | Edward Gryspeerdt
-pp: Giảng viên chính (Senior Teaching Fellow) | Fouzia Khan
-pp: Trưởng phòng chiến lược và phát triển nghiên cứu | Sophie Armstrong-Brown
-pp: Phụ trách truyền thông khoa học | Eleanor Green
-pp: Quản lý hoạt động cộng đồng của khoa | Simon Foster
-pp: Phụ trách đối tác điều hành | Mei Chong
+p: Jonathan Eastwood | Giáo sư Vật lý không gian; giám đốc Space Lab | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Helen Brindley | Giáo sư Quan sát Trái Đất | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Michael Damzen | Giáo sư Vật lý laser thực nghiệm | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Deniz Gunduz | Giáo sư Xử lý thông tin | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Washington Ochieng | Giáo sư Hệ thống định vị và dẫn đường | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Matthew Santer | Giáo sư Kết cấu hàng không vũ trụ | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Mark Sephton | Giáo sư Địa hóa hữu cơ | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Enrico Biffis | Giáo sư Tài chính bảo hiểm | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Deeph Chana | Giáo sư, Trường Kinh doanh | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Aaron Knoll | Phó giáo sư Kỹ thuật tàu vũ trụ | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Michel Alexandre Cardin | Phó giáo sư Thiết kế hệ thống kỹ thuật | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Edward Gryspeerdt | Phó giáo sư Vật lý khí quyển | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Fouzia Khan | Giảng viên chính (Senior Teaching Fellow) | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Sophie Armstrong-Brown | Trưởng phòng chiến lược và phát triển nghiên cứu | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Eleanor Green | Phụ trách truyền thông khoa học | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Simon Foster | Quản lý hoạt động cộng đồng của khoa | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+p: Mei Chong | Phụ trách đối tác điều hành | https://www.imperial.ac.uk/a-z-research/space-lab/about-us/
+
+@inst Imperial College London — Space and Atmospheric Physics Group (SPAT)
+city: london
+type: university
+url: https://www.imperial.ac.uk/spat
+research: Vật lý vũ trụ và khí quyển: plasma vũ trụ, thiết bị từ kế cho tàu vũ trụ, quan sát Trái Đất (GERB), khí hậu.
+coverage: full
+structure: 
+structureUrl: https://www.imperial.ac.uk/spat
+scope: Theo trang People của nhóm (trang không ghi ngày cập nhật; vai trò lấy từ trang). Khách mời và người có chức danh danh dự ở trường khác được ghi là người ngoài.
+
+#unit Thành viên nhóm SPAT
+kind: Nhóm nghiên cứu
+parent: Imperial College London — Space and Atmospheric
+topics: Giảng viên, nghiên cứu viên, nghiên cứu sinh và đội kỹ thuật thiết bị vũ trụ (phòng thí nghiệm từ kế).
+url: https://www.imperial.ac.uk/space-and-atmospheric-physics/people
+src: https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Helen Brindley | Giáo sư quan sát Trái Đất | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Chris Carr | Giảng viên nghiên cứu cao cấp (thiết bị vũ trụ) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Paulo Ceppi | Giảng viên chính (vật lý khí hậu) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Arnaud Czaja | Phó giáo sư (Reader) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Bob Forsyth | Phó giáo sư (Reader) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Michele Dougherty | Giáo sư vật lý vũ trụ | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Tim Horbury | Giáo sư vật lý vũ trụ | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Jonathan Eastwood | Giáo sư vật lý vũ trụ; phó trưởng khoa (cơ sở hạ tầng, sức khoẻ và an toàn) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Marina Galand | Giáo sư | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Heather Graven | Giáo sư | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Ingo Mueller-Wodarg | Giáo sư | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Juliet Pickering | Giáo sư | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Ralf Toumi | Giáo sư | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Apostolos Voulgarakis | Giáo sư | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Edward Gryspeerdt | Nghiên cứu viên Royal Society (URF), Viện Grantham | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Adam Masters | Phó giáo sư (Reader); nghiên cứu viên Royal Society URF | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Lorenzo Matteini | Giảng viên chính (vật lý plasma vũ trụ) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Martin Archer | Nghiên cứu viên cao cấp (Future Leader Fellow) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Richard Bantges | Quản lý dự án khoa học | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Arnaud Beth | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Michaela Flegrova | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Orestis Gazetas | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Niklas Grimmich | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Hyoji Kang | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Adrian LaMoury | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Donghyun Lee | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Harry Lewis | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Fang Liu | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Nabir Mamnun | Nghiên cứu viên (research associate) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Patrick Brown | Trưởng phòng thí nghiệm từ kế | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Josh Duffield | Trợ lý nghiên cứu | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Min Li | Trợ lý nghiên cứu | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Sajedeh Marjani | Trợ lý nghiên cứu | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Aleena Moolakkunnel Jaison | Trợ lý nghiên cứu | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Joseph Ovwemuvwose | Trợ lý nghiên cứu | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Christian Clear | Nghiên cứu viên (research fellow) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Jonathan Murray | Nghiên cứu viên (research fellow) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Colleen Golja | Nghiên cứu viên UKRI | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Helen O'Brien | Quản lý thiết bị cao cấp (thiết bị đo từ trường vũ trụ) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: James Rufus | Nghiên cứu viên; nhà khoa học vận hành GERB | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Jacqueline Russell | Nghiên cứu viên cao cấp; nhà khoa học dự án GERB | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Fiona Simpson | Nghiên cứu viên độc lập NERC | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Nathan Sparks | Nhà nghiên cứu đổi mới | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Matthew Acevski | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Alexandra Beikert | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Anzhuo Dai | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Koh Kawaguchi | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Caroline McGee | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Sophie Mosselmans | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Oscar O'Flanagan | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Ben Pery | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Stefani Petropolou | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Geoffrey Pugsley | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Abel Shibu | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Maddie Stedman | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Victor Steinwand | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Joseph Wang | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Luke Wivell | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Alina Yang | Nghiên cứu sinh | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Ifeoluwa Ajiboye | Kỹ sư thiết bị | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Irene Ruiz | Kỹ sư thiết bị | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Richard Baughen | Kỹ sư thiết bị | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Emanuele Cupido | Quản lý thiết bị | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: John Hodgkins | Kỹ sư điện tử | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Michele Facchinelli | Kỹ sư thiết bị vũ trụ | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Tim Oddy | Kỹ sư vận hành tàu vũ trụ | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Luke Kratzmann Owen | Trợ lý hành chính | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Alastair Crabtree | Kiến trúc sư phần mềm cao cấp | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Christopher Greenaway | Quản lý tích hợp và thử nghiệm thiết bị vũ trụ | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Alan Roberts | Kỹ sư điện – điện tử MAG | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Madeleine Tomes | Kỹ sư hệ thống cao cấp thiết bị vũ trụ | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Andre Balogh | Nghiên cứu viên danh dự (Distinguished Research Fellow) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Joanna Haigh | Nghiên cứu viên danh dự (Distinguished Research Fellow) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: David Southwood | Nhà nghiên cứu cao cấp | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Ken Bignell | Giảng viên danh dự (khí tượng) | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+p: Wenyi Zhong | Nghiên cứu viên danh dự | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Peter Cargill | Nghiên cứu viên danh dự — Imperial / Đại học St Andrews | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Matt Owens | Giảng viên danh dự — Đại học Reading | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Steve Schwartz | Nghiên cứu viên danh dự — Đại học Colorado Boulder | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Martin Goldman | Giáo sư thỉnh giảng | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Richard Harrison | Giáo sư thỉnh giảng | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Stuart Bale | Giáo sư thỉnh giảng | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Teruca Belmonte | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Douglas Blackie | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Simon Good | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Paul Green | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Lars Mejnertsen | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Licia Ray | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Sunil Varma | Nhà nghiên cứu khách mời | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Ali Haidar Sulaiman | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Andreas Pollinger | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Chon Fai (Charlie) Lok | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Christoph Beischl | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Christophe Bellisario | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Christopher HK Chen | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Ekin Ozturk | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Guangtao Dong | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Hao Cao | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Joshua Michael Chadney | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Maciej Szymon Bendyk | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Heli Hietala | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Steve Kellock | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Vincent John Hare | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
+x: Giulia Zazzeri | Khách học thuật | https://www.imperial.ac.uk/a-z-research/space-and-atmospheric-physics/research/areas/space-magnetometer-laboratory/team/
 
 @inst UK Space Agency
 city: swindon
@@ -220,13 +544,26 @@ research: Cơ quan vũ trụ Vương quốc Anh: chương trình vệ tinh và �
 coverage: leaders
 structure: 
 structureUrl: https://www.gov.uk/government/organisations/uk-space-agency
-scope: CEO Paul Bate rời chức 03/2026 (nay là giáo sư thực hành ở Surrey); ban điều hành cũ không còn sau khi sáp nhập.
+scope: Theo trang quản trị khi Paul Bate còn là CEO; ông rời cơ quan cuối 03/2026.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: UK Space Agency
 topics: Cơ quan vũ trụ Anh; từ 04/2026 sáp nhập vào Bộ Khoa học, Đổi mới và Công nghệ (DSIT) nhưng giữ tên UK Space Agency.
 url: https://www.gov.uk/uksa
-src: https://www.adsgroup.org.uk/knowledge/industry-member-news/rebecca-evernden-appointed-as-director-of-new-uk-space-agency/
 src: https://www.gov.uk/government/people/mark-bacon
-pp: Giám đốc UK Space Agency mới (trong DSIT) | Rebecca Evernden
-pp: Phó giám đốc Chiến lược | Mark Bacon
+p: Rebecca Evernden | Giám đốc UK Space Agency mới (trong DSIT) | https://www.gov.uk/government/people/mark-bacon
+p: Mark Bacon | Phó giám đốc Chiến lược | https://www.gov.uk/government/people/mark-bacon
+
+#unit Ban điều hành (trước 04/2026)
+kind: Nhóm nghiên cứu
+parent: UK Space Agency
+topics: Cơ quan Vũ trụ Anh (lập 2010): năm tài chính 2025–26 là năm cuối với tư cách cơ quan điều hành độc lập, sau đó sáp nhập vào Bộ Khoa học, Đổi mới và Công nghệ (DSIT).
+url: https://www.gov.uk/government/organisations/uk-space-agency
+src: https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart
+p: Paul Bate | Cựu giám đốc điều hành (khoảng 2021–03/2026) | https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart
+p: Annelies Look | Phó giám đốc điều hành | https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart
+p: Chris White-Horne | Phó giám đốc điều hành | https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart
+p: Evan Haselwood | Giám đốc Tài chính | https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart
+p: Craig Brown | Giám đốc Đầu tư | https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart
+p: David Willetts | Chủ tịch Hội đồng (thành viên không điều hành) | https://www.civilserviceworld.com/news/article/uk-space-agency-chief-to-depart

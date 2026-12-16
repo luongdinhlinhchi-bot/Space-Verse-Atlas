@@ -6,19 +6,38 @@ city: espoo
 type: university
 url: https://www.aalto.fi
 research: Vệ tinh nano (Aalto-1, Aalto-2, Foresail), hệ thống vũ trụ.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://www.aalto.fi
-scope: Mới có trưởng nhóm theo trang nhóm và trang Spacecraft (12/2026); trang nhóm không có danh sách thành viên.
+scope: Theo các trang tin và trang vệ tinh của Aalto.
 
 #unit Space Technology group (Jaan Praks) và Spacecraft
+kind: Nhóm nghiên cứu
 parent: Aalto University
 topics: Vệ tinh nano Aalto-1, Aalto-2, Foresail-1, viễn thám vi sóng; nhóm đã sinh ra các công ty vệ tinh như ICEYE và Kuva Space.
 url: https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/space-technology
-src: https://www.aalto.fi/en/people/jaan-praks
 src: https://aalto.fi/spacecraft
-pp: Phó giáo sư công nghệ vũ trụ; trưởng nhóm | Jaan Praks
-pp: Giáo sư (liên hệ Spacecraft) | Esa Kallio
+p: Jaan Praks | Phó giáo sư công nghệ vũ trụ; trưởng nhóm | https://aalto.fi/spacecraft
+p: Esa Kallio | Giáo sư (liên hệ Spacecraft) | https://aalto.fi/spacecraft
+
+#unit Đội vệ tinh
+kind: Nhóm nghiên cứu
+parent: Aalto University
+topics: Phòng thí nghiệm Vệ tinh Aalto: Aalto-1, Suomi 100, Foresail-1/1p/2, Aalto-3.
+url: https://www.aalto.fi
+src: https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/space-research-and-applications
+x: Minna Palmroth | Giám đốc Trung tâm Xuất sắc (Đại học Helsinki) | https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/space-research-and-applications
+
+#unit Nhóm Vật lý Plasma Vũ trụ và Công nghệ Vũ trụ (Kallio)
+kind: Nhóm nghiên cứu
+parent: Aalto University
+topics: Mô hình plasma vũ trụ (nền tảng HYB), vệ tinh Suomi 100, sứ mệnh Juice và Rosetta.
+url: https://space.aalto.fi/people.html
+src: https://space.aalto.fi/contact.html
+p: Leo Nyman | Nghiên cứu sinh | https://space.aalto.fi/contact.html
+p: Olli Knuuttila | Nghiên cứu sinh | https://space.aalto.fi/contact.html
+x: Riku Järvinen | Khách mời hiện tại — Viện Khí tượng Phần Lan | https://space.aalto.fi/contact.html
+x: Petri Koskimaa | Khách mời hiện tại — Viện Khí tượng Phần Lan | https://space.aalto.fi/contact.html
 
 @inst VTT Technical Research Centre of Finland (Space)
 city: espoo
@@ -31,15 +50,14 @@ structureUrl: https://www.vttresearch.com
 scope: Theo thông cáo của VTT và hồ sơ hội chợ; VTT không công bố danh sách nhóm.
 
 #unit Nhóm công nghệ vũ trụ
+kind: Nhóm nghiên cứu
 parent: VTT
 topics: Công nghệ sóng milimét cho vệ tinh (phòng thí nghiệm ngoài của ESA Millilab), vệ tinh W-Cube và vệ tinh 6G, mạng 5G phi mặt đất, camera siêu phổ ASPECT trên Hera.
 url: https://www.vttresearch.com/en/ourservices/space-technology
-src: https://news.cision.com/vtt-info/r/satellite-communications-could-revolutionise-critical-authority-communications---vtt-investigates-ne,c3909325
-src: https://news.cision.com/vtt-info/r/the-w-cube-satellite--equipped-with-vtt-s-cutting-edge-technology--concludes-its-four-year-successfu,c4237122
 src: https://2020.smallsatshow.com/?p=2207
-pp: Giáo sư nghiên cứu (Research professor); liên lạc vệ tinh | Marko Höyhtyä
-pp: Chưa rõ — đầu mối dự án W-Cube | Jussi Säily
-pp: Trưởng nhóm phổ kế vi mô (2020) | Antti Näsilä
+p: Marko Höyhtyä | Giáo sư nghiên cứu (Research professor); liên lạc vệ tinh | https://2020.smallsatshow.com/?p=2207
+p: Jussi Säily | Chưa rõ — đầu mối dự án W-Cube | https://2020.smallsatshow.com/?p=2207
+p: Antti Näsilä | Trưởng nhóm phổ kế vi mô (2020) | https://2020.smallsatshow.com/?p=2207
 
 @inst Finnish Meteorological Institute — Space and Earth Observation Centre
 city: helsinki
@@ -52,12 +70,88 @@ structureUrl: https://www.ilmatieteenlaitos.fi
 scope: Theo trang ban lãnh đạo FMI (01/2026) và trang tổ chức của trung tâm.
 
 #unit Ban lãnh đạo Trung tâm Vũ trụ và Quan sát Trái Đất
+kind: Nhóm nghiên cứu
 parent: Finnish Meteorological Institute
 topics: Trung tâm Vũ trụ Bắc Cực Sodankylä (thu dữ liệu vệ tinh, siêu điểm hiệu chuẩn của ESA), thời tiết không gian 24/7, thiết bị bay cho sứ mệnh hành tinh, nhận thức tình huống không gian.
 url: https://space.fmi.fi
-src: https://en.ilmatieteenlaitos.fi/management-group
-src: https://space.fmi.fi/?p=230
 src: https://www.maanmittauslaitos.fi/en/node/18679
-pp: Giáo sư; giám đốc Trung tâm Vũ trụ và Quan sát Trái Đất | Jouni Pulliainen
-pp: Trưởng đơn vị Nghiên cứu Quan sát Trái Đất | Johanna Tamminen
-pp: Trưởng đơn vị nghiên cứu (radar và công nghệ vũ trụ) | Ari-Matti Harri
+p: Jouni Pulliainen | Giáo sư; giám đốc Trung tâm Vũ trụ và Quan sát Trái Đất | https://www.maanmittauslaitos.fi/en/node/18679
+p: Johanna Tamminen | Trưởng đơn vị Nghiên cứu Quan sát Trái Đất | https://www.maanmittauslaitos.fi/en/node/18679
+p: Ari-Matti Harri | Trưởng đơn vị nghiên cứu (radar và công nghệ vũ trụ) | https://www.maanmittauslaitos.fi/en/node/18679
+
+#unit Cơ cấu tổ chức
+kind: Nhóm nghiên cứu
+parent: Finnish Meteorological
+topics: Các nhóm Nghiên cứu hành tinh và công nghệ vũ trụ, Thời tiết không gian, Dự báo ngắn hạn; Trung tâm Vũ trụ Bắc Cực.
+url: https://space.fmi.fi/?p=230
+src: https://space.fmi.fi/?p=230
+p: Maria Genzer | Trưởng nhóm Nghiên cứu hành tinh và công nghệ vũ trụ | https://space.fmi.fi/?p=230
+p: Tiera Laitinen | Trưởng nhóm Nghiên cứu thời tiết không gian | https://space.fmi.fi/?p=230
+p: Timo Sukuvaara | Trưởng nhóm Dự báo ngắn hạn và Thời tiết giao thông thông minh | https://space.fmi.fi/?p=230
+p: Jyri Heilimo | Trưởng đơn vị Trung tâm Vũ trụ Bắc Cực | https://space.fmi.fi/?p=230
+
+@inst University of Helsinki — Department of Physics, Space Physics
+city: helsinki
+type: university
+url: https://www.helsinki.fi
+research: Vật lý plasma vũ trụ tính toán, thời tiết vũ trụ; điều phối các Trung tâm Xuất sắc của Phần Lan về không gian bền vững (FORESAIL) và khả năng chống chịu không gian.
+coverage: partial
+structure: 
+structureUrl: https://www.helsinki.fi
+scope: Theo trang nhân sự của nhóm (trang không ghi ngày cập nhật; một người có tên cả ở mục hiện tại và mục cựu thành viên nên không nhập) và trang trưởng nhóm của hai Trung tâm Xuất sắc (12/2026).
+
+#unit Nhóm Vật lý Vũ trụ
+kind: Nhóm nghiên cứu
+parent: University of Helsinki
+topics: Mô phỏng plasma vũ trụ, gió Mặt Trời và thời tiết vũ trụ, từ quyển – tầng điện ly.
+url: https://blogs.helsinki.fi/spacephysics/?p=2
+src: https://blogs.helsinki.fi/spacephysics/?p=2
+p: Minna Palmroth | Giáo sư (vật lý vũ trụ tính toán; kiêm nhiệm với Viện Khí tượng Phần Lan) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Emilia Kilpua | Giáo sư | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Adnane Osmane | Giảng viên (assistant professor) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Hannu Koskinen | Giáo sư danh dự | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Lucile Turc | Nghiên cứu viên Viện Hàn lâm Phần Lan (Academy Research Fellow) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Simon Good | Nghiên cứu viên Viện Hàn lâm Phần Lan (Academy Research Fellow) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Eleanna Asvestari | Nghiên cứu viên Viện Hàn lâm Phần Lan (Academy Research Fellow) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Jens Pomoell | Nghiên cứu viên / giảng viên đại học | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Urs Ganse | Nghiên cứu viên / giảng viên đại học | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Markus Battarbee | Nghiên cứu viên / giảng viên đại học | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Sanni Hoilijoki | Nghiên cứu viên / giảng viên đại học | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Maxime Grandin | Nghiên cứu sau tiến sĩ (Academy Postdoc) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Yann Pfau-Kempf | Nghiên cứu sau tiến sĩ (Academy Postdoc) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Ranadeep Sarkar | Nghiên cứu sau tiến sĩ (Academy Postdoc) | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Giulia Cozzani | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Farhad Daei | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Konstantinos Horaites | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Daniel Price | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Fasil Tesema | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Ivan Zaitsev | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Markku Alho | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Abiyot Workayehu | Nghiên cứu sau tiến sĩ | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Stephan Heinemann | Nhà nghiên cứu thỉnh giảng | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Maxime Dubart | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Konstantinos Papadakis | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Chaitanya Sishtla | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Jonas Suni | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Vertti Tarvus | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Andreas Wagner | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Juska Soljento | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Julia Ruohotie | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Mikko Savola | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Leo Kotipalo | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Venla Koikkalainen | Nghiên cứu sinh | https://blogs.helsinki.fi/spacephysics/?p=2
+p: Mayank Kumar | Nghiên cứu sinh thỉnh giảng | https://blogs.helsinki.fi/spacephysics/?p=2
+
+#unit Trưởng nhóm các Trung tâm Xuất sắc (FORESAIL / Space Resilience)
+kind: Nhóm nghiên cứu
+parent: University of Helsinki
+topics: Trung tâm Xuất sắc về nghiên cứu không gian bền vững (nhóm Mô hình, Quan sát, Nền tảng, Thiết bị, Động cơ đẩy) và Trung tâm Xuất sắc về khả năng chống chịu không gian.
+url: https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams
+src: https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+p: Minna Palmroth | Giám đốc hai Trung tâm Xuất sắc; trưởng nhóm Mô hình / Từ quyển – tầng điện ly | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+p: Emilia Kilpua | Trưởng nhóm Quan sát / Mặt Trời – gió Mặt Trời | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+x: Rami Vainio | Phó giám đốc Trung tâm (FORESAIL); trưởng nhóm Thiết bị / Điều kiện quỹ đạo — Đại học Turku | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+x: Jaan Praks | Trưởng nhóm Nền tảng / Công nghệ vũ trụ — Đại học Aalto | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+x: Pekka Janhunen | Quản lý nghiên cứu; trưởng nhóm Động cơ đẩy — Viện Khí tượng Phần Lan | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+x: Anita Aikio | Phó giám đốc Trung tâm Space Resilience; trưởng nhóm Tầng điện ly – nhiệt quyển — Đại học Oulu | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people
+x: Liisa Juusola | Trưởng nhóm Tầng điện ly – mặt đất — Viện Khí tượng Phần Lan | https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people

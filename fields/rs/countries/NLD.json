@@ -1,0 +1,817 @@
+{
+ "cities": [
+  {
+   "id": "delft",
+   "city": "Delft",
+   "coordinates": [
+    4.36,
+    52.01
+   ],
+   "institutions": [
+    {
+     "name": "TU Delft — Department of Geoscience and Remote Sensing",
+     "type": "university",
+     "research": "Bộ môn Khoa học Trái Đất và Viễn thám (Khoa Xây dựng và Khoa học Trái Đất): viễn thám khí quyển, radar mưa, giao thoa radar vệ tinh (InSAR) và trắc địa, SAR cho nông nghiệp.",
+     "url": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing",
+     "scopeNote": "Theo trang danh sách cán bộ khoa học (faculty staff) của khoa; chưa gồm nghiên cứu sinh.",
+     "units": [
+      {
+       "name": "Giảng viên và nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TU Delft",
+       "topics": "Mây, mưa và sol khí; trắc địa và quan sát Trái Đất từ vệ tinh; hệ thống radar.",
+       "url": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing",
+       "researchers": {
+        "people": [
+         {
+          "name": "Herman Russchenberg",
+          "role": "Giáo sư Viễn thám khí quyển; trưởng bộ môn; giám đốc Viện Khí hậu TU Delft",
+          "url": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff/researchers/dr-v-vineet-kumar"
+         },
+         {
+          "name": "Ramon Hanssen",
+          "role": "Giáo sư Antoni van Leeuwenhoek về Trắc địa và Quan sát Trái Đất bằng vệ tinh",
+          "url": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff/researchers/dr-v-vineet-kumar"
+         },
+         {
+          "name": "Peter Hoogeboom",
+          "role": "Giáo sư bán thời gian về radar và viễn thám (từ 1999)",
+          "url": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff/researchers/dr-v-vineet-kumar"
+         },
+         {
+          "name": "Vineet Kumar",
+          "role": "Nhà nghiên cứu (từ 05/2021); SAR cho nông nghiệp",
+          "url": "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff/researchers/dr-v-vineet-kumar"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff/researchers/dr-v-vineet-kumar"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Cán bộ khoa học khoa GRS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TU Delft",
+       "topics": "Danh sách cán bộ khoa học theo chủ đề nghiên cứu.",
+       "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ajit Ahlawat",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "George Biskos",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Geet George",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Franziska Glassmeier",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Steven van der Linden",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Sara Porchetta",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Stephan de Roode",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Taco Broerse",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — sụt lún ven biển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Tri (Rajashree) Datta",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học hệ Trái Đất, bản sao số",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Pavel Ditmar",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — trắc địa và viễn thám",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Christian Tiberius",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — trắc địa và viễn thám",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Mukund Gupta",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — tương tác đại dương – băng quyển – chu trình carbon",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Fredrik Jansson",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — trang không ghi chủ đề",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Lotfi Massarweh",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — trang không ghi chủ đề",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Isabelle Steinke",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — trang không ghi chủ đề",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Harm Jonker",
+          "role": "Giáo sư — khoa học khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Pieternel Levelt",
+          "role": "Giáo sư — khoa học khí quyển và hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Paco Lopez Dekker",
+          "role": "Giáo sư — khoa học khí quyển và hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Pier Siebesma",
+          "role": "Giáo sư — khoa học khí quyển và hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Bas van de Wiel",
+          "role": "Giáo sư — khoa học khí quyển và hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Stef Lhermitte",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học hệ Trái Đất và viễn thám",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Roderik Lindenbergh",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — viễn thám và trắc địa",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Hans van der Marel",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — viễn thám và trắc địa",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Sandra Verhagen",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — viễn thám và trắc địa",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Freek van Leijen",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — giao thoa radar vệ tinh, phân tích biến dạng",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Nina Maherndl",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — viễn thám mây từ mặt đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Martina Messmer",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — viễn thám khí quyển",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Angela Meyer",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển và ứng dụng năng lượng",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Louise Nuijens",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển và hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Marc Schleiss",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học khí quyển và hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Riccardo Riva",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Miren Vizcaino",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — khoa học hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Cornelis Slobbe",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — trắc địa và khoa học hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Susan Steele-Dunne",
+          "role": "Giáo sư — viễn thám và khoa học hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Jorris Timmermans",
+          "role": "Nhà nghiên cứu/giảng viên (tiến sĩ) — viễn thám quang học",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Christine Unal",
+          "role": "Kỹ sư (Ir.) — khoa học khí quyển và viễn thám",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Bert Vermeersen",
+          "role": "Giáo sư — khoa học hệ Trái Đất và trắc địa",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         },
+         {
+          "name": "Bert Wouters",
+          "role": "Giáo sư — khoa học hệ Trái Đất",
+          "url": "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tudelft.nl/citg/over-faculteit/afdelingen/geoscience-remote-sensing/staff"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "enschede",
+   "city": "Enschede",
+   "coordinates": [
+    6.89,
+    52.22
+   ],
+   "institutions": [
+    {
+     "name": "University of Twente — Faculty of Geo-Information Science and Earth Observation (ITC)",
+     "type": "university",
+     "research": "Khoa Khoa học Thông tin địa lý và Quan sát Trái Đất (lập 1950): 6 bộ môn (Khoa học Trái Đất ứng dụng, Quan sát Trái Đất, Xử lý thông tin địa lý, Quản lý tài nguyên thiên nhiên, Quy hoạch, Tài nguyên nước); trung tâm UAV và trung tâm Ứng phó thiên tai.",
+     "url": "https://www.utwente.nl/en/itc/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.utwente.nl/en/itc/",
+     "scopeNote": "Theo trang tổ chức và tin của ITC (2024–2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Twente",
+       "topics": "Ban lãnh đạo khoa ITC; khoa bắt đầu tái cấu trúc từ 10/2025.",
+       "url": "https://www.utwente.nl/en/itc/organization/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Freek van der Meer",
+          "role": "Trưởng khoa (từ 04/2020, nhiệm kỳ hai từ 2024)",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         },
+         {
+          "name": "Jaap Zevenbergen",
+          "role": "Phó trưởng khoa phụ trách đào tạo (từ 10/2024); giáo sư Quản lý đất đai",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         },
+         {
+          "name": "Lisa Timmerman",
+          "role": "Giám đốc điều hành khoa (bổ nhiệm 06/2026)",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         },
+         {
+          "name": "Victor Jetten",
+          "role": "Cựu phó trưởng khoa phụ trách đào tạo (đến 09/2024)",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         },
+         {
+          "name": "Mila Koeva",
+          "role": "Phó giáo sư",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         },
+         {
+          "name": "Claudio Persello",
+          "role": "Phó giáo sư",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         }
+        ],
+        "external": [
+         {
+          "name": "Tom Veldkamp",
+          "role": "Cựu trưởng khoa; hiệu trưởng Đại học Twente",
+          "url": "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+         }
+        ],
+        "sources": [
+         "https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Ban lãnh đạo khoa Tài nguyên Môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Twente",
+       "topics": "Khoa Tài nguyên Môi trường (ITC).",
+       "url": "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wieteke Willemen",
+          "role": "Trưởng khoa Tài nguyên Môi trường",
+          "url": "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/"
+         },
+         {
+          "name": "Anton Vrieling",
+          "role": "Phụ trách mảng Phát triển năng lực",
+          "url": "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/"
+         },
+         {
+          "name": "Yijian Zeng",
+          "role": "Phụ trách mảng Nghiên cứu",
+          "url": "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/"
+         },
+         {
+          "name": "Wietske Bijker",
+          "role": "Phụ trách mảng Đào tạo",
+          "url": "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/"
+         },
+         {
+          "name": "Esther Hondebrink",
+          "role": "Trợ lý quản lý/văn phòng",
+          "url": "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "wageningen",
+   "city": "Wageningen",
+   "coordinates": [
+    5.67,
+    51.97
+   ],
+   "institutions": [
+    {
+     "name": "Wageningen University & Research — Laboratory of Geo-information Science and Remote Sensing (GRS)",
+     "type": "university",
+     "research": "Thông tin địa lý và viễn thám cho nông nghiệp – môi trường: cảm biến và đo đạc, mô hình hoá, giám sát đất đai tích hợp, viễn thám bằng UAV.",
+     "url": "https://www.wur.nl/en/chair-groups/geo-information-science-and-remote-sensing",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.wur.nl/en/chair-groups/geo-information-science-and-remote-sensing",
+     "scopeNote": "Theo trang danh sách nhân sự GRS; Alexander Klippel được bổ nhiệm 2021 nhưng không còn trong danh sách.",
+     "units": [
+      {
+       "name": "Chủ nhiệm và người hướng dẫn luận án",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Wageningen University",
+       "topics": "Phòng thí nghiệm GRS; tham gia chương trình thạc sĩ Khoa học Thông tin địa lý.",
+       "url": "https://www.wur.nl/en/chair-groups/geo-information-science-and-remote-sensing",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kirsten de Beurs",
+          "role": "Chủ nhiệm (chairholder)",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         },
+         {
+          "name": "Sytze de Bruin",
+          "role": "Chủ nhiệm (chairholder)",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         },
+         {
+          "name": "Alexander Klippel",
+          "role": "Được bổ nhiệm chủ nhiệm 07/2021 (trang nhóm hiện không ghi tên)",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         },
+         {
+          "name": "Lammert Kooistra",
+          "role": "Người hướng dẫn chính (promotor) luận án tiến sĩ",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         },
+         {
+          "name": "D. Tuia",
+          "role": "Người hướng dẫn chính (promotor) luận án tiến sĩ",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         },
+         {
+          "name": "J. Reiche",
+          "role": "Đồng hướng dẫn luận án tiến sĩ",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         },
+         {
+          "name": "Caspar Alexander Mücher",
+          "role": "Đồng hướng dẫn luận án tiến sĩ",
+          "url": "https://grs.wur.nl/en/research-results/chair-groups.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://grs.wur.nl/en/research-results/chair-groups.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Toàn bộ nhân sự GRS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Wageningen University",
+       "topics": "Danh sách nhân sự phòng thí nghiệm GRS.",
+       "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm",
+       "researchers": {
+        "people": [
+         {
+          "name": "Harm Bartholomeus",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Carlos Camino Gonzalez",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Erick Chacón Montalván",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jasper Eikelboom",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Maryam Ghodsvali",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Arend Ligtenberg",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jiayan Zhao",
+          "role": "Giảng viên (Universitair docent / Assistant professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Aldo Bergsma",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jelle ten Harkel",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Alvaro Lau Sarmiento",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Dainius Masiliunas",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Frida Ruiz Mendoza",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Arno Timmer",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Corné Vreugdenhil",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jess Wreyford",
+          "role": "Giảng viên (Lecturer / Docent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Arnold Bregt",
+          "role": "Giáo sư",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Lukasz Grus",
+          "role": "Quản lý đào tạo; giảng viên (Assistant Professor) Khoa học Thông tin địa lý; điều phối đào tạo Khoa học Dữ liệu",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jennifer Koch",
+          "role": "Phó giáo sư (Universitair hoofddocent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Erika Speelman",
+          "role": "Phó giáo sư (Universitair hoofddocent)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Johannes Reiche",
+          "role": "Phó giáo sư (Associate professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Nandika Tsendbazar",
+          "role": "Phó giáo sư (Associate professor)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Arun Pratihast",
+          "role": "Nhà nghiên cứu (WR Onderzoeker)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Maciej Soja",
+          "role": "Nhà nghiên cứu (WR Onderzoeker)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Mirte Riemens",
+          "role": "Cán bộ giảng dạy – nghiên cứu",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Johannes Balling",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Anna Davison",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Camilo Leon Sanchez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Robert Masolele",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Gonzalo Mier Muñoz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Bart Slagter",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Paul Vermunt",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Anne-Juul Welsink",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Charles Wamucii",
+          "role": "Nhà khoa học nghiên cứu, dự án SESAM",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Martin Herold",
+          "role": "Giáo sư danh dự, nguyên chủ nhiệm (nhà nghiên cứu liên kết)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Ricardo da Silva Torres",
+          "role": "Giáo sư (nhà nghiên cứu liên kết)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Berry Onderstal",
+          "role": "Trợ lý kỹ thuật Viễn thám & GIS",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Braden Owsley",
+          "role": "Nhà nghiên cứu (nhân viên kỹ thuật)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Lisa Best",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Annabel Burg",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Hajo Cakaj",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Paolo Dal Lago",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Alemu Debay",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Marthe Deij",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Martín Domínguez Durán",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Bibby Ganbold",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Mohammed Hajaldaw",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jingye Han",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Mirjam van Hemmen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Sriram Jallu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Tianyi Jia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Hannah Kan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "José Lastra Muñoz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Yang Li",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Etse Lossou",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Shoyo Nakamura",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Tijmen Remijnse",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Ximena Tagle Casapia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Mudassar Umar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Jelmar Versleijen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Manuel Weber",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Sietse van der Woude",
+          "role": "Nghiên cứu sinh",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Rob Knapen",
+          "role": "Kỹ sư nghiên cứu chính — Dữ liệu không gian & AI cho nông nghiệp số (trong nhóm nghiên cứu sinh)",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Antoinette Stoffers",
+          "role": "Trợ lý quản lý/văn phòng",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Eva Hendriks",
+          "role": "Trợ lý quản lý/văn phòng",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Truus van de Hoef-van Espelo",
+          "role": "Nhân viên hành chính",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         },
+         {
+          "name": "Selene van Hout",
+          "role": "Nhân viên hành chính",
+          "url": "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wur.nl/en/research-results/chair-groups/environmental-sciences/laboratory-of-geo-information-science-and-remote-sensing/people.htm"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "NLD",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

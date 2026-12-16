@@ -1,6 +1,85 @@
+@city davos | Davos | 9.84, 46.8
 @city lausanne | Lausanne | 6.57, 46.52
 @city zurich | Zürich | 8.54, 47.38
 @city bern | Bern | 7.45, 46.95
+
+@inst PMOD/WRC — Physikalisch-Meteorologisches Observatorium Davos / World Radiation Center
+city: davos
+type: institute
+url: https://www.pmodwrc.ch
+research: Thiết bị đo bức xạ Mặt Trời cho vệ tinh (DARA/PROBA-3), hiệu chuẩn bức xạ, vật lý Mặt Trời, mô hình khí hậu.
+coverage: full
+structure: 
+structureUrl: https://www.pmodwrc.ch
+scope: Theo danh sách nhân viên của PMOD/WRC (12/2026).
+
+#unit Nhân sự PMOD/WRC
+kind: Nhóm nghiên cứu
+parent: PMOD/WRC
+topics: Khoa học (Vật lý Mặt Trời, WRC, mô hình khí hậu), phòng kỹ thuật (dự án vũ trụ, điện tử, cơ khí) và hành chính.
+url: https://www.pmodwrc.ch/?p=10994
+src: https://www.pmodwrc.ch/?p=10994
+p: Louise Harra | Giám đốc viện; trưởng nhóm Vật lý Mặt Trời; giáo sư liên kết ETH Zürich | https://www.pmodwrc.ch/?p=10994
+p: Wolfgang Finsterle | Trưởng mảng WRC-SRS (đồng trưởng WRC) | https://www.pmodwrc.ch/?p=10994
+p: Julian Gröbner | Đồng trưởng WRC; trưởng các mảng IRS, WORCC, WCC-UV và Ozone | https://www.pmodwrc.ch/?p=10994
+p: Timofei Sukhodolov | Trưởng nhóm Mô hình khí hậu | https://www.pmodwrc.ch/?p=10994
+p: Werner Schmutz | Nhà khoa học cao cấp; PI của DARA/PROBA-3; nguyên giám đốc | https://www.pmodwrc.ch/?p=10994
+p: Margit Haberreiter | Quản lý dự án vũ trụ; nhà khoa học thiết bị (WRC-SRS) | https://www.pmodwrc.ch/?p=10994
+p: Jean-Philippe Montillet | Nhà khoa học thiết bị đo tổng bức xạ Mặt Trời (WRC-SRS) | https://www.pmodwrc.ch/?p=10994
+p: Luca Egli | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Tatiana Egorova | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Gregor Hülsen | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Stelios Kazadzis | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Natalia Kouremeti | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Eugene Rozanov | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Jan Sedlacek | Nhà khoa học | https://www.pmodwrc.ch/?p=10994
+p: Krzysztof Barczynski | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Kevin Kilchhofer | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Kyriaki Papachristopoulou | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Sandro Vattioni | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Yingjie Zhu | Nghiên cứu sau tiến sĩ | https://www.pmodwrc.ch/?p=10994
+p: Fernanda Cabello | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Miguel Huerta | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Dhrona Jaine | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Andrin Jörimann | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Angelos Karanikolas | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Anna Moustaka | Nghiên cứu sinh | https://www.pmodwrc.ch/?p=10994
+p: Ricco Soder | Kỹ sư nghiên cứu; quản lý hệ thống chất lượng | https://www.pmodwrc.ch/?p=10994
+p: Daniel Pfiffner | Đồng trưởng phòng kỹ thuật; kỹ sư hệ thống | https://www.pmodwrc.ch/?p=10994
+p: Valeria Büchel | Đồng trưởng phòng kỹ thuật; quản lý dự án vũ trụ | https://www.pmodwrc.ch/?p=10994
+p: Andri Morandi | Quản lý dự án vũ trụ | https://www.pmodwrc.ch/?p=10994
+p: Florian Reinhard | Quản lý dự án vũ trụ | https://www.pmodwrc.ch/?p=10994
+p: Etienne De Coulon | Kỹ sư điện tử | https://www.pmodwrc.ch/?p=10994
+p: Matthias Gander | Kỹ sư điện tử | https://www.pmodwrc.ch/?p=10994
+p: Manfred Gyo | Kỹ sư điện tử | https://www.pmodwrc.ch/?p=10994
+p: Christian Marty | Kỹ sư điện tử | https://www.pmodwrc.ch/?p=10994
+p: Jan Niklas Valär | Kỹ sư điện tử | https://www.pmodwrc.ch/?p=10994
+p: Markus Heim | Kỹ sư cơ khí | https://www.pmodwrc.ch/?p=10994
+p: Patrik Langer | Kỹ sư cơ khí | https://www.pmodwrc.ch/?p=10994
+p: Franz Zeilinger | Kỹ sư kỹ thuật (mảng Ozone) | https://www.pmodwrc.ch/?p=10994
+p: Christian Thomann | Kỹ thuật viên | https://www.pmodwrc.ch/?p=10994
+p: Philipp Hiltbrunner | Kỹ thuật viên | https://www.pmodwrc.ch/?p=10994
+p: Marcel Spescha | Kỹ thuật viên | https://www.pmodwrc.ch/?p=10994
+p: Pascal Schlatter | Quản lý xưởng; phụ trách an toàn | https://www.pmodwrc.ch/?p=10994
+p: Marco Senft | Quản trị hệ thống CNTT | https://www.pmodwrc.ch/?p=10994
+p: Fabrizio Vignali | Quản trị hệ thống CNTT | https://www.pmodwrc.ch/?p=10994
+p: Tomas Bartko | Học viên học nghề (cơ khí chính xác / điện tử) | https://www.pmodwrc.ch/?p=10994
+p: Sarina Heim | Học viên học nghề (cơ khí chính xác / điện tử) | https://www.pmodwrc.ch/?p=10994
+p: Janneo Morf | Học viên học nghề (cơ khí chính xác / điện tử) | https://www.pmodwrc.ch/?p=10994
+p: Eliane Tobler | Trưởng hành chính, nhân sự và tài chính | https://www.pmodwrc.ch/?p=10994
+p: Kathrin Anhorn | Điều phối tài chính dự án cao cấp | https://www.pmodwrc.ch/?p=10994
+p: Naomi Berchtold | Nhân viên hành chính kinh doanh | https://www.pmodwrc.ch/?p=10994
+p: Nina Mark | Nhân viên hành chính kinh doanh | https://www.pmodwrc.ch/?p=10994
+p: Maria Sofia Ferreira Pinto | Nhân viên quản lý toà nhà | https://www.pmodwrc.ch/?p=10994
+
+#unit Bổ sung từ bảng nhân viên PMOD/WRC
+kind: Nhóm nghiên cứu
+parent: PMOD/WRC
+topics: Mảng WRC.
+url: https://www.pmodwrc.ch/?p=10994
+src: https://www.pmodwrc.ch/?p=10994
+p: Xinyuan Hou | Nghiên cứu sinh (mảng WRC) | https://www.pmodwrc.ch/?p=10994
+p: Salim Ferhat | Nhà khoa học đo bức xạ quang học (mảng WRC) | https://www.pmodwrc.ch/?p=10994
 
 @inst EPFL — eSpace (EPFL Space Center)
 city: lausanne
@@ -13,18 +92,21 @@ structureUrl: https://espace.epfl.ch
 scope: Đủ theo trang People (12/2026); bỏ IT, truyền thông, hành chính.
 
 #unit EPFL Space Center (eSpace)
+kind: Nhóm nghiên cứu
 parent: EPFL
 topics: Bền vững không gian và rác vũ trụ (Space Sustainability Rating), quan sát vật thể trên quỹ đạo, hỗ trợ các đội sinh viên vệ tinh và tên lửa; nơi khởi nguồn SwissCube, Astrocast, ClearSpace.
 url: https://espace.epfl.ch
 src: https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
-pp: Giám đốc điều hành (Executive Director) | Emmanuelle David
-pp: Giáo sư; giám đốc học thuật | Jean-Paul Kneib
-pp: Nghiên cứu sau tiến sĩ | Stephan Hellmich; Andrew Price
-pp: Nghiên cứu sinh | Cui Kaiqi
-pp: Kỹ sư | Marnix Verkammen; Mathieu Udriot
-pp: Phụ trách dự án sinh viên | Pierre-Alain Maüsli
-pp: Cố vấn chính sách cao cấp (Senior Policy Advisor) | Xiao-Shan Yap
-pp: Phát triển phần mềm | Thai-Nam Hoang
+p: Emmanuelle David | Giám đốc điều hành (Executive Director) | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Jean-Paul Kneib | Giáo sư; giám đốc học thuật | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Stephan Hellmich | Nghiên cứu sau tiến sĩ | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Andrew Price | Nghiên cứu sau tiến sĩ | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Cui Kaiqi | Nghiên cứu sinh | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Marnix Verkammen | Kỹ sư | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Mathieu Udriot | Kỹ sư | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Pierre-Alain Maüsli | Phụ trách dự án sinh viên | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Xiao-Shan Yap | Cố vấn chính sách cao cấp (Senior Policy Advisor) | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
+p: Thai-Nam Hoang | Phát triển phần mềm | https://epfl.ch/research/domains/epfl-space-center/centerdescription/people
 
 @inst ETH Zürich — Space Systems / ARIS
 city: zurich
@@ -37,31 +119,174 @@ structureUrl: https://www.ethz.ch
 scope: Theo phỏng vấn trên Bilanz và SATW (2025–2026).
 
 #unit ETH Zürich Space — lãnh đạo
+kind: Nhóm nghiên cứu
 parent: ETH Zürich
 topics: Trung tâm vũ trụ mới của ETH: thạc sĩ Space Systems, vệ tinh thời tiết không gian Ethos (2030), robot Mặt Trăng LunarLeaper, Project and Innovation Hub.
 url: https://www.swissinfo.ch/eng/science/launch-of-new-space-systems-masters-degree-in-zurich/87685409
-src: https://www.bilanz.ch/partner-insights/richard-kornfeld-von-eth-zuerich-space-im-interview/r53lqs0
 src: https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich
-pp: Giáo sư Khoa học và Công nghệ vũ trụ; giám đốc học thuật ETH Zürich Space | Thomas Zurbuchen
-pp: Giáo sư; giám đốc điều hành ETH Zürich Space (từ 09/2025) | Richard Kornfeld
-pp: Phụ trách nghiên cứu; trưởng Project and Innovation Hub | Florian Kehl
+p: Thomas Zurbuchen | Giáo sư Khoa học và Công nghệ vũ trụ; giám đốc học thuật ETH Zürich Space | https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich
+p: Richard Kornfeld | Giáo sư; giám đốc điều hành ETH Zürich Space (từ 09/2025) | https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich
+p: Florian Kehl | Phụ trách nghiên cứu; trưởng Project and Innovation Hub | https://www.satw.ch/en/news/more-swiss-research-in-space-florian-kehl-on-the-development-of-space-missions-at-eth-zurich
 
 @inst Universität Bern — Physikalisches Institut (Space Research & Planetary Sciences)
 city: bern
 type: university
 url: https://www.space.unibe.ch
 research: Chế tạo thiết bị bay cho vệ tinh và tàu vũ trụ.
-coverage: leaders
+coverage: full
 structure: 
 structureUrl: https://www.space.unibe.ch
-scope: Các trưởng nhóm theo trang Team (12/2026); danh sách nhân sự khoa học và kỹ thuật nằm ở trang riêng chưa lấy.
+scope: Theo các trang Team của Bộ phận WP (12/2026): nhân sự cấp cao, khoa học, kỹ thuật và hành chính.
 
 #unit Weltraumforschung und Planetologie (WP) — trưởng nhóm
+kind: Nhóm nghiên cứu
 parent: Universität Bern
 topics: Thiết bị bay cho sứ mệnh hành tinh (khối phổ kế ROSINA, STROFIO trên BepiColombo, LIMS lên Mặt Trăng), camera CaSSIS, khoa học hành tinh và ngoại hành tinh.
 url: https://www.space.unibe.ch/about_us/team/index_eng.html
 src: https://www.space.unibe.ch/about_us/team/index_eng.html
-pp: Giáo sư; trưởng bộ phận | Christoph Mordasini
-pp: Giáo sư | Yann Alibert; Brice-Olivier Demory; Jonas G. Kühn; Ingo Leya; Raphael Marschall; Marek Tulej; Peter Wurz
-pp: Trợ lý giáo sư | Nora Hänni; Hugh Osborn; Audrey Vorburger
-pp: Giảng viên PD (Privatdozent) | Daniel Kitzmann; Martin Jutzi; Antoine Pommerol; Martin Rubin
+p: Christoph Mordasini | Giáo sư; trưởng bộ phận | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Yann Alibert | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Brice-Olivier Demory | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Jonas G. Kühn | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Ingo Leya | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Raphael Marschall | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Marek Tulej | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Peter Wurz | Giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Nora Hänni | Trợ lý giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Hugh Osborn | Trợ lý giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Audrey Vorburger | Trợ lý giáo sư | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Daniel Kitzmann | Giảng viên PD (Privatdozent) | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Martin Jutzi | Giảng viên PD (Privatdozent) | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Antoine Pommerol | Giảng viên PD (Privatdozent) | https://www.space.unibe.ch/about_us/team/index_eng.html
+p: Martin Rubin | Giảng viên PD (Privatdozent) | https://www.space.unibe.ch/about_us/team/index_eng.html
+
+#unit Cán bộ cấp cao (trưởng nhóm)
+kind: Nhóm nghiên cứu
+parent: Universität Bern
+topics: Ban Nghiên cứu Không gian và Khoa học Hành tinh: thiết bị cho các sứ mệnh của ESA, NASA, Roscosmos, ISRO.
+url: https://www.space.unibe.ch/about_us/team/index_eng.html
+src: https://space.unibe.ch/research/current_projects/index_eng.html
+p: Tina Rothenbühler | Hành chính ban | https://space.unibe.ch/research/current_projects/index_eng.html
+p: Dora Zimmerer | Hành chính ban | https://space.unibe.ch/research/current_projects/index_eng.html
+p: Wei Wang | Thư ký dự án | https://space.unibe.ch/research/current_projects/index_eng.html
+
+#unit Hành chính bộ phận WP
+kind: Nhóm nghiên cứu
+parent: Universität Bern
+topics: Hành chính và thư ký dự án của Bộ phận Nghiên cứu Vũ trụ và Khoa học Hành tinh.
+url: https://www.space.unibe.ch/about_us/team/administration/index_eng.html
+src: https://www.space.unibe.ch/about_us/team/administrative_staff/index_eng.html
+p: Guido Schwarz | Truyền thông / tiếp cận cộng đồng | https://www.space.unibe.ch/about_us/team/administrative_staff/index_eng.html
+
+#unit Nhân sự khoa học WP
+kind: Nhóm nghiên cứu
+parent: Universität Bern
+topics: Nhà khoa học, nghiên cứu sinh và khách mời của Bộ phận Nghiên cứu Vũ trụ và Khoa học Hành tinh.
+url: https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+src: https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Alizée Amsler Moulanier | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Liliane Burkhard | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Holly Capelo | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Rico Fausch | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Fabio Ferrari | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Janis Hagelberg | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Tadahiro Kimura | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Helena Lecoq Molinos | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Lucas Marquis | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Filip Matuszewski | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Christian Reinhardt | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Timm-Emanuel Riesen | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Joost Wardenier | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Jesse Weder | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Emily Wong | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: John Wimarsson | Tiến sĩ (Dr.) — nhân sự khoa học | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: André Galli | Giảng viên PD (Privatdozent) | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Andreas Riedo | Giảng viên PD (Privatdozent) | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Linus Stöckli | Nhà nghiên cứu | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Dominik Belousov | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Ruben Tandon | Nghiên cứu sinh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Robin Bonny | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Drinor Cacaj | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Damian Duss | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Tim Mosimann | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Antea Doriot | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Taha El Moudden | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Romain Eltschinger | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Viktória Fröhlich | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Benedikt Gottstein | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Luca Knecht | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Liurong Lin | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Brian Magee | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Sara Marques | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Onė Mikulskytė | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Farshid Nozarian | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Lorenzo Obersnel | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Eros Reij | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Jamila Scammell | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Esther Wang | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Samuel Wyler | Chưa rõ — có tên trong danh sách nhân sự khoa học, không ghi chức danh | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Xiumin Huang | Nhà khoa học khách mời | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+p: Daniel Mege | Nhà khoa học khách mời | https://www.space.unibe.ch/about_us/team/scientific_staff/index_eng.html
+
+#unit Nhân sự kỹ thuật WP
+kind: Nhóm nghiên cứu
+parent: Universität Bern
+topics: Kỹ sư thiết bị bay, điện tử, CNTT, phòng thí nghiệm, quản lý dự án và xưởng cơ khí.
+url: https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+src: https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Timothy Bandy | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Matthias Blaukovitsch | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Mathias Brändli | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Virginie Cessa | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Antonio Costanzo | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Ebru Dagtekin | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Thierry De Roche | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Joackim De Figueiredo | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Miguel Dias Almeida | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Vincent Dor | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Davide Frey | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Joël Fritschi | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Otso Gächter | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Martin Gäumann | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Edward Haynes | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Cornelia Heid | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Hodel Vitus | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Victor Huarcaya | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Alex Iseli | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Peter Keresztes Schmidt | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Thomas Lema | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Kimberley Mason-Piercy | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Fabian Mast | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Neville Mehta | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Martin Monney | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Daniele Piazza | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Martin Rieder | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Mirsad Sarajlic | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Katelin Smith | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Simon Studer | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Nico Sutter | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Sebastian Wolf | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Tiziano Zarro | Kỹ sư | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Oskar Eglin | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Sébastien Hayoz | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Oleksandr Liashko | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Iljadin Manurung | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Patrik Mändli | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Sven Riedo | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Andreas Schmitt | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Remo Sommer | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Simon Wälti | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Claudio Zimmermann | Kỹ sư / kỹ thuật viên điện tử | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Gaetano Borrini | CNTT | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Urs Geissbühler | CNTT | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Adrian Etter | Kỹ thuật viên phòng thí nghiệm | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Thomas Hübscher | Kỹ thuật viên phòng thí nghiệm | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Raphael Hänggi | Kỹ thuật viên phòng thí nghiệm | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Andrew Acciardo | Quản lý dự án | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Patricio Becerra | Quản lý dự án | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Christopher Broeg | Quản lý dự án | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Benoit Plet | Quản lý dự án | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Anthony Servonet | Quản lý dự án | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Sacha Häusler | Xưởng cơ khí | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Harald Mischler | Xưởng cơ khí | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html
+p: Alexander Schläfli | Xưởng cơ khí | https://www.space.unibe.ch/about_us/team/technical_staff/index_eng.html

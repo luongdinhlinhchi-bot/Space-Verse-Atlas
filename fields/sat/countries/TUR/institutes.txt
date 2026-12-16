@@ -9,32 +9,24 @@ research: Thiết kế và chế tạo vệ tinh quan sát Trái Đất (RASAT, 
 coverage: leaders
 structure: 
 structureUrl: https://uzay.tubitak.gov.tr
-scope: Theo thông báo bổ nhiệm của TÜBİTAK UZAY; tên phó giám đốc hiện tại chưa tìm được đầy đủ.
+scope: Theo trang ban điều hành TÜBİTAK UZAY; trang chỉ ghi họ của phó giám đốc kỹ thuật.
 
 #unit Ban giám đốc viện
+kind: Nhóm nghiên cứu
 parent: TÜBİTAK Uzay
 topics: Vệ tinh viễn thông nội địa TÜRKSAT 6A, vệ tinh ảnh İMECE và GÖKTÜRK-2; tuyển 32 nghiên cứu viên cho các dự án vệ tinh (2026).
 url: https://uzay.tubitak.gov.tr/en/m-mehmet-nefes-named-new-director-of-tubitak-uzay/
 src: https://uzay.tubitak.gov.tr/en/?p=3112
-pp: Giám đốc viện (từ 27/11/2023) | M. Mehmet Nefes
+p: M. Mehmet Nefes | Giám đốc viện (từ 27/11/2023) | https://uzay.tubitak.gov.tr/en/?p=3112
 
-@inst İstanbul Teknik Üniversitesi — Space Systems Design and Test Laboratory (USTTL)
-city: istanbul
-type: university
-url: https://www.itu.edu.tr
-research: Vệ tinh nano (ITUpSAT, BeEagleSat), thử nghiệm vũ trụ.
-coverage: leaders
-structure: 
-structureUrl: https://www.itu.edu.tr
-scope: Theo trang giới thiệu phòng thí nghiệm (2026).
-
-#unit Ban lãnh đạo USTTL
-parent: İstanbul Teknik Üniversitesi
-topics: Vệ tinh nano đầu tiên của Thổ Nhĩ Kỳ ITUpSAT1 và các CubeSat tiếp theo (ASELSAT, BeEagleSat), buồng nhiệt chân không, trạm mặt đất, động cơ đẩy cho vệ tinh nhỏ.
-url: https://usttl.itu.edu.tr/en/about/
-src: https://usttl.itu.edu.tr/en/about/
-src: https://akademi.itu.edu.tr/en/aslanr/
-pp: Giáo sư; nhà sáng lập và trưởng phòng thí nghiệm | Alim Rüstem Aslan
+#unit Phó giám đốc
+kind: Nhóm nghiên cứu
+parent: TÜBİTAK Uzay
+topics: Viện Nghiên cứu Công nghệ Vũ trụ (Ankara, khuôn viên ODTÜ): vệ tinh BİLSAT, RASAT, GÖKTÜRK-2, İMECE, TÜRKSAT 6A; hạ tầng lắp ráp–tích hợp–thử nghiệm (AIT).
+url: https://uzay.tubitak.gov.tr
+src: https://uzay.tubitak.gov.tr/en/?p=5830
+p: Avenoğlu | Phó giám đốc kỹ thuật (từ 2024) | https://uzay.tubitak.gov.tr/en/?p=5830
+p: Gökhan Bilgili | Quyền phó giám đốc hành chính (từ 2022) | https://uzay.tubitak.gov.tr/en/?p=5830
 
 @inst Türkiye Uzay Ajansı (TUA)
 city: ankara
@@ -44,12 +36,72 @@ research: Cơ quan vũ trụ Thổ Nhĩ Kỳ.
 coverage: leaders
 structure: 
 structureUrl: https://tua.gov.tr
-scope: Theo báo cáo hoạt động của TUA (02/2026).
+scope: Theo quyết định bổ nhiệm trên Công báo, đưa tin 18/09/2026.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: Türkiye Uzay Ajansı
 topics: Cơ quan vũ trụ Thổ Nhĩ Kỳ: Chương trình Vũ trụ Quốc gia (vệ tinh, phóng, sứ mệnh Mặt Trăng), chủ nhà IAC 2026 Antalya.
 url: https://tua.gov.tr
-src: https://cdn.tua.gov.tr/69d63463e5f66.pdf
 src: https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376
-pp: Chủ tịch (Başkan) | Yusuf Kıraç
+p: Yusuf Kıraç | Chủ tịch (Başkan) | https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376
+
+#unit Cựu lãnh đạo
+kind: Nhóm nghiên cứu
+parent: Türkiye Uzay Ajansı
+topics: Cơ quan vũ trụ quốc gia (lập 13/12/2018): Chương trình Vũ trụ Quốc gia; chủ nhà IAC 2026 ở Antalya.
+url: https://tua.gov.tr
+src: https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376
+p: Serdar Hüseyin Yıldırım | Chủ tịch đầu tiên | https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376
+
+#unit Phó chủ tịch
+kind: Nhóm nghiên cứu
+parent: Türkiye Uzay
+topics: Phó chủ tịch cơ quan.
+url: https://tua.gov.tr
+src: https://ntv.com.tr/turkiye/resmi-gazetede-yayimlandi-tuik-baskan-yardimcisi-degisti-1742321
+p: Fatih Dulkan | Phó chủ tịch (Başkan Yardımcısı, bổ nhiệm 09/2026) | https://ntv.com.tr/turkiye/resmi-gazetede-yayimlandi-tuik-baskan-yardimcisi-degisti-1742321
+
+@inst İstanbul Teknik Üniversitesi — Space Systems Design and Test Laboratory (USTTL)
+city: istanbul
+type: university
+url: https://www.itu.edu.tr
+research: Vệ tinh nano (ITUpSAT, BeEagleSat), thử nghiệm vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.itu.edu.tr
+scope: Theo trang nhóm công tác (không ghi năm) và trang USTTL.
+
+#unit Ban lãnh đạo USTTL
+kind: Nhóm nghiên cứu
+parent: İstanbul Teknik Üniversitesi
+topics: Vệ tinh nano đầu tiên của Thổ Nhĩ Kỳ ITUpSAT1 và các CubeSat tiếp theo (ASELSAT, BeEagleSat), buồng nhiệt chân không, trạm mặt đất, động cơ đẩy cho vệ tinh nhỏ.
+url: https://usttl.itu.edu.tr/en/about/
+src: https://akademi.itu.edu.tr/en/aslanr/
+p: Alim Rüstem Aslan | Giáo sư; nhà sáng lập và trưởng phòng thí nghiệm | https://akademi.itu.edu.tr/en/aslanr/
+
+#unit Nhóm công tác Nano-vệ tinh
+kind: Nhóm nghiên cứu
+parent: İstanbul Teknik
+topics: Phát triển CubeSat: ITUpSAT1 (CubeSat đầu tiên của Thổ Nhĩ Kỳ, 2009), TÜRKSAT 3USAT, BEEAGLESAT, HAVELSAT, UBAKUSAT, ASELSAT; dự án 6U RAFS với TÜBİTAK và TUA; phòng sạch và buồng chân không nhiệt.
+url: https://www.itu.edu.tr
+src: https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Cuma Yarım | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: T. Berat Karyot | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Murat Şimşek | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Ahmet Sofyalı | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: M. Ertan Ümit | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Sibel Türkoğlu | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Kenan Yüce Şanlıtürk | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Okşan Çetiner Yıldırım | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: İdil Fenercioğlu | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: K. Bülent Yüceil | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Filiz Sunar | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Bülent Yağcı | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Ayşe Gül Güngör | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Vedat Ziya Doğan | Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Boğaç Karabulut | Cựu nhân sự USTTL | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Şevket Uludağ | Cựu nhân sự USTTL | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Eser Gül | Cựu nhân sự USTTL | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: Egemen Çatal | Cựu nhân sự USTTL | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory
+p: İlayda Dikmen | Cựu nhân sự USTTL | https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory

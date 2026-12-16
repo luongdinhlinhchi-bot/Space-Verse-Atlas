@@ -1,0 +1,65 @@
+{
+ "cities": [
+  {
+   "id": "maynooth",
+   "city": "Maynooth",
+   "coordinates": [
+    -6.59,
+    53.38
+   ],
+   "institutions": [
+    {
+     "name": "Maynooth University — National Centre for Geocomputation (NCG) and ICARUS",
+     "type": "university",
+     "research": "Viễn thám đất liền và biển (đa phổ, siêu phổ, nhiệt, LiDAR, SAR), hệ thống đo vẽ di động, giám sát biển quanh Ireland bằng vệ tinh; Trung tâm Nghiên cứu Khí hậu ICARUS.",
+     "url": "https://maynoothuniversity.ie",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://maynoothuniversity.ie",
+     "scopeNote": "Theo trang cá nhân và trang ICARUS của Maynooth.",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Maynooth University",
+       "topics": "Viễn thám, quan sát Trái Đất, địa tính toán.",
+       "url": "https://maynoothuniversity.ie/node/327709",
+       "researchers": {
+        "people": [
+         {
+          "name": "Conor Cahalane",
+          "role": "Phó giáo sư; giảng viên viễn thám, Khoa Địa lý",
+          "url": "https://maynoothuniversity.ie/node/372359"
+         },
+         {
+          "name": "Tim McCarthy",
+          "role": "Giáo sư, Khoa Khoa học Máy tính; trưởng nhóm nghiên cứu (PI) tại NCG",
+          "url": "https://maynoothuniversity.ie/node/372359"
+         },
+         {
+          "name": "Sudipto Bhowmik",
+          "role": "Nghiên cứu sinh (ICARUS, từ 2020)",
+          "url": "https://maynoothuniversity.ie/node/372359"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://maynoothuniversity.ie/node/372359"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "IRL",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

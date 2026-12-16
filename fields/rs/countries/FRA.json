@@ -1,0 +1,447 @@
+{
+ "cities": [
+  {
+   "id": "champs",
+   "city": "Champs-sur-Marne",
+   "coordinates": [
+    2.6,
+    48.85
+   ],
+   "institutions": [
+    {
+     "name": "LASTIG — IGN, Université Gustave Eiffel, ENSG",
+     "type": "institute",
+     "research": "Phòng thí nghiệm chính về nghiên cứu của IGN (khoảng 100 nhà nghiên cứu, trong đó 35 người về phân tích ảnh, thị giác máy tính, AI, đo ảnh và viễn thám): tái dựng 3D đô thị, lidar, bản đồ lớp phủ đất bằng AI.",
+     "url": "https://www.umr-lastig.fr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.umr-lastig.fr",
+     "scopeNote": "Theo hồ sơ RNSR và trang cá nhân của LASTIG.",
+     "units": [
+      {
+       "name": "Ban giám đốc và nhóm ACTE, STRUDEL",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "LASTIG",
+       "topics": "Thu nhận và xử lý dữ liệu viễn thám; đo ảnh.",
+       "url": "https://www.umr-lastig.fr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno Vallet",
+          "role": "Giám đốc phòng thí nghiệm (từ 01/2026); trước đó trưởng nhóm ACTE (từ 09/2018)",
+          "url": "https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne"
+         },
+         {
+          "name": "Clément Mallet",
+          "role": "Cựu giám đốc (2021–2025); tổng biên tập ISPRS Journal of Photogrammetry and Remote Sensing",
+          "url": "https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne"
+         },
+         {
+          "name": "Sébastien Giordano",
+          "role": "Nghiên cứu viên viễn thám và đo ảnh; thành viên nhóm STRUDEL",
+          "url": "https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne"
+         },
+         {
+          "name": "Mathieu Brédif",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "toulouse",
+   "city": "Toulouse",
+   "coordinates": [
+    1.44,
+    43.6
+   ],
+   "institutions": [
+    {
+     "name": "CESBIO — Centre d'Études Spatiales de la Biosphère (UMR 5126)",
+     "type": "institute",
+     "research": "Phòng thí nghiệm công lập nghiên cứu bề mặt lục địa bằng viễn thám vũ trụ (CNES, CNRS, IRD, Đại học Toulouse 3); khoảng 130 người (65 biên chế); chuỗi xử lý ảnh quang học MAJA (cùng CNES); tham gia sứ mệnh TRISHNA.",
+     "url": "https://www.cesbio.cnrs.fr/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.cesbio.cnrs.fr/",
+     "scopeNote": "Theo danh bạ thành viên CESBIO.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CESBIO",
+       "topics": "Ban giám đốc và trưởng nhóm theo sơ đồ tổ chức 18/05/2026.",
+       "url": "https://www.cesbio.cnrs.fr/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Valérie Demarez",
+          "role": "Giám đốc (giáo sư Đại học Toulouse)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Eric Ceschia",
+          "role": "Phó giám đốc (DR INRAE)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Lionel Jarlan",
+          "role": "Phó giám đốc (DR IRD)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Olivier Merlin",
+          "role": "Trưởng nhóm Nước (DR CNRS)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Laurent Polidori",
+          "role": "Cựu giám đốc (đến 12/2020)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Yann Kerr",
+          "role": "Cựu giám đốc (2007–2015)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Jean-Philippe Gastellu-Etchegorry",
+          "role": "Cựu phó giám đốc (2011–2020)",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         },
+         {
+          "name": "Jordi Inglada",
+          "role": "Kỹ sư CNES, chuyên gia viễn thám",
+          "url": "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cesbio.cnrs.fr/author/jordi-inglada/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Danh bạ nhân sự CESBIO",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CESBIO",
+       "topics": "Danh bạ thành viên.",
+       "url": "https://www.cesbio.cnrs.fr/?p=1680",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ahmad Al Bitar",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Zacharie Barrou Dumont",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Nicole Claverie",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Mathieu Fauvel",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Guillaume Guébin",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Lara Hue",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Laurence Keppel",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Thierry Lamaze",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Julien Michel",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Nadia Ouaadi",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Cyrille Rioux",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Thomas Romuald",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Laura Sourp",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Hugo Trentesaux",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Juan Vinasco Salinas",
+          "role": "Chưa rõ — có tên trong danh bạ, không ghi chức vụ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Eric Anterrieu",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Jérémy Auclair",
+          "role": "Kỹ sư nghiên cứu IRD",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Frédéric Baup",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Youen Grusson",
+          "role": "Giảng viên (maître de conférences)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Gilles Boulet",
+          "role": "Phụ trách nhóm \"căng thẳng hệ sinh thái\" của sứ mệnh Pháp–Ấn TRISHNA; đại diện IRD tại Ấn Độ",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Jerome Colin",
+          "role": "Kỹ sư nghiên cứu, nhóm vật lý đo đạc",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Karin Dassas",
+          "role": "Kỹ sư nghiên cứu (tin học khoa học)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Richard Faucheron",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Mariam Ibrahim",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Sylvain Ferrant",
+          "role": "Nhà nghiên cứu IRD (CRCN)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Simon Gascoin",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Jean Philippe Gastellu-Etchegorry",
+          "role": "Giáo sư",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Jordan Guilleux",
+          "role": "Kỹ sư CNRS",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Olivier Hagolle",
+          "role": "Kỹ sư CNES – nhà nghiên cứu tại CESBIO; phụ trách nhóm \"Sứ mệnh không gian\"",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Nicolas Lauret",
+          "role": "Trưởng dự án tin học mô hình DART",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Michel Le Page",
+          "role": "Kỹ sư IRD",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Sylvain Mangiarotti",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Arnaud Mialon",
+          "role": "Kỹ sư nghiên cứu CNRS",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Nemesio Rodriguez-Fernandez",
+          "role": "Kỹ sư nghiên cứu CNRS",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Vincent Rivalland",
+          "role": "Kỹ sư nghiên cứu, trưởng dự án",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Jean-Louis Roujean",
+          "role": "Giám đốc nghiên cứu CNRS",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Vincent Simonneaux",
+          "role": "Kỹ sư nghiên cứu IRD; điều phối hoạt động ở phía Nam (SudMed)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Tiphaine Tallec",
+          "role": "Phó nhà vật lý (CNAP)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Vincent Thierion",
+          "role": "Kỹ sư nghiên cứu INRAE (ban ECODIV)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Guillaume Thirel",
+          "role": "Đầu mối Bình đẳng của CESBIO",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Silvia Valero",
+          "role": "Nhà nghiên cứu IRD (CPJ)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Yingjie Wang",
+          "role": "Phó giáo sư (maître de conférences)",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Bartosz M. Zawilski",
+          "role": "Kỹ sư nghiên cứu",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         },
+         {
+          "name": "Mehrez Zribi",
+          "role": "Giám đốc Đài quan sát Midi-Pyrénées (OMP); giám đốc nghiên cứu CNRS",
+          "url": "https://www.cesbio.cnrs.fr/?p=1680"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cesbio.cnrs.fr/?p=1680"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CNES — Centre national d'études spatiales (Observation de la Terre)",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ Pháp (khoảng 2.369 nhân viên ở 4 trung tâm, 2024): chương trình quan sát Trái Đất (Trishna, SPOT, Copernicus), Campus dữ liệu; uỷ ban khoa học TOSCA tư vấn chiến lược quan sát Trái Đất.",
+     "url": "https://cnes.fr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://cnes.fr",
+     "scopeNote": "Theo báo cáo thường niên 2024–2025, tạp chí CNESMAG và trang cá nhân CNES.",
+     "units": [
+      {
+       "name": "Lãnh đạo và quan sát Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CNES",
+       "topics": "Ban điều hành; tiểu ban Nghiên cứu và Quan sát Trái Đất; Campus dữ liệu.",
+       "url": "https://cnes.fr",
+       "researchers": {
+        "people": [
+         {
+          "name": "François Jacq",
+          "role": "Chủ tịch – Tổng giám đốc (bổ nhiệm 15/04/2026)",
+          "url": "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+         },
+         {
+          "name": "Lionel Suchet",
+          "role": "Tổng giám đốc uỷ quyền (Directeur Général Délégué)",
+          "url": "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+         },
+         {
+          "name": "Philippe Kubik",
+          "role": "Giám đốc Kỹ thuật và Số (từ 09/2026)",
+          "url": "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+         },
+         {
+          "name": "Selma Cherchali",
+          "role": "Trưởng tiểu ban Nghiên cứu và Quan sát Trái Đất (sous-directrice, CNESMAG 2025)",
+          "url": "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+         },
+         {
+          "name": "Céline Tison",
+          "role": "Phó trưởng tiểu ban Campus dữ liệu (sous-directrice adjointe); chuyên gia radar",
+          "url": "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+         },
+         {
+          "name": "Jean-Marc Delvit",
+          "role": "Trưởng tiểu ban Đổi mới và Connect (sous-directeur); chuyên gia chất lượng ảnh quan sát Trái Đất",
+          "url": "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "FRA",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

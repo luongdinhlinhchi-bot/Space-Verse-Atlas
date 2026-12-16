@@ -1,0 +1,38 @@
+@city warszawa | Warszawa | 21.01, 52.23
+
+@inst Uniwersytet Warszawski — Katedra Geoinformatyki, Kartografii i Teledetekcji
+city: warszawa
+type: university
+url: https://geoinformatics.uw.edu.pl
+research: Bộ môn Thông tin địa lý, Bản đồ và Viễn thám (Khoa Địa lý và Nghiên cứu Vùng; truyền thống từ 1950): hiệu chuẩn và kiểm chứng ảnh hàng không và vệ tinh, thuật toán xử lý số, giám sát môi trường.
+coverage: partial
+structure: 
+structureUrl: https://geoinformatics.uw.edu.pl
+scope: Theo trang bộ môn và tin về luận văn (2023).
+
+#unit Giảng viên
+kind: Nhóm nghiên cứu
+parent: Uniwersytet Warszawski
+topics: Viễn thám và học máy cho giám sát thảm thực vật.
+url: https://geoinformatics.uw.edu.pl
+src: https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-58d6f573-61f2-439b-ae20-60e1c1f3d684/c/oledzki_raport_53_2015.pdf
+p: Bogdan Zagajewski | Dr hab., giáo sư UW; người hướng dẫn luận án viễn thám | https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-58d6f573-61f2-439b-ae20-60e1c1f3d684/c/oledzki_raport_53_2015.pdf
+p: Urszula Somorowska | Dr hab., giáo sư UW; đồng hướng dẫn luận văn | https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-58d6f573-61f2-439b-ae20-60e1c1f3d684/c/oledzki_raport_53_2015.pdf
+
+@inst Centrum Badań Kosmicznych PAN — Zakład Teledetekcji
+city: warszawa
+type: institute
+url: https://www.cbk.waw.pl
+research: Ban Viễn thám của Trung tâm Nghiên cứu Vũ trụ (Viện Hàn lâm Khoa học Ba Lan): các nhóm thu nhận, phân tích và trực quan hoá dữ liệu quan sát; trạm mặt đất thu ảnh NOAA; tham gia dự án Sat4Envi.
+coverage: limited
+structure: 
+structureUrl: https://www.cbk.waw.pl
+scope: Theo bài giới thiệu của ban Viễn thám; nguồn tìm được không ghi trưởng ban.
+
+#unit Ban Viễn thám
+kind: Nhóm nghiên cứu
+parent: Centrum Badań Kosmicznych
+topics: Thu nhận dữ liệu quan sát (nhóm ZPDO), phân tích dữ liệu (ZADO), chia sẻ và trực quan dữ liệu không gian.
+url: https://kbkis.pan.pl/images/Documents/Prezentacja%20Zakadu%20Teledetekcji.pdf
+src: https://kbkis.pan.pl/images/Documents/Prezentacja%20Zakadu%20Teledetekcji.pdf
+p: Paweł Czapski | Chưa rõ — tác giả ảnh trong bài giới thiệu ban Viễn thám | https://kbkis.pan.pl/images/Documents/Prezentacja%20Zakadu%20Teledetekcji.pdf

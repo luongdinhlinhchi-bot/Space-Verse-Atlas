@@ -1,0 +1,65 @@
+{
+ "cities": [
+  {
+   "id": "brno",
+   "city": "Brno",
+   "coordinates": [
+    16.61,
+    49.2
+   ],
+   "institutions": [
+    {
+     "name": "CzechGlobe — Global Change Research Institute CAS",
+     "type": "institute",
+     "research": "Viện Nghiên cứu Biến đổi Toàn cầu (Viện Hàn lâm Khoa học Séc): ban Viễn thám dùng quang phổ ảnh, quét laser và quét nhiệt; Phòng thí nghiệm bay hệ thống chụp ảnh (CASI-1500); ứng dụng rừng, nông nghiệp, đô thị.",
+     "url": "https://www.czechglobe.cz/en/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.czechglobe.cz/en/",
+     "scopeNote": "Theo bài trình bày của CzechGlobe (2022) và hồ sơ công khai.",
+     "units": [
+      {
+       "name": "Ban Viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CzechGlobe",
+       "topics": "Đội viễn thám và đội hoạt động trên không; bản đồ đặc tính cây trồng từ Sentinel-2; mô hình 3D rừng từ đám mây điểm.",
+       "url": "https://stream.avcr.cz/vesmir-pro-lidstvo/Colloquium/Remote-sensing-at-CzechGlobe.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Petr Lukeš",
+          "role": "Nhà khoa học, ban Viễn thám",
+          "url": "https://is.muni.cz/el/fi/jaro2022/PV273/um/2022-03-09_Homolova_Lucie.pdf?lang=cs"
+         },
+         {
+          "name": "Lucie Homolová",
+          "role": "Chưa rõ — thuộc ban Viễn thám; trình bày về viễn thám rừng (2022)",
+          "url": "https://is.muni.cz/el/fi/jaro2022/PV273/um/2022-03-09_Homolova_Lucie.pdf?lang=cs"
+         },
+         {
+          "name": "Jan Novotný",
+          "role": "Chưa rõ — thuộc ban Viễn thám (hồ sơ EUFAR)",
+          "url": "https://is.muni.cz/el/fi/jaro2022/PV273/um/2022-03-09_Homolova_Lucie.pdf?lang=cs"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://is.muni.cz/el/fi/jaro2022/PV273/um/2022-03-09_Homolova_Lucie.pdf?lang=cs"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CZE",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

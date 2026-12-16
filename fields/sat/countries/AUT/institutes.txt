@@ -6,52 +6,215 @@ city: graz
 type: university
 url: https://www.tugraz.at
 research: Truyền thông vệ tinh, vệ tinh nano (TUGSAT/BRITE, PRETTY).
-coverage: leaders
+coverage: full
 structure: 
 structureUrl: https://www.tugraz.at
-scope: Mới có viện trưởng theo trang Team (12/2026).
+scope: Theo trang Team của viện (12/2026) và tin của TU Graz (2019–2024).
 
 #unit Ban lãnh đạo viện (IKS)
+kind: Nhóm nghiên cứu
 parent: Technische Universität Graz
 topics: Vệ tinh nano BRITE-Austria (TUGSAT-1), OPS-SAT, PRETTY; truyền thông vệ tinh, kỹ thuật vi sóng, vận hành sứ mệnh.
 url: https://www.tugraz.at/institute/iks/institut/team
 src: https://tugraz.at/institute/iks/institut/team/klaus-witrisal
-pp: Giáo sư; viện trưởng | Klaus Witrisal
+p: Klaus Witrisal | Giáo sư; viện trưởng | https://tugraz.at/institute/iks/institut/team/klaus-witrisal
+
+#unit Nhóm vệ tinh
+kind: Nhóm nghiên cứu
+parent: Technische Universität Graz
+topics: Phát triển nano-vệ tinh: OPS-SAT (phòng thí nghiệm bay của ESA, phóng 2019) và OPS-SAT PRETTY.
+url: https://www.tugraz.at
+src: https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0
+p: Otto Koudelka | Trưởng viện (theo tin 2019); trưởng dự án phát triển OPS-SAT | https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0
+p: Manuela Wenger | Quản lý dự án OPS-SAT PRETTY | https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0
+p: Andreas Hörmer | Thành viên nhóm dự án PRETTY | https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0
+p: Maximilian Henkel | Thành viên nhóm dự án PRETTY | https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0
+p: Robert Finsterbusch | Nhà nghiên cứu | https://www.tugraz.at/en/news/article/meine-arbeit-fliegt-im-all0
+
+#unit Đội ngũ viện IKS
+kind: Nhóm nghiên cứu
+parent: Technische Universität Graz
+topics: Truyền thông vô tuyến và vệ tinh, định vị vô tuyến, kỹ thuật vi sóng.
+url: https://www.tugraz.at/institute/iks/institut/team
+src: https://www.tugraz.at/institute/iks/institut/team
+p: Carola Pauser-Greistorfer | Thư ký viện | https://www.tugraz.at/institute/iks/institut/team
+p: Marika Scheer | Thư ký viện | https://www.tugraz.at/institute/iks/institut/team
+p: Franz Teschl | Phó giáo sư (associate professor) | https://www.tugraz.at/institute/iks/institut/team
+p: Patrick Christoph Hödl | Trợ lý đại học (university assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Erik Leitinger | Trợ lý đại học (university assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Jakob Möderl | Trợ lý đại học (university assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Lukas D'Angelo | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Benjamin Deutschmann | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Peter Schrotter | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Cornelia Tieber-Hubmann | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Hong Zhu | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
+p: Andreas Merdonig | Nhân viên hợp đồng | https://www.tugraz.at/institute/iks/institut/team
+p: Christoph Amtmann | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: David Fischer | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Werner Gryksa | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Werner Magnes | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Stefan Oschkera | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Evgeny Panov | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
 
 @inst ÖAW — Space Research Institute (IWF)
 city: graz
 type: institute
 url: https://www.oeaw.ac.at/iwf
 research: Chế tạo từ kế và máy tính bay cho vệ tinh, đo laser vệ tinh.
-coverage: leaders
+coverage: full
 structure: 
 structureUrl: https://www.oeaw.ac.at/iwf
-scope: Theo thông cáo bổ nhiệm và trang ảnh sự kiện của viện; viện có khoảng 100 người, trang Team chưa lấy.
+scope: Theo danh sách nhân sự trong báo cáo thường niên 2023 của IWF và các trang nhóm (vai trò lấy từ trang nhóm khi có).
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: ÖAW
 topics: Thiết bị bay (từ kế cho BepiColombo, SMILE), plasma không gian, khí quyển hành tinh và ngoại hành tinh, trạm đo khoảng cách laser vệ tinh Lustbühel.
 url: https://www.oeaw.ac.at/en/iwf/institute/this-is-us
-src: https://oeaw.ac.at/news/christiane-helling-is-to-lead-space-research-at-the-oeaw
 src: https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space
-pp: Giám đốc viện; giáo sư (TU Graz) | Christiane Helling
-xx: Giám đốc danh dự (nghỉ hưu) | Wolfgang Baumjohann
+p: Christiane Helling | Giám đốc viện; giáo sư (TU Graz) | https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space
+x: Wolfgang Baumjohann | Giám đốc danh dự (nghỉ hưu) | https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space
+
+#unit Nhà nghiên cứu
+kind: Nhóm nghiên cứu
+parent: ÖAW
+topics: Viện Nghiên cứu Vũ trụ (khoảng 100 người, 8 trưởng nhóm); trạm đo laser vệ tinh tại Lustbühel.
+url: https://www.oeaw.ac.at/iwf
+src: https://www.oeaw.ac.at/en/iwf/institute/this-is-us
+
+#unit Nhân sự IWF
+kind: Nhóm nghiên cứu
+parent: ÖAW
+topics: Khoảng 100 nhân viên: từ kế vũ trụ, máy tính trên tàu, đo khoảng cách laser tới vệ tinh và rác vũ trụ, plasma không gian, khí quyển hành tinh và ngoại hành tinh.
+url: https://www.oeaw.ac.at/en/iwf/institute/this-is-us
+src: https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Martín A. Agú | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Nanna Bach-Møller | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Thorsten Balduin | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Nidhi R. Bangera | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Gerhard Berghofer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Bruno P. Besser | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Alexander-Pieter Betzler | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Andrea Bonfanti | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Mohammed Y. Boudjada | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Beatriz Campos Estrada | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Ludmila Carone | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Magda Delva | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Peter Fabian | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Daniel Fauland | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Barbara Flock | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Gerhard Fremuth | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Franz Gabalier | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Franz Giner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Gabriel Giono | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Christian Graf | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Alexander J. Gratzer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Claudia Grill | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Johann Hasiba | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Eduard Höck | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Karl Hofmann | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Doris Hradecky | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Irmgard Jernej | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Harald Jeszenszky | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Kundan V. Kadam | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Günter Kargl | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Till F. Käufer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Maxim L. Khodachenko | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Sven Kiefer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Franz Koidl | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Andreas F. Krenn | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Daria Kubyshkina | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Christoph Kürbisch | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Gunter Laky | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Helena Lecoq Molinos | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Mario Leichtfried | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Constant M. F. Lentz | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Maurice Lentz | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: David A. Lewis | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Wolfgang Macher | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Cosima Muck | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Yasuhito Narita | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Sonja Neukirchner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Harald Ottacher | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Martin Pitterle | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Amit Reza | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Owen W. Roberts | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Dominic B. S. Samra | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Maximilian Scherzer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Sebastian Schneider | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Manfred Stachel | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Michael Steinberger | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Raphael Steinhöfler | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Manfred B. Steller | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Reinhard Stieninger | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Elena Suslina | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Ruth-Sophie Taubner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Jorge L. Tonfat Seclen | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Nadine M. Trummer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Aris Valavanoglou | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Sierk van Terwisga | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Ali Varsani | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Robert Wallner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Peiyuan Wang | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Fabian Weichbold | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Josef Wilfinger | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Peter Woitke | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Stephan Zivithal | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Sreejith Aickara Gopinathan | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Hans U. Eichelberger | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: David Fischer | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Hyangpyo Kim | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Evgeny Panov | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Luis F. Preisser Renteria | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Daniel Schmid | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Adriana Settino | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Cyril Laurent Simon Wedlund | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Martin Volwerk | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Zoltan Vörös | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Seiji Zenitani | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Tie-Long Zhang | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Patricio Ernesto Cubillos Vallejos | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Kevin-Alexander Blasl | Nghiên cứu sinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Martin Hosner | Nghiên cứu sinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Daniel Teubenbacher | Nghiên cứu sinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Luca Fossati | Phó giám đốc; trưởng nhóm Đặc trưng và Tiến hoá Ngoại hành tinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Helmut Lammer | Trưởng nhóm Vật lý Hành tinh trong Hệ Mặt Trời | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Werner Magnes | Trưởng nhóm Từ kế vũ trụ (từ 2002); nguyên phó giám đốc (2015–2022) | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Rumi Nakamura | Trưởng nhóm Vật lý Plasma Không gian | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Ute Nischelwitzer-Fennes | CNTT | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Alexandra Scherr | Quan hệ công chúng | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Michael Steindorfer | Trưởng nhóm (tạm quyền, từ 2022) Đo khoảng cách laser vệ tinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Elvira Tschachler | Hành chính | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
+p: Wolfgang G. Voller | CNTT; phó chủ tịch thứ nhất hội đồng người lao động | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
 
 @inst Technische Universität Wien — Department of Geodesy and Geoinformation (Remote Sensing)
 city: wien
 type: university
 url: https://www.geo.tuwien.ac.at
 research: Viễn thám vệ tinh (radar, độ ẩm đất), trắc địa vệ tinh.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://www.geo.tuwien.ac.at
-scope: Theo trang giáo sư mới và tin của khoa (2024); chưa có trưởng đơn vị Viễn thám E120-01.
+scope: Theo tin tuyển dụng, tiểu sử và danh mục công bố của TU Wien; tên chỉ có chữ cái đầu được giữ nguyên như nguồn.
 
 #unit Viễn thám khí hậu–môi trường và trắc địa quang học
+kind: Nhóm nghiên cứu
 parent: Technische Universität Wien
 topics: Radar vệ tinh theo dõi độ ẩm đất và thảm thực vật toàn cầu, viễn thám khí hậu–môi trường, LiDAR và đo sâu quang học.
 url: https://austria-in-space.at/en/organisations/tuwienremotesensing.php
-src: https://www.tuwien.at/en/tu-wien/organisation/central-divisions/professorships-at-tu-wien/new-professors-since-2019/new-professors-by-alphabetical-order/d/univprof-wouter-arnoud-dorigo-msc
 src: https://www.tuwien.at/en/mg/geo/news/5
-pp: Giáo sư Viễn thám khí hậu và môi trường; trưởng nhóm CLIMERS | Wouter Dorigo
-pp: Giáo sư Đo sâu quang học (từ 04/2024) | Gottfried Mandlburger
+p: Wouter Dorigo | Giáo sư Viễn thám khí hậu và môi trường; trưởng nhóm CLIMERS | https://www.tuwien.at/en/mg/geo/news/5
+p: Gottfried Mandlburger | Giáo sư Đo sâu quang học (từ 04/2024) | https://www.tuwien.at/en/mg/geo/news/5
+
+#unit Đơn vị Viễn thám và nhóm liên quan
+kind: Nhóm nghiên cứu
+parent: Technische Universität Wien
+topics: Đơn vị nghiên cứu Viễn thám (khoảng 20 người): viễn thám vi sóng, độ ẩm đất toàn cầu từ radar vệ tinh (Sentinel-1, ASCAT), dịch vụ giám sát lũ toàn cầu Sentinel-1.
+url: https://www.geo.tuwien.ac.at
+src: https://www.tuwien.at/en/mg/geo/ig/team
+p: Wolfgang Wagner | Giáo sư; trưởng Đơn vị Viễn thám; trưởng khoa Toán và Thông tin địa lý (từ 2020) | https://www.tuwien.at/en/mg/geo/ig/team
+p: M. Vreugdenhil | Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025) | https://www.tuwien.at/en/mg/geo/ig/team
+p: B. Bauer-Marschallinger | Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025) | https://www.tuwien.at/en/mg/geo/ig/team
+p: S. Hahn | Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025) | https://www.tuwien.at/en/mg/geo/ig/team
+p: C. Navacchi | Chưa rõ — đồng tác giả các bài viễn thám radar (2024–2025) | https://www.tuwien.at/en/mg/geo/ig/team
+p: Hans-Berndt Neuner | Giáo sư; trưởng Đơn vị Trắc địa công trình | https://www.tuwien.at/en/mg/geo/ig/team

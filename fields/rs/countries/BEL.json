@@ -1,0 +1,130 @@
+{
+ "cities": [
+  {
+   "id": "louvain",
+   "city": "Louvain-la-Neuve",
+   "coordinates": [
+    4.61,
+    50.67
+   ],
+   "institutions": [
+    {
+     "name": "UCLouvain — Earth and Life Institute, Geomatics lab",
+     "type": "university",
+     "research": "Phòng thí nghiệm Địa tin học (ELI-E): giám sát đất đai bằng viễn thám vệ tinh từ địa phương đến toàn cầu, bản đồ lớp phủ đất toàn cầu 1992–nay cho ESA (dùng bởi OECD, FAO), Sen2-Agri, SAR cho cây trồng và đất.",
+     "url": "https://www.uclouvain.be/en/research-institutes/eli",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uclouvain.be/en/research-institutes/eli",
+     "scopeNote": "Theo trang nhóm nghiên cứu và trang khoa học môi trường của ELI.",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UCLouvain",
+       "topics": "Viễn thám, địa tin học và thống kê môi trường; viễn thám trong thuỷ văn.",
+       "url": "https://www.uclouvain.be/en/research-institutes/eli/research-team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pierre Defourny",
+          "role": "Giáo sư (professeur ordinaire); trưởng phòng thí nghiệm Địa tin học",
+          "url": "https://uclouvain.be/en/node/63650"
+         },
+         {
+          "name": "François Jonard",
+          "role": "Giáo sư; viễn thám trong thuỷ văn",
+          "url": "https://uclouvain.be/en/node/63650"
+         },
+         {
+          "name": "Sébastien Lambot",
+          "role": "Giáo sư; địa vật lý thuỷ văn môi trường",
+          "url": "https://uclouvain.be/en/node/63650"
+         },
+         {
+          "name": "Julien Radoux",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://uclouvain.be/en/node/63650"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uclouvain.be/en/node/63650"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mol",
+   "city": "Mol",
+   "coordinates": [
+    5.12,
+    51.19
+   ],
+   "institutions": [
+    {
+     "name": "VITO — Remote Sensing",
+     "type": "institute",
+     "research": "Đơn vị Viễn thám của Viện Nghiên cứu Công nghệ Flanders (từ 1991, khoảng 100 nhà phát triển và nhà khoa học): thiết bị quan sát Trái Đất, xử lý ảnh, AI (nén dữ liệu CORSA), nền tảng Terrascope, ứng dụng nông nghiệp, đa dạng sinh học.",
+     "url": "https://remotesensing.vito.be",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://remotesensing.vito.be",
+     "scopeNote": "Theo các trang giới thiệu đối tác và hồ sơ công khai.",
+     "units": [
+      {
+       "name": "Nhân sự",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "VITO",
+       "topics": "Nhóm ứng dụng nông nghiệp, tài khoản vốn tự nhiên và đa dạng sinh học, xử lý trên vệ tinh.",
+       "url": "https://remotesensing.vito.be",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno Smets",
+          "role": "Trưởng nhóm Tài khoản vốn tự nhiên và Đa dạng sinh học",
+          "url": "https://due.esrin.esa.int/page_company11.php"
+         },
+         {
+          "name": "Jeroen Degerickx",
+          "role": "Tiến sĩ; nhóm Ứng dụng nông nghiệp",
+          "url": "https://due.esrin.esa.int/page_company11.php"
+         },
+         {
+          "name": "Els Knaeps",
+          "role": "Chưa rõ — đầu mối tài liệu giới thiệu VITO Remote Sensing",
+          "url": "https://due.esrin.esa.int/page_company11.php"
+         },
+         {
+          "name": "Dirk Van Speybroeck",
+          "role": "Cựu trưởng đơn vị TAP (Viễn thám và Quá trình quan sát Trái Đất), theo trang ESA DUE cũ",
+          "url": "https://due.esrin.esa.int/page_company11.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://due.esrin.esa.int/page_company11.php"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "BEL",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

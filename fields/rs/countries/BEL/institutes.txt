@@ -1,0 +1,44 @@
+@city louvain | Louvain-la-Neuve | 4.61, 50.67
+@city mol | Mol | 5.12, 51.19
+
+@inst UCLouvain — Earth and Life Institute, Geomatics lab
+city: louvain
+type: university
+url: https://www.uclouvain.be/en/research-institutes/eli
+research: Phòng thí nghiệm Địa tin học (ELI-E): giám sát đất đai bằng viễn thám vệ tinh từ địa phương đến toàn cầu, bản đồ lớp phủ đất toàn cầu 1992–nay cho ESA (dùng bởi OECD, FAO), Sen2-Agri, SAR cho cây trồng và đất.
+coverage: partial
+structure: 
+structureUrl: https://www.uclouvain.be/en/research-institutes/eli
+scope: Theo trang nhóm nghiên cứu và trang khoa học môi trường của ELI.
+
+#unit Giảng viên
+kind: Nhóm nghiên cứu
+parent: UCLouvain
+topics: Viễn thám, địa tin học và thống kê môi trường; viễn thám trong thuỷ văn.
+url: https://www.uclouvain.be/en/research-institutes/eli/research-team
+src: https://uclouvain.be/en/node/63650
+p: Pierre Defourny | Giáo sư (professeur ordinaire); trưởng phòng thí nghiệm Địa tin học | https://uclouvain.be/en/node/63650
+p: François Jonard | Giáo sư; viễn thám trong thuỷ văn | https://uclouvain.be/en/node/63650
+p: Sébastien Lambot | Giáo sư; địa vật lý thuỷ văn môi trường | https://uclouvain.be/en/node/63650
+p: Julien Radoux | Nghiên cứu sau tiến sĩ | https://uclouvain.be/en/node/63650
+
+@inst VITO — Remote Sensing
+city: mol
+type: institute
+url: https://remotesensing.vito.be
+research: Đơn vị Viễn thám của Viện Nghiên cứu Công nghệ Flanders (từ 1991, khoảng 100 nhà phát triển và nhà khoa học): thiết bị quan sát Trái Đất, xử lý ảnh, AI (nén dữ liệu CORSA), nền tảng Terrascope, ứng dụng nông nghiệp, đa dạng sinh học.
+coverage: partial
+structure: 
+structureUrl: https://remotesensing.vito.be
+scope: Theo các trang giới thiệu đối tác và hồ sơ công khai.
+
+#unit Nhân sự
+kind: Nhóm nghiên cứu
+parent: VITO
+topics: Nhóm ứng dụng nông nghiệp, tài khoản vốn tự nhiên và đa dạng sinh học, xử lý trên vệ tinh.
+url: https://remotesensing.vito.be
+src: https://due.esrin.esa.int/page_company11.php
+p: Bruno Smets | Trưởng nhóm Tài khoản vốn tự nhiên và Đa dạng sinh học | https://due.esrin.esa.int/page_company11.php
+p: Jeroen Degerickx | Tiến sĩ; nhóm Ứng dụng nông nghiệp | https://due.esrin.esa.int/page_company11.php
+p: Els Knaeps | Chưa rõ — đầu mối tài liệu giới thiệu VITO Remote Sensing | https://due.esrin.esa.int/page_company11.php
+p: Dirk Van Speybroeck | Cựu trưởng đơn vị TAP (Viễn thám và Quá trình quan sát Trái Đất), theo trang ESA DUE cũ | https://due.esrin.esa.int/page_company11.php

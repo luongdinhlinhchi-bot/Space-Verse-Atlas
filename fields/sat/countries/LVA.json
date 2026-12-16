@@ -13,10 +13,10 @@
      "type": "university",
      "research": "Kỹ thuật hàng không vũ trụ, vệ tinh nhỏ.",
      "url": "https://www.rtu.lv",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.rtu.lv",
-     "scopeNote": "Viện đã đổi tên thành Viện Hàng không, Kỹ thuật Vũ trụ và Giao thông; hai trang của RTU ghi hai người lãnh đạo khác nhau, nên ghi cả hai.",
+     "scopeNote": "Theo tin của RTU và cơ sở dữ liệu ORTUS.",
      "units": [
       {
        "name": "Ban lãnh đạo viện",
@@ -40,6 +40,68 @@
         "external": [],
         "sources": [
          "https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm hàng không vũ trụ và nghiên cứu vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Riga Technical",
+       "topics": "Hệ thống phóng pico- và nano-vệ tinh lên quỹ đạo thấp (đang phát triển); dự án Astro Pi; Viện Vật liệu và Kết cấu nghiên cứu kết cấu vệ tinh cho ESA.",
+       "url": "https://www.rtu.lv",
+       "researchers": {
+        "people": [
+         {
+          "name": "Viktors Gutakovskis",
+          "role": "Trợ lý giáo sư; trưởng nhóm hàng không vũ trụ (AKITI)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Sofija Pakalka",
+          "role": "Sinh viên năm 3, thành viên nhóm hàng không vũ trụ",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Didzis Špaks",
+          "role": "Sinh viên năm 3, thành viên nhóm hàng không vũ trụ",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Nikolajs Kuļešovs",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Sergey Kravchenko",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Vladimirs Šestakovs",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Dmitrijs Titovs",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Natalia Panova",
+          "role": "Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021)",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         },
+         {
+          "name": "Kaspars Kalniņš",
+          "role": "Nhà nghiên cứu chính, Viện Vật liệu và Kết cấu",
+          "url": "https://ims.rtu.lv/2017/01/?lang=en"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ims.rtu.lv/2017/01/?lang=en"
         ],
         "note": "",
         "checked": "2026-12-04"

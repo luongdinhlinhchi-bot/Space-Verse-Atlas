@@ -16,7 +16,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://uzay.tubitak.gov.tr",
-     "scopeNote": "Theo thông báo bổ nhiệm của TÜBİTAK UZAY; tên phó giám đốc hiện tại chưa tìm được đầy đủ.",
+     "scopeNote": "Theo trang ban điều hành TÜBİTAK UZAY; trang chỉ ghi họ của phó giám đốc kỹ thuật.",
      "units": [
       {
        "name": "Ban giám đốc viện",
@@ -39,6 +39,33 @@
         "note": "",
         "checked": "2026-12-04"
        }
+      },
+      {
+       "name": "Phó giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "TÜBİTAK Uzay",
+       "topics": "Viện Nghiên cứu Công nghệ Vũ trụ (Ankara, khuôn viên ODTÜ): vệ tinh BİLSAT, RASAT, GÖKTÜRK-2, İMECE, TÜRKSAT 6A; hạ tầng lắp ráp–tích hợp–thử nghiệm (AIT).",
+       "url": "https://uzay.tubitak.gov.tr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Avenoğlu",
+          "role": "Phó giám đốc kỹ thuật (từ 2024)",
+          "url": "https://uzay.tubitak.gov.tr/en/?p=5830"
+         },
+         {
+          "name": "Gökhan Bilgili",
+          "role": "Quyền phó giám đốc hành chính (từ 2022)",
+          "url": "https://uzay.tubitak.gov.tr/en/?p=5830"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uzay.tubitak.gov.tr/en/?p=5830"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
       }
      ],
      "networks": []
@@ -51,7 +78,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://tua.gov.tr",
-     "scopeNote": "Theo báo cáo hoạt động của TUA (02/2026).",
+     "scopeNote": "Theo quyết định bổ nhiệm trên Công báo, đưa tin 18/09/2026.",
      "units": [
       {
        "name": "Ban lãnh đạo",
@@ -70,6 +97,50 @@
         "external": [],
         "sources": [
          "https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Cựu lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Türkiye Uzay Ajansı",
+       "topics": "Cơ quan vũ trụ quốc gia (lập 13/12/2018): Chương trình Vũ trụ Quốc gia; chủ nhà IAC 2026 ở Antalya.",
+       "url": "https://tua.gov.tr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Serdar Hüseyin Yıldırım",
+          "role": "Chủ tịch đầu tiên",
+          "url": "https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dha.com.tr/gundem/tua-baskani-kirac-apsco-konsey-baskani-secildi-2773376"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Phó chủ tịch",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Türkiye Uzay",
+       "topics": "Phó chủ tịch cơ quan.",
+       "url": "https://tua.gov.tr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fatih Dulkan",
+          "role": "Phó chủ tịch (Başkan Yardımcısı, bổ nhiệm 09/2026)",
+          "url": "https://ntv.com.tr/turkiye/resmi-gazetede-yayimlandi-tuik-baskan-yardimcisi-degisti-1742321"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ntv.com.tr/turkiye/resmi-gazetede-yayimlandi-tuik-baskan-yardimcisi-degisti-1742321"
         ],
         "note": "",
         "checked": "2026-12-04"
@@ -93,10 +164,10 @@
      "type": "university",
      "research": "Vệ tinh nano (ITUpSAT, BeEagleSat), thử nghiệm vũ trụ.",
      "url": "https://www.itu.edu.tr",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.itu.edu.tr",
-     "scopeNote": "Theo trang giới thiệu phòng thí nghiệm (2026).",
+     "scopeNote": "Theo trang nhóm công tác (không ghi năm) và trang USTTL.",
      "units": [
       {
        "name": "Ban lãnh đạo USTTL",
@@ -115,6 +186,118 @@
         "external": [],
         "sources": [
          "https://akademi.itu.edu.tr/en/aslanr/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm công tác Nano-vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "İstanbul Teknik",
+       "topics": "Phát triển CubeSat: ITUpSAT1 (CubeSat đầu tiên của Thổ Nhĩ Kỳ, 2009), TÜRKSAT 3USAT, BEEAGLESAT, HAVELSAT, UBAKUSAT, ASELSAT; dự án 6U RAFS với TÜBİTAK và TUA; phòng sạch và buồng chân không nhiệt.",
+       "url": "https://www.itu.edu.tr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cuma Yarım",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "T. Berat Karyot",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Murat Şimşek",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Ahmet Sofyalı",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "M. Ertan Ümit",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Sibel Türkoğlu",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Kenan Yüce Şanlıtürk",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Okşan Çetiner Yıldırım",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "İdil Fenercioğlu",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "K. Bülent Yüceil",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Filiz Sunar",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Bülent Yağcı",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Ayşe Gül Güngör",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Vedat Ziya Doğan",
+          "role": "Nhà nghiên cứu, Nhóm công tác Nano-vệ tinh",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Boğaç Karabulut",
+          "role": "Cựu nhân sự USTTL",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Şevket Uludağ",
+          "role": "Cựu nhân sự USTTL",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Eser Gül",
+          "role": "Cựu nhân sự USTTL",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "Egemen Çatal",
+          "role": "Cựu nhân sự USTTL",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         },
+         {
+          "name": "İlayda Dikmen",
+          "role": "Cựu nhân sự USTTL",
+          "url": "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uzay.itu.edu.tr/en/research/laboratories/space-systems-design-and-test-laboratory"
         ],
         "note": "",
         "checked": "2026-12-04"

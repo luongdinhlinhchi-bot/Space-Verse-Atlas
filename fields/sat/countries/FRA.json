@@ -1,6 +1,131 @@
 {
  "cities": [
   {
+   "id": "orsay",
+   "city": "Orsay",
+   "coordinates": [
+    2.17,
+    48.7
+   ],
+   "institutions": [
+    {
+     "name": "Institut d'Astrophysique Spatiale (IAS)",
+     "type": "institute",
+     "research": "Phòng thí nghiệm nghiên cứu vũ trụ: thiết kế, phát triển, tích hợp, hiệu chuẩn, vận hành và khai thác thiết bị bay; có trạm hiệu chuẩn.",
+     "url": "https://www.ias.universite-paris-saclay.fr",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ias.universite-paris-saclay.fr",
+     "scopeNote": "Theo trang tổ chức của IAS (12/2026): ban giám đốc, trưởng các nhóm khoa học và trưởng các phòng kỹ thuật. Viện có khoảng 135–140 người.",
+     "units": [
+      {
+       "name": "Ban giám đốc, trưởng nhóm và trưởng phòng kỹ thuật",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institut d'Astrophysique Spatiale",
+       "topics": "Năm nhóm khoa học (hoá thiên văn, môi trường liên sao, vũ trụ học, Hệ Mặt Trời và hệ hành tinh, vật lý Mặt Trời và sao) cùng các phòng điện tử, CNTT, thiết bị, cơ – nhiệt – đông lạnh, quang học và trạm hiệu chuẩn.",
+       "url": "https://www.ias.universite-paris-saclay.fr/en/organisation-ias/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Frédéric Auchère",
+          "role": "Giám đốc",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Rosario Brunetto",
+          "role": "Phó giám đốc",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Bruno Maffei",
+          "role": "Phó giám đốc",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Anne Philippon",
+          "role": "Giám đốc kỹ thuật",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Yara Hodroj",
+          "role": "Tổng thư ký; trưởng các dịch vụ chung",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Zahia Djouadi",
+          "role": "Trưởng nhóm Hoá thiên văn và Nguồn gốc",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Emilie Habart",
+          "role": "Trưởng nhóm Vật lý thiên văn môi trường liên sao",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Adélie Gorce",
+          "role": "Đồng trưởng nhóm Vũ trụ học",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Laura Salvati",
+          "role": "Đồng trưởng nhóm Vũ trụ học",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Mathieu Vincendon",
+          "role": "Trưởng nhóm Vật lý Hệ Mặt Trời và hệ hành tinh",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Eric Buchlin",
+          "role": "Trưởng nhóm Vật lý Mặt Trời và sao",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Véronique Hervier",
+          "role": "Trưởng phòng Điện tử",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Loïc Maurin",
+          "role": "Trưởng phòng CNTT; quản lý nền tảng IDOC",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Jean-Christophe Leclec’h",
+          "role": "Trưởng phòng Thiết bị",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Antoine Arondel",
+          "role": "Trưởng phòng Cơ khí, Nhiệt và Đông lạnh",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Benoît Lecomte",
+          "role": "Trưởng phòng Quang học",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         },
+         {
+          "name": "Mathieu Condamin",
+          "role": "Quản lý trạm hiệu chuẩn",
+          "url": "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "toulouse",
    "city": "Toulouse",
    "coordinates": [
@@ -238,10 +363,10 @@
      "type": "university",
      "research": "Vệ tinh nano sinh viên (IonSat), động cơ đẩy plasma.",
      "url": "https://www.polytechnique.edu",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.polytechnique.edu",
-     "scopeNote": "Theo đề xuất thực tập của CSEP (2024).",
+     "scopeNote": "Theo đề xuất thực tập của CSEP (2024) và sơ đồ tổ chức LPP (07/2025); sơ đồ chỉ ghi chữ cái đầu của tên, giữ nguyên như nguồn.",
      "units": [
       {
        "name": "Centre Spatial de l’École polytechnique (CSEP)",
@@ -274,6 +399,240 @@
         "note": "",
         "checked": "2026-12-04"
        }
+      },
+      {
+       "name": "LPP — ban lãnh đạo và nhóm Plasma Vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "École polytechnique",
+       "topics": "Plasma vũ trụ: sóng và hạt, thiết bị đo trên tàu vũ trụ và phân đoạn mặt đất.",
+       "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. Bourdon",
+          "role": "Giám đốc LPP",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "F. Sahraoui",
+          "role": "Phó giám đốc LPP; phụ trách EUR PLASMAScience",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "O. Le Contel",
+          "role": "Đồng lãnh đạo nhóm Plasma Vũ trụ",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "A. Retino",
+          "role": "Đồng lãnh đạo nhóm Plasma Vũ trụ",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "S. Aizawa",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "G. Aulanier",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "N. Aunai",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "M. Berthomier",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "T. Chust",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "A. Chuvatin",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "S. Galtier",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "L. Hadid",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "C. Krafft",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "S. Masson",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "L. Rezeau",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "P. Savoini",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "R. Smets",
+          "role": "Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "D. Alison",
+          "role": "Kỹ sư điện tử (nhóm \"Sóng\")",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "F. Mehrez",
+          "role": "Kỹ sư vi điện tử (nhóm \"Sóng\")",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "L. Mirioni",
+          "role": "Kỹ sư phân đoạn mặt đất (nhóm \"Sóng\"); đồng lãnh đạo nhóm Plasma Vũ trụ",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Y. Alata",
+          "role": "Kỹ sư thiết bị (nhóm \"Hạt\")",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "F. Leblanc",
+          "role": "Kỹ sư điện tử (nhóm \"Hạt\"); đồng lãnh đạo nhóm Plasma Vũ trụ",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "J-D. Techer",
+          "role": "Kỹ sư vi điện tử (nhóm \"Hạt\")",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "G. Belmont",
+          "role": "Nhà nghiên cứu danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "P. Canu",
+          "role": "Nhà nghiên cứu danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "G. Chanteur",
+          "role": "Nhà nghiên cứu danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "D. Delcourt",
+          "role": "Nhà nghiên cứu danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "R. Grappin",
+          "role": "Nhà nghiên cứu danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "D. Fontaine",
+          "role": "Nhà nghiên cứu danh dự (émérite)",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Centre Spatial Étudiant và nhóm CNTT (theo sơ đồ LPP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "École polytechnique",
+       "topics": "Trung tâm Vũ trụ Sinh viên; phát triển phần mềm, hệ thống và mạng.",
+       "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "L. Bucciantini",
+          "role": "Giám đốc kỹ thuật Centre Spatial Étudiant",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "B. Bendaci",
+          "role": "Thành viên Centre Spatial Étudiant",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "A. Ghouli",
+          "role": "Thành viên Centre Spatial Étudiant",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "N. Lequette",
+          "role": "Thành viên Centre Spatial Étudiant",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "T. Colin",
+          "role": "Thành viên Centre Spatial Étudiant",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Nicolas Marsac",
+          "role": "Trưởng nhóm CNTT; hệ thống và mạng",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Alexis Jeandet",
+          "role": "Phát triển phần mềm",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Bruno Katra",
+          "role": "Phát triển phần mềm",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Rodrigue Piberne",
+          "role": "Phát triển phần mềm",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Philippe Auvray",
+          "role": "Hệ thống và mạng",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         },
+         {
+          "name": "Stéphane Ravenel",
+          "role": "Hệ thống và mạng",
+          "url": "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
       }
      ],
      "networks": []
@@ -293,10 +652,10 @@
      "type": "university",
      "research": "Thiết kế, chế tạo và vận hành vệ tinh nano (ROBUSTA).",
      "url": "https://csum.umontpellier.fr",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://csum.umontpellier.fr",
-     "scopeNote": "Theo trang nhóm Quỹ Van Allen (2026).",
+     "scopeNote": "Theo trang ESA (2012) và tài liệu của CSUM.",
      "units": [
       {
        "name": "Ban lãnh đạo CSUM",
@@ -325,6 +684,88 @@
         "note": "",
         "checked": "2026-12-04"
        }
+      },
+      {
+       "name": "Đội ROBUSTA",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Université de Montpellier",
+       "topics": "Đội khoảng 30 người; nền tảng CubeSat ROBUSTA 1U, 3U, 6U, 12U; ROBUSTA-3A (3U, bay chuyến đầu Ariane 6 ngày 09/07/2024, dữ liệu cho Météo France); trạm mặt đất UHF và băng S.",
+       "url": "https://csum.umontpellier.fr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Muriel Bernard",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Amable Blain",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Cyril Bonneau",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Nabil Boureghda",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Christelle Deneau",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Stéphanie Dhombres",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Adrien Doridan",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Gauthier Gibert",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Stéphanie Perez",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Thomas Balard",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Fabien Roig",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Victor Gasia",
+          "role": "Thành viên đội Robusta (theo ESA, 2012)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         },
+         {
+          "name": "Pablo Boizeau",
+          "role": "Chưa rõ — tác giả đề xuất thực tập ROBUSTA-3A (2022)",
+          "url": "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
       }
      ],
      "networks": []
@@ -347,7 +788,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.csug.fr",
-     "scopeNote": "Theo thông cáo thay đổi lãnh đạo (2021); chưa kiểm tra lại năm 2026.",
+     "scopeNote": "Monin làm giám đốc từ 01/07/2021, kế nhiệm Barthélemy (giám đốc từ 2015).",
      "units": [
       {
        "name": "Ban lãnh đạo CSUG",
@@ -371,6 +812,28 @@
         "external": [],
         "sources": [
          "https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Phụ trách đào tạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Université Grenoble Alpes",
+       "topics": "Trung tâm Vũ trụ Đại học Grenoble (lập 2015, UGA và Grenoble INP-UGA): AMICal Sat (cực quang, 09/2020–01/2025), ThingSat (2022), QlevEr-Sat; đào tạo \"học qua làm\".",
+       "url": "https://www.csug.fr",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erik Kerstel",
+          "role": "Phụ trách đào tạo chương trình Kỹ thuật hệ thống cho không gian",
+          "url": "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/program-ingenierie-systeme-appliquee-au-spatial-instrumentation-spatiale-et-donnees/.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/program-ingenierie-systeme-appliquee-au-spatial-instrumentation-spatiale-et-donnees/.pdf"
         ],
         "note": "",
         "checked": "2026-12-04"

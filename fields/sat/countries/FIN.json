@@ -13,10 +13,10 @@
      "type": "university",
      "research": "Vệ tinh nano (Aalto-1, Aalto-2, Foresail), hệ thống vũ trụ.",
      "url": "https://www.aalto.fi",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.aalto.fi",
-     "scopeNote": "Mới có trưởng nhóm theo trang nhóm và trang Spacecraft (12/2026); trang nhóm không có danh sách thành viên.",
+     "scopeNote": "Theo các trang tin và trang vệ tinh của Aalto.",
      "units": [
       {
        "name": "Space Technology group (Jaan Praks) và Spacecraft",
@@ -40,6 +40,66 @@
         "external": [],
         "sources": [
          "https://aalto.fi/spacecraft"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Đội vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aalto University",
+       "topics": "Phòng thí nghiệm Vệ tinh Aalto: Aalto-1, Suomi 100, Foresail-1/1p/2, Aalto-3.",
+       "url": "https://www.aalto.fi",
+       "researchers": {
+        "people": [],
+        "external": [
+         {
+          "name": "Minna Palmroth",
+          "role": "Giám đốc Trung tâm Xuất sắc (Đại học Helsinki)",
+          "url": "https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/space-research-and-applications"
+         }
+        ],
+        "sources": [
+         "https://www.aalto.fi/en/department-of-electronics-and-nanoengineering/space-research-and-applications"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhóm Vật lý Plasma Vũ trụ và Công nghệ Vũ trụ (Kallio)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Aalto University",
+       "topics": "Mô hình plasma vũ trụ (nền tảng HYB), vệ tinh Suomi 100, sứ mệnh Juice và Rosetta.",
+       "url": "https://space.aalto.fi/people.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leo Nyman",
+          "role": "Nghiên cứu sinh",
+          "url": "https://space.aalto.fi/contact.html"
+         },
+         {
+          "name": "Olli Knuuttila",
+          "role": "Nghiên cứu sinh",
+          "url": "https://space.aalto.fi/contact.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "Riku Järvinen",
+          "role": "Khách mời hiện tại — Viện Khí tượng Phần Lan",
+          "url": "https://space.aalto.fi/contact.html"
+         },
+         {
+          "name": "Petri Koskimaa",
+          "role": "Khách mời hiện tại — Viện Khí tượng Phần Lan",
+          "url": "https://space.aalto.fi/contact.html"
+         }
+        ],
+        "sources": [
+         "https://space.aalto.fi/contact.html"
         ],
         "note": "",
         "checked": "2026-12-04"
@@ -140,6 +200,301 @@
         "external": [],
         "sources": [
          "https://www.maanmittauslaitos.fi/en/node/18679"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Cơ cấu tổ chức",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Finnish Meteorological",
+       "topics": "Các nhóm Nghiên cứu hành tinh và công nghệ vũ trụ, Thời tiết không gian, Dự báo ngắn hạn; Trung tâm Vũ trụ Bắc Cực.",
+       "url": "https://space.fmi.fi/?p=230",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maria Genzer",
+          "role": "Trưởng nhóm Nghiên cứu hành tinh và công nghệ vũ trụ",
+          "url": "https://space.fmi.fi/?p=230"
+         },
+         {
+          "name": "Tiera Laitinen",
+          "role": "Trưởng nhóm Nghiên cứu thời tiết không gian",
+          "url": "https://space.fmi.fi/?p=230"
+         },
+         {
+          "name": "Timo Sukuvaara",
+          "role": "Trưởng nhóm Dự báo ngắn hạn và Thời tiết giao thông thông minh",
+          "url": "https://space.fmi.fi/?p=230"
+         },
+         {
+          "name": "Jyri Heilimo",
+          "role": "Trưởng đơn vị Trung tâm Vũ trụ Bắc Cực",
+          "url": "https://space.fmi.fi/?p=230"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.fmi.fi/?p=230"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Helsinki — Department of Physics, Space Physics",
+     "type": "university",
+     "research": "Vật lý plasma vũ trụ tính toán, thời tiết vũ trụ; điều phối các Trung tâm Xuất sắc của Phần Lan về không gian bền vững (FORESAIL) và khả năng chống chịu không gian.",
+     "url": "https://www.helsinki.fi",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.helsinki.fi",
+     "scopeNote": "Theo trang nhân sự của nhóm (trang không ghi ngày cập nhật; một người có tên cả ở mục hiện tại và mục cựu thành viên nên không nhập) và trang trưởng nhóm của hai Trung tâm Xuất sắc (12/2026).",
+     "units": [
+      {
+       "name": "Nhóm Vật lý Vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Helsinki",
+       "topics": "Mô phỏng plasma vũ trụ, gió Mặt Trời và thời tiết vũ trụ, từ quyển – tầng điện ly.",
+       "url": "https://blogs.helsinki.fi/spacephysics/?p=2",
+       "researchers": {
+        "people": [
+         {
+          "name": "Minna Palmroth",
+          "role": "Giáo sư (vật lý vũ trụ tính toán; kiêm nhiệm với Viện Khí tượng Phần Lan)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Emilia Kilpua",
+          "role": "Giáo sư",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Adnane Osmane",
+          "role": "Giảng viên (assistant professor)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Hannu Koskinen",
+          "role": "Giáo sư danh dự",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Lucile Turc",
+          "role": "Nghiên cứu viên Viện Hàn lâm Phần Lan (Academy Research Fellow)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Simon Good",
+          "role": "Nghiên cứu viên Viện Hàn lâm Phần Lan (Academy Research Fellow)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Eleanna Asvestari",
+          "role": "Nghiên cứu viên Viện Hàn lâm Phần Lan (Academy Research Fellow)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Jens Pomoell",
+          "role": "Nghiên cứu viên / giảng viên đại học",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Urs Ganse",
+          "role": "Nghiên cứu viên / giảng viên đại học",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Markus Battarbee",
+          "role": "Nghiên cứu viên / giảng viên đại học",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Sanni Hoilijoki",
+          "role": "Nghiên cứu viên / giảng viên đại học",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Maxime Grandin",
+          "role": "Nghiên cứu sau tiến sĩ (Academy Postdoc)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Yann Pfau-Kempf",
+          "role": "Nghiên cứu sau tiến sĩ (Academy Postdoc)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Ranadeep Sarkar",
+          "role": "Nghiên cứu sau tiến sĩ (Academy Postdoc)",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Giulia Cozzani",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Farhad Daei",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Konstantinos Horaites",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Daniel Price",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Fasil Tesema",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Ivan Zaitsev",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Markku Alho",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Abiyot Workayehu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Stephan Heinemann",
+          "role": "Nhà nghiên cứu thỉnh giảng",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Maxime Dubart",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Konstantinos Papadakis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Chaitanya Sishtla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Jonas Suni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Vertti Tarvus",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Andreas Wagner",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Juska Soljento",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Julia Ruohotie",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Mikko Savola",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Leo Kotipalo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Venla Koikkalainen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         },
+         {
+          "name": "Mayank Kumar",
+          "role": "Nghiên cứu sinh thỉnh giảng",
+          "url": "https://blogs.helsinki.fi/spacephysics/?p=2"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://blogs.helsinki.fi/spacephysics/?p=2"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Trưởng nhóm các Trung tâm Xuất sắc (FORESAIL / Space Resilience)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Helsinki",
+       "topics": "Trung tâm Xuất sắc về nghiên cứu không gian bền vững (nhóm Mô hình, Quan sát, Nền tảng, Thiết bị, Động cơ đẩy) và Trung tâm Xuất sắc về khả năng chống chịu không gian.",
+       "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-research-of-sustainable-space/people-teams",
+       "researchers": {
+        "people": [
+         {
+          "name": "Minna Palmroth",
+          "role": "Giám đốc hai Trung tâm Xuất sắc; trưởng nhóm Mô hình / Từ quyển – tầng điện ly",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         },
+         {
+          "name": "Emilia Kilpua",
+          "role": "Trưởng nhóm Quan sát / Mặt Trời – gió Mặt Trời",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         }
+        ],
+        "external": [
+         {
+          "name": "Rami Vainio",
+          "role": "Phó giám đốc Trung tâm (FORESAIL); trưởng nhóm Thiết bị / Điều kiện quỹ đạo — Đại học Turku",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         },
+         {
+          "name": "Jaan Praks",
+          "role": "Trưởng nhóm Nền tảng / Công nghệ vũ trụ — Đại học Aalto",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         },
+         {
+          "name": "Pekka Janhunen",
+          "role": "Quản lý nghiên cứu; trưởng nhóm Động cơ đẩy — Viện Khí tượng Phần Lan",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         },
+         {
+          "name": "Anita Aikio",
+          "role": "Phó giám đốc Trung tâm Space Resilience; trưởng nhóm Tầng điện ly – nhiệt quyển — Đại học Oulu",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         },
+         {
+          "name": "Liisa Juusola",
+          "role": "Trưởng nhóm Tầng điện ly – mặt đất — Viện Khí tượng Phần Lan",
+          "url": "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
+         }
+        ],
+        "sources": [
+         "https://www.helsinki.fi/en/researchgroups/finnish-centre-of-excellence-in-space-resilience/people"
         ],
         "note": "",
         "checked": "2026-12-04"

@@ -1,0 +1,45 @@
+@city riga | Riga | 24.11, 56.95
+@city priekuli | Priekuļi (gần Cēsis) | 25.36, 57.31
+
+@inst Institute of Electronics and Computer Science (EDI) — Remote Sensing & Image Processing group (REMSENS)
+city: riga
+type: institute
+url: https://www.edi.lv
+research: Nhóm Viễn thám và Xử lý ảnh: phân loại loài cây bằng lidar và đa phổ, giám sát sử dụng đất bằng hợp nhất dữ liệu vệ tinh (dự án ESA DynLand), ước tính trữ lượng rừng từ vệ tinh (WoodStock).
+coverage: limited
+structure: 
+structureUrl: https://www.edi.lv
+scope: Theo tài liệu giới thiệu nhóm (2021).
+
+#unit Nhóm REMSENS
+kind: Nhóm nghiên cứu
+parent: Institute of Electronics
+topics: Lidar, siêu phổ, hợp nhất dữ liệu vệ tinh, rừng.
+url: http://remsens.edi.lv/
+src: https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf
+p: Ints Mednieks | Người liên hệ của nhóm (2021) | https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf
+p: R. Dinuls | Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012) | https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf
+p: G. Erins | Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012) | https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf
+p: A. Lorencs | Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012) | https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf
+p: J. Sinica-Sinavskis | Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012) | https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf
+
+@inst Institute for Environmental Solutions (IES / Vides risinājumu institūts)
+city: priekuli
+type: institute
+url: https://vri.lv
+research: Viện nghiên cứu phi lợi nhuận (lập 2008) đặt tại sân bay gần Cēsis: phòng thí nghiệm viễn thám siêu phổ trên máy bay ARSENAL (lidar, siêu phổ), mô phỏng dữ liệu vệ tinh Sentinel cho ESA, bản đồ đất than bùn và đồng cỏ từ Sentinel-1/2.
+coverage: partial
+structure: 
+structureUrl: https://vri.lv
+scope: Theo danh bạ Latvia Space, EUFAR và các báo cáo dự án.
+
+#unit Nhóm viễn thám
+kind: Nhóm nghiên cứu
+parent: Institute for Environmental Solutions
+topics: Viễn thám trên máy bay, Sentinel-1/2, đất than bùn, đồng cỏ.
+url: https://vri.lv
+src: https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies
+p: Inese Suija-Markova | Giám đốc điều hành (hồ sơ EUFAR) | https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies
+p: Dainis Jakovels | Nhà nghiên cứu chính; chuyên gia dữ liệu viễn thám chính dự án LIFE PeatCarbon | https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies
+p: Jevgenijs Filipovs | Chưa rõ — đồng tác giả báo cáo viễn thám dự án LIFE PeatCarbon (2025) | https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies
+p: Agris Brauns | Chưa rõ — đồng tác giả báo cáo viễn thám dự án LIFE PeatCarbon (2025) | https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies

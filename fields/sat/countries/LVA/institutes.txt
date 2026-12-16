@@ -6,19 +6,35 @@ city: riga
 type: university
 url: https://www.rtu.lv
 research: Kỹ thuật hàng không vũ trụ, vệ tinh nhỏ.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://www.rtu.lv
-scope: Viện đã đổi tên thành Viện Hàng không, Kỹ thuật Vũ trụ và Giao thông; hai trang của RTU ghi hai người lãnh đạo khác nhau, nên ghi cả hai.
+scope: Theo tin của RTU và cơ sở dữ liệu ORTUS.
 
 #unit Ban lãnh đạo viện
+kind: Nhóm nghiên cứu
 parent: Riga Technical University
 topics: Đào tạo kỹ sư hàng không và hệ thống hàng không vũ trụ; vật liệu thông minh và chế tạo bồi đắp, quản lý và bảo vệ nhiệt; dự án Astro Pi của ESA; tên lửa và khí cầu tầng bình lưu của sinh viên.
 url: https://latviaspace.gov.lv/en/directory/rtu-institute-of-aeronautics/
-src: https://www.rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/institute-of-aeronautics-1
 src: https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti
-pp: Phó giáo sư; giám đốc Viện Hàng không (AERTI, theo trang cũ) | Ilmārs Blumbergs
-pp: Quyền giám đốc viện sau tái cấu trúc (trang ASETI) | Aleksejs Klokovs
+p: Ilmārs Blumbergs | Phó giáo sư; giám đốc Viện Hàng không (AERTI, theo trang cũ) | https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti
+p: Aleksejs Klokovs | Quyền giám đốc viện sau tái cấu trúc (trang ASETI) | https://rtu.lv/en/fcme/about-us-fcme/structural-units-fcme/aseti
+
+#unit Nhóm hàng không vũ trụ và nghiên cứu vệ tinh
+kind: Nhóm nghiên cứu
+parent: Riga Technical
+topics: Hệ thống phóng pico- và nano-vệ tinh lên quỹ đạo thấp (đang phát triển); dự án Astro Pi; Viện Vật liệu và Kết cấu nghiên cứu kết cấu vệ tinh cho ESA.
+url: https://www.rtu.lv
+src: https://ims.rtu.lv/2017/01/?lang=en
+p: Viktors Gutakovskis | Trợ lý giáo sư; trưởng nhóm hàng không vũ trụ (AKITI) | https://ims.rtu.lv/2017/01/?lang=en
+p: Sofija Pakalka | Sinh viên năm 3, thành viên nhóm hàng không vũ trụ | https://ims.rtu.lv/2017/01/?lang=en
+p: Didzis Špaks | Sinh viên năm 3, thành viên nhóm hàng không vũ trụ | https://ims.rtu.lv/2017/01/?lang=en
+p: Nikolajs Kuļešovs | Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021) | https://ims.rtu.lv/2017/01/?lang=en
+p: Sergey Kravchenko | Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021) | https://ims.rtu.lv/2017/01/?lang=en
+p: Vladimirs Šestakovs | Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021) | https://ims.rtu.lv/2017/01/?lang=en
+p: Dmitrijs Titovs | Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021) | https://ims.rtu.lv/2017/01/?lang=en
+p: Natalia Panova | Chưa rõ — đồng tác giả bài hệ thống phóng vệ tinh nhỏ (2021) | https://ims.rtu.lv/2017/01/?lang=en
+p: Kaspars Kalniņš | Nhà nghiên cứu chính, Viện Vật liệu và Kết cấu | https://ims.rtu.lv/2017/01/?lang=en
 
 @inst Ventspils University of Applied Sciences — VIRAC
 city: ventspils
@@ -31,14 +47,12 @@ structureUrl: https://www.venta.lv
 scope: Theo tin của trường và Văn phòng Tổng thống Latvia (2024–2026).
 
 #unit Ban lãnh đạo và nhà nghiên cứu VIRAC
+kind: Nhóm nghiên cứu
 parent: Ventspils University of Applied Sciences
 topics: Viện nghiên cứu kỹ thuật của trường: kính thiên văn vô tuyến RT-32, trạm LOFAR Irbene, máy thu tự phát triển, phần mềm trên vệ tinh và mặt đất, thiết bị và tải trọng, dịch vụ thử nghiệm.
 url: https://en.venta.lv/virac
-src: https://www.president.lv/en/article/president-irbene-strategic-asset-latvias-science-and-security
-src: https://en.venta.lv/director-of-virac-gives-a-keynote-speech-in-the-nordic-baltic-eight-nb8-cooperation-forum
-src: https://www.venta.lv/virac-leading-researcher-juris-kalvans-has-been-accepted-in-the-international-astronomical-union
 src: https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation
-pp: Giám đốc VIRAC | Mārcis Donerblics
-pp: Nghiên cứu viên chính (leading researcher) | Juris Kalvāns
-pp: Nghiên cứu viên chính thỉnh giảng | Jesus Alberto Cazares Montes
-pp: Trợ lý nghiên cứu | Kristaps Blumbergs
+p: Mārcis Donerblics | Giám đốc VIRAC | https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation
+p: Juris Kalvāns | Nghiên cứu viên chính (leading researcher) | https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation
+p: Jesus Alberto Cazares Montes | Nghiên cứu viên chính thỉnh giảng | https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation
+p: Kristaps Blumbergs | Trợ lý nghiên cứu | https://en.venta.lv/zinatne/projekti/ventspils-university-of-applied-sciences--international-cooperation-and-innovation-for-the-development-of-latvia-s-smart-specialisation

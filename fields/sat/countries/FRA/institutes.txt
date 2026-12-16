@@ -1,8 +1,42 @@
-@city toulouse | Toulouse | 1.44, 43.60
-@city paris | Paris | 2.35, 48.86
+@city orsay | Orsay | 2.17, 48.7
+@city toulouse | Toulouse | 1.44, 43.6
 @city palaiseau | Palaiseau | 2.21, 48.71
 @city montpellier | Montpellier | 3.88, 43.61
 @city grenoble | Grenoble | 5.72, 45.19
+
+@inst Institut d'Astrophysique Spatiale (IAS)
+city: orsay
+type: institute
+url: https://www.ias.universite-paris-saclay.fr
+research: Phòng thí nghiệm nghiên cứu vũ trụ: thiết kế, phát triển, tích hợp, hiệu chuẩn, vận hành và khai thác thiết bị bay; có trạm hiệu chuẩn.
+coverage: leaders
+structure: 
+structureUrl: https://www.ias.universite-paris-saclay.fr
+scope: Theo trang tổ chức của IAS (12/2026): ban giám đốc, trưởng các nhóm khoa học và trưởng các phòng kỹ thuật. Viện có khoảng 135–140 người.
+
+#unit Ban giám đốc, trưởng nhóm và trưởng phòng kỹ thuật
+kind: Nhóm nghiên cứu
+parent: Institut d'Astrophysique Spatiale
+topics: Năm nhóm khoa học (hoá thiên văn, môi trường liên sao, vũ trụ học, Hệ Mặt Trời và hệ hành tinh, vật lý Mặt Trời và sao) cùng các phòng điện tử, CNTT, thiết bị, cơ – nhiệt – đông lạnh, quang học và trạm hiệu chuẩn.
+url: https://www.ias.universite-paris-saclay.fr/en/organisation-ias/
+src: https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Frédéric Auchère | Giám đốc | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Rosario Brunetto | Phó giám đốc | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Bruno Maffei | Phó giám đốc | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Anne Philippon | Giám đốc kỹ thuật | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Yara Hodroj | Tổng thư ký; trưởng các dịch vụ chung | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Zahia Djouadi | Trưởng nhóm Hoá thiên văn và Nguồn gốc | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Emilie Habart | Trưởng nhóm Vật lý thiên văn môi trường liên sao | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Adélie Gorce | Đồng trưởng nhóm Vũ trụ học | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Laura Salvati | Đồng trưởng nhóm Vũ trụ học | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Mathieu Vincendon | Trưởng nhóm Vật lý Hệ Mặt Trời và hệ hành tinh | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Eric Buchlin | Trưởng nhóm Vật lý Mặt Trời và sao | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Véronique Hervier | Trưởng phòng Điện tử | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Loïc Maurin | Trưởng phòng CNTT; quản lý nền tảng IDOC | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Jean-Christophe Leclec’h | Trưởng phòng Thiết bị | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Antoine Arondel | Trưởng phòng Cơ khí, Nhiệt và Đông lạnh | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Benoît Lecomte | Trưởng phòng Quang học | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
+p: Mathieu Condamin | Quản lý trạm hiệu chuẩn | https://www.ias.universite-paris-saclay.fr/en/the-lab/presentation
 
 @inst CNES — Centre spatial de Toulouse
 city: toulouse
@@ -15,17 +49,15 @@ structureUrl: https://cnes.fr
 scope: Lãnh đạo theo thông cáo bổ nhiệm (04/2026) và trang chân dung của CNES.
 
 #unit Ban lãnh đạo CNES
+kind: Nhóm nghiên cứu
 parent: CNES
 topics: Cơ quan vũ trụ Pháp; Trung tâm Toulouse là cơ sở kỹ thuật chính (khoảng 1.700 người): thiết kế và vận hành vệ tinh, phân tích sứ mệnh, quan sát Trái Đất, khoa học vũ trụ.
 url: https://cnes.fr/en/cnes-glance
-src: https://cnes.fr/sites/default/files/2026-04/Francois_Jacq_nomme_PDG_du_CNES.pdf
-src: https://cnes.fr/lionel-suchet
-src: https://cnes.fr/thierry-levoir
 src: https://cnes.fr/jean-claude-souyris
-pp: Chủ tịch – tổng giám đốc (PDG) | François Jacq
-pp: Phó tổng giám đốc (Directeur général délégué) | Lionel Suchet
-pp: Giám đốc an toàn – an ninh; trưởng cơ sở Trung tâm Toulouse | Thierry Levoir
-pp: Giám đốc chiến lược | Jean-Claude Souyris
+p: François Jacq | Chủ tịch – tổng giám đốc (PDG) | https://cnes.fr/jean-claude-souyris
+p: Lionel Suchet | Phó tổng giám đốc (Directeur général délégué) | https://cnes.fr/jean-claude-souyris
+p: Thierry Levoir | Giám đốc an toàn – an ninh; trưởng cơ sở Trung tâm Toulouse | https://cnes.fr/jean-claude-souyris
+p: Jean-Claude Souyris | Giám đốc chiến lược | https://cnes.fr/jean-claude-souyris
 
 @inst ISAE-SUPAERO — Département d'Ingénierie des Systèmes Complexes / Systèmes spatiaux
 city: toulouse
@@ -38,13 +70,16 @@ structureUrl: https://www.isae-supaero.fr
 scope: Năm thành viên cố định theo bài phỏng vấn của trường; nhóm còn 3 nghiên cứu sau tiến sĩ và 15 nghiên cứu sinh nhưng bài không nêu tên.
 
 #unit SaCLaB — Space Systems Design (DCAS)
+kind: Nhóm nghiên cứu
 parent: ISAE-SUPAERO
 topics: Thiết kế hệ thống vũ trụ, phân tích sứ mệnh và quỹ đạo, tiếp cận không gian và động cơ đẩy, điều khiển hệ thống vũ trụ, vệ tinh nano.
 url: https://www.isae-supaero.fr/en/design-and-operation-of-aerospace-vehicles-department-dcas/
 src: https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy
-pp: Giáo sư kỹ thuật hệ thống vũ trụ; trưởng nhóm | Stéphanie Lizy-Destrez
-pp: Giảng viên – nghiên cứu viên (enseignant-chercheur) | Annafederica Urbano; Francesco Sanfedino
-pp: Chưa rõ — thành viên cố định (trang không ghi chức danh) | Joan Pau Sanchez-Cuartielles; Thibault Gateau
+p: Stéphanie Lizy-Destrez | Giáo sư kỹ thuật hệ thống vũ trụ; trưởng nhóm | https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy
+p: Annafederica Urbano | Giảng viên – nghiên cứu viên (enseignant-chercheur) | https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy
+p: Francesco Sanfedino | Giảng viên – nghiên cứu viên (enseignant-chercheur) | https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy
+p: Joan Pau Sanchez-Cuartielles | Chưa rõ — thành viên cố định (trang không ghi chức danh) | https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy
+p: Thibault Gateau | Chưa rõ — thành viên cố định (trang không ghi chức danh) | https://www.isae-supaero.fr/en/isae-supaero/our-newsroom/news/meeting-with-stephanie-lizy-destrez-elected-member-of-the-air-and-space-academy
 
 @inst ONERA — The French Aerospace Lab (Toulouse)
 city: toulouse
@@ -57,13 +92,15 @@ structureUrl: https://www.onera.fr
 scope: Đầu mối theo trang chủ đề và đề tài luận án 2026; trang ONERA không đăng danh sách nhân sự.
 
 #unit DPHY — Physique, instrumentation, environnement, espace
+kind: Nhóm nghiên cứu
 parent: ONERA
 topics: Môi trường không gian (vành đai bức xạ, mô hình Salammbô), tích điện và phóng điện trên vệ tinh, lão hoá vật liệu dưới bức xạ, bụi Mặt Trăng.
 url: https://onera.fr/en/phy-dphy
-src: https://onera.fr/en/phy-dphy
 src: https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf
-pp: Chưa rõ — đầu mối chủ đề môi trường không gian | Angélica Sicard; Sébastien Bourdarie
-pp: Chưa rõ — hướng dẫn luận án (ONERA/DPHY Toulouse) | Thierry Paulmier; Julien Jarrige
+p: Angélica Sicard | Chưa rõ — đầu mối chủ đề môi trường không gian | https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf
+p: Sébastien Bourdarie | Chưa rõ — đầu mối chủ đề môi trường không gian | https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf
+p: Thierry Paulmier | Chưa rõ — hướng dẫn luận án (ONERA/DPHY Toulouse) | https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf
+p: Julien Jarrige | Chưa rõ — hướng dẫn luận án (ONERA/DPHY Toulouse) | https://w3.onera.fr/formationparlarecherche/sites/w3.onera.fr.formationparlarecherche/files/phy-dphy-2026-08.pdf
 
 @inst ONERA — The French Aerospace Lab (Palaiseau)
 city: palaiseau
@@ -76,53 +113,130 @@ structureUrl: https://www.onera.fr
 scope: Trang chủ đề của DPHY chỉ ghi đầu mối, không ghi chức danh hay trung tâm làm việc; đơn vị có người ở cả Palaiseau và Toulouse.
 
 #unit DPHY — đầu mối các chủ đề nghiên cứu
+kind: Nhóm nghiên cứu
 parent: ONERA
 topics: DPHY (trụ sở Palaiseau) thiết kế thiết bị đo mới và đánh giá môi trường hàng không vũ trụ: hiệu ứng bức xạ vũ trụ lên vật liệu, sét, plasma và động cơ đẩy điện, đo lường bằng quang phổ laser, cảm biến quán tính, gia tốc kế và trọng lực kế vũ trụ.
 url: https://www.onera.fr/en/phy-dphy
-src: https://www.onera.fr/en/phy-dphy
 src: https://rnsr.adc.education.fr/print/201722638M
-pp: Chưa rõ — đầu mối: tương tác môi trường vũ trụ với vật liệu | Christophe Inguimbert; Laurent Artola
-pp: Chưa rõ — đầu mối: sét, plasma và động cơ đẩy điện | Paul-Quentin Elias; Denis Packan
-pp: Chưa rõ — đầu mối: đo lường bằng quang phổ laser | Michael Schermann; Myriam Raybaut
+p: Christophe Inguimbert | Chưa rõ — đầu mối: tương tác môi trường vũ trụ với vật liệu | https://rnsr.adc.education.fr/print/201722638M
+p: Laurent Artola | Chưa rõ — đầu mối: tương tác môi trường vũ trụ với vật liệu | https://rnsr.adc.education.fr/print/201722638M
+p: Paul-Quentin Elias | Chưa rõ — đầu mối: sét, plasma và động cơ đẩy điện | https://rnsr.adc.education.fr/print/201722638M
+p: Denis Packan | Chưa rõ — đầu mối: sét, plasma và động cơ đẩy điện | https://rnsr.adc.education.fr/print/201722638M
+p: Michael Schermann | Chưa rõ — đầu mối: đo lường bằng quang phổ laser | https://rnsr.adc.education.fr/print/201722638M
+p: Myriam Raybaut | Chưa rõ — đầu mối: đo lường bằng quang phổ laser | https://rnsr.adc.education.fr/print/201722638M
 
 @inst École polytechnique — Centre spatial étudiant / Laboratoire de Physique des Plasmas
 city: palaiseau
 type: university
 url: https://www.polytechnique.edu
 research: Vệ tinh nano sinh viên (IonSat), động cơ đẩy plasma.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://www.polytechnique.edu
-scope: Theo đề xuất thực tập của CSEP (2024).
+scope: Theo đề xuất thực tập của CSEP (2024) và sơ đồ tổ chức LPP (07/2025); sơ đồ chỉ ghi chữ cái đầu của tên, giữ nguyên như nguồn.
 
 #unit Centre Spatial de l’École polytechnique (CSEP)
+kind: Nhóm nghiên cứu
 parent: École polytechnique
 topics: Dự án vũ trụ cho sinh viên: X-CubeSat (phóng 2017), IonSat — nanosatellite 6U động cơ ion duy trì quỹ đạo rất thấp (~300 km) cùng ThrustMe, CNES; trạm mặt đất; chương trình tài trợ Espace, Science et Défis du Spatial.
 url: https://www.polytechnique.edu/en/research/chairs-ecole-polytechnique/chairs-transport-mobility-and-space/space-education-sponsorship-science-and-space-challenges/ecole-polytechnique-space-centre
-src: https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_IONSAT.pdf
 src: https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf
-pp: Giáo sư; phụ trách chương trình tài trợ Espace, Science et Défis du Spatial | Pascal Chabert
-pp: Giám đốc kỹ thuật CSEP | Luca Bucciantini
-pp: Quản lý dự án IonSat | Borhane Bendaci
+p: Pascal Chabert | Giáo sư; phụ trách chương trình tài trợ Espace, Science et Défis du Spatial | https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf
+p: Luca Bucciantini | Giám đốc kỹ thuật CSEP | https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf
+p: Borhane Bendaci | Quản lý dự án IonSat | https://www.polytechnique.edu/sites/default/files/content/2024A_Internship_SOFT_ADCS.pdf
+
+#unit LPP — ban lãnh đạo và nhóm Plasma Vũ trụ
+kind: Nhóm nghiên cứu
+parent: École polytechnique
+topics: Plasma vũ trụ: sóng và hạt, thiết bị đo trên tàu vũ trụ và phân đoạn mặt đất.
+url: https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+src: https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: A. Bourdon | Giám đốc LPP | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: F. Sahraoui | Phó giám đốc LPP; phụ trách EUR PLASMAScience | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: O. Le Contel | Đồng lãnh đạo nhóm Plasma Vũ trụ | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: A. Retino | Đồng lãnh đạo nhóm Plasma Vũ trụ | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: S. Aizawa | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: G. Aulanier | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: N. Aunai | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: M. Berthomier | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: T. Chust | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: A. Chuvatin | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: S. Galtier | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: L. Hadid | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: C. Krafft | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: S. Masson | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: L. Rezeau | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: P. Savoini | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: R. Smets | Nhà nghiên cứu / giảng viên – nhà nghiên cứu / nhà thiên văn | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: D. Alison | Kỹ sư điện tử (nhóm "Sóng") | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: F. Mehrez | Kỹ sư vi điện tử (nhóm "Sóng") | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: L. Mirioni | Kỹ sư phân đoạn mặt đất (nhóm "Sóng"); đồng lãnh đạo nhóm Plasma Vũ trụ | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Y. Alata | Kỹ sư thiết bị (nhóm "Hạt") | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: F. Leblanc | Kỹ sư điện tử (nhóm "Hạt"); đồng lãnh đạo nhóm Plasma Vũ trụ | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: J-D. Techer | Kỹ sư vi điện tử (nhóm "Hạt") | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: G. Belmont | Nhà nghiên cứu danh dự (émérite) | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: P. Canu | Nhà nghiên cứu danh dự (émérite) | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: G. Chanteur | Nhà nghiên cứu danh dự (émérite) | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: D. Delcourt | Nhà nghiên cứu danh dự (émérite) | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: R. Grappin | Nhà nghiên cứu danh dự (émérite) | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: D. Fontaine | Nhà nghiên cứu danh dự (émérite) | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+
+#unit Centre Spatial Étudiant và nhóm CNTT (theo sơ đồ LPP)
+kind: Nhóm nghiên cứu
+parent: École polytechnique
+topics: Trung tâm Vũ trụ Sinh viên; phát triển phần mềm, hệ thống và mạng.
+url: https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+src: https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: L. Bucciantini | Giám đốc kỹ thuật Centre Spatial Étudiant | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: B. Bendaci | Thành viên Centre Spatial Étudiant | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: A. Ghouli | Thành viên Centre Spatial Étudiant | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: N. Lequette | Thành viên Centre Spatial Étudiant | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: T. Colin | Thành viên Centre Spatial Étudiant | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Nicolas Marsac | Trưởng nhóm CNTT; hệ thống và mạng | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Alexis Jeandet | Phát triển phần mềm | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Bruno Katra | Phát triển phần mềm | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Rodrigue Piberne | Phát triển phần mềm | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Philippe Auvray | Hệ thống và mạng | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
+p: Stéphane Ravenel | Hệ thống và mạng | https://lpp.ip-paris.fr/sites/lpp/files/content/pages/documents/2025-08/2025-07_15_Organigramme_LPP_WEB.pdf
 
 @inst Université de Montpellier — Centre Spatial Universitaire (CSUM)
 city: montpellier
 type: university
 url: https://csum.umontpellier.fr
 research: Thiết kế, chế tạo và vận hành vệ tinh nano (ROBUSTA).
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://csum.umontpellier.fr
-scope: Theo trang nhóm Quỹ Van Allen (2026).
+scope: Theo trang ESA (2012) và tài liệu của CSUM.
 
 #unit Ban lãnh đạo CSUM
+kind: Nhóm nghiên cứu
 parent: Université de Montpellier
 topics: Trung tâm vũ trụ đại học đầu tiên của Pháp, dẫn đầu về vệ tinh nano sinh viên (ROBUSTA), bức xạ lên linh kiện điện tử; nhóm khoảng 20–30 người.
 url: https://csum.umontpellier.fr/en/home/
-src: https://fondationvanallen.edu.umontpellier.fr/fondation-van-allen-equipe
 src: https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf
-pp: Giám đốc CSUM và Quỹ Van Allen | Laurent Dusseau
-xx: Chủ tịch Quỹ Van Allen; phi hành gia | Michel Tognini
+p: Laurent Dusseau | Giám đốc CSUM và Quỹ Van Allen | https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf
+x: Michel Tognini | Chủ tịch Quỹ Van Allen; phi hành gia | https://fondationvanallen.edu.umontpellier.fr/files/2026/02/260113_CP-nouveauCA.pdf
+
+#unit Đội ROBUSTA
+kind: Nhóm nghiên cứu
+parent: Université de Montpellier
+topics: Đội khoảng 30 người; nền tảng CubeSat ROBUSTA 1U, 3U, 6U, 12U; ROBUSTA-3A (3U, bay chuyến đầu Ariane 6 ngày 09/07/2024, dữ liệu cho Météo France); trạm mặt đất UHF và băng S.
+url: https://csum.umontpellier.fr
+src: https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Muriel Bernard | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Amable Blain | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Cyril Bonneau | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Nabil Boureghda | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Christelle Deneau | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Stéphanie Dhombres | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Adrien Doridan | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Gauthier Gibert | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Stéphanie Perez | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Thomas Balard | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Fabien Roig | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Victor Gasia | Thành viên đội Robusta (theo ESA, 2012) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
+p: Pablo Boizeau | Chưa rõ — tác giả đề xuất thực tập ROBUSTA-3A (2022) | https://fondationvanallen.edu.umontpellier.fr/files/2024/07/240708-dp_presentationFVA-bd.pdf
 
 @inst Université Grenoble Alpes — Centre Spatial Universitaire de Grenoble (CSUG)
 city: grenoble
@@ -132,12 +246,21 @@ research: Vệ tinh nano (AMICal Sat), đào tạo và thiết bị vũ trụ.
 coverage: leaders
 structure: 
 structureUrl: https://www.csug.fr
-scope: Theo thông cáo thay đổi lãnh đạo (2021); chưa kiểm tra lại năm 2026.
+scope: Monin làm giám đốc từ 01/07/2021, kế nhiệm Barthélemy (giám đốc từ 2015).
 
 #unit Ban lãnh đạo CSUG
+kind: Nhóm nghiên cứu
 parent: Université Grenoble Alpes
 topics: Vệ tinh nano của UGA và Grenoble INP (AMICal Sat, ThingSat, QlevEr-Sat), thiết bị bay quan sát Trái Đất, đào tạo kỹ thuật hệ thống vũ trụ.
 url: https://univ-grenoble-alpes.fr/news/headlines/the-first-grenoble-nanosatellite-amical-sat-will-soon-join-arianespace--644990.kjsp
 src: https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp
-pp: Giám đốc CSUG (từ 07/2021); nhà vật lý thiên văn | Jean-Louis Monin
-pp: Giám đốc sáng lập (2015–2021) | Mathieu Barthélemy
+p: Jean-Louis Monin | Giám đốc CSUG (từ 07/2021); nhà vật lý thiên văn | https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp
+p: Mathieu Barthélemy | Giám đốc sáng lập (2015–2021) | https://fondation.univ-grenoble-alpes.fr/menu-principal/presse/communiques/changement-de-direction-a-la-tete-du-csug-954931.kjsp
+
+#unit Phụ trách đào tạo
+kind: Nhóm nghiên cứu
+parent: Université Grenoble Alpes
+topics: Trung tâm Vũ trụ Đại học Grenoble (lập 2015, UGA và Grenoble INP-UGA): AMICal Sat (cực quang, 09/2020–01/2025), ThingSat (2022), QlevEr-Sat; đào tạo "học qua làm".
+url: https://www.csug.fr
+src: https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/program-ingenierie-systeme-appliquee-au-spatial-instrumentation-spatiale-et-donnees/.pdf
+p: Erik Kerstel | Phụ trách đào tạo chương trình Kỹ thuật hệ thống cho không gian | https://formations.univ-grenoble-alpes.fr/plugins/odf-web/odf/_content/program-ingenierie-systeme-appliquee-au-spatial-instrumentation-spatiale-et-donnees/.pdf

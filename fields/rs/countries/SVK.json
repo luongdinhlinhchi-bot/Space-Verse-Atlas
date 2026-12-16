@@ -1,0 +1,105 @@
+{
+ "cities": [
+  {
+   "id": "zvolen",
+   "city": "Zvolen",
+   "coordinates": [
+    19.15,
+    48.58
+   ],
+   "institutions": [
+    {
+     "name": "National Forest Centre — Forest Research Institute Zvolen",
+     "type": "institute",
+     "research": "Viện Nghiên cứu Lâm nghiệp: viễn thám đánh giá thiệt hại rừng (hạn hán 2022), kết hợp ảnh hàng không và quét laser cho kiểm kê rừng.",
+     "url": "https://www.nlcsk.sk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.nlcsk.sk",
+     "scopeNote": "Theo các bài báo của viện.",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "National Forest Centre",
+       "topics": "Ảnh vệ tinh, ảnh hàng không, lidar cho rừng.",
+       "url": "https://www.nlcsk.sk",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tomáš Bucha",
+          "role": "Chưa rõ — tác giả chính bài thiệt hại rừng do hạn từ ảnh vệ tinh (2024)",
+          "url": "https://eproceedings.uni-oldenburg.de/website/vol16_1/16_1_sackov1.pdf"
+         },
+         {
+          "name": "Ivan Sačkov",
+          "role": "Chưa rõ — tác giả chính bài tích hợp viễn thám vào kiểm kê rừng (2017)",
+          "url": "https://eproceedings.uni-oldenburg.de/website/vol16_1/16_1_sackov1.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://eproceedings.uni-oldenburg.de/website/vol16_1/16_1_sackov1.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Technical University in Zvolen — Faculty of Forestry",
+     "type": "university",
+     "research": "Khoa Lâm nghiệp: lidar trên không và xử lý đám mây điểm 3D cho cấu trúc rừng (FOREST4Dlab), ảnh vệ tinh cho trữ lượng gỗ.",
+     "url": "https://www.tuzvo.sk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.tuzvo.sk",
+     "scopeNote": "Theo bài báo và hồ sơ công khai.",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technical University in Zvolen",
+       "topics": "Lidar, đám mây điểm, rừng số.",
+       "url": "https://www.tuzvo.sk",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jozef Výbošťok",
+          "role": "Nhà nghiên cứu; trưởng FOREST4Dlab (hồ sơ LinkedIn)",
+          "url": "https://reference-global.com/2/v2/download/article/10.2478/forj-2024-0013.pdf"
+         },
+         {
+          "name": "Julián Tomaštík",
+          "role": "Chưa rõ — đồng tác giả bài thiệt hại rừng do hạn (2024)",
+          "url": "https://reference-global.com/2/v2/download/article/10.2478/forj-2024-0013.pdf"
+         },
+         {
+          "name": "Juliána Chudá",
+          "role": "Chưa rõ — đồng tác giả bài thiệt hại rừng do hạn (2024)",
+          "url": "https://reference-global.com/2/v2/download/article/10.2478/forj-2024-0013.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://reference-global.com/2/v2/download/article/10.2478/forj-2024-0013.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SVK",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

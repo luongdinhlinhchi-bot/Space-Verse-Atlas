@@ -1,4 +1,4 @@
-@city bucuresti | București | 26.10, 44.43
+@city bucuresti | București | 26.1, 44.43
 
 @inst ROSA — Romanian Space Agency
 city: bucuresti
@@ -8,15 +8,25 @@ research: Cơ quan vũ trụ Romania; vệ tinh nhỏ (Goliat).
 coverage: leaders
 structure: 
 structureUrl: https://www.rosa.ro
-scope: Theo UNISEC-Global và chương trình hội thảo (2025); chưa thấy thông báo thay đổi trong 2026.
+scope: Theo HotNews, CV của Marius-Ioan Piso và LinkedIn; Wikipedia ghi Răducanu là quyền lãnh đạo.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: ROSA
 topics: Cơ quan vũ trụ Romania: điều phối chương trình vũ trụ quốc gia, đại diện tại ESA, trung tâm nghiên cứu riêng về công nghệ vệ tinh và quan sát Trái Đất.
 url: https://www.rosa.ro
-src: https://unisec-global.org/crunteanu.html
 src: https://www.incas.ro/wp-content/uploads/2025/07/CL4_InfoDay_Agenda.pdf
-pp: Chủ tịch – tổng giám đốc; giáo sư, trưởng khoa Kỹ thuật hàng không vũ trụ (Politehnica Bucharest) | Daniel-Eugeniu Crunțeanu
+p: Daniel-Eugeniu Crunțeanu | Chủ tịch – tổng giám đốc; giáo sư, trưởng khoa Kỹ thuật hàng không vũ trụ (Politehnica Bucharest) | https://www.incas.ro/wp-content/uploads/2025/07/CL4_InfoDay_Agenda.pdf
+
+#unit Ban lãnh đạo và chuyên viên
+kind: Nhóm nghiên cứu
+parent: ROSA
+topics: Cơ quan vũ trụ Romania (lập 1991, thành viên ESA từ 2011): điều phối chương trình nghiên cứu vũ trụ quốc gia, Trung tâm Nghiên cứu ROSA, văn phòng giáo dục ESERO Romania.
+url: https://www.rosa.ro
+src: https://www.itu.int/hub/2022/09/romania-space-pioneer-with-stellar-ambitions/
+p: Flaviu Răducanu | Giám đốc Khoa học và Công nghệ; phó chủ tịch Ban Bay có người và Thám hiểm robot của ESA (Wikipedia ghi là quyền lãnh đạo) | https://www.itu.int/hub/2022/09/romania-space-pioneer-with-stellar-ambitions/
+p: Marius-Ioan Piso | Chủ tịch – tổng giám đốc (2004–10/2022); chủ tịch Hội đồng khoa học ROSA (2023) | https://www.itu.int/hub/2022/09/romania-space-pioneer-with-stellar-ambitions/
+p: Cristina Stancu | Quản lý ESERO Romania | https://www.itu.int/hub/2022/09/romania-space-pioneer-with-stellar-ambitions/
 
 @inst Institute of Space Science (ISS)
 city: bucuresti
@@ -26,11 +36,21 @@ research: Khoa học và công nghệ vũ trụ, thiết bị bay.
 coverage: leaders
 structure: 
 structureUrl: https://www.spacescience.ro
-scope: Theo danh sách đoàn Romania tại Hội đồng Bộ trưởng ESA (dẫn trên LinkedIn).
+scope: Theo trang giới thiệu ISS và Edupedu.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: Institute of Space Science
 topics: Vật lý thiên văn năng lượng cao, plasma không gian và từ kế, vệ tinh nano (RoBiSAT, EMISAR), thử nghiệm thiết bị bay cho ESA.
 url: https://ippog.org/node/1273
 src: https://ro.linkedin.com/in/dragoshmihai
-pp: Giám đốc (Dr.) | Alexandru Florin Dobrin
+p: Alexandru Florin Dobrin | Giám đốc (Dr.) | https://ro.linkedin.com/in/dragoshmihai
+
+#unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
+parent: Institute of Space Science
+topics: Chi nhánh của INFLPR ở Măgurele: vật lý thiên văn năng lượng cao, vật lý thiên văn và vũ trụ học, plasma vũ trụ và đo từ; dẫn đầu liên danh CubeSat EMISAR.
+url: https://www.spacescience.ro
+src: https://ro.linkedin.com/in/mugurel-balan-5b856757
+p: Catalin Lucian Ristea | Thư ký khoa học | https://ro.linkedin.com/in/mugurel-balan-5b856757
+p: Sorin Zgură | Cựu giám đốc (12 năm); nhà nghiên cứu bậc I | https://ro.linkedin.com/in/mugurel-balan-5b856757

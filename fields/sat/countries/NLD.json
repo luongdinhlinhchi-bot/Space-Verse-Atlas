@@ -1,6 +1,746 @@
 {
  "cities": [
   {
+   "id": "leiden",
+   "city": "Leiden",
+   "coordinates": [
+    4.49,
+    52.16
+   ],
+   "institutions": [
+    {
+     "name": "SRON — Netherlands Institute for Space Research",
+     "type": "institute",
+     "research": "Thiết bị khoa học cho vệ tinh: quan sát Trái Đất (TANGO), thiết bị đông lạnh và cảm biến cho sứ mệnh thiên văn (X-IFU, LISA, ASTRO-HE).",
+     "url": "https://www.sron.nl",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.sron.nl",
+     "scopeNote": "Theo trang People của SRON (12/2026); SRON có cơ sở ở Leiden và Groningen.",
+     "units": [
+      {
+       "name": "Nhân sự SRON",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "SRON",
+       "topics": "Thiết bị vũ trụ cho quan sát Trái Đất và vật lý thiên văn; cảm biến siêu dẫn, quang học, điện tử, đông lạnh; phần mềm xử lý dữ liệu vệ tinh.",
+       "url": "https://www.sron.nl/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Wise",
+          "role": "Giám đốc chung và giám đốc khoa học (Prof. Dr.)",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Paul Krutzen",
+          "role": "Quản lý viện",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Aaldert van Amerongen",
+          "role": "Trưởng chương trình Quan sát Trái Đất",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Terri Brandt",
+          "role": "Trưởng chương trình Vật lý thiên văn",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jan Geralt Bij de Vaate",
+          "role": "Trưởng bộ phận Khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Vikki Wardley",
+          "role": "Trưởng bộ phận Kỹ thuật",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Durk Steenhuizen",
+          "role": "Trưởng mảng Thiết kế cơ khí và chế tạo",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jan van Schaijk",
+          "role": "Trưởng mảng Mua sắm và chế tạo điện tử",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jian-Rong Gao",
+          "role": "Trưởng mảng Thiết bị đông lạnh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Lorenza Ferrari",
+          "role": "Trưởng mảng Đông lạnh (Groningen)",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "David Thoen",
+          "role": "Trưởng mảng Phát triển nano",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Martin Grim",
+          "role": "Trưởng mảng Kỹ thuật điện tử",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Ralf Kohlhaas",
+          "role": "Trưởng mảng OptX",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Elisa Costantini",
+          "role": "Trưởng nhóm năng lượng cao; nhà nghiên cứu cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Aurora Simionescu",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Bastiaan van Diedenhoven",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Bram Maasakkers",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Floris van der Tak",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Ilse Aben",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jochen Landgraf",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Michiel Min",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Otto P Hasekamp",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Lucien Kuiper",
+          "role": "Nhà khoa học cao cấp (ASTRO-HE)",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Lingyu Wang",
+          "role": "Nhà khoa học cao cấp; phó giáo sư liên kết tại RUG",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Peter Roelfsema",
+          "role": "Nhà khoa học cao cấp; quản lý dự án cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Andrew Barr",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "David Doelman-Oldenburger",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Hailing Jia",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Hélène Peiro",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Liyi Gu",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Pratik Rao",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Srijana Lama",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Tobias Borsdorff",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Yusuf Bhatti",
+          "role": "Nhà khoa học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Fiona Lippert",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Ana Isabel Lopez Noreña",
+          "role": "Nhà khoa học khí quyển",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Thomas Newman",
+          "role": "Nhà khoa học khí quyển",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Valeriya Korol",
+          "role": "Nhà khoa học LISA",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jochem Baselmans",
+          "role": "Nhà khoa học thiết bị cao cấp; giáo sư TU Delft",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jeroen Rietjens",
+          "role": "Nhà khoa học thiết bị cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Roland den Hartog",
+          "role": "Nhà khoa học thiết bị cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Ruud Hoogeveen",
+          "role": "Nhà khoa học thiết bị cao cấp; quản lý dự án cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Damian Audley",
+          "role": "Nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Davide Vaccaro",
+          "role": "Nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Kenichi Karatsu",
+          "role": "Nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Luciano Gottardi",
+          "role": "Nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Martin de Wit",
+          "role": "Nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Tim A. van Kempen",
+          "role": "Nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jochen Campo",
+          "role": "Nhà khoa học thiết bị quang học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Laura van der Schaaf",
+          "role": "Nhà khoa học thiết bị quang học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Marijn Siemons",
+          "role": "Nhà khoa học thiết bị quang học",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Pourya Khosropanah",
+          "role": "Quản lý dự án X-IFU/NL; nhà khoa học thiết bị",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Karin Louzada",
+          "role": "Quản lý dự án mảng Trái Đất",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Paul van der Hulst",
+          "role": "Kỹ sư hệ thống",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Wouter Laauwen",
+          "role": "Kỹ sư hệ thống",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Amine Adıgüzel",
+          "role": "Kỹ sư thiết kế số",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Channah Vogel",
+          "role": "Kỹ sư thiết kế tương tự",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Niek Blankers",
+          "role": "Kỹ sư thiết kế tương tự",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Mirco Muttillo",
+          "role": "Kỹ sư thiết kế điện tử tương tự cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Gabby Aitink-Kroes",
+          "role": "Kỹ sư thiết kế quang-cơ cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Micah Klettke",
+          "role": "Kỹ sư thiết kế phần mềm cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Raul Laasner",
+          "role": "Kỹ sư thiết kế phần mềm cao cấp",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Tobias Vos",
+          "role": "Kỹ sư thiết kế phần mềm",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jelle de Plaa",
+          "role": "Kỹ sư phần mềm nghiên cứu",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Sam Geen",
+          "role": "Trưởng phần mềm khoa học (TANGO PDGS)",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Daniela Perez Capelo",
+          "role": "Kỹ sư quy trình phòng sạch",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Vishal Anvekar",
+          "role": "Kỹ sư quy trình (nhóm khoa học thiết bị – nano)",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Nathalie Gorter",
+          "role": "Quản lý đảm bảo sản phẩm",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Lars Aafjes",
+          "role": "Thợ chế tạo thiết bị nghiên cứu",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Simon van Alphen",
+          "role": "Thợ chế tạo thiết bị nghiên cứu",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Kevin Ravensberg",
+          "role": "Trợ lý nghiên cứu vật lý",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Ardit Arifi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Benjamin Ricketts",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Berend J. Schuit",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Daan Roos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Michiel Darcis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Pieter Rijsdijk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Wilbert Ras-Vinke",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Claudia van Oostrum",
+          "role": "Trưởng phòng Truyền thông",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Erik Arends",
+          "role": "Cố vấn truyền thông",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Renske van den Berg",
+          "role": "Cố vấn truyền thông",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Frank Uittenbosch",
+          "role": "Trưởng bộ phận CNTT",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Hans Bosman",
+          "role": "Trưởng bộ phận Cơ sở vật chất",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Manon Birchall",
+          "role": "Trưởng bộ phận Tài chính",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Sandra van Gessel",
+          "role": "Quản lý nhân sự",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Rob Detmers",
+          "role": "Chuyên viên chính sách; thư ký ban giám đốc",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Alex Simon",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Alexander Eigenraam",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Arthur Bennebroek",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Arthur Waterschoot",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Axel Detrain",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Babak Jahani",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Billy Edwards",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Brecht Simon",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Chen Li",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Emanuele Taralli",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Erik van der Meer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Frans Zwart",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Geert Jan Kalfsbeek",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Giulia Conenna",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Henk Hoevers",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Henk van Weers",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Irina Malysheva",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jan van der Kuur",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jan-Willem den Herder",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jarno Panman",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jean in ’t Zand",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jens Johansen",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Johannes Dercksen",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Joris van der Vlugt",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Jose Ribeiro",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Kenichiro Nagayoshi",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Marcel Bruijn",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Mario Vretenar",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Martijn Severijnen",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Martijn Smit",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Martin Frericks",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Matej Arko",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Nick de Keijzer",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Peter Paul Kooijman",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Phillip Laubert",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Pieter de Visser",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Pieter Dieleman",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Piyushkumar Patel",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "René van der Windt",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "René Wanders",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Ricardo Bolt",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Richard van Hees",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Rob de la Rie",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Robert Huisman",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Russell Shipman",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Shahab Dabironezare",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Soumyajit Mandal",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Stephen Yates",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Theo Huegens",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Tonny Coppens",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Vitor Batista daSilva",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Willem Jan Vreeling",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Willem Jellema",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         },
+         {
+          "name": "Xin Zhang",
+          "role": "Chưa rõ — có tên trong danh sách nhân sự, trang không ghi chức danh",
+          "url": "https://www.sron.nl/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sron.nl/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "noordwijk",
    "city": "Noordwijk",
    "coordinates": [
@@ -16,7 +756,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.esa.int/About_Us/ESTEC",
-     "scopeNote": "Theo thông báo bổ nhiệm của ESA (05/2023); chưa kiểm tra lại năm 2026.",
+     "scopeNote": "Ban lãnh đạo: nhiều ghế trưởng phòng ban đang tuyển trong năm 2026 nên chưa ghi tên. Nhà khoa học: theo danh bạ thành viên Space Science Faculty của ESA (12/2026), chỉ lấy thành viên chính thức tại ESTEC; danh bạ bị cắt ở đoạn chữ P nên có thể thiếu vài người.",
      "units": [
       {
        "name": "Ban lãnh đạo ESTEC",
@@ -35,6 +775,362 @@
         "external": [],
         "sources": [
          "https://esa.int/About_Us/Corporate_news/Dietmar_Pilz_Director_of_Technology_Engineering_and_Quality"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Lãnh đạo trước đây",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESTEC",
+       "topics": "Trung tâm Nghiên cứu và Công nghệ Vũ trụ của ESA (Noordwijk): Ban Công nghệ, Kỹ thuật và Chất lượng (các phòng Điện, Cơ khí, Hệ thống, Chất lượng), phòng thử nghiệm, vệ tinh nhỏ trình diễn công nghệ.",
+       "url": "https://www.esa.int/About_Us/ESTEC",
+       "researchers": {
+        "people": [
+         {
+          "name": "Franco Ongaro",
+          "role": "Cựu Giám đốc Công nghệ, Kỹ thuật và Chất lượng; cựu trưởng ESTEC (ảnh ESA 2020)",
+          "url": "https://impactpool.org/jobs/1198870"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://impactpool.org/jobs/1198870"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Space Science Faculty — thành viên tại ESTEC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESTEC",
+       "topics": "Nhà khoa học ESA làm việc tại ESTEC cho các sứ mệnh khoa học vũ trụ.",
+       "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michele Armano",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Luigi Cacciapuoti",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jos de Bruijne",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Guido De Marchi",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jo Ann Egger",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "C. Philippe Escoubet",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Sam Fayolle",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Adam Finley",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jan Forbrich",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Adam Hazell",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "David Heather",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jörn Helbert",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ana M. Heras",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Gaitee Hussain",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Kate Isaak",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Oliver Jennrich",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Geraint Jones",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Erik Kuulkers",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Antonio La Marca",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Nora Lützgendorf",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Theresa Lueftinger",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Paul McNamara",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Daniel Müller",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Sami-Matias Niemi",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Iris Nijman",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Valeria Pettorino",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ioanna Psaradaki",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Tineke Roegiers",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Elliot Sefton-Nash",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Matilde Signorini",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Lorenzo Speri",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Anamarija Stankov",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Anne Grete Straume-Lindner",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Matt Taylor",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Bert Vander Meulen",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Helena Vicente de Castro",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Colin Wilson",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Olivier Witasse",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Space Science Faculty — thành viên liên kết tại ESTEC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESTEC",
+       "topics": "Thành viên liên kết của Space Science Faculty làm việc tại ESTEC.",
+       "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stephanie Barron",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Nik Böhm",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Marco Braibanti",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Olivier Carraz",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Rodrigo Coutinho de Almeida",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Hugh Evans",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Nicolas Floury",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Giovanna Giardino",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Christiane Hahn",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Dario Izzo",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Piers Jiggens",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Eleni Koutsiona",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alexandre Laroche",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Martin J. Losekamm",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Adel Malatinszky",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Francesca McDonald",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alex McNamara",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Mark Millinger",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Csilla Orgel",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Wim Sillekens",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Sebastien Vincent-Bonnieu",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Charlotte Whitworth",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
         ],
         "note": "",
         "checked": "2026-12-04"

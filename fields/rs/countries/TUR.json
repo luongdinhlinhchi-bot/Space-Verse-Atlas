@@ -1,0 +1,60 @@
+{
+ "cities": [
+  {
+   "id": "istanbul",
+   "city": "İstanbul",
+   "coordinates": [
+    28.98,
+    41.01
+   ],
+   "institutions": [
+    {
+     "name": "İstanbul Teknik Üniversitesi — Uydu Haberleşme ve Uzaktan Algılama Uygulama ve Araştırma Merkezi (İTÜ CSCRS / UHUZAM)",
+     "type": "university",
+     "research": "Trung tâm Liên lạc Vệ tinh và Viễn thám (trạm mặt đất vệ tinh đầu tiên của Thổ Nhĩ Kỳ): thu ảnh vệ tinh độ phân giải cao từ giữa 2002, kho ảnh vệ tinh lớn nhất nước, ăng-ten viễn thám 13 m băng X (vùng phủ đến 3.000 km); giám sát thiên tai, lũ, nhầy biển Marmara.",
+     "url": "https://web.cscrs.itu.edu.tr/en",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://web.cscrs.itu.edu.tr/en",
+     "scopeNote": "Theo trang của trung tâm; nguồn tìm được không ghi rõ tên giám đốc hiện tại.",
+     "units": [
+      {
+       "name": "Nhà nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "İstanbul Teknik",
+       "topics": "Thu nhận và xử lý ảnh vệ tinh, bản đồ chuyên đề, phân tích biến động.",
+       "url": "https://web.cscrs.itu.edu.tr/en",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nebiye Musaoğlu",
+          "role": "Chủ nhiệm dự án hệ thống giám sát ô nhiễm biển Marmara (TÜBİTAK)",
+          "url": "https://web.cscrs.itu.edu.tr/homepage"
+         },
+         {
+          "name": "E. Sertel",
+          "role": "Chưa rõ — tác giả chính bài báo do trung tâm công bố (2017)",
+          "url": "https://web.cscrs.itu.edu.tr/homepage"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://web.cscrs.itu.edu.tr/homepage"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "TUR",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

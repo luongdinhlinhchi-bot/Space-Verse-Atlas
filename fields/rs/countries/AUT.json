@@ -1,0 +1,490 @@
+{
+ "cities": [
+  {
+   "id": "wien",
+   "city": "Wien",
+   "coordinates": [
+    16.37,
+    48.21
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Wien — Department of Geodesy and Geoinformation (Remote Sensing)",
+     "type": "university",
+     "research": "Khoa Trắc địa và Thông tin địa lý: ba đơn vị viễn thám — Viễn thám (radar, độ ẩm đất toàn cầu từ Sentinel-1/ASCAT, giám sát lũ), Đo ảnh (quét laser, đo sâu quang học, lidar rừng), Viễn thám khí hậu–môi trường (CLIMERS: chuỗi dữ liệu dài hạn về độ ẩm đất và thảm thực vật).",
+     "url": "https://www.tuwien.at/en/mg/geo",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.tuwien.at/en/mg/geo",
+     "scopeNote": "Theo trang danh sách nhân sự của khoa (đủ ba đơn vị viễn thám); Alexandra von Beringe được ghi ở cả ba đơn vị.",
+     "units": [
+      {
+       "name": "E120-01 Đơn vị Viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Wien",
+       "topics": "Viễn thám vi sóng, radar, độ ẩm đất, giám sát lũ.",
+       "url": "https://www.tuwien.at/en/mg/geo/research-units",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wolfgang Wagner",
+          "role": "Trưởng đơn vị",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Shahrzad Afroozeh",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Ignacio Borlaf Mena",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Konstantin Falkner",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Davide Festa",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Clay Taylor Harrison",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Muhammed Ahmed Sayed Abdelaal Hassaan",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Maria Panfilova",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Felix David Reuß",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Thais Sarinho Beham",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Martin Schobben",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Antje Uhde",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Tania Carina Villegas Lituma",
+          "role": "Trợ lý dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Bernhard Bauer-Marschallinger",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Sebastian Hahn",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Thomas Melzer",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Matthias Schramm",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Alexandra von Beringe",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Oto Costa Pinho Alves",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Roland Lindorfer",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Bernhard Raml",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Florian Roth",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Mariette Vreugdenhil",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Maria-Theresia Dvorak",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Michael Gradwohl",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Sofie Masetti",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Markus Christoph Matura",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Joseph Wagner",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "James Levi Garrison",
+          "role": "Giáo sư thỉnh giảng",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Anna Gruber",
+          "role": "Nhân viên dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         },
+         {
+          "name": "Maximilian König",
+          "role": "Nhân viên dự án",
+          "url": "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://austria-in-space.at/en/organisations/tuwienremotesensing.php"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "E120-07 Đơn vị Đo ảnh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Wien",
+       "topics": "Quét laser, đo ảnh, đo sâu quang học, lidar rừng.",
+       "url": "https://www.tuwien.at/en/mg/geo/research-units",
+       "researchers": {
+        "people": [
+         {
+          "name": "Norbert Pfeifer",
+          "role": "Trưởng đơn vị",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Markus Brezovsky",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Paul Dohnal",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Torana Arya Gasica",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Anna Iglseder",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Sebastian Mikolka-Flöry",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Jan Rhomberg-Kauert",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Martin Wieser",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Laure-Anne Gueguen",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Lorenz Haas",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Camillo Hitzenberger",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Katharina Riederer",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Fanny Schreck",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "David Simböck",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Jules Vlasich",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Markus Hollaus",
+          "role": "Giảng viên (Assistant Professor)",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Wilfried Karel",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Johannes Otepka-Schremmer",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Camillo Ressl",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Mateusz Kamil Karpina",
+          "role": "Trợ lý dự án (hợp đồng tự do)",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         },
+         {
+          "name": "Gottfried Mandlburger",
+          "role": "Giáo sư",
+          "url": "https://www.tuwien.at/en/mg/geo/news/5"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/en/mg/geo/news/5"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "E120-08 Đơn vị Viễn thám khí hậu–môi trường (CLIMERS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Wien",
+       "topics": "Chuỗi dữ liệu khí hậu từ viễn thám về độ ẩm đất và thảm thực vật.",
+       "url": "https://www.tuwien.at/en/mg/geo/research-units",
+       "researchers": {
+        "people": [
+         {
+          "name": "Wouter Arnoud Dorigo",
+          "role": "Trưởng đơn vị",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Daniel Aberer",
+          "role": "Nhân viên dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Irene Himmelbauer-Quast",
+          "role": "Nhân viên dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Nicolas Francois Bader",
+          "role": "Trợ lý (giảng dạy – nghiên cứu)",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "David Gabor D Kovacs",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Jakob Michael Everke",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Maud Formanek",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Daria Ilina",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Pierre Laluet",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Johanna Lems",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Nirajan Luintel",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Felix Meixner",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Colin Moldenhauer",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Wolfgang Preimesberger",
+          "role": "Trợ lý dự án",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Alexander Gruber",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Ruxandra-Maria Zotta",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Thomas Himmer",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Moritz Clemens Müller",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Theresa Noske",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Fabian Unterasinger",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         },
+         {
+          "name": "Andreas Simon Wappis",
+          "role": "Sinh viên trợ lý nghiên cứu/hành chính",
+          "url": "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.tuwien.at/en/all-news/news/earth-observation-scientist-1"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "EODC — Earth Observation Data Centre for Water Resources Monitoring GmbH",
+     "type": "institute",
+     "research": "Trung tâm dữ liệu quan sát Trái Đất (lập 05/2014, hợp tác công tư giữa TU Wien, GeoSphere Austria (trước là ZAMG), các công ty và nhà nghiên cứu): lưu trữ và xử lý dữ liệu Sentinel, vận hành dịch vụ Giám sát lũ toàn cầu (GFM) của Copernicus, nền tảng openEO, hồ dữ liệu Destination Earth.",
+     "url": "https://eodc.eu",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://eodc.eu",
+     "scopeNote": "Theo trang EODC và bài trình bày của giám đốc điều hành.",
+     "units": [
+      {
+       "name": "Lãnh đạo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EODC",
+       "topics": "Lãnh đạo EODC.",
+       "url": "https://eodc.eu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Briese",
+          "role": "Giám đốc điều hành (managing director)",
+          "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
+         }
+        ],
+        "external": [
+         {
+          "name": "Wolfgang Wagner",
+          "role": "Giáo sư TU Wien; trình bày về EODC (2018)",
+          "url": "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
+         }
+        ],
+        "sources": [
+         "https://dataspace.copernicus.eu/sites/default/files/media/files/2024-04/1210_cdseuserreviewmeeting_christianbriese.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "AUT",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

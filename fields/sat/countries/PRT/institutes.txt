@@ -12,15 +12,20 @@ structureUrl: https://tecnico.ulisboa.pt
 scope: Theo trang Team của nhóm và tin INESC-ID (12/2026).
 
 #unit ISTNanosat / NanoSat Lab (ISTSat-1)
+kind: Nhóm nghiên cứu
 parent: Instituto Superior Técnico
 topics: Vệ tinh nano ISTSat-1 (thu tín hiệu ADS-B máy bay từ quỹ đạo), anten, trạm mặt đất, phần mềm bay.
 url: https://istsat-one.tecnico.ulisboa.pt/~istsat-one.daemon/team/
-src: https://istsat-one.tecnico.ulisboa.pt/~istsat-one.daemon/team/
 src: https://www.inesc-id.pt/?p=7333
-pp: Giáo sư; trưởng nhóm | Rui Rocha
-pp: Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án | Gonçalo Tavares; Moisés Piedade
-pp: Kỹ sư phần mềm | Alexandre Silva
-pp: Học viên thạc sĩ | Afonso Muralha; Bernardo Galego; Manuel Santos; Rafael Branco; Tiago Santos
+p: Rui Rocha | Giáo sư; trưởng nhóm | https://www.inesc-id.pt/?p=7333
+p: Gonçalo Tavares | Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án | https://www.inesc-id.pt/?p=7333
+p: Moisés Piedade | Chưa rõ — nghiên cứu viên INESC-ID tham gia dự án | https://www.inesc-id.pt/?p=7333
+p: Alexandre Silva | Kỹ sư phần mềm | https://www.inesc-id.pt/?p=7333
+p: Afonso Muralha | Học viên thạc sĩ | https://www.inesc-id.pt/?p=7333
+p: Bernardo Galego | Học viên thạc sĩ | https://www.inesc-id.pt/?p=7333
+p: Manuel Santos | Học viên thạc sĩ | https://www.inesc-id.pt/?p=7333
+p: Rafael Branco | Học viên thạc sĩ | https://www.inesc-id.pt/?p=7333
+p: Tiago Santos | Học viên thạc sĩ | https://www.inesc-id.pt/?p=7333
 
 @inst Portugal Space — Agência Espacial Portuguesa
 city: lisboa
@@ -30,14 +35,25 @@ research: Cơ quan vũ trụ Bồ Đào Nha.
 coverage: leaders
 structure: 
 structureUrl: https://ptspace.pt
-scope: Theo chương trình New Space Atlantic Summit (06/2026).
+scope: Theo trang "Our people" của Portugal Space.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: Portugal Space
 topics: Cơ quan vũ trụ Bồ Đào Nha: chiến lược Portugal Espaço 2030, cảng vũ trụ Santa Maria (Azores), chòm vệ tinh Atlantic, đại diện tại ESA.
 url: https://ptspace.pt
 src: https://ptspace.pt/wp-content/uploads/2026/06/New-Space-Atlantic-Summit-2026-Agenda-PT-1.pdf
-pp: Chủ tịch | Ricardo Conde
+p: Ricardo Conde | Chủ tịch | https://ptspace.pt/wp-content/uploads/2026/06/New-Space-Atlantic-Summit-2026-Agenda-PT-1.pdf
+
+#unit Ban điều hành
+kind: Nhóm nghiên cứu
+parent: Portugal Space
+topics: Cơ quan vũ trụ Bồ Đào Nha (lập 2019, trụ sở đảo Santa Maria, Azores): thực hiện chiến lược "Portugal Espaço 2030", đại diện ở ESA, ESO, SKAO, EUSPA.
+url: https://ptspace.pt
+src: https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa
+p: Eduardo Ferreira | Phó chủ tịch | https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa
+p: Hugo André Costa | Ủy viên ban điều hành | https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa
+p: Chiara Manfletti | Chủ tịch đầu tiên (03/2019–09/2020) | https://fct.pt/en/media/noticias/ricardo-conde-e-o-novo-presidente-da-agencia-espacial-portuguesa
 
 @inst Universidade do Porto — Faculdade de Engenharia (Space)
 city: porto
@@ -47,14 +63,21 @@ research: Vệ tinh nhỏ, hệ thống tự hành, quan sát đại dương.
 coverage: partial
 structure: 
 structureUrl: https://sigarra.up.pt/feup
-scope: Theo tài liệu khóa học FEUP (2025) và chương trình Ciência Viva; Porto Space Team chưa có danh sách lãnh đạo.
+scope: Theo tài liệu khóa học của FEUP.
 
 #unit FEUP — khóa học vệ tinh và Porto Space Team
+kind: Nhóm nghiên cứu
 parent: Universidade do Porto
 topics: Khóa ngắn hạn về cảm biến vệ tinh, kỹ thuật hệ thống vệ tinh nhỏ và New Space; vật liệu kết cấu hàng không vũ trụ (LAETA); nhóm sinh viên Porto Space Team làm CubeSat 1U ICARUS.
 url: https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-aos-Sensores-de-Satelites.pdf
-src: https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-aos-Sensores-de-Satelites.pdf
-src: https://webstorage.cienciaviva.pt/public/pt.cienciaviva.io/cms/files/y9nkO6YLkqPG1TXDqm.pdf
 src: https://lu.linkedin.com/in/filipe-reis-8b3916149
-pp: Phụ trách khóa Giới thiệu cảm biến vệ tinh | Paulo Garcia
-pp: Giáo sư FEUP; chủ tịch phòng thí nghiệm liên kết LAETA (vật liệu, kết cấu hàng không vũ trụ) | Pedro Camanho
+p: Paulo Garcia | Phụ trách khóa Giới thiệu cảm biến vệ tinh | https://lu.linkedin.com/in/filipe-reis-8b3916149
+p: Pedro Camanho | Giáo sư FEUP; chủ tịch phòng thí nghiệm liên kết LAETA (vật liệu, kết cấu hàng không vũ trụ) | https://lu.linkedin.com/in/filipe-reis-8b3916149
+
+#unit Đào tạo vệ tinh nhỏ
+kind: Nhóm nghiên cứu
+parent: Universidade do Porto
+topics: Khóa ngắn hạn về kỹ thuật hệ thống vệ tinh nhỏ (Khoa Kỹ thuật Điện và Máy tính).
+url: https://sigarra.up.pt/feup
+src: https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-a-Engenharia-de-Sistemas-de-Pequenos-Satelites.pdf
+p: Sérgio Reis Cunha | Phụ trách khóa Giới thiệu kỹ thuật hệ thống vệ tinh nhỏ | https://fe.up.pt/cursosprr/wp-content/uploads/2023/08/Introducao-a-Engenharia-de-Sistemas-de-Pequenos-Satelites.pdf

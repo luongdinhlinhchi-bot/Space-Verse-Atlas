@@ -1,0 +1,545 @@
+{
+ "cities": [
+  {
+   "id": "milano",
+   "city": "Milano",
+   "coordinates": [
+    9.19,
+    45.46
+   ],
+   "institutions": [
+    {
+     "name": "Politecnico di Milano — Remote Sensing (DEIB) and GEOlab (Geomatics and Earth Observation)",
+     "type": "university",
+     "research": "Viễn thám radar/SAR tại Khoa Điện tử, Thông tin và Kỹ thuật sinh học (DEIB) và phòng thí nghiệm liên khoa GEOlab về Trắc địa và Quan sát Trái Đất (nhóm GIS: GeoAI, Copernicus, đảo nhiệt đô thị).",
+     "url": "https://www.polimi.it",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.polimi.it",
+     "scopeNote": "Theo danh sách nhân sự dòng nghiên cứu Viễn thám của DEIB và trang đội ngũ GIS-GEOLab (không gồm cựu thành viên).",
+     "units": [
+      {
+       "name": "Dòng nghiên cứu Viễn thám (DEIB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Milano",
+       "topics": "Radar, SAR, giao thoa radar.",
+       "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrea Virgilio Monti-Guarnieri",
+          "role": "Giáo sư",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Claudio Maria Prati",
+          "role": "Giáo sư",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Stefano Tebaldini",
+          "role": "Giáo sư",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Giancarlo Bernasconi",
+          "role": "Phó giáo sư",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Marco Manzoni",
+          "role": "Giảng viên (Assistant professor)",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Pietro Grassi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Luca Mantuano",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Matteo Monti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Francesco Salvaterra",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Naomi Petrushevsky",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Giovanni Costa",
+          "role": "Nhà nghiên cứu hợp đồng",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Daniele Topuz",
+          "role": "Cộng tác viên nghiên cứu",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         },
+         {
+          "name": "Fabio Rocca",
+          "role": "Giáo sư nghỉ hưu",
+          "url": "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.deib.polimi.it/eng/research-lines/staff-list/100"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Nhóm GIS của GEOlab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Politecnico di Milano",
+       "topics": "GIS, quan sát Trái Đất, Copernicus, GeoAI.",
+       "url": "https://www.gisgeolab.polimi.it/pages/team.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maria Antonia Brovelli",
+          "role": "Giáo sư; trưởng GEOlab; điều phối mạng Copernicus Academy của PoliMi",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Ludovico Giorgio Aldo Biagi",
+          "role": "Phó giáo sư",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Giovanna Venuti",
+          "role": "Phó giáo sư",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Alberta Albertella",
+          "role": "Giảng viên (Assistant Professor)",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Daniele Oxoli",
+          "role": "Giảng viên (Assistant Professor)",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Vasil Yordanov",
+          "role": "Giảng viên (Assistant Professor)",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Qiongjie Xu",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Quang Huy Nguyen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Xiangyang Song",
+          "role": "Nghiên cứu viên; nghiên cứu sinh quốc gia",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Keerthana Kirubakaran",
+          "role": "Nghiên cứu viên; nghiên cứu sinh",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Matej Žgela",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Nikolina Zallemi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Merceline Ojwala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Julia Leonardi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Erfan Eshghollahi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Alberto Vavassori",
+          "role": "Thành viên (trang không ghi chức vụ)",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Afshin Moazzam",
+          "role": "Thành viên (trang không ghi chức vụ)",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         },
+         {
+          "name": "Mohanad Diab",
+          "role": "Thành viên (trang không ghi chức vụ)",
+          "url": "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "trento",
+   "city": "Trento",
+   "coordinates": [
+    11.12,
+    46.07
+   ],
+   "institutions": [
+    {
+     "name": "Università di Trento — Remote Sensing Laboratory (RSLab), DISI",
+     "type": "university",
+     "research": "Phòng thí nghiệm Viễn thám (Khoa Kỹ thuật Thông tin và Khoa học Máy tính): xử lý ảnh viễn thám, nhận dạng mẫu và học sâu, phát hiện biến động đa thời gian, lidar rừng; chịu trách nhiệm thiết bị RIME trên sứ mệnh JUICE.",
+     "url": "https://rslab.disi.unitn.it",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://rslab.disi.unitn.it",
+     "scopeNote": "Theo trang thành viên RSLab.",
+     "units": [
+      {
+       "name": "Lãnh đạo và nhóm RIME",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Trento",
+       "topics": "Viễn thám Trái Đất và hành tinh; thiết bị radar RIME (JUICE).",
+       "url": "https://rslab.disi.unitn.it/web/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lorenzo Bruzzone",
+          "role": "Giáo sư viễn thông; người sáng lập và giám đốc RSLab; trưởng nhóm khoa học (PI) thiết bị RIME",
+          "url": "https://rslab.disi.unitn.it/web/category/news/page/9/"
+         },
+         {
+          "name": "Daniele Marinelli",
+          "role": "Chưa rõ — đồng tác giả bài báo giải thưởng 2022; nhận giải luận án tiến sĩ viễn thám xuất sắc",
+          "url": "https://rslab.disi.unitn.it/web/category/news/page/9/"
+         },
+         {
+          "name": "Claudia Paris",
+          "role": "Chưa rõ — đồng tác giả bài báo giải thưởng 2022",
+          "url": "https://rslab.disi.unitn.it/web/category/news/page/9/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Francesca Bovolo",
+          "role": "Trưởng đơn vị Viễn thám cho Trái Đất số, Fondazione Bruno Kessler (từ 07/2013); quản lý thiết bị RIME",
+          "url": "https://rslab.disi.unitn.it/web/category/news/page/9/"
+         }
+        ],
+        "sources": [
+         "https://rslab.disi.unitn.it/web/category/news/page/9/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Thành viên RSLab",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Università di Trento",
+       "topics": "Xử lý ảnh viễn thám, học sâu, radar.",
+       "url": "https://rslab.disi.unitn.it/web/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mattia Ferrari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Yongjie Zheng",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Lisa Molaro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Prashant Pandit",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Giulio Vaccari",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Aanchal Sharma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Aadhithya Sankara Narayanan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Milena Atanasova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Houcai Guo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Hao Liu",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Jana Wicklein",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Muhammad Fasih Ishfaq",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Dev Dinesh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Priti Girohi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Marco Lecci",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Amit Swain",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Krishangi Kashyap",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Anurupa Goswami",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Margarret Ashmitha Antony Ravi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Alessandro Preziosa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Kenneth Kanda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Francesco Gambetta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Nicola Muraro",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Ludovica Maria Beati",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Marco Cortellazzi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Federico Ghio",
+          "role": "Nghiên cứu sinh (hợp tác với DLR)",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Lorenzo Bruno Garavelli",
+          "role": "Nghiên cứu sinh (hợp tác với DLR)",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Massimo Zanetti",
+          "role": "Nhà nghiên cứu (FBK)",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Elena Donini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Luca Bergamasco",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Priyanka Kumari",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Giulio Weikmann",
+          "role": "Nghiên cứu sau tiến sĩ; trợ giảng",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Gianmarco Perantoni",
+          "role": "Nghiên cứu sau tiến sĩ; trợ giảng",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Massimo Santoni",
+          "role": "Nhân viên kỹ thuật; quản trị web và hệ thống",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Hengyi Zheng",
+          "role": "Sinh viên/nghiên cứu sinh thỉnh giảng",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Xuming Shi",
+          "role": "Sinh viên/nghiên cứu sinh thỉnh giảng",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Paolo Fabris",
+          "role": "Nhà nghiên cứu trẻ (FBK)",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         },
+         {
+          "name": "Sonia Borsi",
+          "role": "Nhà nghiên cứu trẻ (FBK)",
+          "url": "https://rslab.disi.unitn.it/web/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rslab.disi.unitn.it/web/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "napoli",
+   "city": "Napoli",
+   "coordinates": [
+    14.27,
+    40.85
+   ],
+   "institutions": [
+    {
+     "name": "CNR — Istituto per il Rilevamento Elettromagnetico dell'Ambiente (IREA)",
+     "type": "institute",
+     "research": "Viện Cảm biến Điện từ Môi trường (CNR): xử lý dữ liệu SAR, giao thoa radar, nền tảng địa tai biến của ESA, viễn thám cho môi trường và tài nguyên thiên nhiên, ảnh siêu phổ PRISMA.",
+     "url": "https://www.irea.cnr.it",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.irea.cnr.it",
+     "scopeNote": "Theo trang viện trên cnr.it và quyết định bổ nhiệm (2021).",
+     "units": [
+      {
+       "name": "Giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CNR",
+       "topics": "Giám đốc viện; khoảng 46 người có tên trên trang khám phá của CNR.",
+       "url": "https://www.cnr.it/en/istituto/072",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesco Soldovieri",
+          "role": "Giám đốc viện (bổ nhiệm 07/2021, nhiệm kỳ 4 năm)",
+          "url": "https://explore.cnr.it/resource/orgunit/350131"
+         },
+         {
+          "name": "Paolo Berardino",
+          "role": "Nghiên cứu viên chính (Primo ricercatore)",
+          "url": "https://explore.cnr.it/resource/orgunit/350131"
+         },
+         {
+          "name": "Mariateresa Allocca",
+          "role": "Nghiên cứu viên",
+          "url": "https://explore.cnr.it/resource/orgunit/350131"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://explore.cnr.it/resource/orgunit/350131"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ITA",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

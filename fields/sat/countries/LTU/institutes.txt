@@ -1,4 +1,4 @@
-@city kaunas | Kaunas | 23.90, 54.90
+@city kaunas | Kaunas | 23.9, 54.9
 @city vilnius | Vilnius | 25.28, 54.69
 
 @inst Kaunas University of Technology — Space Science and Technology Institute
@@ -12,14 +12,14 @@ structureUrl: https://ktu.edu
 scope: Theo trang dự án LitSat-1 (2014) và báo cáo UNISEC; chưa có nguồn mới hơn về nhân sự.
 
 #unit Nhóm vệ tinh LitSat-1
+kind: Nhóm nghiên cứu
 parent: Kaunas University of Technology
 topics: CubeSat 1U LitSat-1 (2014, cùng Hội Vũ trụ Litva và Viện Khoa học và Công nghệ Vũ trụ), trạm vô tuyến vệ tinh của trường, hệ ổn định tư thế dùng bánh răng áp điện, pin mặt trời mềm chịu bức xạ cho vệ tinh nhỏ.
 url: https://www.litsat1.eu/en/2014/03/06/litsat-1-space-following-commands-ktu-team/
-src: https://www.litsat1.eu/en/2014/03/06/litsat-1-space-following-commands-ktu-team/
 src: https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf
-pp: Giáo sư; thành viên nhóm điều khiển LitSat-1 | Darius Gailius
-pp: Chưa rõ — tác giả báo cáo về sứ mệnh LitSat (KTU) | Algis Karpavičius
-xx: Đầu mối, Hội Vũ trụ Litva | Vidmantas Tomkus
+p: Darius Gailius | Giáo sư; thành viên nhóm điều khiển LitSat-1 | https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf
+p: Algis Karpavičius | Chưa rõ — tác giả báo cáo về sứ mệnh LitSat (KTU) | https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf
+x: Vidmantas Tomkus | Đầu mối, Hội Vũ trụ Litva | https://www.unisec-global.org/pdf/UNIGLO2_studentreps/Lithuania_a.pdf
 
 @inst Vilnius University — Faculty of Physics (Space Technology)
 city: vilnius
@@ -29,13 +29,23 @@ research: Vệ tinh nano, quang học vũ trụ.
 coverage: partial
 structure: 
 structureUrl: https://www.ff.vu.lt
-scope: Theo hồ sơ nhà nghiên cứu của Khoa Vật lý.
+scope: Theo eoPortal và tin của trường.
 
 #unit Nhóm vệ tinh LituanicaSAT
+kind: Nhóm nghiên cứu
 parent: Vilnius University
 topics: CubeSat LituanicaSAT-1 (2014, ảnh vũ trụ đầu tiên của Litva) và LituanicaSAT-2 (2017, thử động cơ nhiên liệu xanh); công ty tách ra NanoAvionics.
 url: https://vu.lt/en/news-events/news/satellite-lituanicasat-1-is-coming-to-an-end-with-its-mission
-src: https://ff.vu.lt/en/science/researcher-profiles-2/1943-dr-liudas-tumonis
 src: https://vu.lt/en/news-events/news/investment-of-200-000-eur-goes-to-space-start-up-company-nanoavionics
-pp: Nghiên cứu viên cao cấp (Viện Vật lý Hóa học); trưởng dự án LituanicaSAT-2 | Liudas Tumonis
-xx: Đồng sáng lập, CEO NanoAvionics (công ty tách ra từ trường) | Vytenis Buzas
+p: Liudas Tumonis | Nghiên cứu viên cao cấp (Viện Vật lý Hóa học); trưởng dự án LituanicaSAT-2 | https://vu.lt/en/news-events/news/investment-of-200-000-eur-goes-to-space-start-up-company-nanoavionics
+x: Vytenis Buzas | Đồng sáng lập, CEO NanoAvionics (công ty tách ra từ trường) | https://vu.lt/en/news-events/news/investment-of-200-000-eur-goes-to-space-start-up-company-nanoavionics
+
+#unit Nhóm LituanicaSAT
+kind: Nhóm nghiên cứu
+parent: Vilnius University
+topics: LituanicaSAT-1 (một trong hai vệ tinh đầu tiên của Litva, thả từ ISS 28/02/2014, điều khiển từ trạm LY1BWB của trường) và LituanicaSAT-2 (động cơ đẩy xanh cho CubeSat, QB50); liên danh với FTMC, VILNIUS TECH, NanoAvionics.
+url: https://www.ff.vu.lt
+src: https://vilniustech.lt/en/university/news/creator-of-the-first-lithuanian-satellite-v-buzas-dont-be-afraid-to-start-before-you-feel-fully-prepared/
+p: Linas Bukauskas | Nghiên cứu viên chính (PI) LituanicaSAT-1 | https://vilniustech.lt/en/university/news/creator-of-the-first-lithuanian-satellite-v-buzas-dont-be-afraid-to-start-before-you-feel-fully-prepared/
+x: Laurynas Mačiulis | Nghiên cứu viên chính LituanicaSAT-1 (tổ chức IEP); Buzas là quản lý dự án | https://vilniustech.lt/en/university/news/creator-of-the-first-lithuanian-satellite-v-buzas-dont-be-afraid-to-start-before-you-feel-fully-prepared/
+x: Vytenis Buzas | Nghiên cứu viên chính LituanicaSAT-1 (tổ chức IEP); Buzas là quản lý dự án | https://vilniustech.lt/en/university/news/creator-of-the-first-lithuanian-satellite-v-buzas-dont-be-afraid-to-start-before-you-feel-fully-prepared/

@@ -1,0 +1,135 @@
+{
+ "cities": [
+  {
+   "id": "riga",
+   "city": "Riga",
+   "coordinates": [
+    24.11,
+    56.95
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Electronics and Computer Science (EDI) — Remote Sensing & Image Processing group (REMSENS)",
+     "type": "institute",
+     "research": "Nhóm Viễn thám và Xử lý ảnh: phân loại loài cây bằng lidar và đa phổ, giám sát sử dụng đất bằng hợp nhất dữ liệu vệ tinh (dự án ESA DynLand), ước tính trữ lượng rừng từ vệ tinh (WoodStock).",
+     "url": "https://www.edi.lv",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.edi.lv",
+     "scopeNote": "Theo tài liệu giới thiệu nhóm (2021).",
+     "units": [
+      {
+       "name": "Nhóm REMSENS",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute of Electronics",
+       "topics": "Lidar, siêu phổ, hợp nhất dữ liệu vệ tinh, rừng.",
+       "url": "http://remsens.edi.lv/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ints Mednieks",
+          "role": "Người liên hệ của nhóm (2021)",
+          "url": "https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf"
+         },
+         {
+          "name": "R. Dinuls",
+          "role": "Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012)",
+          "url": "https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf"
+         },
+         {
+          "name": "G. Erins",
+          "role": "Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012)",
+          "url": "https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf"
+         },
+         {
+          "name": "A. Lorencs",
+          "role": "Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012)",
+          "url": "https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf"
+         },
+         {
+          "name": "J. Sinica-Sinavskis",
+          "role": "Chưa rõ — đồng tác giả bài nhận dạng loài cây bằng lidar (2012)",
+          "url": "https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.edi.lv/wp-content/uploads/2021/03/REMSENSgroup2021-5.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "priekuli",
+   "city": "Priekuļi (gần Cēsis)",
+   "coordinates": [
+    25.36,
+    57.31
+   ],
+   "institutions": [
+    {
+     "name": "Institute for Environmental Solutions (IES / Vides risinājumu institūts)",
+     "type": "institute",
+     "research": "Viện nghiên cứu phi lợi nhuận (lập 2008) đặt tại sân bay gần Cēsis: phòng thí nghiệm viễn thám siêu phổ trên máy bay ARSENAL (lidar, siêu phổ), mô phỏng dữ liệu vệ tinh Sentinel cho ESA, bản đồ đất than bùn và đồng cỏ từ Sentinel-1/2.",
+     "url": "https://vri.lv",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://vri.lv",
+     "scopeNote": "Theo danh bạ Latvia Space, EUFAR và các báo cáo dự án.",
+     "units": [
+      {
+       "name": "Nhóm viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Institute for Environmental Solutions",
+       "topics": "Viễn thám trên máy bay, Sentinel-1/2, đất than bùn, đồng cỏ.",
+       "url": "https://vri.lv",
+       "researchers": {
+        "people": [
+         {
+          "name": "Inese Suija-Markova",
+          "role": "Giám đốc điều hành (hồ sơ EUFAR)",
+          "url": "https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies"
+         },
+         {
+          "name": "Dainis Jakovels",
+          "role": "Nhà nghiên cứu chính; chuyên gia dữ liệu viễn thám chính dự án LIFE PeatCarbon",
+          "url": "https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies"
+         },
+         {
+          "name": "Jevgenijs Filipovs",
+          "role": "Chưa rõ — đồng tác giả báo cáo viễn thám dự án LIFE PeatCarbon (2025)",
+          "url": "https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies"
+         },
+         {
+          "name": "Agris Brauns",
+          "role": "Chưa rõ — đồng tác giả báo cáo viễn thám dự án LIFE PeatCarbon (2025)",
+          "url": "https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://interregeurope.eu/good-practices/institute-for-environmental-solutions-ies"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "LVA",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

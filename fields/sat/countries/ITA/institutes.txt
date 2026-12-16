@@ -1,4 +1,4 @@
-@city roma | Roma | 12.50, 41.90
+@city roma | Roma | 12.5, 41.9
 @city frascati | Frascati | 12.68, 41.81
 @city milano | Milano | 9.19, 45.46
 @city torino | Torino | 7.69, 45.07
@@ -15,33 +15,24 @@ research: Cơ quan vũ trụ Ý: chương trình vệ tinh (COSMO-SkyMed, PRISMA
 coverage: leaders
 structure: 
 structureUrl: https://www.asi.it
-scope: Chủ tịch Teodoro Valente qua đời tháng 7/2026 và hội đồng quản trị giải thể tháng 8/2026; cơ quan đang do uỷ viên đặc biệt điều hành tới khi có chủ tịch mới.
+scope: Sau khi chủ tịch qua đời (07/2026), ASI do ủy viên đặc biệt Mario Cospito điều hành tối đa 12 tháng trong lúc tuyển chủ tịch mới.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: ASI
 topics: Cơ quan vũ trụ Ý: chòm vệ tinh radar COSMO-SkyMed, quan sát Trái Đất, khoa học vũ trụ, trung tâm NEO.
 url: https://www.asi.it
-src: https://www.corrierecomunicazioni.it/?p=347577
 src: https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf
-pp: Uỷ viên đặc biệt (Commissario straordinario), điều hành tạm thời | Mario Cospito
-pp: Tổng giám đốc (Direttore Generale) | Maria Salamone
+p: Mario Cospito | Uỷ viên đặc biệt (Commissario straordinario), điều hành tạm thời | https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf
+p: Maria Salamone | Tổng giám đốc (Direttore Generale) | https://www.asi.it/wp-content/uploads/2026/03/Avviso-2-2026_FEA-Presidente-CdA_riapertura-termini_signed_Marcato.pdf
 
-@inst ESA ESRIN — Centre for Earth Observation
-city: frascati
-type: institute
-url: https://www.esa.int/About_Us/ESRIN
-research: Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.
-coverage: leaders
-structure: 
-structureUrl: https://www.esa.int/About_Us/ESRIN
-scope: Theo trang Directors of ESA (2026).
-
-#unit Ban lãnh đạo
-parent: ESA ESRIN
-topics: Trung tâm quan sát Trái Đất của ESA (Frascati): Copernicus, các sứ mệnh Earth Explorer, xử lý và phân phối dữ liệu, Φ-lab.
-url: https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
-src: https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
-pp: Giám đốc Quan sát Trái Đất; trưởng ESRIN | Simonetta Cheli
+#unit Lãnh đạo trước đây
+kind: Nhóm nghiên cứu
+parent: ASI
+topics: Cơ quan Vũ trụ Ý (Roma): chương trình quốc gia và đóng góp ESA; Ý giữ ghế chủ tịch COPUOS (Liên Hợp Quốc) 2026–2027.
+url: https://www.asi.it
+src: https://www.corrierecomunicazioni.it/?p=347577
+p: Teodoro Valente | Chủ tịch (06/2023–07/2026, qua đời khi đương nhiệm); chủ tịch COPUOS 2026–2027 | https://www.corrierecomunicazioni.it/?p=347577
 
 @inst Sapienza Università di Roma — Scuola di Ingegneria Aerospaziale / S5Lab
 city: roma
@@ -54,14 +45,41 @@ structureUrl: https://www.s5lab.space
 scope: Theo hồ sơ cá nhân trên cổng của trường (12/2026); phòng thí nghiệm không có trang danh sách thành viên.
 
 #unit S5Lab — Space Systems and Space Surveillance Laboratory
+kind: Nhóm nghiên cứu
 parent: Sapienza
 topics: Vệ tinh nano (GreenCube, URSA MAIOR), quan sát rác vũ trụ bằng mạng kính thiên văn, xác định quỹ đạo và tư thế, thí nghiệm tầng bình lưu.
 url: https://research.uniroma1.it/researcher/b1c779a6260982a5d9ab4c5d41f1c7b860e4a2b7fcb924a544890293?page=2
-src: https://research.uniroma1.it/researcher/b1c779a6260982a5d9ab4c5d41f1c7b860e4a2b7fcb924a544890293?page=2
-src: https://phd.uniroma1.it/web/TOMMASO-PANTALANI_nP1806049_EN.aspx
 src: https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx
-pp: Giáo sư (Professore Ordinario); trưởng phòng thí nghiệm | Fabrizio Piergentili
-pp: Nghiên cứu sinh | Tommaso Pantalani; Michela Boscia
+p: Fabrizio Piergentili | Giáo sư (Professore Ordinario); trưởng phòng thí nghiệm | https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx
+p: Tommaso Pantalani | Nghiên cứu sinh | https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx
+p: Michela Boscia | Nghiên cứu sinh | https://phd.uniroma1.it/web/MICHELA-BOSCIA_nP1810681_EN.aspx
+
+@inst ESA ESRIN — Centre for Earth Observation
+city: frascati
+type: institute
+url: https://www.esa.int/About_Us/ESRIN
+research: Trung tâm quan sát Trái Đất của ESA: vận hành dữ liệu vệ tinh, Φ-lab.
+coverage: leaders
+structure: 
+structureUrl: https://www.esa.int/About_Us/ESRIN
+scope: Theo trang AI-STAR của ESA và tài liệu Φ-lab 2020.
+
+#unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
+parent: ESA ESRIN
+topics: Trung tâm quan sát Trái Đất của ESA (Frascati): Copernicus, các sứ mệnh Earth Explorer, xử lý và phân phối dữ liệu, Φ-lab.
+url: https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
+src: https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
+p: Simonetta Cheli | Giám đốc Quan sát Trái Đất; trưởng ESRIN | https://www.esa.int/About_Us/Welcome_to_ESA/Directors_of_ESA
+
+#unit Văn phòng Φ-lab
+kind: Nhóm nghiên cứu
+parent: ESA ESRIN
+topics: Φ-lab: phòng thí nghiệm đổi mới của Ban Hệ thống Tương lai (EOP-Φ) — trí tuệ nhân tạo và công nghệ số cho quan sát Trái Đất.
+url: https://www.esa.int/About_Us/ESRIN
+src: https://philab.esa.int/wp-content/uploads/sites/3/2022/03/phi_lab_explore_research_innovation_2020.pdf
+p: Pierre-Philippe Mathieu | Trưởng Văn phòng Φ-lab Explore | https://philab.esa.int/wp-content/uploads/sites/3/2022/03/phi_lab_explore_research_innovation_2020.pdf
+p: Pierluigi Silvestrin | Trưởng Ban Hệ thống Tương lai (theo tài liệu 2020) | https://philab.esa.int/wp-content/uploads/sites/3/2022/03/phi_lab_explore_research_innovation_2020.pdf
 
 @inst Politecnico di Milano — Dipartimento di Scienze e Tecnologie Aerospaziali (DAER)
 city: milano
@@ -74,74 +92,146 @@ structureUrl: https://www.aero.polimi.it
 scope: Đủ thành viên hiện tại theo trang Team (12/2026); bỏ mục cựu thành viên.
 
 #unit DART Lab — Deep-space Astrodynamics Research & Technology
+kind: Nhóm nghiên cứu
 parent: Politecnico di Milano
 topics: Vệ tinh nano liên hành tinh (LUMIO, RCS-1 tới Apophis, Hera), dẫn đường – định vị – điều khiển tự động, động lực học tiểu hành tinh.
 url: https://dart.polimi.it/
 src: https://dart.polimi.it/team/
-pp: Giáo sư; trưởng nhóm | Francesco Topputo
-pp: Phó giáo sư (Associate Professor) | Fabio Ferrari; Paolo Lunghi
-pp: Trợ lý giáo sư (Assistant Professor) | Alessandro Morselli; Iosto Fodde; Paolo Panicucci
-pp: Quản lý chương trình (Program Manager) | Andrea Bellanca
-pp: Nghiên cứu sau tiến sĩ (MSCA Fellow) | Eric Scott Frizzell; Maxime Robic; Zhong Zhang
-pp: Nghiên cứu sau tiến sĩ | Alessandro Martinelli; Carmine Giordano; Fabio Ornati; Michele Ceresoli; Irina Luciana San Sebastián
-pp: Nghiên cứu sinh | Alban Beshaj; Alessandro Costa; Alessia Cremasco; Andrea Jimmy Pacursa; Andrea Pizzetti; Chenbao Xue; Claudio Matarrese; Davide Perico; Elena Pilo; Gabriele Nuccio; Giacomo Battaglia; Gonçalo Oliveira Pinho; Guido Grossi; Luca Frassinella; Lucia Francesca Civati; Luigi Bruzzese; Marvin Ahlborn; Maurizio Ondeggia; Niccolò Michelotti; Omar Regantini; Pietro Califano; Sabrina Sughi; Samuele Vaghi; Silvia Della Torre; Umberto Mondini; Michele Marrone
-pp: Nghiên cứu sinh (ESA OSIP) | Marion Burnichon
-pp: Trợ lý nghiên cứu (Research Assistant) | Andrea Nicali
+p: Francesco Topputo | Giáo sư; trưởng nhóm | https://dart.polimi.it/team/
+p: Fabio Ferrari | Phó giáo sư (Associate Professor) | https://dart.polimi.it/team/
+p: Paolo Lunghi | Phó giáo sư (Associate Professor) | https://dart.polimi.it/team/
+p: Alessandro Morselli | Trợ lý giáo sư (Assistant Professor) | https://dart.polimi.it/team/
+p: Iosto Fodde | Trợ lý giáo sư (Assistant Professor) | https://dart.polimi.it/team/
+p: Paolo Panicucci | Trợ lý giáo sư (Assistant Professor) | https://dart.polimi.it/team/
+p: Andrea Bellanca | Quản lý chương trình (Program Manager) | https://dart.polimi.it/team/
+p: Eric Scott Frizzell | Nghiên cứu sau tiến sĩ (MSCA Fellow) | https://dart.polimi.it/team/
+p: Maxime Robic | Nghiên cứu sau tiến sĩ (MSCA Fellow) | https://dart.polimi.it/team/
+p: Zhong Zhang | Nghiên cứu sau tiến sĩ (MSCA Fellow) | https://dart.polimi.it/team/
+p: Alessandro Martinelli | Nghiên cứu sau tiến sĩ | https://dart.polimi.it/team/
+p: Carmine Giordano | Nghiên cứu sau tiến sĩ | https://dart.polimi.it/team/
+p: Fabio Ornati | Nghiên cứu sau tiến sĩ | https://dart.polimi.it/team/
+p: Michele Ceresoli | Nghiên cứu sau tiến sĩ | https://dart.polimi.it/team/
+p: Irina Luciana San Sebastián | Nghiên cứu sau tiến sĩ | https://dart.polimi.it/team/
+p: Alban Beshaj | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Alessandro Costa | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Alessia Cremasco | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Andrea Jimmy Pacursa | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Andrea Pizzetti | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Chenbao Xue | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Claudio Matarrese | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Davide Perico | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Elena Pilo | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Gabriele Nuccio | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Giacomo Battaglia | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Gonçalo Oliveira Pinho | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Guido Grossi | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Luca Frassinella | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Lucia Francesca Civati | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Luigi Bruzzese | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Marvin Ahlborn | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Maurizio Ondeggia | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Niccolò Michelotti | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Omar Regantini | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Pietro Califano | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Sabrina Sughi | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Samuele Vaghi | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Silvia Della Torre | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Umberto Mondini | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Michele Marrone | Nghiên cứu sinh | https://dart.polimi.it/team/
+p: Marion Burnichon | Nghiên cứu sinh (ESA OSIP) | https://dart.polimi.it/team/
+p: Andrea Nicali | Trợ lý nghiên cứu (Research Assistant) | https://dart.polimi.it/team/
 
 @inst Politecnico di Torino — Dipartimento di Ingegneria Meccanica e Aerospaziale
 city: torino
 type: university
 url: https://www.dimeas.polito.it
 research: Hệ thống vũ trụ, vệ tinh nano (e-st@r), cấu trúc vũ trụ.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://www.dimeas.polito.it
-scope: Mới có hai người phụ trách theo trang chủ đề nghiên cứu (12/2026).
+scope: Theo các bài báo của đội CubeSat và trang ESA.
 
 #unit STAR Lab — Systems and Technologies for Aerospace Research
+kind: Nhóm nghiên cứu
 parent: Politecnico di Torino
 topics: Thiết kế, chế tạo và vận hành vệ tinh nhỏ (e-st@r, SPEISAT, ELECTRA), dẫn đường – định vị – điều khiển, hẹn gặp và ghép nối, bay đội hình.
 url: https://www.polito.it/en/node/8831
-src: https://www.polito.it/en/node/8831
 src: https://iris.polito.it/handle/11583/2657687
-pp: Giáo sư; điều phối STAR Lab và CubeSat Team | Sabrina Corpino
-pp: Chưa rõ — thành viên STAR Lab (trang không ghi chức danh) | Fabrizio Stesina
+p: Sabrina Corpino | Giáo sư; điều phối STAR Lab và CubeSat Team | https://iris.polito.it/handle/11583/2657687
+p: Fabrizio Stesina | Chưa rõ — thành viên STAR Lab (trang không ghi chức danh) | https://iris.polito.it/handle/11583/2657687
+
+#unit Đội CubeSat và STARlab
+kind: Nhóm nghiên cứu
+parent: Politecnico di Torino
+topics: Đội CubeSat (từ 2006–2008, hơn 150 sinh viên) do nhóm Hệ thống và Công nghệ Hàng không Vũ trụ (STARlab) điều phối: e-st@r-I (2012), e-st@r-II, SpeiSat (2023, cho ASI và Tòa Thánh Vatican), ELECTRA (với ESA).
+url: https://www.dimeas.polito.it
+src: https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+p: Sergio Chiesa | Giáo sư bảo trợ e-st@r; trưởng nhóm ASSET (2012) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+p: Nicole Viola | Giáo sư bảo trợ e-st@r (2012) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+p: Luca Bartolucci | Thành viên nghiên cứu SpeiSat (2024) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+p: Emanuela La Bella | Thành viên nghiên cứu SpeiSat (2024) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+p: Raffaele Mozzillo | Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
+p: Fabio Nichele | Nghiên cứu sinh, đội CubeSat (bài e-st@r, 2016) | https://az659834.vo.msecnd.net/eventsairwesteuprod/production-atpi-public/46317a39024a47bebe19b7e37c3d10b1
 
 @inst Università di Padova — CISAS "Giuseppe Colombo"
 city: padova
 type: university
 url: https://cisas.unipd.it
 research: Thiết bị vũ trụ, động lực học vệ tinh, ứng dụng vũ trụ.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://cisas.unipd.it
-scope: Mới có giám đốc theo danh bạ các trung tâm của trường (12/2026).
+scope: Theo các thông báo tuyển dụng/hợp đồng nghiên cứu của CISAS (2024–2026).
 
 #unit Ban giám đốc CISAS
+kind: Nhóm nghiên cứu
 parent: Università di Padova
 topics: Trung tâm vũ trụ của trường: thiết bị bay, robot vũ trụ, đo đạc hàng không vũ trụ, cấu trúc cho sứ mệnh.
 url: https://www.unipd.it/centri-di-ateneo
 src: https://www.unipd.it/centri-di-ateneo
-pp: Giám đốc trung tâm | Giampaolo Piotto
+p: Giampaolo Piotto | Giám đốc trung tâm | https://www.unipd.it/centri-di-ateneo
+
+#unit Phụ trách khoa học đề tài
+kind: Nhóm nghiên cứu
+parent: Università di Padova
+topics: Trung tâm Nghiên cứu và Hoạt động Vũ trụ (một trong 14 trung tâm của trường): thám hiểm và robot vũ trụ, thiết bị hàng không vũ trụ, đẩy plasma và ăng-ten plasma, GNSS.
+url: https://cisas.unipd.it
+src: https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
+p: Stefano Debei | Cựu giám đốc CISAS (theo bài trình bày 2017) | https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
+p: Bortolino Saggin | Giáo sư; phụ trách khoa học đề tài tại CISAS | https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
+p: Daniele Pavarin | Giáo sư; phụ trách khoa học đề tài tại CISAS | https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
+p: Mirco Zaccariotto | Giáo sư; phụ trách khoa học đề tài tại CISAS | https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
+p: Alessandro Caporali | Giáo sư; phụ trách khoa học đề tài tại CISAS | https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
+p: Giampiero Naletto | Giáo sư; phụ trách khoa học đề tài tại CISAS | https://cisas.unipd.it/sites/cisas.unipd.it/files/CDR_1_%20Giubilato%20inglese_signed.pdf
 
 @inst Università di Bologna — Laboratorio di Microsatelliti e Microsistemi Spaziali (u3S)
 city: forli
 type: university
 url: https://site.unibo.it
 research: Vệ tinh nhỏ, điều khiển và định vị vệ tinh, khoa học vô tuyến.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://site.unibo.it
-scope: Mới có người phụ trách; trang phòng thí nghiệm không còn truy cập được (12/2026).
+scope: Theo các bài báo của phòng thí nghiệm.
 
 #unit Microsatellites and Space Microsystems Laboratory (u3S)
+kind: Nhóm nghiên cứu
 parent: Università di Bologna
 topics: Vi vệ tinh (ALMASat, ESEO), động cơ đẩy vi mô, dẫn đường bằng GPS, phân đoạn mặt đất, dẫn đường không gian sâu cho vệ tinh nhỏ.
 url: https://www.unibo.it/sitoweb/paolo.tortora
-src: https://www.unibo.it/sitoweb/paolo.tortora/cv-en
 src: https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf
-pp: Giáo sư; phụ trách phòng thí nghiệm | Paolo Tortora
-pp: Chưa rõ — thành viên theo bài trình bày của phòng thí nghiệm | Dario Modenini
+p: Paolo Tortora | Giáo sư; phụ trách phòng thí nghiệm | https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf
+p: Dario Modenini | Chưa rõ — thành viên theo bài trình bày của phòng thí nghiệm | https://cisas.unipd.it/sites/cisas.unipd.it/files/SSEA2015_D3-Modenini-PRESENTATION.pdf
+
+#unit Đồng tác giả nghiên cứu u3S
+kind: Nhóm nghiên cứu
+parent: Università di Bologna
+topics: Hoạt động đào tạo vệ tinh nhỏ (ALMASat-1, ESEO) và thử nghiệm CubeSat liên kết với STARlab Torino.
+url: https://site.unibo.it
+src: https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
+p: Marco Bosco | Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015) | https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
+p: Alfredo Locarini | Chưa rõ — đồng tác giả bài đào tạo vệ tinh nhỏ (2015) | https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
+p: Andrea Curatolo | Chưa rõ — đồng tác giả bài u3S và STARlab (2024) | https://magazine.unibo.it/it/comunicati-stampa/lalma-mater-conquista-lo-spazio/view/++widget++form.widgets.file/@@download/cssatellite.pdf
 
 @inst Università di Napoli Federico II — Dipartimento di Ingegneria Industriale (Space)
 city: napoli
@@ -151,29 +241,54 @@ research: Bay đội hình vệ tinh, radar khẩu độ tổng hợp, hệ th�
 coverage: partial
 structure: 
 structureUrl: https://www.dii.unina.it
-scope: Chỉ có một giảng viên được nguồn ghi rõ vai trò; khoa không có trang nhóm vũ trụ riêng.
+scope: Theo tờ giới thiệu nhóm và danh mục dự án của Khoa Kỹ thuật Công nghiệp.
 
 #unit Phân ngành Hàng không vũ trụ (DII)
+kind: Nhóm nghiên cứu
 parent: Università di Napoli Federico II
 topics: Động lực học và điều khiển hệ thống vũ trụ, vi trọng lực, động cơ đẩy, hệ thống vũ trụ, vật liệu chống nhiệt; hệ vệ tinh phân tán, tác nghiệp tiếp cận gần, nhận thức tình huống vũ trụ.
 url: https://c3harme.eu/?p=108
 src: https://www-cloudfront-alias.coursera.org/instructor/~101407834
-pp: Phó giáo sư (Associate Professor); hệ vệ tinh phân tán và tác nghiệp tiếp cận gần | Giancarmine Fasano
+p: Giancarmine Fasano | Phó giáo sư (Associate Professor); hệ vệ tinh phân tán và tác nghiệp tiếp cận gần | https://www-cloudfront-alias.coursera.org/instructor/~101407834
+
+#unit Nhóm Hệ thống Hàng không Vũ trụ
+kind: Nhóm nghiên cứu
+parent: Università di Napoli
+topics: Nhóm Hệ thống Hàng không Vũ trụ: dẫn đường và điều khiển, phân tích sứ mệnh và động lực học quỹ đạo, viễn thám từ vũ trụ (SAR song tĩnh, chòm CubeSat RODiO), giám sát không gian và quản lý giao thông vũ trụ; khí động lực siêu thanh (ARES, HEATS).
+url: https://www.dii.unina.it
+src: https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
+p: Michele Grassi | Trưởng nhóm Hệ thống Hàng không Vũ trụ | https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
+p: Antonio Moccia | Giáo sư danh dự | https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
+p: Domenico Accardo | Thành viên nhóm | https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
+p: Giancarlo Rufino | Thành viên nhóm | https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
+p: Alfredo Renga | Giáo sư phụ trách môn Thiết kế sứ mệnh vũ trụ | https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
+p: Raffaele Savino | Giáo sư; chủ nhiệm dự án ARES | https://www.dii.unina.it/source/ricerca/progetti/aerospaziale/RODiO_ITA.pdf
 
 @inst CIRA — Centro Italiano Ricerche Aerospaziali
 city: capua
 type: institute
 url: https://www.cira.it
 research: Nghiên cứu hàng không vũ trụ: tái nhập, kết cấu và hệ thống vũ trụ.
-coverage: leaders
+coverage: partial
 structure: 
 structureUrl: https://www.cira.it
-scope: Theo tin Teleborsa (07/2026).
+scope: Theo bài đăng LinkedIn, CV công khai và đề xuất thực tập.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: CIRA
 topics: Trung tâm nghiên cứu hàng không vũ trụ Ý (Capua): bay siêu thanh, tái nhập khí quyển, vệ tinh, thiết bị bay không người lái Mặt Trăng, chương trình PRORA.
 url: https://aiad.it/aziende-federate/cira-centro-italiano-ricerche-aerospaziali-2026/?lang=en
 src: https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html
-pp: Chủ tịch | Tommaso Edoardo Frosini
-pp: Tổng giám đốc (Direttore Generale) | Stefania Cantoni
+p: Tommaso Edoardo Frosini | Chủ tịch | https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html
+p: Stefania Cantoni | Tổng giám đốc (Direttore Generale) | https://www.teleborsa.it/DettaglioNews/53_2026-07-17_TLB/Il-CIRA-a-Farnborough-tre-tecnologie-per-il-futuro-dellaerospazio.html
+
+#unit Ban và lãnh đạo khác
+kind: Nhóm nghiên cứu
+parent: CIRA
+topics: Trung tâm Nghiên cứu Hàng không Vũ trụ Ý (Capua, lập 1984, ASI là cổ đông kiểm soát); thực hiện Chương trình quốc gia PRORA; kế hoạch 2026–2028 có vệ tinh nhẹ thế hệ mới.
+url: https://www.cira.it
+src: https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C
+p: Salvatore Borrelli | Giám đốc Ban Vũ trụ (Direzione Spazio) | https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C
+p: Mario Cosmo | Cựu tổng giám đốc (01/2015–03/2017) | https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C
+p: Alessandra Lucia Zollo | Hướng dẫn thực tập, phòng thí nghiệm Khí tượng (METE) | https://en.ilsole24ore.com/art/space-cira-capua-work-lunar-drones-satellites-and-hypersonic-flight-AIlF2T6C

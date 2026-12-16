@@ -1,0 +1,95 @@
+{
+ "cities": [
+  {
+   "id": "warszawa",
+   "city": "Warszawa",
+   "coordinates": [
+    21.01,
+    52.23
+   ],
+   "institutions": [
+    {
+     "name": "Uniwersytet Warszawski — Katedra Geoinformatyki, Kartografii i Teledetekcji",
+     "type": "university",
+     "research": "Bộ môn Thông tin địa lý, Bản đồ và Viễn thám (Khoa Địa lý và Nghiên cứu Vùng; truyền thống từ 1950): hiệu chuẩn và kiểm chứng ảnh hàng không và vệ tinh, thuật toán xử lý số, giám sát môi trường.",
+     "url": "https://geoinformatics.uw.edu.pl",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://geoinformatics.uw.edu.pl",
+     "scopeNote": "Theo trang bộ môn và tin về luận văn (2023).",
+     "units": [
+      {
+       "name": "Giảng viên",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Uniwersytet Warszawski",
+       "topics": "Viễn thám và học máy cho giám sát thảm thực vật.",
+       "url": "https://geoinformatics.uw.edu.pl",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bogdan Zagajewski",
+          "role": "Dr hab., giáo sư UW; người hướng dẫn luận án viễn thám",
+          "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-58d6f573-61f2-439b-ae20-60e1c1f3d684/c/oledzki_raport_53_2015.pdf"
+         },
+         {
+          "name": "Urszula Somorowska",
+          "role": "Dr hab., giáo sư UW; đồng hướng dẫn luận văn",
+          "url": "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-58d6f573-61f2-439b-ae20-60e1c1f3d684/c/oledzki_raport_53_2015.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-58d6f573-61f2-439b-ae20-60e1c1f3d684/c/oledzki_raport_53_2015.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Centrum Badań Kosmicznych PAN — Zakład Teledetekcji",
+     "type": "institute",
+     "research": "Ban Viễn thám của Trung tâm Nghiên cứu Vũ trụ (Viện Hàn lâm Khoa học Ba Lan): các nhóm thu nhận, phân tích và trực quan hoá dữ liệu quan sát; trạm mặt đất thu ảnh NOAA; tham gia dự án Sat4Envi.",
+     "url": "https://www.cbk.waw.pl",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.cbk.waw.pl",
+     "scopeNote": "Theo bài giới thiệu của ban Viễn thám; nguồn tìm được không ghi trưởng ban.",
+     "units": [
+      {
+       "name": "Ban Viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Centrum Badań Kosmicznych",
+       "topics": "Thu nhận dữ liệu quan sát (nhóm ZPDO), phân tích dữ liệu (ZADO), chia sẻ và trực quan dữ liệu không gian.",
+       "url": "https://kbkis.pan.pl/images/Documents/Prezentacja%20Zakadu%20Teledetekcji.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paweł Czapski",
+          "role": "Chưa rõ — tác giả ảnh trong bài giới thiệu ban Viễn thám",
+          "url": "https://kbkis.pan.pl/images/Documents/Prezentacja%20Zakadu%20Teledetekcji.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://kbkis.pan.pl/images/Documents/Prezentacja%20Zakadu%20Teledetekcji.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "POL",
+ "checked": "2026-12-06",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

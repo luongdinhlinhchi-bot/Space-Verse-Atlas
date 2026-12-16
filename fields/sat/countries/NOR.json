@@ -1,6 +1,76 @@
 {
  "cities": [
   {
+   "id": "bergen",
+   "city": "Bergen",
+   "coordinates": [
+    5.32,
+    60.39
+   ],
+   "institutions": [
+    {
+     "name": "University of Bergen — Space Physics Group",
+     "type": "university",
+     "research": "Tương tác Trái Đất – không gian gần, plasma vũ trụ và thời tiết vũ trụ; chế tạo phần cứng bay cho các sứ mệnh khoa học.",
+     "url": "https://www.uib.no/en/research/research-groups/space-physics",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uib.no/en/research/research-groups/space-physics",
+     "scopeNote": "Theo trang giảng viên của nhóm (trang không ghi ngày cập nhật).",
+     "units": [
+      {
+       "name": "Giảng viên nhóm Vật lý Vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Bergen",
+       "topics": "Plasma vũ trụ và thời tiết vũ trụ; nhóm dẫn dắt Trung tâm Xuất sắc Birkeland (BCSS) giai đoạn 2013–2023.",
+       "url": "https://www.uib.no/en/rg/space/166456/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kjellmar Oksavik",
+          "role": "Giáo sư; trưởng nhóm Vật lý Vũ trụ",
+          "url": "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+         },
+         {
+          "name": "Martino Marisaldi",
+          "role": "Giáo sư",
+          "url": "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+         },
+         {
+          "name": "Nikolai Østgaard",
+          "role": "Giáo sư",
+          "url": "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+         },
+         {
+          "name": "Hilde Nesse",
+          "role": "Phó giáo sư",
+          "url": "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+         },
+         {
+          "name": "Kjartan Olafsson",
+          "role": "Phó giáo sư",
+          "url": "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+         },
+         {
+          "name": "Finn Søraas",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uib.no/en/rg/space/169657/about-space-physics-group"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "trondheim",
    "city": "Trondheim",
    "coordinates": [
@@ -114,6 +184,88 @@
         "note": "",
         "checked": "2026-12-04"
        }
+      },
+      {
+       "name": "Nhân sự Khoa Vật lý gắn nhãn vật lý / công nghệ vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "University of Oslo",
+       "topics": "Plasma vũ trụ, thời tiết vũ trụ, tên lửa thám không, thiết bị và điện tử vũ trụ, CubeSat (nhóm 4DSpace).",
+       "url": "https://www.mn.uio.no/fysikk/english/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jøran Idar Moen",
+          "role": "Trưởng khoa Vật lý",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Wojciech J. Miloch",
+          "role": "Giáo sư",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Jan Kenneth Bekkeng",
+          "role": "Phó giáo sư",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Lasse Clausen",
+          "role": "Phó giáo sư",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Per Høeg",
+          "role": "Phó giáo sư",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Anna Kristine Fæhn Follestad",
+          "role": "Nghiên cứu sinh",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Kai Morgan Kjølerbakken",
+          "role": "Nghiên cứu sinh",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Yaqi Jin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Bjørn Lybekk",
+          "role": "Kỹ sư cao cấp",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Torfinn Lindem",
+          "role": "Giáo sư danh dự",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Tom Morten Berge",
+          "role": "Chưa rõ — có tên trong danh bạ Khoa Vật lý, không ghi chức danh",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Huy Hoang",
+          "role": "Chưa rõ — có tên trong danh bạ Khoa Vật lý, không ghi chức danh",
+          "url": "https://mn.uio.no/4dspace"
+         },
+         {
+          "name": "Cyril Simon Wedlund",
+          "role": "Chưa rõ — có tên trong danh bạ Khoa Vật lý, không ghi chức danh",
+          "url": "https://mn.uio.no/4dspace"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://mn.uio.no/4dspace"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
       }
      ],
      "networks": []
@@ -133,10 +285,10 @@
      "type": "institute",
      "research": "Vệ tinh nhỏ (AISSat, NorSat), theo dõi tàu biển từ vũ trụ.",
      "url": "https://www.ffi.no",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.ffi.no",
-     "scopeNote": "Theo tin của FFI và hồ sơ diễn giả.",
+     "scopeNote": "Theo High North News (01/2025) và tờ thông tin NorSat của FFI.",
      "units": [
       {
        "name": "Mảng vũ trụ",
@@ -155,6 +307,33 @@
         "external": [],
         "sources": [
          "https://www.ffi.no/en/news/it-was-like-turning-on-the-light"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Nhà nghiên cứu vũ trụ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FFI",
+       "topics": "Vệ tinh nhỏ cho giám sát hàng hải: máy dò radar dẫn đường trên NorSat-3, camera ánh sáng yếu và tải trọng thử nghiệm trên NorSat-4 (phóng 14/01/2025); hợp tác nano-vệ tinh với Hà Lan; nhóm vật lý không gian, radar RIMFAX.",
+       "url": "https://www.ffi.no",
+       "researchers": {
+        "people": [
+         {
+          "name": "Trygve Sparr",
+          "role": "Giám đốc nghiên cứu (theo tin NorSat-4)",
+          "url": "https://www.ffi.no/en/news/space-scouts"
+         },
+         {
+          "name": "Eirik Grimstvedt",
+          "role": "Nhà khoa học, chế tạo nguyên mẫu máy dò radar NorSat-3",
+          "url": "https://www.ffi.no/en/news/space-scouts"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ffi.no/en/news/space-scouts"
         ],
         "note": "",
         "checked": "2026-12-04"

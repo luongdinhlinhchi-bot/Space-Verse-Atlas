@@ -1,5 +1,5 @@
 @city praha | Praha | 14.42, 50.09
-@city brno | Brno | 16.61, 49.20
+@city brno | Brno | 16.61, 49.2
 
 @inst EUSPA — EU Agency for the Space Programme
 city: praha
@@ -9,16 +9,27 @@ research: Cơ quan EU quản lý Galileo, EGNOS và ứng dụng Copernicus.
 coverage: leaders
 structure: 
 structureUrl: https://www.euspa.europa.eu
-scope: Theo tin của EUSPA (06/2026) và chương trình hội thảo (07/2026).
+scope: Theo sơ đồ tổ chức 03/2024 và trang tổ chức của EUSPA.
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: EUSPA
 topics: Cơ quan Chương trình Vũ trụ EU (Praha): vận hành Galileo và EGNOS, trung tâm GOVSATCOM, thị trường dữ liệu Copernicus.
 url: https://www.euspa.europa.eu
-src: https://www.euspa.europa.eu/newsroom-events/news/euspa-evolves-meet-growing-operational-demands-across-eu-space-programme
 src: https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf
-pp: Giám đốc điều hành (Executive Director) | Rodrigo da Costa
-pp: Trưởng Văn phòng Giám đốc điều hành | Christina Giannopapa
+p: Rodrigo da Costa | Giám đốc điều hành (Executive Director) | https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf
+p: Christina Giannopapa | Trưởng Văn phòng Giám đốc điều hành | https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf
+
+#unit Ban quản lý
+kind: Nhóm nghiên cứu
+parent: EUSPA
+topics: Ban quản lý cơ quan theo sơ đồ tổ chức 03/2024.
+url: https://www.euspa.europa.eu
+src: https://www.euspa.europa.eu/about/organisation-governance
+p: Pascal Claudel | Giám đốc vận hành (Chief Operating Officer) | https://www.euspa.europa.eu/about/organisation-governance
+p: Patrick Hamilton | Trưởng ban Hành chính | https://www.euspa.europa.eu/about/organisation-governance
+p: Stefano Iannitti | Trưởng Cơ quan An ninh (Security Authority) | https://www.euspa.europa.eu/about/organisation-governance
+p: Juan Lopez | Trưởng ban Truyền thông bảo mật (từ 03/2024) | https://www.euspa.europa.eu/about/organisation-governance
 
 @inst Czech Technical University in Prague — Faculty of Electrical Engineering (Space)
 city: praha
@@ -31,18 +42,66 @@ structureUrl: https://fel.cvut.cz
 scope: Ghép từ tin Radioklub (2026), slide ITU (2015) và tin Space Meet; khoa không có danh sách chung.
 
 #unit Khoa Điện — hoạt động vũ trụ
+kind: Nhóm nghiên cứu
 parent: Czech Technical University
 topics: Từ kế cho vệ tinh, bánh đà điều khiển tư thế, mô hình hóa truyền sóng, mạng vệ tinh đại học Séc–Slovakia; câu lạc bộ vô tuyến có nhóm vệ tinh nhỏ; hội sinh viên CTU Space Research.
 url: https://intranet.fel.cvut.cz/en/research/space-activities
-src: https://radioklub.fel.cvut.cz/en/2026/03/11/the-radio-club-becomes-part-of-the-first-czechia-slovakia-univerzity-satellite-network-project/
-src: https://www.itu.int/en/ITU-R/space/workshops/2015-prague-small-sat/Presentations/Paces_Prezentace_ITU.pdf
-src: https://www.vut.cz/en/but/f19528/d284594
 src: https://radioklub.fel.cvut.cz/en/satellite-section
-pp: Phó giáo sư (Doc.), Khoa Điện tử vô tuyến; ban chỉ đạo mạng vệ tinh | Pavel Kovář
-pp: Chưa rõ — Trung tâm Mô phỏng và Công nghệ tiên tiến (CAST) | Pavel Pačes
-pp: Đầu mối nhóm vệ tinh của Radioklub | Petr Ondráček
-pp: Trưởng nhóm sinh viên CTU Space Research | Tomáš Starosta
-pp: Trưởng mảng điện tử bay (sinh viên) | Tomáš Ehrenberger
+p: Pavel Kovář | Phó giáo sư (Doc.), Khoa Điện tử vô tuyến; ban chỉ đạo mạng vệ tinh | https://radioklub.fel.cvut.cz/en/satellite-section
+p: Pavel Pačes | Chưa rõ — Trung tâm Mô phỏng và Công nghệ tiên tiến (CAST) | https://radioklub.fel.cvut.cz/en/satellite-section
+p: Petr Ondráček | Đầu mối nhóm vệ tinh của Radioklub | https://radioklub.fel.cvut.cz/en/satellite-section
+p: Tomáš Starosta | Trưởng nhóm sinh viên CTU Space Research | https://radioklub.fel.cvut.cz/en/satellite-section
+p: Tomáš Ehrenberger | Trưởng mảng điện tử bay (sinh viên) | https://radioklub.fel.cvut.cz/en/satellite-section
+
+@inst Ústav fyziky atmosféry AV ČR — Department of Space Physics
+city: praha
+type: institute
+url: https://www.ufa.cas.cz
+research: Sóng plasma và sóng điện từ trong không gian quanh Trái Đất (dữ liệu từ tàu vũ trụ như Van Allen Probes), sét và hiện tượng phát sáng thoáng qua (TLE).
+coverage: full
+structure: 
+structureUrl: https://www.ufa.cas.cz
+scope: Theo danh bạ nhân sự của Viện (12/2026), lọc theo Phòng Vật lý Vũ trụ; danh bạ không ghi chức danh.
+
+#unit Phòng Vật lý Vũ trụ (Oddělení kosmické fyziky)
+kind: Nhóm nghiên cứu
+parent: Ústav fyziky atmosféry
+topics: Sóng điện từ trong từ quyển Trái Đất và hành tinh, quan sát bằng thiết bị trên tàu vũ trụ; sét và sự kiện phát sáng thoáng qua (TLE).
+url: https://ufa.cas.cz/?p=995
+src: https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Radka Balková | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Kateřina Barotová | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Praveen Kumar Basuvaraj | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Adam Boudouma | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Tomáš Formánek | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Niklas Grimmich | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Benjamin Grison | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Mychajlo Hajoš | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Miroslav Hanzelka | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Petr Hellinger | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: David Herčík | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Pavel Houfek | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Samia Ijaz | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Masafumi Imai | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Jiří Jánský | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Michaela Jírová (Arnoštová) | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Petr Kašpar | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Vavřinec Kavan | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Andrea Kolínská | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Ivana Kolmašová | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Radek Lán | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Ján Mičko | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Shunsuke Miyashita | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: David Píša | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Martin Popek | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Kateřina Rosická | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Ondřej Santolík | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Jan Souček | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Štěpán Štverák | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Koki Tachi | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Ulrich Taubenschuss | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Luděk Uhlíř | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
+p: Jaroslav Vojta | Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ | https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf
 
 @inst Brno University of Technology — Institute of Aerospace Engineering
 city: brno
@@ -55,15 +114,15 @@ structureUrl: https://www.fme.vutbr.cz
 scope: YSpace và Space Applications thuộc FEKT, không phải Viện Kỹ thuật Hàng không; theo tin VUT/BusinessInfo (2025–2026).
 
 #unit FEKT — YSpace và chương trình Space Applications
+kind: Nhóm nghiên cứu
 parent: Brno University of Technology
 topics: CubeSat sinh viên KOSTKA (đầu tiên của Séc do sinh viên làm hoàn toàn), sứ mệnh CIMER với ESA, 5G trong vũ trụ, điện tử cho vũ trụ, động cơ ion cho quỹ đạo rất thấp; chương trình Space Applications.
 url: https://www.businessinfo.cz/clanky/vesmirny-program-vut-v-brne-ma-co-nabidnout/
-src: https://www.businessinfo.cz/clanky/vesmirny-program-vut-v-brne-ma-co-nabidnout/
-src: https://www.businessinfo.cz/clanky/prvni-cesky-satelit-navrzeny-a-postaveny-studenty-vut-zamiri-do-vesmiru/
 src: https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
-pp: Phụ trách chương trình Space Applications | Tomáš Götthans
-pp: Trưởng nhóm YSpace (sinh viên) | Šimon Sloboda
-pp: Người sáng lập YSpace; trưởng nhóm trước đây | Dominik Klement
-pp: Chưa rõ — Viện Điện tử vô tuyến FEKT | Roman Maršálek; Aleš Povalač
-pp: Chưa rõ — Viện Vi điện tử FEKT | Lukáš Fujcik
-pp: Nghiên cứu sinh (động cơ ion VLEO) | Karel Juřík
+p: Tomáš Götthans | Phụ trách chương trình Space Applications | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
+p: Šimon Sloboda | Trưởng nhóm YSpace (sinh viên) | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
+p: Dominik Klement | Người sáng lập YSpace; trưởng nhóm trước đây | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
+p: Roman Maršálek | Chưa rõ — Viện Điện tử vô tuyến FEKT | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
+p: Aleš Povalač | Chưa rõ — Viện Điện tử vô tuyến FEKT | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
+p: Lukáš Fujcik | Chưa rõ — Viện Vi điện tử FEKT | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444
+p: Karel Juřík | Nghiên cứu sinh (động cơ ion VLEO) | https://www.fekt.vut.cz/pro_studenty/staze_akce/289444

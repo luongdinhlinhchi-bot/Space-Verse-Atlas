@@ -1,6 +1,663 @@
 {
  "cities": [
   {
+   "id": "villanueva",
+   "city": "Villanueva de la Cañada",
+   "coordinates": [
+    -3.95,
+    40.44
+   ],
+   "institutions": [
+    {
+     "name": "ESA ESAC — European Space Astronomy Centre",
+     "type": "institute",
+     "research": "Trung tâm vận hành khoa học và lưu trữ dữ liệu cho các sứ mệnh khoa học của ESA.",
+     "url": "https://www.cosmos.esa.int",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cosmos.esa.int",
+     "scopeNote": "Theo danh bạ thành viên Space Science Faculty của ESA (12/2026): thành viên chính thức và thành viên liên kết tại ESAC; danh bạ bị cắt ở đoạn chữ P nên có thể thiếu vài người. Chưa gồm kỹ sư và nhân viên vận hành khác.",
+     "units": [
+      {
+       "name": "Space Science Faculty — thành viên tại ESAC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESAC",
+       "topics": "Nhà khoa học ESA tại ESAC phụ trách khoa học và vận hành khoa học các sứ mệnh.",
+       "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno Altieri",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Nicolas Altobelli",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Catarina Alves de Oliveira",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Adrián Aranda Oliva",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Christophe Arviset",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Deborah Baines",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Lucia Ballo",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Guillaume Belanger",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ines Belgacem",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Mark Bentley",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Sebastien Besse",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Paula Betriu",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Rachana Bhatawdekar",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Stephan Birkmann",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alice Borghese",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Isabel Caballero Doménch",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Héctor Canovas",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Paolo Cappuccio",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Virginia Carcelen Aycart",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alejandro Cardesín-Moinelo",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Daniela Coia",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Cian Crowley",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Umberto De Filippis",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Anik De Groof",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ignacio de la Calle",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Miguel Doctor Yuste",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Xavier Dupac",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jacobo Ebrero Carrero",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Matthias Ehle",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Emma Esparza-Borges",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jorge Fernandez Hernandez",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Pierre Ferruit",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Catherine Fischer",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Emilio Fraile Garcia",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Panagiotis Gavras",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Bernhard Geiger",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Fabrizio Giordano",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Emmanuel Grotheer",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jose Hernandez",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alexander Hutton",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jack Jenkins",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jari Kajava",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Markus Kissler-Patig",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Stavros Kotsiaros",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Sandor Kruk",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Michael Küppers",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alvaro Labiano Ortega",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Mireia Leon Dasi",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Tanya Lim",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alvaro Llorente",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Marcos López-Caniego",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jose López Miralles",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Arnaud Mahieux",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Max Mahlke",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Julia Maia",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Benjamin Man",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Pablo Marcos-Arenal",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Julia Marín-Yaseli de la Parra",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Patrick Martin",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Santa Martinez",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Juan Manuel Martin Fleitas",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Sarah Massalkhi",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Arnaud Masson",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Gabriele Matzeu",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Felix Meeker-Fuerst",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Luis Mendes",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Cyril Mergny",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Bruno Merín",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Helen Rose Middleton",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Simone Migliari",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Elsa Montagnon",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alcione Mora",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Joana S. Oliveira",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Laurence O'Rourke",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Antonio Ortega Pérez",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "David O'Ryan",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Pedro Osuna",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ricardo Pérez Martínez",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Erwan Quintin",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Mercedes Ramos-Lerate",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Tim Rawle",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jan Reerink",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Lucie Riu",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ricardo Rizzo",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Rozenn Robidel",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Giulia Roccetti",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Marina Rodríguez Baras",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Laura Rodríguez García",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Johannes Sahlmann",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Richard Saxton",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Peter Stephenson",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Martin Stuhlinger",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "David Teyssier",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Paola Tiranti",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Laura Tomás",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Domenico Trotta",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Claire Vallat",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Ivan Valtchanov",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Roland Vavrek",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Eva Verdugo",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Foteini Vervelidou",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Andrew Walsh",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "David Williams",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Yannis Zouganelis",
+          "role": "Thành viên chính thức (Full) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Space Science Faculty — thành viên liên kết tại ESAC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ESA ESAC",
+       "topics": "Thành viên liên kết của Space Science Faculty làm việc tại ESAC.",
+       "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mike Ashman",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Amie-Louise Doherty",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Nina Duchyňová",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Alfredo Escalante Lopez",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Javier Espinosa",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Nina Fleck",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Hanna Golawska",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Elena Jimenez Bailon",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Joao Lousada",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Carlos Muñiz Solaz",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "David Natarajan",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Francisco Ocaña",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Jose Vicente Perea-Calderon",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Pablo Ramirez Moreta",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Emilio Salazar Doñate",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         },
+         {
+          "name": "Arkadiusz Skorski",
+          "role": "Thành viên liên kết (Associate) Space Science Faculty của ESA",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cosmos.esa.int/web/space-science-faculty/members/directory"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "madrid",
    "city": "Madrid",
    "coordinates": [
@@ -13,10 +670,10 @@
      "type": "university",
      "research": "Vệ tinh nhỏ (UPMSat), kiểm soát nhiệt, hệ thống vũ trụ.",
      "url": "https://www.idr.upm.es",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.idr.upm.es",
-     "scopeNote": "Theo phỏng vấn của trường (2022) và trang cá nhân; chưa có danh sách nhóm.",
+     "scopeNote": "Theo các bài báo UPMSat-2 và tin của UPM.",
      "units": [
       {
        "name": "UPMSat (IDR/UPM)",
@@ -44,6 +701,78 @@
         "note": "",
         "checked": "2026-12-04"
        }
+      },
+      {
+       "name": "Đội UPMSat",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad Politécnica de Madrid",
+       "topics": "UPMSat-2: vi vệ tinh giáo dục, khoa học và trình diễn công nghệ do IDR/UPM dẫn dắt, vận hành bởi sinh viên và giảng viên thạc sĩ Hệ thống Vũ trụ (MUSE); tiếp nối UPM-SAT 1 (1995); đang phát triển UPMSat-3.",
+       "url": "https://www.idr.upm.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Meseguer",
+          "role": "Giám đốc IDR (theo tin 2010)",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Ángel Sanz Andrés",
+          "role": "Người chịu trách nhiệm chương trình MUSE (hồ sơ kiểm định)",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Gustavo Alonso",
+          "role": "Giảng viên, nhà nghiên cứu IDR (theo tin 2010)",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Isabel Pérez-Grande",
+          "role": "Giảng viên, nhà nghiên cứu IDR (theo tin 2010)",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Sebastián Franchini",
+          "role": "Giảng viên, nhà nghiên cứu IDR (theo tin 2010)",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Javier Cubas Cano",
+          "role": "Nhà nghiên cứu IDR/UPM; đồng tác giả bài UPMSat-2",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Santiago Pindado Carrión",
+          "role": "Nhà nghiên cứu IDR/UPM; đồng tác giả bài UPMSat-2",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Javier Pérez-Álvarez",
+          "role": "Nhà nghiên cứu IDR/UPM; đồng tác giả bài UPMSat-2",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Javier Piqueras",
+          "role": "Nhà nghiên cứu IDR/UPM; đồng tác giả bài UPMSat-2",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Daniel Alfonso-Corcuera",
+          "role": "Nhà nghiên cứu IDR/UPM; đồng tác giả bài UPMSat-2",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         },
+         {
+          "name": "Ángel Porras-Hermoso",
+          "role": "Nhà nghiên cứu hợp đồng, dự án UPMSat-3",
+          "url": "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.etsiae.upm.es/fileadmin/documentos/Escuela/Unidades_Administrativas_y_Servicios_Generales/Calidad/Acreditaciones_y_certificaciones/Verificacion_Acreditacion_Inicial/Memoria_de_Verificacion_MUSE_y_Anexo.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
       }
      ],
      "networks": []
@@ -66,7 +795,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.inta.es",
-     "scopeNote": "Theo Công báo BOE (2026); phó giám đốc Hệ thống vũ trụ đang được tuyển (09/2026).",
+     "scopeNote": "Theo Công báo BOE và thông cáo của INTA.",
      "units": [
       {
        "name": "Ban lãnh đạo",
@@ -85,6 +814,38 @@
         "external": [],
         "sources": [
          "https://boe.es/boe/dias/2026/04/24/pdfs/BOE-A-2026-9007.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Phó tổng giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INTA",
+       "topics": "Các phó tổng giám đốc (Subdirector General) được bổ nhiệm gần đây.",
+       "url": "https://www.inta.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pascual Soria Martínez",
+          "role": "Phó tổng giám đốc phụ trách Điều phối và Kế hoạch (bổ nhiệm 10/2025)",
+          "url": "https://www.inta.es/export/sites/default/.galleries/Galeria-pdfs-Noticias/2025/20250214-Nombramiento-SG-SISTTER.pdf"
+         },
+         {
+          "name": "María Luisa Díaz Menéndez",
+          "role": "Phó tổng giám đốc phụ trách Hệ thống Hàng không (bổ nhiệm 03/2026)",
+          "url": "https://www.inta.es/export/sites/default/.galleries/Galeria-pdfs-Noticias/2025/20250214-Nombramiento-SG-SISTTER.pdf"
+         },
+         {
+          "name": "José Vicente Haro Martínez",
+          "role": "Phó tổng giám đốc (bổ nhiệm 02/2025); tướng lữ đoàn",
+          "url": "https://www.inta.es/export/sites/default/.galleries/Galeria-pdfs-Noticias/2025/20250214-Nombramiento-SG-SISTTER.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inta.es/export/sites/default/.galleries/Galeria-pdfs-Noticias/2025/20250214-Nombramiento-SG-SISTTER.pdf"
         ],
         "note": "",
         "checked": "2026-12-04"
@@ -207,6 +968,1708 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "IEEC — Institut d'Estudis Espacials de Catalunya",
+     "type": "institute",
+     "research": "Kỹ thuật vũ trụ và vệ tinh nhỏ, quan sát Trái Đất, thiên văn và khoa học hành tinh; điều phối hệ sinh thái vũ trụ Catalonia (chính sách vệ tinh của Catalonia, Catalonia Space Accelerator).",
+     "url": "https://www.ieec.cat",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ieec.cat",
+     "scopeNote": "Theo danh bạ nhân sự IEEC (12/2026): nhân sự tuyển trực tiếp và thành viên liên kết từ UPC, UB, CSIC, UAB (tên trường ghi trong ngoặc); trang ghi thêm 5 thành viên cộng tác (associated) chưa nhập.",
+     "units": [
+      {
+       "name": "Nhân sự IEEC (hired staff)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEEC",
+       "topics": "Ban điều hành và quản lý, nhân sự khoa học và kỹ thuật của IEEC.",
+       "url": "https://www.ieec.cat/en/ieec/staff-directory/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alejandro Camazon Pinilla",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eloi Fernández Puig",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Yulin Han",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sagar Malhotra",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carlos Molina Ordóñez",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alba Moras Martínez",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Òscar Porqueras León",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Fiona Redmen",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ramon Sanfeliu Rupérez",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sophie Stucki",
+          "role": "Nghiên cứu viên đang đào tạo",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sergi Bach Castro",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Baroch López",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pedro José Bauzà Ruiz",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Arnau Blesa Rodríguez",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pau Costa Aura",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francesc Domene Fernández",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Albert Espiña Rojas",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jaume Estany Fernández",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Mònica García Cáceres",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi González de Regas",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Herencia Ruiz",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marc Herrera Giménez",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Helena Lasheras Forroll",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Paula Lomascolo Pujadó",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Mouad Naciri Chergui",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Roger Ribas Nicolau",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Rodríguez Struve",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alex Tomás Peris",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Vassil Vassilev Tzanov",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Axel Verderi Sala",
+          "role": "Kỹ sư kỹ thuật / quản lý kỹ thuật",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Hachim Bakkali Aligua",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Isi Bardají Bofill",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joaquim Burdoy Guasch",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Xavier Casajoana Santandreu",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gemma Domènech Rams",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Aniol García Serrano",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Norbert Henrik varga",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ainara Nichole Jaramillo Pazmiño",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alejandro Jaramillo Pazmiño",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sofia Sisteré Viñuales",
+          "role": "Kỹ sư sơ cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lola Balaguer Núñez",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Egea Roca",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Claus V. Fabricius",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Miquel Nofrarias Serra",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Antoni Rius Jordán",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Santiago Serrano Elorduy",
+          "role": "Nhà khoa học cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anna Bertolín Bascón",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Javier Carmona Marzabal",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alberto García Rigo",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lídia García Morillo",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Guerrero Solé",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Enrique Herrero Casas",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ana Montaner",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eva Notario Campillo",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pepa Sedó Sanroma",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Sors Raurell",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anna Suárez Raya",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Villa Pascual",
+          "role": "Trưởng văn phòng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Estefania Blanch Llosa",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Estel Blay Carreras",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Helena Boltà Torrell",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ivan Campos Menezes",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Albert Casas Bou",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Roger Català Mejías",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alejandro Chumillas Muñoz",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alesja Delisina",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pau Fernández Amaya",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Ferrer Garrido",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pere Gil Rodríguez",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Patricia López Martínez",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Laura Martí Ramos",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lluís Montilla Rodríguez",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Nariman Nakhjiri",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Albert Nicolás López",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Santiago Oliveras Parcerisas",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Davoud Omarzadeh",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marc Ortega Playà",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gerard Portal González",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alejandro Prieto Lázaro",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marta Roig Cererols",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Giuliana Rotola",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Aina Royo Sans",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Constantí Sánchez Valero",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joshua Wilkinson",
+          "role": "Kỹ sư nghiên cứu / quản lý nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Javier Bueno Gomollón",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Teresa del Valle Quintero",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francisco José Paños Expósito",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Quim Andreu Portet i Pampin",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gemma Puga Vidal",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marc Sans Bruscas",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Judith Sevilla Carpi",
+          "role": "Nhân viên hành chính",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anna Campoy Ordaz",
+          "role": "Nhân sự trình độ cao (advanced degree)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Louiza Lantzi",
+          "role": "Nhân sự trình độ cao (advanced degree)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Chloé Madeleine Padois",
+          "role": "Nhân sự trình độ cao (advanced degree)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marie Schölch",
+          "role": "Nhân sự trình độ cao (advanced degree)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Santiago Ubach Ramírez",
+          "role": "Nhân sự trình độ cao (advanced degree)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Cirera Mas",
+          "role": "Nhân viên quản lý",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Nuno Renato Coelho Gomes",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Valentin Jacques Marin Marie Le Gouellec",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Xing Liu",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eduardo Masana Fresno",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Álvaro Montoro Martínez",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Juan Carlos Morales Peralta",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pablo Renard Guiral",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Rafael Terris Gallego",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Michael Weiler",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Yerong Xu",
+          "role": "Nhà khoa học nghiên cứu",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Colomé Ferrer",
+          "role": "Giám đốc mảng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Montserrat Sabaté Segura",
+          "role": "Giám đốc mảng",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ignasi Esteva Gras",
+          "role": "Kỹ sư cao cấp / quản lý cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jaume Guasch Gutsens",
+          "role": "Kỹ sư cao cấp / quản lý cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Cristian Ribas Matas",
+          "role": "Kỹ sư cao cấp / quản lý cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anna Giralt Pons",
+          "role": "Kỹ thuật viên chuyên môn",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ángel Herrero Andreu",
+          "role": "Kỹ thuật viên chuyên môn",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Maria Lladosa Martínez",
+          "role": "Kỹ thuật viên chuyên môn",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Laura Martínez Iglesias",
+          "role": "Kỹ thuật viên chuyên môn",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marc Soler Pons",
+          "role": "Kỹ thuật viên chuyên môn",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Clàudia Patrícia Gutiérrez Avendaño",
+          "role": "Nghiên cứu sau tiến sĩ cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Li Wen Liao",
+          "role": "Nghiên cứu sau tiến sĩ cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Saga Aurora Säppi",
+          "role": "Nghiên cứu sau tiến sĩ cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Hugo Martín Tabernero Guzmán",
+          "role": "Nghiên cứu sau tiến sĩ cao cấp",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Fabià Boix Duran",
+          "role": "Kỹ thuật viên hỗ trợ",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José Antonio Miranda Segura",
+          "role": "Kỹ thuật viên hỗ trợ",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pilar Montes Marbà",
+          "role": "Giám đốc mảng; quản lý",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ieec.cat/en/?p=2609"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Thành viên liên kết IEEC (UPC, UB, CSIC, UAB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IEEC",
+       "topics": "Nhà nghiên cứu của các đơn vị thành viên: ICCUB (UB), ICE-CSIC, CERES (UAB), nhóm Khoa học và Công nghệ Vũ trụ CTE-UPC — từ thiên văn, vũ trụ học đến GNSS, viễn thám vi sóng và kỹ thuật vũ trụ.",
+       "url": "https://www.ieec.cat/en/ieec/staff-directory/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guillermo González Casado",
+          "role": "Chưa rõ — thành viên liên kết, trang không ghi vai trò (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Michaël Sicard",
+          "role": "Chưa rõ — thành viên liên kết, trang không ghi vai trò (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Estel Cardellach Galí",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francisco Javier Castander Serentill",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Hector M. Crocce",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Emili Elizalde Rius",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carlos Fernández Sopuerta",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pablo Fosalba Vela",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Enrique Gaztañaga Balbas",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Miquel Girart Medina",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Margarida Hernanz Carbó",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi Isern i Vilaboy",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francisca Kemper",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Cristina Manuel Hidalgo",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anaëlle Maury",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Mar Mezcua Pallerola",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sergey Odintsov",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Nanda Rea",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ignasi Ribas Canudas",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Serni Ribó Vedrilla",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Aldo M. Serenelli",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Laura Tolos Rigueiro",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep M. Torrelles Arnedo",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Diego F. Torres Ozemo",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Maria Trigo Rodríguez",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniele Viganò",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joan Bartrina Rapesta",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ian Blanes",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francisco José Fabra Cervellera",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lluís Font Guiteras",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Markus Gaug",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francesc Gòdia Casablancas",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José López Salcedo",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Maria Mondelo González",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Màrius Montón Macian",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gonzalo Seco Granados",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joan Serra Sagristà",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ángeles Vázquez Castro",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Àngels Aran Sensat",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Nadejda Blagorodnova Mujortova",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pol Bordas Coma",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José Bosch Estrada",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Valenti Bosch Ramon",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gemma Busquet Rico",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manuel Carmona Flores",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francesca Figueras Siñol",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Octavi Fors Aldrich",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lluís Garrido Beltrán",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Gascón Fora",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Cristiano Germani",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Mark Gieles",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gerard Gómez Muntaner",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José María Gómez Cama",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eugeni Graugés Pous",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Atilà Herms Berenguer",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Kazushi Iwasawa",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Rosario López Hermoso",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Xavier Luri Carrascoso",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alberto Manrique Oliva",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi Miralda Escudé",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jorge Núñez de Murga",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Paolo Padoan",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Maria Paredes Poy",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marc Ribó Gomis",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Mercè Romero Gómez",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Óscar Ruiz Sánchez",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ferran Sala Mirabet",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Christophe Serre",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Maria Solanes Majua",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joan Soto Riera",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Barbara De Marco",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Adriano José Camps Carmona",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manuel Domínguez Pumar",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Núria Duffo Úbeda",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ileik El Mellah",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Domingo García Senz",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Enrique José García Melendo",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manel Gasulla Forner",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pilar Gil Pons",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi Gutiérrez Cabello",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manuel Hernández Pajares",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Vicente Jiménez Serres",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi José Pont",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manuel Linares Alegret",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carlos López Martínez",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Antoni Pérez Poch",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Pino González",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joan Pons Nin",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Juan Ramos Castro",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alberto Rebassa Mansergas",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francesc Rocadenbosch Burillo",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Gloria Sala Cladellas",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manel Soria Guerrero",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Miquel Sureda Anfres",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Santiago Torres Gil",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Mercè Vall-llossera Ferran",
+          "role": "Giảng viên / nhân sự biên chế — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eduard Aguilar Boj",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Álvarez Franco",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Xavier Canalda Sabaté",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alex Carmona Peña",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José L. Gálvez Sánchez",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ander Hormaetxe Romero",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Przemyslaw Komorowski",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Víctor Martín Hernández",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ana Pérez Ortega",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Roma Dollase",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Josep Salvans Tort",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Soldevila Casanovas",
+          "role": "Kỹ sư — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Helena Boneu Vidal",
+          "role": "Kỹ sư — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alejandro Jesús Capella del Soler",
+          "role": "Kỹ sư — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Miguel Hernández Cabronero",
+          "role": "Kỹ sư — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sergi Bartolomé Muñoz",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Victor Gregori Barrera",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Albert Masip Vela",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joan Mauricio Ferré",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eduardo Picatoste Ollogui",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jasal Pradeep",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Albert Sáez Núñez",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Andreu Sanuy Charles",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ferran Torra Clotet",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Juan Trenado García",
+          "role": "Kỹ sư — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francisco Miguel García Molina",
+          "role": "Kỹ sư — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Guillem Anglada Escudé",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Francesco Coti Zelati",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Fabio del Sordo",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Vanessa Graber",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Yago Herrera",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Martiros Khurdshudyan",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Maria Kopsacheili",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Weiqiang Li",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alessio Marino",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Tomás Enrique Müller Bravo",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Nina-Elisabeth Nemec",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anthony Noll",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ramon Padullés Rulló",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Emilie Parent",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Manuel Perger",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Álvaro Sánchez Monge",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Isaac Tutusaus Lleixa",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Friedrich Anders",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Teresa Antoja Castelltort",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alfred Castro Ginard",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Héctor Gil Marín",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marco Antonio Gómez Muñoz",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Chervin Fabien Pierre Laporte",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Maria Monguió Montells",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Matthew Orkney",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Veli-Matti Pelkonen",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ignasi Pérez Ràfols",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marcin Semczuk",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Hyuk Park",
+          "role": "Nghiên cứu sau tiến sĩ — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Alaa Alburai",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Zahra Baghkhani",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carla Barnera Llorà",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi Blanco Pozo",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carles Blázquez López",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Benjamín Camacho Quevedo",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pedro Díaz Reeve",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Albert Elias López",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pablo Fernández de Alarcón Muguruza",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carlos Gascón Álvarez",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Maider González Banuelos",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pau Grèbol Tomàs",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Hao Du",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José Luis Hernández Hernández",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Bo Huang",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Abubakr Yagob Abbakar Ibrahim",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Cristina Jiménez Palau",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Simranpreet Kaur",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Navarro Gironés",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Celsa Pardo Araujo",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Antía Paz Carracedo",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eloy Peña Asensio",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jilun Peng",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Carlos Rodríguez García",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Claudia Soriano Guerrero",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Yilong Wang",
+          "role": "Nghiên cứu sinh — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Alegre Alarza",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Xavier Fernández Mellado",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Òscar Maireles González",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pau Quintas Torra",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Zuoxin Xi",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UAB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Arnau Aguasca Cabot",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Judith Ardèvol Guillamón",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Marcel Bernet Martí",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "María del Mar Carretero Castrillo",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Cristian Cogollos Triviño",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Diego Cruces Mateo",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Judit Donada Oliu",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Emanuele Fondi",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Eleni Kefala",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Rafel Manera Escalero",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Daniel Marín Pina",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Sergi Novell Massot",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Ricardo Javier Paredes Muñoz",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Julien Poyatos",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Adrián Santander Garrote",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Anand Siddharudh Sanmukh",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "José Luis Tous Mayol",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lara Pilar Fernández Capon",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "David Llaveria Godoy",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Joan Francesc Munoz Marin",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Adrián Pérez Portero",
+          "role": "Nghiên cứu sinh — thành viên liên kết (UPC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Lluís Galbany González",
+          "role": "Nghiên cứu viên (research fellow) — thành viên liên kết (CSIC)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Pablo Barneo Gonzalez",
+          "role": "Nghiên cứu viên (research fellow) — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Jordi Portell de Mora",
+          "role": "Nghiên cứu viên (research fellow) — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         },
+         {
+          "name": "Samuel Witte",
+          "role": "Nhân sự nghiên cứu và kỹ thuật biên chế — thành viên liên kết (UB)",
+          "url": "https://www.ieec.cat/en/?p=2609"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ieec.cat/en/?p=2609"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -311,7 +2774,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.aee.gob.es",
-     "scopeNote": "Theo Công báo BOE và thông cáo Bộ Khoa học (2026).",
+     "scopeNote": "Theo tin Bộ Khoa học (2023) và BOE (2025).",
      "units": [
       {
        "name": "Ban lãnh đạo",
@@ -330,6 +2793,55 @@
         "external": [],
         "sources": [
          "https://www.ciencia.gob.es/Noticias/2026/marzo/Cortes-elegido-presidente-Consejo-AEE.html"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Agencia Espacial Española",
+       "topics": "Cơ quan vũ trụ quốc gia (trụ sở Sevilla): điều phối chính sách vũ trụ, đại diện Tây Ban Nha tại ESA; các ban Chương trình và Công nghiệp, An ninh và Kế hoạch, Khoa học–Công nghệ–Đổi mới.",
+       "url": "https://www.aee.gob.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cecilia Hernández",
+          "role": "Giám đốc Chương trình và Công nghiệp",
+          "url": "https://www.boe.es/boe/dias/2026/08/28/pdfs/BOE-A-2026-18269.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.boe.es/boe/dias/2026/08/28/pdfs/BOE-A-2026-18269.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Giám đốc ban",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Agencia Espacial",
+       "topics": "Các giám đốc ban theo nghị quyết Hội đồng điều hành (06/2023) và Công báo BOE (2025).",
+       "url": "https://www.aee.gob.es",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicolás Martín Martín",
+          "role": "Giám đốc ban Người dùng, Dịch vụ và Ứng dụng (bổ nhiệm 06/2023)",
+          "url": "https://boe.es/boe/dias/2025/05/23/pdfs/BOE-A-2025-10223.pdf"
+         },
+         {
+          "name": "Isabel Vera Trallero",
+          "role": "Giám đốc Văn phòng Không gian và Xã hội (bổ nhiệm 2025)",
+          "url": "https://boe.es/boe/dias/2025/05/23/pdfs/BOE-A-2025-10223.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://boe.es/boe/dias/2025/05/23/pdfs/BOE-A-2025-10223.pdf"
         ],
         "note": "",
         "checked": "2026-12-04"

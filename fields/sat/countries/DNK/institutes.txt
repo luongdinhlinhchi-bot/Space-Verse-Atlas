@@ -1,5 +1,5 @@
 @city aalborg | Aalborg | 9.92, 57.05
-@city lyngby | Kongens Lyngby | 12.50, 55.78
+@city lyngby | Kongens Lyngby | 12.5, 55.78
 
 @inst Aalborg University — Department of Electronic Systems (Space)
 city: aalborg
@@ -12,36 +12,93 @@ structureUrl: https://www.es.aau.dk
 scope: Theo tin khai trương trung tâm (05/2026) và tài liệu Invest in Aalborg.
 
 #unit Space Tech Center
+kind: Nhóm nghiên cứu
 parent: Aalborg University
 topics: Trung tâm công nghệ vũ trụ mới (05/2026): mạng vệ tinh và bầy vệ tinh, robot vũ trụ, thiết kế và vận hành tàu vũ trụ, liên lạc vũ trụ, trạm mặt đất lớn nhất Đan Mạch.
 url: https://en.spacetech.aau.dk/
-src: https://www.es.aau.dk/new-ground-station-strengthens-denmark-s-position-in-space-n167767
-src: https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf
-pp: Phó giáo sư; trưởng Space Tech Center | Israel Leyva Mayorga
-pp: Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg) | Jens Dalsgaard; Petar Popovski; Simon Bøgh; Preben Mogensen; Gert Frølund Pedersen
+src: https://vbn.aau.dk/en/persons/104398/network-persons/
+p: Israel Leyva Mayorga | Phó giáo sư; trưởng Space Tech Center | https://vbn.aau.dk/en/persons/104398/network-persons/
+p: Petar Popovski | Giáo sư; trưởng bộ phận Connectivity, Khoa Hệ thống Điện tử | https://vbn.aau.dk/en/persons/104398/network-persons/
+p: Preben Mogensen | Giáo sư, Khoa Hệ thống Điện tử (Mạng truyền thông không dây) | https://vbn.aau.dk/en/persons/104398/network-persons/
+p: Gert Frølund Pedersen | Giáo sư, Khoa Hệ thống Điện tử (Ăng-ten, Lan truyền và Hệ thống sóng milimét) | https://vbn.aau.dk/en/persons/104398/network-persons/
+p: Jens Dalsgaard | Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg) | https://vbn.aau.dk/en/persons/104398/network-persons/
+p: Simon Bøgh | Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg) | https://vbn.aau.dk/en/persons/104398/network-persons/
 
 @inst DTU Space — National Space Institute
 city: lyngby
 type: university
 url: https://www.space.dtu.dk
 research: Thiết bị đo đạc vệ tinh, camera sao, từ trường, trắc địa vệ tinh.
-coverage: full
+coverage: partial
 structure: 
 structureUrl: https://www.space.dtu.dk
-scope: Theo trang liên hệ của nhóm (12/2026).
+scope: Theo trang nhân viên và trang lĩnh vực nghiên cứu của các bộ phận, sơ đồ tổ chức DTU Space (12/2026). Một số bộ phận chỉ công bố lãnh đạo.
 
 #unit Measurement and Instrumentation Systems
+kind: Nhóm nghiên cứu
 parent: DTU Space
 topics: Thiết bị đo chính xác cho sứ mệnh vũ trụ: cảm biến sao và hệ dẫn đường bằng camera, từ kế cho vệ tinh và tàu thăm dò hành tinh.
 url: https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
 src: https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
-pp: Giáo sư; trưởng bộ phận | John Leif Jørgensen
-pp: Giáo sư; phó trưởng bộ phận | José M. G. Merayo
+p: John Leif Jørgensen | Giáo sư; trưởng bộ phận | https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
+p: José M. G. Merayo | Giáo sư; phó trưởng bộ phận | https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
 
 #unit General Engineering & Instrumentation
+kind: Nhóm nghiên cứu
 parent: DTU Space
 topics: Kỹ thuật điện tử, phần mềm và hệ thống cho thiết bị bay của DTU Space.
 url: https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
 src: https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
-pp: Kỹ sư trưởng (Chief Engineer) | Søren Møller Pedersen
-pp: Kỹ sư | Michael Avngaard; Jan Raagaard Petersen; Gabriel Cobos Tello; Denis Tcherniak; Klavs Rommedahl; Luca Victoria Bune Jensen
+p: Søren Møller Pedersen | Kỹ sư trưởng (Chief Engineer) | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+p: Michael Avngaard | Kỹ sư | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+p: Jan Raagaard Petersen | Kỹ sư | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+p: Gabriel Cobos Tello | Kỹ sư | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+p: Denis Tcherniak | Kỹ sư | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+p: Klavs Rommedahl | Kỹ sư | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+p: Luca Victoria Bune Jensen | Kỹ sư | https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation
+
+#unit Hành chính bộ phận Measurement and Instrumentation
+kind: Nhóm nghiên cứu
+parent: DTU Space
+topics: Hỗ trợ tài chính – hành chính cho bộ phận.
+url: https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
+src: https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
+p: Anne-Dorthe Hansen | Trợ lý tài chính | https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees
+
+#unit Lãnh đạo viện và các bộ phận nghiên cứu
+kind: Nhóm nghiên cứu
+parent: DTU Space
+topics: Trắc địa và quan sát Trái Đất; địa từ và không gian quanh Trái Đất; vi sóng và viễn thám; vật lý thiên văn và vật lý khí quyển; hệ thống điện từ.
+url: https://space.dtu.dk/-/media/institutter/space/newdesign_2023/om-os/organisationsdiagram-pdf.pdf
+src: https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Henning Skriver | Viện trưởng | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Michael Schultz Rasmussen | Trưởng bộ phận Trắc địa và Quan sát Trái Đất | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Sine Munk Hvidegaard | Cố vấn cao cấp; phó trưởng bộ phận Trắc địa và Quan sát Trái Đất | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Lene Bettenhaus | Trợ lý trưởng; thư ký bộ phận Trắc địa và Quan sát Trái Đất | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Nils Olsen | Giáo sư; trưởng bộ phận Địa từ và Không gian quanh Trái Đất | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Arne Døssing Andreasen | Nhà nghiên cứu cao cấp; phó trưởng bộ phận Địa từ | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Kaori Kobayashi Jørgensen | Trợ lý văn phòng (bộ phận Địa từ) | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Klaus Nielsen | Điều phối dự án (bộ phận Địa từ) | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: John Peter Merryman Boncori | Trưởng bộ phận Vi sóng và Viễn thám | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Jørgen Dall | Phó trưởng bộ phận Vi sóng và Viễn thám | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Birte Kronbak Andersen | Thư ký bộ phận Vi sóng và Viễn thám | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Samel Arslanagic | Phó giáo sư; trưởng bộ phận Hệ thống Điện từ | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Desiree Della Monica Ferreira | Trưởng bộ phận Vật lý thiên văn và Vật lý khí quyển | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Malika Lund-Harris | Thư ký bộ phận Vật lý thiên văn và Vật lý khí quyển | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Carol Anne Oxborrow | Phó trưởng bộ phận Vật lý thiên văn và Vật lý khí quyển | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+p: Torsten Neubert | Cố vấn chính (Chief Consultant) | https://www.dtu.dk/english/person/torsten-neubert?id=38326
+
+#unit Kính thiên văn năng lượng cao và Kỹ thuật chung (bổ sung)
+kind: Nhóm nghiên cứu
+parent: DTU Space
+topics: Quang học tia X cho kính thiên văn vũ trụ; kỹ thuật điện tử, phần mềm và hệ thống cho thiết bị bay.
+url: https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/High-Energy-Astronomical-Telescopes
+src: https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Sonny Massahi | Cán bộ cao cấp (Senior Officer) | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Sara Svendsen | Nhà nghiên cứu | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Arne S Jegers | Trợ lý nghiên cứu | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Alessandro Morello | Trợ lý nghiên cứu | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Diego Paredes Sanz | Nghiên cứu sinh | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: David Blanquez Sese | Kỹ sư dự án | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Guillermo B. Guinea | Kỹ sư | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation
+p: Tayyaba Suleman | Kỹ sư phần mềm | https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation

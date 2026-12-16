@@ -29,37 +29,37 @@
          {
           "name": "Israel Leyva Mayorga",
           "role": "Phó giáo sư; trưởng Space Tech Center",
-          "url": "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
+          "url": "https://vbn.aau.dk/en/persons/104398/network-persons/"
+         },
+         {
+          "name": "Petar Popovski",
+          "role": "Giáo sư; trưởng bộ phận Connectivity, Khoa Hệ thống Điện tử",
+          "url": "https://vbn.aau.dk/en/persons/104398/network-persons/"
+         },
+         {
+          "name": "Preben Mogensen",
+          "role": "Giáo sư, Khoa Hệ thống Điện tử (Mạng truyền thông không dây)",
+          "url": "https://vbn.aau.dk/en/persons/104398/network-persons/"
+         },
+         {
+          "name": "Gert Frølund Pedersen",
+          "role": "Giáo sư, Khoa Hệ thống Điện tử (Ăng-ten, Lan truyền và Hệ thống sóng milimét)",
+          "url": "https://vbn.aau.dk/en/persons/104398/network-persons/"
          },
          {
           "name": "Jens Dalsgaard",
           "role": "Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg)",
-          "url": "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
-         },
-         {
-          "name": "Petar Popovski",
-          "role": "Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg)",
-          "url": "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
+          "url": "https://vbn.aau.dk/en/persons/104398/network-persons/"
          },
          {
           "name": "Simon Bøgh",
           "role": "Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg)",
-          "url": "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
-         },
-         {
-          "name": "Preben Mogensen",
-          "role": "Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg)",
-          "url": "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
-         },
-         {
-          "name": "Gert Frølund Pedersen",
-          "role": "Chưa rõ — nhà nghiên cứu vũ trụ (theo tài liệu Invest in Aalborg)",
-          "url": "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
+          "url": "https://vbn.aau.dk/en/persons/104398/network-persons/"
          }
         ],
         "external": [],
         "sources": [
-         "https://www.aaudxp-cms.aau.dk/media/jqwn5lg5/invest-in-a-launchpad-to-space-success_invest-in-aalborg.pdf"
+         "https://vbn.aau.dk/en/persons/104398/network-persons/"
         ],
         "note": "",
         "checked": "2026-12-04"
@@ -83,10 +83,10 @@
      "type": "university",
      "research": "Thiết bị đo đạc vệ tinh, camera sao, từ trường, trắc địa vệ tinh.",
      "url": "https://www.space.dtu.dk",
-     "coverage": "full",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.space.dtu.dk",
-     "scopeNote": "Theo trang liên hệ của nhóm (12/2026).",
+     "scopeNote": "Theo trang nhân viên và trang lĩnh vực nghiên cứu của các bộ phận, sơ đồ tổ chức DTU Space (12/2026). Một số bộ phận chỉ công bố lãnh đạo.",
      "units": [
       {
        "name": "Measurement and Instrumentation Systems",
@@ -162,6 +162,182 @@
         "external": [],
         "sources": [
          "https://space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/general-engineering-and-instrumentation"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Hành chính bộ phận Measurement and Instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DTU Space",
+       "topics": "Hỗ trợ tài chính – hành chính cho bộ phận.",
+       "url": "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anne-Dorthe Hansen",
+          "role": "Trợ lý tài chính",
+          "url": "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.dtu.dk/english/research-divisions/measurement-and-instrumentation-systems/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Lãnh đạo viện và các bộ phận nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DTU Space",
+       "topics": "Trắc địa và quan sát Trái Đất; địa từ và không gian quanh Trái Đất; vi sóng và viễn thám; vật lý thiên văn và vật lý khí quyển; hệ thống điện từ.",
+       "url": "https://space.dtu.dk/-/media/institutter/space/newdesign_2023/om-os/organisationsdiagram-pdf.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Henning Skriver",
+          "role": "Viện trưởng",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Michael Schultz Rasmussen",
+          "role": "Trưởng bộ phận Trắc địa và Quan sát Trái Đất",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Sine Munk Hvidegaard",
+          "role": "Cố vấn cao cấp; phó trưởng bộ phận Trắc địa và Quan sát Trái Đất",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Lene Bettenhaus",
+          "role": "Trợ lý trưởng; thư ký bộ phận Trắc địa và Quan sát Trái Đất",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Nils Olsen",
+          "role": "Giáo sư; trưởng bộ phận Địa từ và Không gian quanh Trái Đất",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Arne Døssing Andreasen",
+          "role": "Nhà nghiên cứu cao cấp; phó trưởng bộ phận Địa từ",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Kaori Kobayashi Jørgensen",
+          "role": "Trợ lý văn phòng (bộ phận Địa từ)",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Klaus Nielsen",
+          "role": "Điều phối dự án (bộ phận Địa từ)",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "John Peter Merryman Boncori",
+          "role": "Trưởng bộ phận Vi sóng và Viễn thám",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Jørgen Dall",
+          "role": "Phó trưởng bộ phận Vi sóng và Viễn thám",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Birte Kronbak Andersen",
+          "role": "Thư ký bộ phận Vi sóng và Viễn thám",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Samel Arslanagic",
+          "role": "Phó giáo sư; trưởng bộ phận Hệ thống Điện từ",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Desiree Della Monica Ferreira",
+          "role": "Trưởng bộ phận Vật lý thiên văn và Vật lý khí quyển",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Malika Lund-Harris",
+          "role": "Thư ký bộ phận Vật lý thiên văn và Vật lý khí quyển",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Carol Anne Oxborrow",
+          "role": "Phó trưởng bộ phận Vật lý thiên văn và Vật lý khí quyển",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         },
+         {
+          "name": "Torsten Neubert",
+          "role": "Cố vấn chính (Chief Consultant)",
+          "url": "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dtu.dk/english/person/torsten-neubert?id=38326"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Kính thiên văn năng lượng cao và Kỹ thuật chung (bổ sung)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DTU Space",
+       "topics": "Quang học tia X cho kính thiên văn vũ trụ; kỹ thuật điện tử, phần mềm và hệ thống cho thiết bị bay.",
+       "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/High-Energy-Astronomical-Telescopes",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sonny Massahi",
+          "role": "Cán bộ cao cấp (Senior Officer)",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "Sara Svendsen",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "Arne S Jegers",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "Alessandro Morello",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "Diego Paredes Sanz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "David Blanquez Sese",
+          "role": "Kỹ sư dự án",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "Guillermo B. Guinea",
+          "role": "Kỹ sư",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         },
+         {
+          "name": "Tayyaba Suleman",
+          "role": "Kỹ sư phần mềm",
+          "url": "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.space.dtu.dk/english/research-divisions/astrophysics-and-atmospheric-physics/research-areas/General-Engineering-and-Instrumentation"
         ],
         "note": "",
         "checked": "2026-12-04"

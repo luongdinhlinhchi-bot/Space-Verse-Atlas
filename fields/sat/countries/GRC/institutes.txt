@@ -6,28 +6,23 @@ city: athens
 type: university
 url: https://www.ece.ntua.gr
 research: Truyền thông vệ tinh, vệ tinh nhỏ.
-coverage: partial
+coverage: leaders
 structure: 
 structureUrl: https://www.ece.ntua.gr
-scope: Cơ quan mới thêm (12/2026); chưa lấy danh sách người.
+scope: Theo tin và trang nhân sự của Trường Kỹ thuật Điện và Máy tính NTUA.
 
-@inst Aristotle University of Thessaloniki — SpaceDot / AcubeSAT
-city: thessaloniki
-type: university
-url: https://acubesat.spacedot.gr
-research: Vệ tinh nano sinh học (AcubeSAT, chương trình ESA Fly Your Satellite).
-coverage: partial
-structure: 
-structureUrl: https://acubesat.spacedot.gr
-scope: Chỉ tìm được một giảng viên hướng dẫn qua hồ sơ cựu thành viên; trang nhóm chưa lấy được.
-
-#unit SpaceDot — AcubeSAT
-parent: Aristotle University of Thessaloniki
-topics: Nhóm sinh viên phi lợi nhuận (thành lập 2020) làm CubeSat 3U AcubeSAT với thí nghiệm sinh học nấm men trên chip vi lưu (chương trình ESA Fly Your Satellite!); trường còn có PeakSat (liên lạc quang laser) và trạm quang học mặt đất HolOGS-1.
-url: https://www.esa.int/Education/CubeSats_-_Fly_Your_Satellite/Meet_the_team_AcubeSAT
-src: https://lu.linkedin.com/in/konstantinos-kanavouras
-src: https://www.esa.int/articles/greek-cubesats-ready-for-assembly
-pp: Giáo sư (hướng dẫn luận văn FDIR cho AcubeSAT) | Alkiviadis Hatzopoulos
+#unit Nhóm Thông tin vô tuyến và vệ tinh
+kind: Nhóm nghiên cứu
+parent: National Technical University of Athens
+topics: Nhóm Thông tin vô tuyến và vệ tinh: kênh truyền vệ tinh (thí nghiệm AlphaSAT), liên kết quang cho mạng vệ tinh (dự án ESA ONSET), tối ưu hệ vệ tinh thông lượng cao bằng học sâu (SATNEX IV), thông tin quang vũ trụ sâu; Phòng thí nghiệm Thông tin vô tuyến và đường dài (WLDCL).
+url: https://www.ece.ntua.gr
+src: https://www.ece.ntua.gr/article/389
+p: Athanasios D. Panagopoulos | Giáo sư (từ 09/2021); trưởng nhóm Thông tin vô tuyến và vệ tinh | https://www.ece.ntua.gr/article/389
+p: Charilaos I. Kourogiorgas | Thành viên dự án SATNEX IV | https://www.ece.ntua.gr/article/389
+p: Christos N. Efrem | Thành viên dự án SATNEX IV | https://www.ece.ntua.gr/article/389
+p: Nikolaos K. Lyras | Thành viên dự án SATNEX IV | https://www.ece.ntua.gr/article/389
+p: Christos Capsalis | Giáo sư danh dự; giám đốc WLDCL, dạy Thông tin vệ tinh | https://www.ece.ntua.gr/article/389
+p: Pavlos-Petros P. Sotiriadis | Giáo sư; thành viên HĐQT Trung tâm Vũ trụ Hy Lạp (2020–2025) | https://www.ece.ntua.gr/article/389
 
 @inst Hellenic Space Center
 city: athens
@@ -40,12 +35,30 @@ structureUrl: https://hsc.gov.gr
 scope: Theo hồ sơ diễn giả và chương trình Greek Space Tech Forum (07/2026).
 
 #unit Ban lãnh đạo
+kind: Nhóm nghiên cứu
 parent: Hellenic Space Center
 topics: Cơ quan vũ trụ Hy Lạp: chiến lược vũ trụ quốc gia, chương trình HELLAS-SPACE 2.0, vệ tinh nhỏ quan sát Trái Đất, radar theo dõi không gian.
 url: https://hsc.gov.gr
-src: https://ethosevents.eu/?p=38130
-src: https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf
 src: https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/
-pp: Chủ tịch (từ 03/2025) | Emmanuel Rammos
-pp: Cán bộ khoa học (Scientific Officer) | Dimitris Bliziotis; Dimitris Christopoulos
-pp: Thành viên hội đồng; giám đốc nghiên cứu CNRS | Athena Coustenis
+p: Emmanuel Rammos | Chủ tịch (từ 03/2025) | https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/
+p: Dimitris Bliziotis | Cán bộ khoa học (Scientific Officer) | https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/
+p: Dimitris Christopoulos | Cán bộ khoa học (Scientific Officer) | https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/
+p: Athena Coustenis | Thành viên hội đồng; giám đốc nghiên cứu CNRS | https://greekcitytimes.com/2026/09/13/greek-astrophysicist-calls-for-european-space-autonomy/
+
+@inst Aristotle University of Thessaloniki — SpaceDot / AcubeSAT
+city: thessaloniki
+type: university
+url: https://acubesat.spacedot.gr
+research: Vệ tinh nano sinh học (AcubeSAT, chương trình ESA Fly Your Satellite).
+coverage: partial
+structure: 
+structureUrl: https://acubesat.spacedot.gr
+scope: Chỉ tìm được một giảng viên hướng dẫn qua hồ sơ cựu thành viên; trang nhóm chưa lấy được.
+
+#unit SpaceDot — AcubeSAT
+kind: Nhóm nghiên cứu
+parent: Aristotle University of Thessaloniki
+topics: Nhóm sinh viên phi lợi nhuận (thành lập 2020) làm CubeSat 3U AcubeSAT với thí nghiệm sinh học nấm men trên chip vi lưu (chương trình ESA Fly Your Satellite!); trường còn có PeakSat (liên lạc quang laser) và trạm quang học mặt đất HolOGS-1.
+url: https://www.esa.int/Education/CubeSats_-_Fly_Your_Satellite/Meet_the_team_AcubeSAT
+src: https://www.esa.int/articles/greek-cubesats-ready-for-assembly
+p: Alkiviadis Hatzopoulos | Giáo sư (hướng dẫn luận văn FDIR cho AcubeSAT) | https://www.esa.int/articles/greek-cubesats-ready-for-assembly

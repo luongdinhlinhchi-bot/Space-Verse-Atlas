@@ -16,7 +16,7 @@
      "coverage": "leaders",
      "structure": "",
      "structureUrl": "https://www.euspa.europa.eu",
-     "scopeNote": "Theo tin của EUSPA (06/2026) và chương trình hội thảo (07/2026).",
+     "scopeNote": "Theo sơ đồ tổ chức 03/2024 và trang tổ chức của EUSPA.",
      "units": [
       {
        "name": "Ban lãnh đạo",
@@ -40,6 +40,43 @@
         "external": [],
         "sources": [
          "https://ethosevents.eu/wp-content/uploads/2026/07/GSTF26-Public-Agenda_2026.07.07_Workshops_Final-Final-1.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      },
+      {
+       "name": "Ban quản lý",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "EUSPA",
+       "topics": "Ban quản lý cơ quan theo sơ đồ tổ chức 03/2024.",
+       "url": "https://www.euspa.europa.eu",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pascal Claudel",
+          "role": "Giám đốc vận hành (Chief Operating Officer)",
+          "url": "https://www.euspa.europa.eu/about/organisation-governance"
+         },
+         {
+          "name": "Patrick Hamilton",
+          "role": "Trưởng ban Hành chính",
+          "url": "https://www.euspa.europa.eu/about/organisation-governance"
+         },
+         {
+          "name": "Stefano Iannitti",
+          "role": "Trưởng Cơ quan An ninh (Security Authority)",
+          "url": "https://www.euspa.europa.eu/about/organisation-governance"
+         },
+         {
+          "name": "Juan Lopez",
+          "role": "Trưởng ban Truyền thông bảo mật (từ 03/2024)",
+          "url": "https://www.euspa.europa.eu/about/organisation-governance"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.euspa.europa.eu/about/organisation-governance"
         ],
         "note": "",
         "checked": "2026-12-04"
@@ -95,6 +132,201 @@
         "external": [],
         "sources": [
          "https://radioklub.fel.cvut.cz/en/satellite-section"
+        ],
+        "note": "",
+        "checked": "2026-12-04"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Ústav fyziky atmosféry AV ČR — Department of Space Physics",
+     "type": "institute",
+     "research": "Sóng plasma và sóng điện từ trong không gian quanh Trái Đất (dữ liệu từ tàu vũ trụ như Van Allen Probes), sét và hiện tượng phát sáng thoáng qua (TLE).",
+     "url": "https://www.ufa.cas.cz",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ufa.cas.cz",
+     "scopeNote": "Theo danh bạ nhân sự của Viện (12/2026), lọc theo Phòng Vật lý Vũ trụ; danh bạ không ghi chức danh.",
+     "units": [
+      {
+       "name": "Phòng Vật lý Vũ trụ (Oddělení kosmické fyziky)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ústav fyziky atmosféry",
+       "topics": "Sóng điện từ trong từ quyển Trái Đất và hành tinh, quan sát bằng thiết bị trên tàu vũ trụ; sét và sự kiện phát sáng thoáng qua (TLE).",
+       "url": "https://ufa.cas.cz/?p=995",
+       "researchers": {
+        "people": [
+         {
+          "name": "Radka Balková",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Kateřina Barotová",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Praveen Kumar Basuvaraj",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Adam Boudouma",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Tomáš Formánek",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Niklas Grimmich",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Benjamin Grison",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Mychajlo Hajoš",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Miroslav Hanzelka",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Petr Hellinger",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "David Herčík",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Pavel Houfek",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Samia Ijaz",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Masafumi Imai",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Jiří Jánský",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Michaela Jírová (Arnoštová)",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Petr Kašpar",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Vavřinec Kavan",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Andrea Kolínská",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Ivana Kolmašová",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Radek Lán",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Ján Mičko",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Shunsuke Miyashita",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "David Píša",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Martin Popek",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Kateřina Rosická",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Ondřej Santolík",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Jan Souček",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Štěpán Štverák",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Koki Tachi",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Ulrich Taubenschuss",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Luděk Uhlíř",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         },
+         {
+          "name": "Jaroslav Vojta",
+          "role": "Chưa rõ — có tên trong danh bạ nhân sự Phòng Vật lý Vũ trụ",
+          "url": "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://webarchiv.lib.cas.cz:443/wayback/20210618135406/http://babeta.ufa.cas.cz/santolik/okf2016cz.pdf"
         ],
         "note": "",
         "checked": "2026-12-04"
