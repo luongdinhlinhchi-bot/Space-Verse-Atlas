@@ -984,6 +984,133 @@ Khách mời / thành viên liên kết:
 
 Nguồn: [1](https://astronomische-gesellschaft.de/de/aktivitaeten/publ/jb/inst/bonn/mpifr/jb-mpifr-2024.pdf).
 
+### [Nhân sự các bộ phận và nhóm (trang web 12/2026)](https://www.mpifr-bonn.mpg.de/forschungsabteilungen)
+
+Danh bạ nhân sự. Trực thuộc: Max-Planck-Institut für Radioastronomie.
+
+Nhân sự có trang cá nhân trên các trang bộ phận nghiên cứu, nhóm nghiên cứu, phát triển kỹ thuật và kính Effelsberg của MPIfR.
+
+- Gundolf Wieching — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jan Akin Meister — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andreas Reimann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andre Bauerfeind — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Christiane Davidis — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Holger Homburg — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Petra Kolvenbach — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Uwe Mauer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jörg Züll — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Dirk Brauer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Klaus Bruns — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jannis Nettersheim — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Stefan Neunheuser — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andreas Pesch — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Nico Poensgen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Pascal Rose — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Dirk Goebel — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sascha Jung — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Marcus Keseberg — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Ralf Kisky — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andre Kuellenberg — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Wilfried Schmitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Norbert Tacken — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Peter Vogt — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Thomas Wedel — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Orsolya Feher — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Erik Mann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Amit Bansod — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Zegeye Mekasha Kidane — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jörg Klein — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Monika Rutowska — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Walter Schmitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Marco Zier — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Peter Müller — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jinchen Jiang — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Serena Valtolina — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Thomas Abbott — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Lynn Hansen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Kamalpreet Kaur — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Ekaterina Moerova — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Elly M. Berkhuijsen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Axel Jessner — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Ferdinand Juenemann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Pranav Limaye — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Aristeidis Noutsos — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jason Michael Price — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Shalini Sengupta — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Joris Verbiest — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jompoj Wongphecauxson — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Kira Kühn — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Amy Steele — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Björn Adebahr — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Marco Alfonso Alban Morales — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Janik Karoly — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Wonju Kim — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sophia Katharina Krieger — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Xiao Li — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Yiqing Song — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Simone Veronese — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sebastian Arriagada-Neira — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Ewald Brunner — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Alejandra Fernandez-Rio — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Abdul Gani — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Nissia Indradjaja — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Linn Roos — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Vicente Woolvett — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Huixin Zhang — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Mahek Dange — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Fynn Dobrindt — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Ruth Jacobs — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Tanish Nandre — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Eirini Rodiou — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Vishalika Sharma — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Yanhanle Lauryn Zhao — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Veselina Kalinova — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Vanessa Annika Schulz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Veena Vadamattom — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Christine Wilson — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Eva-Ingeborg Schmelmer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Viola Tegethoff — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sujin Eie — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Henrik Silas Alt — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andreas Bell — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Claus Connot — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Matthias Heininger — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Ingo Krämer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Eddy Nußbaum — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Walter Solscheid — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Tammam Alaissami — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Theodore Chang — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Niclas Alexander Esser — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Willem Esterhuyse — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Daniel Fischer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Feng Gao — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Joaquín García — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Tobias Glaubach — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andreas Henseler — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Robin Hürten — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sebastian Hüskes — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Michael Kuntschev — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sonja Lenz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Linus Littauer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Nick Mutebi — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Michael Nalbach — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Artur Onyszczak — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sreedev Sreekumar Nair — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Sener Türk — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Balazs Viertl — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Tobias Winchen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Peter Winkelmann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Jason Wu — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Yanik Yiannakis — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Claus Castenholz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Carlos Duran — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andrej Goerlitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Nicolas Reyes — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Andreas Schmitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Boriana Schweikert — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+
+Nguồn: [1](https://www.mpifr-bonn.mpg.de/forschungsabteilungen).
+
 ## Technische Universität Braunschweig — Institut für Geophysik und extraterrestrische Physik — Braunschweig
 
 [Cơ cấu](https://tu-braunschweig.de/igep/institut): Institut für Geophysik und extraterrestrische Physik (IGeP); giám đốc điều hành: Ferdinand Plaschke
@@ -3679,7 +3806,7 @@ Nhóm nghiên cứu độc lập. Trực thuộc: Max-Planck-Institut für Astro
 - Arda Erkan — Học viên thạc sĩ
 - Nikolas Leonidas Sommerauer — Trợ lý nghiên cứu sinh viên
 
-Nguồn: [1](https://www.mpia.de/galactic-nuclei/members).
+Nguồn: [1](https://www.mpia.de/galactic-nuclei/members), [2](https://www.mpia.de/person/40631/1415667).
 
 ### [ExoWorlds Imaging (Chauvin)](https://www.mpia.de/en/independent-research-groups/exoworlds-imaging/group)
 
@@ -3723,7 +3850,7 @@ Trang thành viên có thể chưa cập nhật; thêm hai người mới vào n
 - Annika Oetjens — Sinh viên (BSc)
 - Richard Hoppe — Thực tập sinh
 
-Nguồn: [1](https://www.mpia.de/en/LMG/stellar-spectroscopy-and-populations/members), [2](https://www2.mpia-hd.mpg.de/~bergemann/jobs.html).
+Nguồn: [1](https://www.mpia.de/en/LMG/stellar-spectroscopy-and-populations/members), [2](https://www2.mpia-hd.mpg.de/~bergemann/jobs.html), [3](https://www.mpia.de/person/40632/1415667).
 
 ### [Extragalactic Group (de Graaff)](https://www.mpia.de/extragalactic-group/members)
 
@@ -3753,6 +3880,173 @@ Trang nhóm chỉ có hồ sơ của trưởng nhóm.
 - Thomas Henning — Giám đốc danh dự; trưởng nhóm
 
 Nguồn: [1](https://www.mpia.de/6253118/thomas-k).
+
+### [Nhân sự toàn viện (danh bạ 12/2026)](https://www.mpia.de/institute/staff)
+
+Danh bạ nhân sự. Trực thuộc: Max-Planck-Institut für Astronomie.
+
+Toàn bộ nhân sự theo danh bạ chính thức của MPIA: nhà khoa học, nghiên cứu sinh, kỹ thuật, hành chính và Haus der Astronomie.
+
+- Tobias Adler — Chưa rõ — trang nhân sự không ghi chức danh
+- Nejan Agaya — Học viên nghề
+- Isabel Ahmadvand — Học viên nghề
+- Daniel Ahrer — Chưa rõ — trang nhân sự không ghi chức danh
+- Matthias Alter — Chưa rõ — trang nhân sự không ghi chức danh
+- Tilmann Althaus — Editor, Sterne und Weltraum
+- Daniel Stephen Anderson — Head of IT
+- Robert Andrassy — Chưa rõ — trang nhân sự không ghi chức danh
+- Cynthia Philine Arend — Học viên thạc sĩ
+- Miriam Axt — Chưa rõ — trang nhân sự không ghi chức danh
+- Jana Baier — Chưa rõ — trang nhân sự không ghi chức danh
+- Santiago Barboza — Chưa rõ — trang nhân sự không ghi chức danh
+- Capucine Barfety — Nghiên cứu viên sau tiến sĩ
+- Harald Baumeister — Chưa rõ — trang nhân sự không ghi chức danh
+- Nadine Beeres — Chưa rõ — trang nhân sự không ghi chức danh
+- Hannah Beil — Chưa rõ — trang nhân sự không ghi chức danh
+- Jakob Benda — Học viên nghề
+- Thomas Bertram — Chưa rõ — trang nhân sự không ghi chức danh
+- Björn Binroth — Chưa rõ — trang nhân sự không ghi chức danh
+- Peter Bizenberger — Chưa rõ — trang nhân sự không ghi chức danh
+- Dori Blakely — Nghiên cứu viên sau tiến sĩ
+- Armin Böhm — Chưa rõ — trang nhân sự không ghi chức danh
+- Paul Boley — Nhà khoa học khách mời
+- André Boné — Chưa rõ — trang nhân sự không ghi chức danh
+- Florian Briegel — Chưa rõ — trang nhân sự không ghi chức danh
+- Samantha Brown — Nghiên cứu viên sau tiến sĩ
+- Sigrid Brümmer — Secretary, HdA
+- Conchi Cárdenas Vázquez — Chưa rõ — trang nhân sự không ghi chức danh
+- Susanna Casavecchia D'Amico — Assistant to Dr. Myriam Benisty, PFE department
+- Eduardo José Chamorro Villar — Chưa rõ — trang nhân sự không ghi chức danh
+- Hugo Coppejans — Chưa rõ — trang nhân sự không ghi chức danh
+- James Davies — Chưa rõ — trang nhân sự không ghi chức danh
+- Franca De Domenico-Langer — Nhân viên khoa học
+- Niall Deacon — Coordinator, OAE
+- Julia Maria Dierich — Sinh viên cử nhân
+- Diane Düe — editorial assistance, SuW
+- Valentine Duhamel — Sinh viên cử nhân
+- Marie Eberhard — Sinh viên cử nhân
+- Monica Ebert — Chưa rõ — trang nhân sự không ghi chức danh
+- Heiko Ehret — Chưa rõ — trang nhân sự không ghi chức danh
+- Gabriella Fiorentini — Construction coordinator
+- Natalie Fischer — Scientific Staff, HdA
+- Olaf Fischer — Scientific Staff, HdA
+- Alexander Frank — Chưa rõ — trang nhân sự không ghi chức danh
+- Wolfgang Gässler — Chưa rõ — trang nhân sự không ghi chức danh
+- Jonas Göhringer — Nhân viên kỹ thuật
+- Jorge Pérez González — Nghiên cứu sinh
+- Kriti Goyal — Chưa rõ — trang nhân sự không ghi chức danh
+- Roland Gredel — Chưa rõ — trang nhân sự không ghi chức danh
+- Marianne Groß — Chưa rõ — trang nhân sự không ghi chức danh
+- Mario Heitz — Chưa rõ — trang nhân sự không ghi chức danh
+- Anna Helmke — Học viên thạc sĩ
+- Christelle Hiemstra — Assistant to the Managing Director
+- Ralph Hofferbert — Chưa rõ — trang nhân sự không ghi chức danh
+- Danuta Hoffmann — Chưa rõ — trang nhân sự không ghi chức danh
+- Jörg Hoffmann — Chưa rõ — trang nhân sự không ghi chức danh
+- Saskia Höpfer — Chưa rõ — trang nhân sự không ghi chức danh
+- Antje Hoyer — Secretary, HdA
+- Armin Huber — Chưa rõ — trang nhân sự không ghi chức danh
+- Jochen Hust — Học viên nghề
+- Susanne Jacob — Chưa rõ — trang nhân sự không ghi chức danh
+- Cornelia Jäger — Mentor
+- Klaus Jäger — Scientific coordinator
+- Carola Jordan — Assistant to Prof. Laura Kreidberg, APEx department
+- Stefan Kallweit — Chưa rõ — trang nhân sự không ghi chức danh
+- Olesia Kejl — Chưa rõ — trang nhân sự không ghi chức danh
+- Magdalena Kersting — Science Staff, OAE
+- Annika Kluth — Học viên nghề
+- Esther Kolar — Workshop staff, HdA
+- Susanne Koltes-Al-Zoubi — Assistant to Prof. H.-W. Rix, GC department
+- Marco König — Deputy Manager, IT
+- Yannis Konrad — Sinh viên cử nhân
+- Heidi Korhonen — Head of the Technical Departments, Project Coordinator, Astronomer
+- Serge Krasnokutski — Nhà khoa học khách mời
+- Simon Kraus — Scientific Staff, HdA
+- Sophia Katharina Krieger — Chưa rõ — trang nhân sự không ghi chức danh
+- Simone Kronenwett — Chưa rõ — trang nhân sự không ghi chức danh
+- Martin Kulas — Chưa rõ — trang nhân sự không ghi chức danh
+- Martin Kürster — Chưa rõ — trang nhân sự không ghi chức danh
+- Frank Lang — Chưa rõ — trang nhân sự không ghi chức danh
+- Werner Laun — Chưa rõ — trang nhân sự không ghi chức danh
+- Marc Oliver Lechner — Chưa rõ — trang nhân sự không ghi chức danh
+- Wonki Lee — Nghiên cứu viên sau tiến sĩ
+- Michael Lehmitz — Chưa rõ — trang nhân sự không ghi chức danh
+- Kirill Letunovskii — Chưa rõ — trang nhân sự không ghi chức danh
+- Vanessa Leuschner — Học viên thạc sĩ
+- Beate Licht — Chưa rõ — trang nhân sự không ghi chức danh
+- Carolin Liefke — Deputy Managing scientist, HdA, Deputy Director, OAE
+- Xiaojing Lin — Nghiên cứu viên sau tiến sĩ
+- Rene Litschka — Nhân viên kỹ thuật
+- Colby Malcolm — Nghiên cứu sinh
+- Kiril Maltsev — Chưa rõ — trang nhân sự không ghi chức danh
+- Tomislav Martinovic — Học viên nghề
+- Richard Mathar — Chưa rõ — trang nhân sự không ghi chức danh
+- Tobias Maurer — Chưa rõ — trang nhân sự không ghi chức danh
+- Gerrit Mayer — Chưa rõ — trang nhân sự không ghi chức danh
+- Mark McCaughrean — Nhà khoa học khách mời
+- Stefan Meister — Chưa rõ — trang nhân sự không ghi chức danh
+- Klaus Meixner — Chưa rõ — trang nhân sự không ghi chức danh
+- Lisa Mirus — Chưa rõ — trang nhân sự không ghi chức danh
+- Lars Mohr — Chưa rõ — trang nhân sự không ghi chức danh
+- Susan Mönch — Chưa rõ — trang nhân sự không ghi chức danh
+- Marvin zur Mühlen — Nghiên cứu sinh
+- Andreas Müller — Editor-in-chief, Sterne und Weltraum
+- Friedrich Müller — Chưa rõ — trang nhân sự không ghi chức danh
+- Thomas Müller — Scientific Staff, HdA
+- Carmen Müllerthann — Secretary, HdA
+- Norbert Münch — Chưa rõ — trang nhân sự không ghi chức danh
+- Vianak Naranjo — Chưa rõ — trang nhân sự không ghi chức danh
+- Maria Nehajcik — Voluntary Year in Nature (FJN)
+- Judith Neidel — Head of graphics department, MPIA
+- Martin Neumann — Editor, Sterne und Weltraum
+- Udo Neumann — Chưa rõ — trang nhân sự không ghi chức danh
+- Markus Nielbock — Head of Science Media Service, Press and Outreach Officer
+- Maria Pabst — Chưa rõ — trang nhân sự không ghi chức danh
+- Aleksei Pavlov — Chưa rõ — trang nhân sự không ghi chức danh
+- Matthias Penselin — teaching staff, HdA
+- Marco Piroth — Chưa rõ — trang nhân sự không ghi chức danh
+- Markus Pössel — Managing scientist, HdA; Senior Outreach Scientist, MPIA, Director, OAE
+- Holger Quast — Chưa rõ — trang nhân sự không ghi chức danh
+- Jose Ricardo Ramos — Chưa rõ — trang nhân sự không ghi chức danh
+- Birgitta Reidel — Chưa rõ — trang nhân sự không ghi chức danh
+- Frank Richter — Chưa rõ — trang nhân sự không ghi chức danh
+- Tristan Richter — Học viên nghề
+- Achim Ridinger — Chưa rõ — trang nhân sự không ghi chức danh
+- Christopher Ritz — Chưa rõ — trang nhân sự không ghi chức danh
+- Ralf-Rainer Rohloff — Chưa rõ — trang nhân sự không ghi chức danh
+- Simone Cläre Rosteck — Chưa rõ — trang nhân sự không ghi chức danh
+- Alessandro Ruzza — Nghiên cứu viên sau tiến sĩ
+- Katharina Sadki — Chưa rõ — trang nhân sự không ghi chức danh
+- Saeed Salimpour — Researcher, OAE (Astron. Education)
+- Gwen Sanderson — Organisational Assistant, OAE
+- Jakob Schatz — Học viên nghề
+- Daniela Scheerer — Chưa rõ — trang nhân sự không ghi chức danh
+- Silvia Scheithauer — Chưa rõ — trang nhân sự không ghi chức danh
+- Melina Schipke — Voluntary Year in Nature (FJN)
+- Jürgen Schreiber — Nhân viên kỹ thuật
+- Florian Seitz — teaching staff, HdA
+- Tobias Stadler — Chưa rõ — trang nhân sự không ghi chức danh
+- Jakob Staude — Scientific Staff, HdA
+- Jürgen Steinacker — External cooperation partner
+- Horst Steuer — Chưa rõ — trang nhân sự không ghi chức danh
+- Mariko Ellen Stork — Học viên thạc sĩ
+- Yuan-Sen Ting — Nhà khoa học khách mời
+- Jakob Trost — Chưa rõ — trang nhân sự không ghi chức danh
+- Mathias Voss — Administration Manager
+- Magdalena Vukojevic — Student assistant, HdA
+- Sebastian Weber — Responsible electrician
+- Shirui Wei — Nghiên cứu sinh
+- Martin Wetz — teaching staff, HdA
+- Georg Wilke — Science Staff, OAE
+- Britta Witzel — Chưa rõ — trang nhân sự không ghi chức danh
+- Frank Witzel — Chưa rõ — trang nhân sự không ghi chức danh
+- Arnim Wolf — Chưa rõ — trang nhân sự không ghi chức danh
+- Frank Wrhel — Chưa rõ — trang nhân sự không ghi chức danh
+- Melis Yardimci — Nghiên cứu viên sau tiến sĩ
+- Nina Zhao — Assistant IMPRS
+- Elke Zimmermann — Chưa rõ — trang nhân sự không ghi chức danh
+
+Nguồn: [1](https://www.mpia.de/institute/staff).
 
 ## Max-Planck-Institut für Kernphysik — Heidelberg
 
