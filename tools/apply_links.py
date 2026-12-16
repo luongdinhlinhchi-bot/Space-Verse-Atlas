@@ -8,8 +8,9 @@
     Tên người | url-hoặc-đuôi-url
 Chỉ thay link của người đang dùng link chung (trang danh sách) trong đúng cơ quan đó.
 Dùng: python3 tools/apply_links.py [thư-mục-repo]
+(RFILE=<x>-researchers.json LINK_SRC=link-sources/<x> cho các nước khác; "#inst *" = mọi đơn vị trong tệp)
 """
-import json, re, sys, unicodedata, pathlib
+import json, re, sys, os, unicodedata, pathlib
 from urllib.parse import unquote
 from collections import Counter, defaultdict
 
@@ -41,7 +42,7 @@ def keys(name):
 
 def load_sources():
     out = []
-    for f in sorted((root / 'link-sources').glob('*.txt')):
+    for f in sorted((root / os.environ.get('LINK_SRC', 'link-sources')).glob('*.txt')):
         insts, prefix, suffix, slug, entries = [], '', '', False, []
         for line in f.read_text(encoding='utf8').splitlines():
             line = line.strip()
@@ -61,12 +62,12 @@ def load_sources():
                     entries.append((nm, prefix + s + suffix))
             else:
                 nm, url = [x.strip() for x in line.split('|', 1)]
-                entries.append((nm, url if url.startswith('http') else prefix + url))
+                entries.append((nm, url if url.startswith('http') else prefix + url + suffix))
         out.append((f.name, insts, entries))
     return out
 
 def main():
-    R = json.loads((root / 'germany-researchers.json').read_text(encoding='utf8'))
+    R = json.loads((root / os.environ.get('RFILE', 'germany-researchers.json')).read_text(encoding='utf8'))
     use = Counter(p.get('url') for r in R['units'].values() for p in r['people'] + r['external'])
     changed = Counter()
     for fname, insts, entries in load_sources():
@@ -76,7 +77,7 @@ def main():
                 idx[k].add(url)
         for key, r in R['units'].items():
             inst = key.split('::')[0]
-            if not any(i in inst for i in insts):
+            if not any(i == '*' or i in inst for i in insts):
                 continue
             for p in r['people'] + r['external']:
                 if use[p.get('url')] <= 1 and not p.get('profile') is False:
@@ -113,7 +114,7 @@ def main():
                 if old and old not in r.setdefault('sources', []):
                     r['sources'].append(old)
                 p['url'] = next(iter(hit)); p['profile'] = True; changed['(dùng lại từ cơ quan khác)'] += 1
-    (root / 'germany-researchers.json').write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding='utf8')
+    (root / os.environ.get('RFILE', 'germany-researchers.json')).write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding='utf8')
     for f, n in changed.most_common():
         print(f'{n:4d}  {f}')
     print('total', sum(changed.values()))
