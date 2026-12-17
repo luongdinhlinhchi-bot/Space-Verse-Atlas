@@ -178,6 +178,46 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Technische Universität Berlin — Remote Sensing Image Analysis (RSiM)",
+     "type": "university",
+     "research": "Phân tích ảnh viễn thám bằng học máy, dữ liệu lớn quan sát Trái Đất (BigEarthNet, HySpecNet); gắn với BIFOLD.",
+     "url": "https://www.rsim.tu-berlin.de",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://bifold.berlin/research/workgroups/view/workgroups-detail/big-data-analytics-for-earth-observation",
+     "scopeNote": "Trang Team của RSiM chặn truy cập (403); chỉ ghi người có trên trang chính và trang BIFOLD.",
+     "units": [
+      {
+       "name": "Nhóm RSiM / BigEarth",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Berlin",
+       "topics": "Học máy cho ảnh viễn thám, truy hồi ảnh, dữ liệu đa phương thức.",
+       "url": "https://www.rsim.tu-berlin.de",
+       "researchers": {
+        "people": [
+         {
+          "name": "Begüm Demir",
+          "role": "Giáo sư (Full Professor); người sáng lập và trưởng nhóm RSiM, trưởng nhóm BigEarth (BIFOLD)",
+          "url": "https://www.rsim.tu-berlin.de/menue/team/prof_dr_beguem_demir/"
+         },
+         {
+          "name": "Lars Möllenbrok",
+          "role": "Nghiên cứu sinh (Doctoral Researcher, BIFOLD)",
+          "url": "https://bifold.berlin/research/workgroups/view/workgroups-detail/big-data-analytics-for-earth-observation"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://bifold.berlin/people/prof-dr-beguem-demir.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -2739,6 +2779,237 @@
         "external": [],
         "sources": [
          "https://www.geographie.uni-wuerzburg.de/en/fernerkundung/research/current-projects"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "hamburg",
+   "city": "Hamburg",
+   "coordinates": [
+    9.99,
+    53.55
+   ],
+   "institutions": [
+    {
+     "name": "Universität Hamburg — Institut für Geographie, AG Fernerkundung",
+     "type": "university",
+     "research": "Viễn thám mặt đất, địa tin học, mô hình không gian; kết hợp ảnh vệ tinh, máy bay, UAV và đo đạc thực địa.",
+     "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung.html",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html",
+     "scopeNote": "Theo trang Team của nhóm (12/2026).",
+     "units": [
+      {
+       "name": "AG Fernerkundung (nhóm Dubovyk)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Hamburg",
+       "topics": "Viễn thám mặt đất, theo dõi môi trường đa cảm biến.",
+       "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olena Dubovyk",
+          "role": "Giáo sư Viễn thám mặt đất (Professor for Terrestrial Remote Sensing); trưởng nhóm",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Nima Ahmadian",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Binita Khanal",
+          "role": "Nhân viên nghiên cứu (Research associate, M.Sc.)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Fatemeh Saba",
+          "role": "Nhân viên nghiên cứu (Research associate, M.Sc.)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         },
+         {
+          "name": "Nikhil Raghuvanshi",
+          "role": "Nhân viên nghiên cứu (Research associate, M.Sc.)",
+          "url": "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "darmstadt",
+   "city": "Darmstadt",
+   "coordinates": [
+    8.65,
+    49.87
+   ],
+   "institutions": [
+    {
+     "name": "Technische Universität Darmstadt — Fachgebiet Fernerkundung und Bildanalyse",
+     "type": "university",
+     "research": "Viễn thám và phân tích ảnh: ảnh vệ tinh, ảnh nhiệt, đám mây điểm, học sâu cho quan sát Trái Đất.",
+     "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp",
+     "scopeNote": "Theo trang nhân sự của bộ môn (12/2026); bỏ người được ghi là cựu nhân viên.",
+     "units": [
+      {
+       "name": "Bộ môn Viễn thám và Phân tích ảnh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Technische Universität Darmstadt",
+       "topics": "Viễn thám, phân tích ảnh, học sâu.",
+       "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dorota Iwaszczuk",
+          "role": "Giáo sư; trưởng bộ môn Viễn thám và Phân tích ảnh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Samer Karam",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Katrin Krzepek",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Timo Kullmann",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Qipeng Mei",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Rewanth Ravindran",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Janik Steier",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Lara Weber",
+          "role": "Nhân viên nghiên cứu; nghiên cứu sinh (đang nghỉ phép chăm con)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Arash Javanmard-Ghareshiran",
+          "role": "Nghiên cứu sinh bên ngoài",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Kevin Qiu",
+          "role": "Nghiên cứu sinh bên ngoài (Fraunhofer IOSB)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         }
+        ],
+        "external": [
+         {
+          "name": "Dimitri Bulatov",
+          "role": "Giảng viên bán thời gian (bên ngoài)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         },
+         {
+          "name": "Frank Zimmermann",
+          "role": "Giảng viên bán thời gian (bên ngoài; ESA)",
+          "url": "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+         }
+        ],
+        "sources": [
+         "https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "stuttgart",
+   "city": "Stuttgart",
+   "coordinates": [
+    9.18,
+    48.78
+   ],
+   "institutions": [
+    {
+     "name": "Universität Stuttgart — Institut für Photogrammetrie und Geoinformatik (ifp)",
+     "type": "university",
+     "research": "Quang trắc, viễn thám (radar, LiDAR), thị giác máy tính quang trắc, địa tin học.",
+     "url": "https://www.ifp.uni-stuttgart.de/en/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.ifp.uni-stuttgart.de/en/institute/contact",
+     "scopeNote": "Chỉ các trưởng nhóm có trang cá nhân hiện hành; trang danh sách nhân sự đầy đủ không đọc được (12/2026).",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và trưởng nhóm",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Stuttgart",
+       "topics": "Viễn thám, quang trắc, địa tin học.",
+       "url": "https://www.ifp.uni-stuttgart.de/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Uwe Sörgel",
+          "role": "Giáo sư; viện trưởng; trưởng nhóm Viễn thám",
+          "url": "https://www.ifp.uni-stuttgart.de/en/institute/team/Soergel-00003"
+         },
+         {
+          "name": "Norbert Haala",
+          "role": "Giáo sư (apl. Prof. Dr.-Ing.); phó viện trưởng; nhóm Thị giác máy tính quang trắc",
+          "url": "https://www.ifp.uni-stuttgart.de/en/research/photogrammetric_computer_vision"
+         },
+         {
+          "name": "Volker Walter",
+          "role": "Trưởng nhóm Địa tin học (Dr.-Ing.)",
+          "url": "https://www.ifp.uni-stuttgart.de/institut/team/Walter-00001"
+         },
+         {
+          "name": "David Collmar",
+          "role": "Trưởng nhóm Địa tin học (Dr.-Ing.)",
+          "url": "https://www.ifp.uni-stuttgart.de/institut/team/Collmar/"
+         },
+         {
+          "name": "Jyun-Ping Jahn",
+          "role": "Nhân viên nghiên cứu (M.Sc.)",
+          "url": "https://www.ifp.uni-stuttgart.de/en/institute/team/Jahn/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifp.uni-stuttgart.de/en/institute/contact"
         ],
         "note": "",
         "checked": "2026-12-06"

@@ -16,3 +16,15 @@ Cách làm: chỉ đổi chức danh khi trang chính thức của viện ghi r�
 | KICC Cambridge | +7 giảng viên | kicc.cam.ac.uk/directory/faculty |
 
 Không đọc được (không vượt chặn): APC Paris (chặn trình duyệt, danh bạ không ghi chức danh), Southampton (cần VPN), Kent (danh sách tải động), KICC trong trình duyệt (403), UCL trong trình duyệt (Cloudflare; đã đọc bằng công cụ đọc trang thường), SLU (trang cá nhân không ghi chức danh), INAF OA Roma (danh bạ 2024, không đủ).
+
+## Đợt 2 (17/12/2026, tối)
+
+| Viện | Việc đã làm | Nguồn |
+|---|---|---|
+| ULL La Laguna — Khoa Vật lý thiên văn | +14 (giáo sư, giảng viên chính, giảng viên hợp đồng; 3 "Investigador" để chưa rõ ngạch) | bảng nhân sự khoa (đọc qua kết quả tìm kiếm; trang chặn đọc trực tiếp) |
+| Sapienza Roma — Khoa Vật lý | 18 người có sẵn được ghi là giảng viên; +1 | danh sách giảng viên Thạc sĩ Astrophysics and Cosmology 2026 |
+| Bologna — DIFA | +21, cập nhật 4 (giáo sư, phó giáo sư, RTD) | corsi.unibo.it/laurea/Astronomia/docenti |
+| Milano-Bicocca — Khoa Vật lý | cập nhật 22, +6 (ngạch theo danh bạ SSD PHYS-05/A) | fisica.unimib.it |
+| Viễn thám Đức: Hamburg, TU Darmstadt, Stuttgart ifp, TU Berlin RSiM | 4 viện mới, 24 người | trang nhóm từng viện |
+
+Không dùng: Trier (bản lưu cũ), Napoli (không có trang danh sách), Kiel/Osnabrück (chưa tìm thấy trang nhóm hiện hành), RSiM Team (403).

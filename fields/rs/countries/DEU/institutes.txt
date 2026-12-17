@@ -14,6 +14,9 @@
 @city oberpfaffenhofen | Oberpfaffenhofen (Weßling) | 11.28, 48.08
 @city potsdam | Potsdam | 13.06, 52.39
 @city wuerzburg | Würzburg | 9.93, 49.79
+@city hamburg | Hamburg | 9.99, 53.55
+@city darmstadt | Darmstadt | 8.65, 49.87
+@city stuttgart | Stuttgart | 9.18, 48.78
 
 @inst Universität Greifswald — Earth Observation and Geoinformation Science Lab
 city: greifswald
@@ -762,3 +765,95 @@ p: Jannik Meyer | Nghiên cứu viên | https://www.geog.uni-heidelberg.de/en/pe
 p: Ronald Tabernig | Nghiên cứu sinh | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/ronald-tabernig
 p: Hannah Weiser | Nghiên cứu sinh | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hannah-weiser
 p: Hanna Wörne | Nhân viên nghiên cứu (Research Associate) | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hanna-worne
+
+@inst Universität Hamburg — Institut für Geographie, AG Fernerkundung
+city: hamburg
+type: university
+url: https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung.html
+research: Viễn thám mặt đất, địa tin học, mô hình không gian; kết hợp ảnh vệ tinh, máy bay, UAV và đo đạc thực địa.
+coverage: full
+structure: 
+structureUrl: https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+scope: Theo trang Team của nhóm (12/2026).
+
+#unit AG Fernerkundung (nhóm Dubovyk)
+kind: Nhóm nghiên cứu
+parent: Universität Hamburg
+topics: Viễn thám mặt đất, theo dõi môi trường đa cảm biến.
+url: https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+src: https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+p: Olena Dubovyk | Giáo sư Viễn thám mặt đất (Professor for Terrestrial Remote Sensing); trưởng nhóm | https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+p: Nima Ahmadian | Trợ lý giáo sư (Assistant Professor) | https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+p: Binita Khanal | Nhân viên nghiên cứu (Research associate, M.Sc.) | https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+p: Fatemeh Saba | Nhân viên nghiên cứu (Research associate, M.Sc.) | https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+p: Nikhil Raghuvanshi | Nhân viên nghiên cứu (Research associate, M.Sc.) | https://www.geo.uni-hamburg.de/geographie/abteilungen/physische-geographie/arbeitsgruppen/ag-fernerkundung/team.html
+
+@inst Technische Universität Darmstadt — Fachgebiet Fernerkundung und Bildanalyse
+city: darmstadt
+type: university
+url: https://www.geodesy.tu-darmstadt.de/fernerkundung/
+research: Viễn thám và phân tích ảnh: ảnh vệ tinh, ảnh nhiệt, đám mây điểm, học sâu cho quan sát Trái Đất.
+coverage: full
+structure: 
+structureUrl: https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+scope: Theo trang nhân sự của bộ môn (12/2026); bỏ người được ghi là cựu nhân viên.
+
+#unit Bộ môn Viễn thám và Phân tích ảnh
+kind: Nhóm nghiên cứu
+parent: Technische Universität Darmstadt
+topics: Viễn thám, phân tích ảnh, học sâu.
+url: https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+src: https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Dorota Iwaszczuk | Giáo sư; trưởng bộ môn Viễn thám và Phân tích ảnh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Samer Karam | Nhân viên nghiên cứu; nghiên cứu sinh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Katrin Krzepek | Nhân viên nghiên cứu; nghiên cứu sinh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Timo Kullmann | Nhân viên nghiên cứu; nghiên cứu sinh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Qipeng Mei | Nhân viên nghiên cứu; nghiên cứu sinh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Rewanth Ravindran | Nhân viên nghiên cứu; nghiên cứu sinh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Janik Steier | Nhân viên nghiên cứu; nghiên cứu sinh | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Lara Weber | Nhân viên nghiên cứu; nghiên cứu sinh (đang nghỉ phép chăm con) | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Arash Javanmard-Ghareshiran | Nghiên cứu sinh bên ngoài | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+p: Kevin Qiu | Nghiên cứu sinh bên ngoài (Fraunhofer IOSB) | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+x: Dimitri Bulatov | Giảng viên bán thời gian (bên ngoài) | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+x: Frank Zimmermann | Giảng viên bán thời gian (bên ngoài; ESA) | https://www.geodesy.tu-darmstadt.de/fernerkundung/das_fachgebiet_fub/mitarbeiter_fub/index.en.jsp
+
+@inst Universität Stuttgart — Institut für Photogrammetrie und Geoinformatik (ifp)
+city: stuttgart
+type: university
+url: https://www.ifp.uni-stuttgart.de/en/
+research: Quang trắc, viễn thám (radar, LiDAR), thị giác máy tính quang trắc, địa tin học.
+coverage: leaders
+structure: 
+structureUrl: https://www.ifp.uni-stuttgart.de/en/institute/contact
+scope: Chỉ các trưởng nhóm có trang cá nhân hiện hành; trang danh sách nhân sự đầy đủ không đọc được (12/2026).
+
+#unit Ban lãnh đạo và trưởng nhóm
+kind: Nhóm nghiên cứu
+parent: Universität Stuttgart
+topics: Viễn thám, quang trắc, địa tin học.
+url: https://www.ifp.uni-stuttgart.de/en/
+src: https://www.ifp.uni-stuttgart.de/en/institute/contact
+p: Uwe Sörgel | Giáo sư; viện trưởng; trưởng nhóm Viễn thám | https://www.ifp.uni-stuttgart.de/en/institute/team/Soergel-00003
+p: Norbert Haala | Giáo sư (apl. Prof. Dr.-Ing.); phó viện trưởng; nhóm Thị giác máy tính quang trắc | https://www.ifp.uni-stuttgart.de/en/research/photogrammetric_computer_vision
+p: Volker Walter | Trưởng nhóm Địa tin học (Dr.-Ing.) | https://www.ifp.uni-stuttgart.de/institut/team/Walter-00001
+p: David Collmar | Trưởng nhóm Địa tin học (Dr.-Ing.) | https://www.ifp.uni-stuttgart.de/institut/team/Collmar/
+p: Jyun-Ping Jahn | Nhân viên nghiên cứu (M.Sc.) | https://www.ifp.uni-stuttgart.de/en/institute/team/Jahn/
+
+@inst Technische Universität Berlin — Remote Sensing Image Analysis (RSiM)
+city: berlin
+type: university
+url: https://www.rsim.tu-berlin.de
+research: Phân tích ảnh viễn thám bằng học máy, dữ liệu lớn quan sát Trái Đất (BigEarthNet, HySpecNet); gắn với BIFOLD.
+coverage: leaders
+structure: 
+structureUrl: https://bifold.berlin/research/workgroups/view/workgroups-detail/big-data-analytics-for-earth-observation
+scope: Trang Team của RSiM chặn truy cập (403); chỉ ghi người có trên trang chính và trang BIFOLD.
+
+#unit Nhóm RSiM / BigEarth
+kind: Nhóm nghiên cứu
+parent: Technische Universität Berlin
+topics: Học máy cho ảnh viễn thám, truy hồi ảnh, dữ liệu đa phương thức.
+url: https://www.rsim.tu-berlin.de
+src: https://bifold.berlin/people/prof-dr-beguem-demir.html
+p: Begüm Demir | Giáo sư (Full Professor); người sáng lập và trưởng nhóm RSiM, trưởng nhóm BigEarth (BIFOLD) | https://www.rsim.tu-berlin.de/menue/team/prof_dr_beguem_demir/
+p: Lars Möllenbrok | Nghiên cứu sinh (Doctoral Researcher, BIFOLD) | https://bifold.berlin/research/workgroups/view/workgroups-detail/big-data-analytics-for-earth-observation
