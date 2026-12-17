@@ -1,6 +1,33 @@
 @city milano | Milano | 9.19, 45.46
 @city trento | Trento | 11.12, 46.07
 @city napoli | Napoli | 14.27, 40.85
+@city torino | Torino | 7.66, 45.06
+@city bergamo | Bergamo (Dalmine) | 9.67, 45.70
+@city lecce | Lecce | 18.17, 40.35
+@city laquila | L'Aquila | 13.40, 42.35
+@city messina | Messina | 15.55, 38.19
+@city roma | Roma | 12.50, 41.90
+@city reggiocalabria | Reggio Calabria | 15.65, 38.11
+@city udine | Udine | 13.24, 46.07
+@city bologna | Bologna | 11.34, 44.49
+@city firenze | Firenze | 11.25, 43.77
+@city parma | Parma | 10.33, 44.80
+@city bari | Bari | 16.87, 41.12
+@city modena | Modena | 10.93, 44.65
+@city pisa | Pisa | 10.40, 43.72
+@city pavia | Pavia | 9.16, 45.19
+@city trieste | Trieste | 13.77, 45.65
+@city palermo | Palermo | 13.36, 38.12
+@city salerno | Salerno (Fisciano) | 14.79, 40.77
+@city padova | Padova | 11.88, 45.41
+@city genova | Genova | 8.93, 44.41
+@city ferrara | Ferrara | 11.62, 44.84
+@city ancona | Ancona | 13.52, 43.62
+@city catania | Catania | 15.09, 37.50
+@city cagliari | Cagliari | 9.11, 39.22
+@city pesche | Pesche (Isernia) | 14.28, 41.62
+@city pescara | Pescara | 14.21, 42.46
+@city brescia | Brescia | 10.23, 45.54
 
 @inst Politecnico di Milano — Remote Sensing (DEIB) and GEOlab (Geomatics and Earth Observation)
 city: milano
@@ -38,12 +65,12 @@ parent: Politecnico di Milano
 topics: GIS, quan sát Trái Đất, Copernicus, GeoAI.
 url: https://www.gisgeolab.polimi.it/pages/team.html
 src: https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Maria Antonia Brovelli | Giáo sư; trưởng GEOlab; điều phối mạng Copernicus Academy của PoliMi | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Ludovico Giorgio Aldo Biagi | Phó giáo sư | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Giovanna Venuti | Phó giáo sư | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Alberta Albertella | Giảng viên (Assistant Professor) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Daniele Oxoli | Giảng viên (Assistant Professor) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Vasil Yordanov | Giảng viên (Assistant Professor) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
+p: Maria Antonia Brovelli | Giáo sư; trưởng GEOlab; điều phối mạng Copernicus Academy của PoliMi | https://cercauniversita.mur.gov.it/
+p: Ludovico Giorgio Aldo Biagi | Phó giáo sư | https://cercauniversita.mur.gov.it/
+p: Giovanna Venuti | Phó giáo sư | https://cercauniversita.mur.gov.it/
+p: Alberta Albertella | Giảng viên (Assistant Professor) | https://cercauniversita.mur.gov.it/
+p: Daniele Oxoli | Giảng viên (Assistant Professor) | https://cercauniversita.mur.gov.it/
+p: Vasil Yordanov | Giảng viên (Assistant Professor) | https://cercauniversita.mur.gov.it/
 p: Qiongjie Xu | Nghiên cứu viên | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Quang Huy Nguyen | Nghiên cứu viên | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Xiangyang Song | Nghiên cứu viên; nghiên cứu sinh quốc gia | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
@@ -53,9 +80,36 @@ p: Nikolina Zallemi | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/
 p: Merceline Ojwala | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Julia Leonardi | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Erfan Eshghollahi | Nghiên cứu sinh | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
-p: Alberto Vavassori | Thành viên (trang không ghi chức vụ) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
+p: Alberto Vavassori | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E AMBIENTALE | https://cercauniversita.mur.gov.it/
 p: Afshin Moazzam | Thành viên (trang không ghi chức vụ) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
 p: Mohanad Diab | Thành viên (trang không ghi chức vụ) | https://www.gisgeolab.polimi.it/docs/cvs/CV_Brovelli_15012026.pdf
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+parent: Politecnico di Milano
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Cristiana Achille | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Andrea Adami | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Luigi Barazzetti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Riccardo Barzaghi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Raffaella Brumana | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Daniela Carrion | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Branka Cuca | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Carlo Iapige De Gaetani | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Francesco Fassi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Luigi Fregonese | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Marzia Gabriele | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), ARCHITETTURA, INGEGNERIA DELLE COSTRUZIONI E AMBIENTE COSTRUITO | https://cercauniversita.mur.gov.it/
+p: Marco Gianinetto | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Franco Guzzetti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Federica Migliaccio | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Livio Pinto | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Mattia Previtali | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Mirko Reguzzoni | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Lorenzo Rossi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale | https://cercauniversita.mur.gov.it/
+p: Marco Scaioni | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Architettura, Ingegneria delle costruzioni e Ambiente Costruito | https://cercauniversita.mur.gov.it/
+p: Daniele Treccani | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), ARCHITETTURA, INGEGNERIA DELLE COSTRUZIONI E AMBIENTE COSTRUITO | https://cercauniversita.mur.gov.it/
 
 @inst Università di Trento — Remote Sensing Laboratory (RSLab), DISI
 city: trento
@@ -244,3 +298,613 @@ p: Olga Zeni | Giám đốc nghiên cứu (Dirigente di ricerca) | https://www.i
 p: Giovanni Zeni | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=140&Itemid=100
 p: Martina Zilioli | Chuyên viên công nghệ (Tecnologo) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=4391&Itemid=100
 p: Ivana Zinno | Nghiên cứu viên chính (Primo Ricercatore) | https://www.irea.cnr.it/index.php?option=com_comprofiler&task=userprofile&user=366&Itemid=100
+
+@inst Politecnico di Torino — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: torino
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Andrea Ajmar | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Elena Belcore | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Piero Boccardo | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Paolo Dabove | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Vincenzo Di Pietra | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Martina Di Rita | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Candan Eylul Kilsedar | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INTERATENEO DI SCIENZE, PROGETTO E POLITICHE DEL TERRITORIO | https://cercauniversita.mur.gov.it/
+p: Andrea Maria Lingua | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Francesca Matrone | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+p: Marco Piras | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'AMBIENTE, DEL TERRITORIO E DELLE INFRASTRUTTURE | https://cercauniversita.mur.gov.it/
+
+@inst Università di Bergamo — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: bergamo
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Joel Aldrighettoni | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA E SCIENZE APPLICATE | https://cercauniversita.mur.gov.it/
+p: Maria Grazia D'Urso | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria e Scienze Applicate | https://cercauniversita.mur.gov.it/
+p: Barbara Marana | Nghiên cứu viên biên chế (Ricercatore a tempo indeterminato) — danh bạ MUR (CEAR-04/A), Ingegneria e Scienze Applicate | https://cercauniversita.mur.gov.it/
+
+@inst Università del Salento — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: lecce
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Vincenzo Saverio Alfio | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA DELL'INNOVAZIONE | https://cercauniversita.mur.gov.it/
+
+@inst Università dell'Aquila — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: laquila
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Maria Alicandro | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile - architettura, ambientale | https://cercauniversita.mur.gov.it/
+p: Donatella Dominici | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile - architettura, ambientale | https://cercauniversita.mur.gov.it/
+
+@inst Università di Messina — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: messina
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Antonio Angrisano | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Giuseppe Mussumeci | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+
+@inst Sapienza Università di Roma — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: roma
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Valerio Baiocchi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Valeria Belloni | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E AMBIENTALE | https://cercauniversita.mur.gov.it/
+p: Mattia Giovanni Crespi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Maria Antonietta Marsella | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Augusto Mazzoni | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+p: Carla Nardinocchi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile, edile e ambientale | https://cercauniversita.mur.gov.it/
+
+@inst Università Mediterranea di Reggio Calabria — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: reggiocalabria
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Vincenzo Barrile | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, dell'Energia, dell'Ambiente e dei Materiali | https://cercauniversita.mur.gov.it/
+
+@inst Università di Udine — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: udine
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alberto Beinat | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Politecnico di Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+p: Eleonora Maset | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), POLITECNICO DI INGEGNERIA E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Domenico Visintini | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Politecnico di Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Università di Bologna — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: bologna
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Gabriele Bitelli | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Stefano Gandolfi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Valentina Alena Girelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Alessandro Lambertini | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Emanuele Mandanici | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Maria Alessandra Tini | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, CHIMICA, AMBIENTALE E DEI MATERIALI | https://cercauniversita.mur.gov.it/
+p: Luca Vittuari | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+p: Antonio Zanutta | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Chimica, Ambientale e dei Materiali | https://cercauniversita.mur.gov.it/
+
+@inst Università di Firenze — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: firenze
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Valentina Bonora | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale (DICEA) | https://cercauniversita.mur.gov.it/
+p: Fabiana Di Ciaccio | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E AMBIENTALE (DICEA) | https://cercauniversita.mur.gov.it/
+p: Francesco Mugnai | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale (DICEA) | https://cercauniversita.mur.gov.it/
+p: Grazia Tucci | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile e Ambientale (DICEA) | https://cercauniversita.mur.gov.it/
+
+@inst Università di Torino — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: torino
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Enrico Corrado Borgogno Mondino | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Scienze agrarie, forestali e alimentari | https://cercauniversita.mur.gov.it/
+p: Gabriele Garnero | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Interateneo di scienze, progetto e politiche del territorio | https://cercauniversita.mur.gov.it/
+p: Luigi Perotti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze agrarie, forestali e alimentari | https://cercauniversita.mur.gov.it/
+
+@inst Università di Parma — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: parma
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Nazarena Bruno | Nghiên cứu viên tenure-track (RTT, L.79/2022) — danh bạ MUR (CEAR-04/A), INGEGNERIA E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Riccardo Roncella | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+p: Paolo Rossi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Politecnico di Bari — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: bari
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alessandra Capolupo | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica | https://cercauniversita.mur.gov.it/
+p: Domenica Costantino | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica | https://cercauniversita.mur.gov.it/
+p: Alberico Sonnessa | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (CEAR-04/A), DIPARTIMENTO DI INGEGNERIA CIVILE, AMBIENTALE, DEL TERRITORIO, EDILE E DI CHIMICA | https://cercauniversita.mur.gov.it/
+p: Eufemia Tarantino | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Dipartimento di Ingegneria Civile, Ambientale, del Territorio, Edile e di Chimica | https://cercauniversita.mur.gov.it/
+
+@inst Università di Modena e Reggio Emilia — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: modena
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alessandro Capra | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria 'Enzo Ferrari' | https://cercauniversita.mur.gov.it/
+p: Cristina Castagnetti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria 'Enzo Ferrari' | https://cercauniversita.mur.gov.it/
+p: Francesco Mancini | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria 'Enzo Ferrari' | https://cercauniversita.mur.gov.it/
+
+@inst Università di Pisa — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pisa
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Gabriella Caroti | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E INDUSTRIALE | https://cercauniversita.mur.gov.it/
+p: Andrea Piemonte | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E INDUSTRIALE | https://cercauniversita.mur.gov.it/
+
+@inst Università di Pavia — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pavia
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Vittorio Casella | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Marica Franzini | Nghiên cứu viên tenure-track (RTT, L.79/2022) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+
+@inst Università di Trieste — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: trieste
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Raffaela Cefalo | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Università degli Studi di Milano — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: milano
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Bruno Crippa | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze della Terra 'Ardito Desio' | https://cercauniversita.mur.gov.it/
+p: Davide Fugazza | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), SCIENZE E POLITICHE AMBIENTALI | https://cercauniversita.mur.gov.it/
+p: Giovanna Sona | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze agrarie e ambientali - Produzione, Territorio, Agroenergia | https://cercauniversita.mur.gov.it/
+
+@inst Università di Palermo — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: palermo
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Gino Dardanelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Mauro Lo Brutto | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Antonino Maltese | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (CEAR-04/A), INGEGNERIA | https://cercauniversita.mur.gov.it/
+p: Pietro Orlando | Nghiên cứu viên biên chế (Ricercatore a tempo indeterminato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+
+@inst Università di Napoli "Parthenope" — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: napoli
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Silvio Del Pizzo | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Ugo Falchi | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Salvatore Gaglione | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Claudio Parente | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Giuseppina Prezioso | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Umberto Robustelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA | https://cercauniversita.mur.gov.it/
+p: Salvatore Troisi | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+p: Andrea Vallario | Nghiên cứu viên tenure-track loại B (RTD-b) — danh bạ MUR (CEAR-04/A), SCIENZE E TECNOLOGIE | https://cercauniversita.mur.gov.it/
+
+@inst Università di Salerno — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: salerno
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alessandro Di Benedetto | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE | https://cercauniversita.mur.gov.it/
+p: Margherita Fiani | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile | https://cercauniversita.mur.gov.it/
+
+@inst Università di Padova — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: padova
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Massimo Fabris | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E AMBIENTALE - ICEA | https://cercauniversita.mur.gov.it/
+p: Alberto Guarnieri | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), TERRITORIO E SISTEMI AGRO-FORESTALI (TESAF) | https://cercauniversita.mur.gov.it/
+p: Andrea Masiero | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), TERRITORIO E SISTEMI AGRO-FORESTALI (TESAF) | https://cercauniversita.mur.gov.it/
+p: Andrea Menin | Nghiên cứu viên biên chế (Ricercatore a tempo indeterminato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E AMBIENTALE - ICEA | https://cercauniversita.mur.gov.it/
+p: Francesco Pirotti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), TERRITORIO E SISTEMI AGRO-FORESTALI (TESAF) | https://cercauniversita.mur.gov.it/
+
+@inst Università di Genova — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: genova
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Bianca Federici | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria civile,chimica e ambientale (DICCA) | https://cercauniversita.mur.gov.it/
+p: Ilaria Ferrando | Nghiên cứu viên tenure-track (RTT, L.79/2022) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE,CHIMICA E AMBIENTALE (DICCA) | https://cercauniversita.mur.gov.it/
+p: Paola Salmona | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE,CHIMICA E AMBIENTALE (DICCA) | https://cercauniversita.mur.gov.it/
+p: Domenico Sguerso | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria civile,chimica e ambientale (DICCA) | https://cercauniversita.mur.gov.it/
+
+@inst Università di Ferrara — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: ferrara
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Marco Gatti | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+p: Alberto Pellegrinelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria | https://cercauniversita.mur.gov.it/
+
+@inst Università Politecnica delle Marche — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: ancona
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Eva Savina Malinverni | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+p: Roberto Pierdicca | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, EDILE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+
+@inst Università di Catania — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: catania
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Michele Mangiameli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile - Industriale e Architettura | https://cercauniversita.mur.gov.it/
+
+@inst Università di Cagliari — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: cagliari
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Maria Teresa Melis | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Scienze Chimiche e Geologiche | https://cercauniversita.mur.gov.it/
+p: Giuseppina Vacca | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Ambientale e Architettura | https://cercauniversita.mur.gov.it/
+p: Enrica Vecchi | Nghiên cứu viên hợp đồng có thời hạn loại A (RTD-a) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, AMBIENTALE E ARCHITETTURA | https://cercauniversita.mur.gov.it/
+
+@inst Università del Molise — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pesche
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Rossella Nocera | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Bioscienze e Territorio | https://cercauniversita.mur.gov.it/
+
+@inst Università "G. d'Annunzio" Chieti-Pescara — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: pescara
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Massimiliano Pepe | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria e geologia | https://cercauniversita.mur.gov.it/
+
+@inst Università di Napoli Federico II — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: napoli
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Giovanni Pugliano | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Edile e Ambientale | https://cercauniversita.mur.gov.it/
+
+@inst Università di Brescia — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: brescia
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Giorgio Paolo Vassena | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), INGEGNERIA CIVILE, ARCHITETTURA, TERRITORIO, AMBIENTE E DI MATEMATICA | https://cercauniversita.mur.gov.it/
+
+@inst Università di Trento — DICAM — Geomatica (trắc địa, đo ảnh, viễn thám)
+city: trento
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Trắc địa, GNSS, đo ảnh (photogrammetry), viễn thám và GIS; giảng viên ngành Geomatica (CEAR-04/A).
+coverage: leaders
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/
+scope: Giảng viên theo danh bạ Bộ Đại học Ý (MUR, 12/2026).
+
+#unit Giảng viên Geomatica (trắc địa, đo ảnh, viễn thám) theo danh bạ MUR (SSD CEAR-04/A, 12/2026)
+kind: Nhóm nghiên cứu
+topics: Giảng viên và nghiên cứu viên ngành CEAR-04/A theo danh bạ quốc gia của Bộ Đại học Ý.
+url: https://cercauniversita.mur.gov.it/
+src: https://cercauniversita.mur.gov.it/
+p: Alfonso Vitti | Giáo sư chính thức (Professore ordinario) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Ambientale e Meccanica | https://cercauniversita.mur.gov.it/
+p: Paolo Zatelli | Phó giáo sư (Professore associato) — danh bạ MUR (CEAR-04/A), Ingegneria Civile, Ambientale e Meccanica | https://cercauniversita.mur.gov.it/

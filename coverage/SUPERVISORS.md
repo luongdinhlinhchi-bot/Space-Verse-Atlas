@@ -28,3 +28,16 @@ Không đọc được (không vượt chặn): APC Paris (chặn trình duyệt
 | Viễn thám Đức: Hamburg, TU Darmstadt, Stuttgart ifp, TU Berlin RSiM | 4 viện mới, 24 người | trang nhóm từng viện |
 
 Không dùng: Trier (bản lưu cũ), Napoli (không có trang danh sách), Kiel/Osnabrück (chưa tìm thấy trang nhóm hiện hành), RSiM Team (403).
+
+## Đợt 3 (17/12/2026, khuya): danh bạ quốc gia Ý (MUR)
+
+Nguồn: cercauniversita.mur.gov.it, tra cứu giảng viên đang công tác theo ngành (SSD 2024), có ghi ngạch từng người.
+
+| Ngành (SSD) | Lĩnh vực trên bản đồ | Số người trong danh bạ | Đã đưa vào |
+|---|---|---|---|
+| PHYS-05/A Astrofisica, cosmologia e scienza dello spazio | Vật lý thiên văn | 240 | tất cả; thêm 7 trường mới (Parthenope, SSM, Messina, IUSS Pavia, Modena, Chieti-Pescara, Calabria) |
+| IIND-01/E Impianti e sistemi aerospaziali | Công nghệ vệ tinh | 66 (sau khi gộp 1 người trùng) | tất cả; thêm 5 trường mới |
+| IIND-01/C Meccanica del volo | Công nghệ vệ tinh | 44 | 17 người làm cơ học quỹ đạo / không gian; bỏ người làm máy bay, trực thăng, UAV |
+| CEAR-04/A Geomatica | Viễn thám | 142 | 125 người thuộc khoa kỹ thuật, khoa học, môi trường, nông lâm; bỏ 17 người thuộc khoa kiến trúc, nhân văn, đại học trực tuyến |
+
+Sửa lỗi phân loại: "Professore associato" (phó giáo sư) trước đây bị hiểu là "Associato INAF" (cộng tác viên) và bị xếp vào nhóm khách. Đã sửa trong tools/roles.cjs; ảnh hưởng cả các đợt trước (Bologna, Bicocca, SISSA).
