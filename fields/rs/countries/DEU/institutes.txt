@@ -1,4 +1,5 @@
 @city greifswald | Greifswald | 13.38, 54.09
+@city berlin | Berlin | 13.40, 52.52
 @city muenster | Münster | 7.63, 51.96
 @city trier | Trier | 6.64, 49.75
 @city dresden | Dresden | 13.74, 51.05
@@ -415,6 +416,19 @@ src: https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeit
 p: Christiane Schmullius | Giáo sư (Universitätsprofessorin); chủ nhiệm bộ môn Quan sát Trái Đất theo CV | https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter_alt/shese/index.html
 p: Sören Hese | PD Dr.; trưởng dự án suy thoái rừng bằng đám mây điểm (trang Jena); giáo sư tạm thời tại FU Berlin từ 10/2020 | https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter_alt/shese/index.html
 
+#unit Đội ngũ Bộ môn Quan sát Trái Đất (trang đội ngũ, 12/2026)
+kind: Bộ môn
+parent: Friedrich-Schiller
+topics: Viễn thám radar và quang học, rừng, đất ngập nước.
+url: https://www.chemgeo.uni-jena.de/en/29161/team
+src: https://www.chemgeo.uni-jena.de/en/29161/team
+p: Andreas Glaser | Chưa rõ — trang nhóm không ghi chức danh | https://www.chemgeo.uni-jena.de/en/29161/team
+p: Annett Habenstein | Chưa rõ — trang nhóm không ghi chức danh | https://www.chemgeo.uni-jena.de/en/29161/team
+p: Carsten Pathe | Tiến sĩ (nhà khoa học của bộ môn) | https://www.chemgeo.uni-jena.de/en/29161/team
+p: Paul Renner | Chưa rõ — trang nhóm không ghi chức danh | https://www.chemgeo.uni-jena.de/en/29161/team
+p: Martyna Stelmaszczuk-Górska | Tiến sĩ (nhà khoa học của bộ môn) | https://www.chemgeo.uni-jena.de/en/29161/team
+p: Marco Wolsza | Chưa rõ — trang nhóm không ghi chức danh | https://www.chemgeo.uni-jena.de/en/29161/team
+
 @inst DLR — Earth Observation Center (EOC)
 city: oberpfaffenhofen
 type: institute
@@ -626,3 +640,22 @@ topics: Trang dự án.
 url: https://www.geographie.uni-wuerzburg.de/en/fernerkundung/research/current-projects
 src: https://www.geographie.uni-wuerzburg.de/en/fernerkundung/research/current-projects
 p: Celia Baumhoer | Chưa rõ — đầu mối dự án (trang dự án) | https://www.geographie.uni-wuerzburg.de/en/fernerkundung/research/current-projects
+
+@inst Humboldt-Universität zu Berlin — Earth Observation Lab (Geographisches Institut)
+city: berlin
+type: university
+url: https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert
+research: Viễn thám vệ tinh cho hệ thống đất đai: chuỗi thời gian Landsat và Sentinel, ảnh siêu phổ (EnMAP), bản đồ rừng, nông nghiệp và đô thị trên diện rộng.
+coverage: leaders
+structure: 
+structureUrl: https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert
+scope: Trang thành viên của phòng thí nghiệm không mở được bằng trình duyệt tự động; hiện ghi trưởng lab và nhà khoa học được nhắc trong tin của trường (01/2026).
+
+#unit Earth Observation Lab
+kind: Phòng thí nghiệm
+parent: Humboldt-Universität
+topics: Landsat, Sentinel-2, EnMAP, hệ thống đất đai.
+url: https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert
+src: https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert ; https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team
+p: Patrick Hostert | Giáo sư Quan sát Trái Đất; trưởng Earth Observation Lab | https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert
+p: Dirk Pflugmacher | Tiến sĩ; nhà khoa học, thành viên nhóm hỗ trợ Landsat Science Team | https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team

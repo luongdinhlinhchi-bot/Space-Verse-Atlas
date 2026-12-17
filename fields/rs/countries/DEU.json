@@ -131,6 +131,57 @@
    ]
   },
   {
+   "id": "berlin",
+   "city": "Berlin",
+   "coordinates": [
+    13.4,
+    52.52
+   ],
+   "institutions": [
+    {
+     "name": "Humboldt-Universität zu Berlin — Earth Observation Lab (Geographisches Institut)",
+     "type": "university",
+     "research": "Viễn thám vệ tinh cho hệ thống đất đai: chuỗi thời gian Landsat và Sentinel, ảnh siêu phổ (EnMAP), bản đồ rừng, nông nghiệp và đô thị trên diện rộng.",
+     "url": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+     "scopeNote": "Trang thành viên của phòng thí nghiệm không mở được bằng trình duyệt tự động; hiện ghi trưởng lab và nhà khoa học được nhắc trong tin của trường (01/2026).",
+     "units": [
+      {
+       "name": "Earth Observation Lab",
+       "kind": "Phòng thí nghiệm",
+       "parent": "Humboldt-Universität",
+       "topics": "Landsat, Sentinel-2, EnMAP, hệ thống đất đai.",
+       "url": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Hostert",
+          "role": "Giáo sư Quan sát Trái Đất; trưởng Earth Observation Lab",
+          "url": "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert"
+         },
+         {
+          "name": "Dirk Pflugmacher",
+          "role": "Tiến sĩ; nhà khoa học, thành viên nhóm hỗ trợ Landsat Science Team",
+          "url": "https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert",
+         "https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "muenster",
    "city": "Münster",
    "coordinates": [
@@ -1459,6 +1510,53 @@
         "external": [],
         "sources": [
          "https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter_alt/shese/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Đội ngũ Bộ môn Quan sát Trái Đất (trang đội ngũ, 12/2026)",
+       "kind": "Bộ môn",
+       "parent": "Friedrich-Schiller",
+       "topics": "Viễn thám radar và quang học, rừng, đất ngập nước.",
+       "url": "https://www.chemgeo.uni-jena.de/en/29161/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Glaser",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Annett Habenstein",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Carsten Pathe",
+          "role": "Tiến sĩ (nhà khoa học của bộ môn)",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Paul Renner",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Martyna Stelmaszczuk-Górska",
+          "role": "Tiến sĩ (nhà khoa học của bộ môn)",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         },
+         {
+          "name": "Marco Wolsza",
+          "role": "Chưa rõ — trang nhóm không ghi chức danh",
+          "url": "https://www.chemgeo.uni-jena.de/en/29161/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.chemgeo.uni-jena.de/en/29161/team"
         ],
         "note": "",
         "checked": "2026-12-06"
