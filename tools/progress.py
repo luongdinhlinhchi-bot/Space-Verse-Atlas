@@ -5,7 +5,7 @@ Hướng dẫn được = giáo sư, phó giáo sư, giảng viên, trưởng nh
 không tính nghiên cứu sinh, học viên, hành chính, kỹ thuật, khách mời, danh dự, chức danh chưa rõ."""
 import json,re,sys,collections
 F=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/f.json'))
-YES=re.compile(r'giáo sư|giảng viên|trưởng|giám đốc|cao cấp|docent|professor|group leader|head of|director|senior|lecturer|reader|nhân viên khoa học|scientific staff|nghiên cứu viên chính|chủ nhiệm|lãnh đạo|PGS|\bGS\b|Privatdoz|research fellow',re.I)
+YES=re.compile(r'giáo sư|giảng viên|trưởng|giám đốc|cao cấp|docent|professor|group leader|head of|director|senior|lecturer|reader|nhân viên khoa học|scientific staff|nghiên cứu viên chính|chủ nhiệm|lãnh đạo|PGS|\bGS\b|Privatdoz|research fellow|primo ricercatore|dirigente di ricerca|nghiên cứu viên biên chế|giám đốc nghiên cứu',re.I)
 NO=re.compile(r'nghiên cứu sinh|học viên|sinh viên|phd student|master|thư ký|hành chính|trợ lý|assistant|kỹ thuật|technical|danh dự|emerit|khách mời|visiting|chưa rõ|cựu|nghỉ hưu|retired|biên tập|editor',re.I)
 NAMES={'astro':'Vật lý thiên văn','sat':'Công nghệ vệ tinh','rs':'Viễn thám'}
 print('| Lĩnh vực | Số người | Có link cá nhân | Hướng dẫn được |\n|---|---|---|---|')
