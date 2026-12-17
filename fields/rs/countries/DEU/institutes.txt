@@ -1,5 +1,7 @@
 @city greifswald | Greifswald | 13.38, 54.09
 @city berlin | Berlin | 13.40, 52.52
+@city hannover | Hannover | 9.73, 52.38
+@city freiburg | Freiburg im Breisgau | 7.85, 47.99
 @city muenster | Münster | 7.63, 51.96
 @city trier | Trier | 6.64, 49.75
 @city dresden | Dresden | 13.74, 51.05
@@ -659,3 +661,78 @@ url: https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers
 src: https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert ; https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team
 p: Patrick Hostert | Giáo sư Quan sát Trái Đất; trưởng Earth Observation Lab | https://www.geographie.hu-berlin.de/en/professorships/eol/people/labmembers/patrick_hostert
 p: Dirk Pflugmacher | Tiến sĩ; nhà khoa học, thành viên nhóm hỗ trợ Landsat Science Team | https://www.hu-berlin.de/en/research-teaching/news/details/hu-geographers-appointed-to-nasas-landsat-science-team
+
+@inst Albert-Ludwigs-Universität Freiburg — Chair of Sensor-based Geoinformatics (geosense)
+city: freiburg
+type: university
+url: https://uni-freiburg.de/enr-geosense/
+research: Viễn thám bằng drone, LiDAR và vệ tinh kết hợp học sâu để theo dõi thảm thực vật, loài cây và hệ sinh thái rừng.
+coverage: full
+structure: 
+structureUrl: https://uni-freiburg.de/enr-geosense/team/
+scope: Theo trang đội ngũ geosense (12/2026); không tính thành viên đã rời nhóm.
+
+#unit Bộ môn Địa tin học dựa trên cảm biến
+kind: Bộ môn
+parent: Freiburg
+topics: Drone, LiDAR, học sâu, sinh thái thực vật.
+url: https://uni-freiburg.de/enr-geosense/team/
+src: https://uni-freiburg.de/enr-geosense/team/
+p: Teja Kattenborn | Giáo sư; trưởng bộ môn Địa tin học dựa trên cảm biến | https://uni-freiburg.de/enr-geosense/team/kattenborn/
+p: Daniel Lusk | Nghiên cứu sinh | https://uni-freiburg.de/enr-geosense/team/daniel_lusk/
+p: Tom Jaksztat | Nhân viên nghiên cứu (Research Associate) | https://uni-freiburg.de/enr-geosense/team/tom_jaksztat
+p: Salim Soltani | Kỹ sư/nhà phân tích dữ liệu | https://uni-freiburg.de/enr-geosense/team/salim_soltani/
+p: Matthias Gassilloud | Nghiên cứu sinh | https://uni-freiburg.de/enr-geosense/team/matthias_gassilloud/
+p: Janusch Vajna-Jehle | Nhân viên nghiên cứu (Research Associate) | https://uni-freiburg.de/enr-geosense/team/janusch_vajna_jehle
+p: Luis Kremer | Nghiên cứu sinh | https://uni-freiburg.de/enr-geosense/team/luis_kremer/
+p: Anna Göritz | Nghiên cứu viên sau tiến sĩ; đồng chủ nhiệm CRC 1537 (Ecosense) | https://uni-freiburg.de/enr-geosense/team/anna_goeritz/
+p: Ayushi Sharma | Nghiên cứu sinh | https://uni-freiburg.de/enr-geosense/team/ayushi_sharma
+p: Selina Ganz | Nhân viên nghiên cứu (Research Associate) | https://uni-freiburg.de/enr-geosense/team/selina_ganz
+p: Kilian Gerberding | Trợ lý nghiên cứu | https://uni-freiburg.de/enr-geosense/team/kilian_gerberding
+p: Sinikka Paulus | Nghiên cứu viên sau tiến sĩ (chương trình Walter Benjamin) | https://uni-freiburg.de/enr-geosense/team/sinikka-j-paulus/
+p: Mattis Pfenning | Trợ lý nghiên cứu | https://uni-freiburg.de/enr-geosense/team/mattis_pfenning
+p: Yongkai Wang | Nghiên cứu sinh | https://uni-freiburg.de/enr-geosense/team/yongkai_wang/
+p: Negin Katal | Nghiên cứu viên sau tiến sĩ | https://uni-freiburg.de/enr-geosense/team/negin_katal
+p: Joachim Maack | Giảng viên | https://uni-freiburg.de/enr-geosense/team/dr-joachim-maack
+p: Claudia Verónica Leal Medina | Nghiên cứu sinh | https://uni-freiburg.de/enr-geosense/team/claudia-veronica-leal-medina
+
+@inst Leibniz Universität Hannover — Institut für Photogrammetrie und GeoInformation (IPI)
+city: hannover
+type: university
+url: https://www.ipi.uni-hannover.de/en/
+research: Trắc địa ảnh, phân tích ảnh viễn thám bằng học máy, radar giao thoa (InSAR) theo dõi biến dạng mặt đất, bản đồ từ ảnh vệ tinh.
+coverage: full
+structure: 
+structureUrl: https://www.ipi.uni-hannover.de/en/institute/team
+scope: Theo trang đội ngũ của IPI (12/2026): giáo sư, thư ký, nhân viên khoa học, kỹ thuật, khách mời; không tính cựu nhân viên.
+
+#unit Đội ngũ IPI
+kind: Viện thuộc trường
+parent: Leibniz Universität Hannover
+topics: Trắc địa ảnh, học máy cho ảnh viễn thám, InSAR.
+url: https://www.ipi.uni-hannover.de/en/institute/team
+src: https://www.ipi.uni-hannover.de/en/institute/team
+p: Christian Heipke | Giáo sư; giám đốc điều hành viện | https://www.ipi.uni-hannover.de/en/heipke
+p: Franz Rottensteiner | Giáo sư (apl.); phó giám đốc viện | https://www.ipi.uni-hannover.de/en/rottensteiner
+p: Mahdi Motagh | Giáo sư | https://www.ipi.uni-hannover.de/en/motagh
+p: Claudia Sander | Thư ký viện | https://www.ipi.uni-hannover.de/en/institute/team
+p: Samer Abualhanud | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/samer-abualhanud
+p: Rasho Ali | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/ali
+p: Mareike Dorozynski | Trưởng nhóm (Group leader) | https://www.ipi.uni-hannover.de/en/dorozynski
+p: Christian Grannemann | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/christian-grannemann
+p: Mohammadreza Heidarianbaei | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/mohammadreza-heidarianbaei
+p: Sulaiman Fayez Hotaki | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/sulaiman-hotaki
+p: Karsten Jacobsen | Tiến sĩ (nhà khoa học của viện) | https://www.ipi.uni-hannover.de/en/jacobsen
+p: Hubert Kanyamahanga | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/hubert-kanyamahanga
+p: Paula Lippmann | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/paula-lippmann
+p: Mingyue Ma | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/mingyue-ma
+p: Ruslan Magarshak | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/ruslan-magarshak
+p: Max Mehltretter | Trưởng nhóm (Group leader) | https://www.ipi.uni-hannover.de/en/mehltretter
+p: Maximilian Meyer | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/maximilian-meyer
+p: Dinh Tuan Nguyen | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/dinh-tuan-nguyen
+p: Andreas Piter | Trưởng nhóm (Group leader) | https://www.ipi.uni-hannover.de/en/piter
+p: Erik Rivas | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/erik-rivas
+p: Imeime Uyo | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institute/team/imeime-uyo
+p: Nathanael Hehs | Nhân viên kỹ thuật | https://www.ipi.uni-hannover.de/en/institute/team/nathanael-hehs
+p: Amadeus Langer | Nhân viên kỹ thuật | https://www.ipi.uni-hannover.de/en/langer
+p: Viktoriia Hnatushenko | Giáo sư khách mời | https://www.ipi.uni-hannover.de/en/hnat
