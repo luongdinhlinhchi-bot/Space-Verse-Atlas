@@ -49,12 +49,12 @@ p: Peter Schrotter | Trợ lý dự án (project assistant) | https://www.tugraz
 p: Cornelia Tieber-Hubmann | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
 p: Hong Zhu | Trợ lý dự án (project assistant) | https://www.tugraz.at/institute/iks/institut/team
 p: Andreas Merdonig | Nhân viên hợp đồng | https://www.tugraz.at/institute/iks/institut/team
-p: Christoph Amtmann | Giảng viên thỉnh giảng (lecturer) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/amtmann-christoph
-p: David Fischer | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Christoph Amtmann | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/amtmann-christoph
+p: David Fischer | Nhà khoa học (Scientist) | https://www.tugraz.at/institute/iks/institut/team
 p: Werner Gryksa | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
-p: Werner Magnes | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Werner Magnes | Trưởng nhóm | https://www.tugraz.at/institute/iks/institut/team
 p: Stefan Oschkera | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
-p: Evgeny Panov | Giảng viên thỉnh giảng (lecturer) | https://www.tugraz.at/institute/iks/institut/team
+p: Evgeny Panov | Nhà khoa học (Scientist) | https://www.tugraz.at/institute/iks/institut/team
 
 @inst ÖAW — Space Research Institute (IWF)
 city: graz
@@ -72,8 +72,8 @@ parent: ÖAW
 topics: Thiết bị bay (từ kế cho BepiColombo, SMILE), plasma không gian, khí quyển hành tinh và ngoại hành tinh, trạm đo khoảng cách laser vệ tinh Lustbühel.
 url: https://www.oeaw.ac.at/en/iwf/institute/this-is-us
 src: https://www.oeaw.ac.at/en/iwf/aktuelles/bildergalerie/2023-graz-in-space
-p: Christiane Helling | Giám đốc viện; giáo sư (TU Graz) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/helling-christiane
-x: Wolfgang Baumjohann | Giám đốc danh dự (nghỉ hưu) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/baumjohann-wolfgang
+p: Christiane Helling | Giám đốc viện, trưởng nhóm (Prof. Dr.) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/helling-christiane
+x: Wolfgang Baumjohann | Nguyên giám đốc, đã nghỉ hưu | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/baumjohann-wolfgang
 
 #unit Nhà nghiên cứu
 kind: Nhóm nghiên cứu
@@ -87,106 +87,111 @@ kind: Nhóm nghiên cứu
 parent: ÖAW
 topics: Khoảng 100 nhân viên: từ kế vũ trụ, máy tính trên tàu, đo khoảng cách laser tới vệ tinh và rác vũ trụ, plasma không gian, khí quyển hành tinh và ngoại hành tinh.
 url: https://www.oeaw.ac.at/en/iwf/institute/this-is-us
-src: https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Martín A. Agú | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/agu-martin-alejandro
-p: Nanna Bach-Møller | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Thorsten Balduin | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Nidhi R. Bangera | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/bangera-nidhi
-p: Gerhard Berghofer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Bruno P. Besser | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/besser-bruno
-p: Alexander-Pieter Betzler | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/betzler-alexander
-p: Andrea Bonfanti | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/bonfanti-andrea
-p: Mohammed Y. Boudjada | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/boudjada-mohammed-yahia
-p: Beatriz Campos Estrada | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Ludmila Carone | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/carone-ludmila
-p: Magda Delva | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/delva-magda
-p: Peter Fabian | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Daniel Fauland | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/fauland-daniel
-p: Barbara Flock | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/flock-barbara
-p: Gerhard Fremuth | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/fremuth-gerhard
-p: Franz Gabalier | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Franz Giner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/giner-franz
-p: Gabriel Giono | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/giono-gabriel
-p: Christian Graf | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/graf-christian
-p: Alexander J. Gratzer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/gratzer-alexander
-p: Claudia Grill | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/grill-claudia
-p: Johann Hasiba | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hasiba-johann
-p: Eduard Höck | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Karl Hofmann | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hofmann-karl
-p: Doris Hradecky | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/hradecky-doris
-p: Irmgard Jernej | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/jernej-irmgard
-p: Harald Jeszenszky | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/jeszenszky-harald
-p: Kundan V. Kadam | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/kadam-kundan
-p: Günter Kargl | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/kargl-guenter
-p: Till F. Käufer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Maxim L. Khodachenko | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/khodachenko-maxim
-p: Sven Kiefer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Franz Koidl | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/koidl-franz
-p: Andreas F. Krenn | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Daria Kubyshkina | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Christoph Kürbisch | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/kuerbisch-christoph
-p: Gunter Laky | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/laky-gunter
-p: Helena Lecoq Molinos | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Mario Leichtfried | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/leichtfried-mario
-p: Constant M. F. Lentz | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/lentz-constant
-p: Maurice Lentz | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: David A. Lewis | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Wolfgang Macher | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/macher-wolfgang
-p: Cosima Muck | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/muck-cosima
-p: Yasuhito Narita | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Sonja Neukirchner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/neukirchner-sonja
-p: Harald Ottacher | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/ottacher-harald
-p: Martin Pitterle | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/pitterle-martin
-p: Amit Reza | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/reza-amit
-p: Owen W. Roberts | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Dominic B. S. Samra | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Maximilian Scherzer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Sebastian Schneider | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/schneider-sebastian
-p: Manfred Stachel | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/stachel-manfred
-p: Michael Steinberger | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/steinberger-michael
-p: Raphael Steinhöfler | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/raphael-steinhoefler
-p: Manfred B. Steller | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/steller-manfred
-p: Reinhard Stieninger | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Elena Suslina | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Ruth-Sophie Taubner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/taubner-ruth-sophie
-p: Jorge L. Tonfat Seclen | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/tonfat-seclen-jorge-lucio
-p: Nadine M. Trummer | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/trummer-nadine
-p: Aris Valavanoglou | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/valavanoglou-aris
-p: Sierk van Terwisga | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Ali Varsani | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/varsani-ali
-p: Robert Wallner | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/wallner-robert
-p: Peiyuan Wang | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/wang-peiyuan
-p: Fabian Weichbold | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/weichbold-fabian
-p: Josef Wilfinger | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/wilfinger-josef
-p: Peter Woitke | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/woitke-peter
-p: Stephan Zivithal | Chưa rõ — có tên trong danh sách nhân sự báo cáo thường niên 2023 | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/zivithal-stephan
-p: Sreejith Aickara Gopinathan | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/aickara-gopinathan-sreejith
-p: Hans U. Eichelberger | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/eichelberger-hans-ulrich
-p: David Fischer | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/fischer-david
-p: Hyangpyo Kim | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/kim-hyangpyo
-p: Evgeny Panov | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/panov-evgeny
+src: https://www.oeaw.ac.at/en/iwf/institute/the-team (trang nhân sự từng nhóm, 12/2026)
+p: Martín A. Agú | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/agu-martin-alejandro
+p: Nidhi R. Bangera | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/bangera-nidhi
+p: Bruno P. Besser | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/besser-bruno
+p: Alexander-Pieter Betzler | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/betzler-alexander
+p: Andrea Bonfanti | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/bonfanti-andrea
+p: Mohammed Y. Boudjada | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/boudjada-mohammed-yahia
+p: Ludmila Carone | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/carone-ludmila
+p: Magda Delva | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/delva-magda
+p: Daniel Fauland | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/fauland-daniel
+p: Barbara Flock | Bộ phận hành chính IWF | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/flock-barbara
+p: Gerhard Fremuth | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/fremuth-gerhard
+p: Franz Giner | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/giner-franz
+p: Gabriel Giono | Trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/giono-gabriel
+p: Christian Graf | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/graf-christian
+p: Alexander J. Gratzer | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/gratzer-alexander
+p: Claudia Grill | Bộ phận hành chính IWF | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/grill-claudia
+p: Johann Hasiba | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hasiba-johann
+p: Karl Hofmann | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hofmann-karl
+p: Doris Hradecky | Bộ phận hành chính IWF | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/hradecky-doris
+p: Irmgard Jernej | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/jernej-irmgard
+p: Harald Jeszenszky | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/jeszenszky-harald
+p: Kundan V. Kadam | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/kadam-kundan
+p: Günter Kargl | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/kargl-guenter
+p: Maxim L. Khodachenko | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/khodachenko-maxim
+p: Franz Koidl | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/koidl-franz
+p: Christoph Kürbisch | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/kuerbisch-christoph
+p: Gunter Laky | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/laky-gunter
+p: Mario Leichtfried | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/leichtfried-mario
+p: Constant M. F. Lentz | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/lentz-constant
+p: Wolfgang Macher | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/macher-wolfgang
+p: Cosima Muck | Bộ phận hành chính IWF | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/muck-cosima
+p: Sonja Neukirchner | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/neukirchner-sonja
+p: Harald Ottacher | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/ottacher-harald
+p: Martin Pitterle | Bộ phận hành chính IWF | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/pitterle-martin
+p: Amit Reza | Nhà khoa học học máy (Machine Learning Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/reza-amit
+p: Sebastian Schneider | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/schneider-sebastian
+p: Manfred Stachel | Bộ phận hành chính IWF | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/stachel-manfred
+p: Michael Steinberger | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/steinberger-michael
+p: Raphael Steinhöfler | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/raphael-steinhoefler
+p: Manfred B. Steller | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/steller-manfred
+p: Ruth-Sophie Taubner | Điều phối khoa học (Scientific Coordinator) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/taubner-ruth-sophie
+p: Jorge L. Tonfat Seclen | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/tonfat-seclen-jorge-lucio
+p: Nadine M. Trummer | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/trummer-nadine
+p: Aris Valavanoglou | Kỹ sư cao cấp | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/valavanoglou-aris
+p: Ali Varsani | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/varsani-ali
+p: Robert Wallner | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/wallner-robert
+p: Peiyuan Wang | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/wang-peiyuan
+p: Fabian Weichbold | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/weichbold-fabian
+p: Josef Wilfinger | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/wilfinger-josef
+p: Peter Woitke | Trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/woitke-peter
+p: Stephan Zivithal | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/zivithal-stephan
+p: Sreejith Aickara Gopinathan | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/aickara-gopinathan-sreejith
+p: Hans U. Eichelberger | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/eichelberger-hans-ulrich
+p: David Fischer | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/fischer-david
+p: Hyangpyo Kim | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/kim-hyangpyo
+p: Evgeny Panov | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/panov-evgeny
 p: Luis F. Preisser Renteria | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Daniel Schmid | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/schmid-daniel
-p: Adriana Settino | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/settino-adriana
+p: Daniel Schmid | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/schmid-daniel
+p: Adriana Settino | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/settino-adriana
 p: Cyril Laurent Simon Wedlund | Nhà khoa học | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Martin Volwerk | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/volwerk-martin
-p: Zoltan Vörös | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/voeroes-zoltan
-p: Seiji Zenitani | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/zenitani-seiji
-p: Tie-Long Zhang | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/zhang-tielong
-p: Patricio Ernesto Cubillos Vallejos | Nhà khoa học | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/cubillos-vallejos-patricio-ernesto
+p: Martin Volwerk | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/volwerk-martin
+p: Zoltan Vörös | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/voeroes-zoltan
+p: Seiji Zenitani | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/zenitani-seiji
+p: Tie-Long Zhang | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/zhang-tielong
+p: Patricio Ernesto Cubillos Vallejos | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/cubillos-vallejos-patricio-ernesto
 p: Kevin-Alexander Blasl | Nghiên cứu sinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
 p: Martin Hosner | Nghiên cứu sinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
 p: Daniel Teubenbacher | Nghiên cứu sinh | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
-p: Luca Fossati | Phó giám đốc; trưởng nhóm Đặc trưng và Tiến hoá Ngoại hành tinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/fossati-luca
-p: Helmut Lammer | Trưởng nhóm Vật lý Hành tinh trong Hệ Mặt Trời | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/lammer-helmut
-p: Werner Magnes | Trưởng nhóm Từ kế vũ trụ (từ 2002); nguyên phó giám đốc (2015–2022) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/magnes-werner
-p: Rumi Nakamura | Trưởng nhóm Vật lý Plasma Không gian | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/nakamura-rumi
+p: Luca Fossati | Phó giám đốc viện, trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/fossati-luca
+p: Helmut Lammer | Trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/lammer-helmut
+p: Werner Magnes | Trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/magnes-werner
+p: Rumi Nakamura | Trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/nakamura-rumi
 p: Ute Nischelwitzer-Fennes | CNTT | https://www.iwf.oeaw.ac.at/institut/das-team/weltraumplasmaphysik/
 p: Alexandra Scherr | Quan hệ công chúng | https://www.oeaw.ac.at/en/iwf/institute/the-team/administration/scherr-alexandra
-p: Michael Steindorfer | Trưởng nhóm (tạm quyền, từ 2022) Đo khoảng cách laser vệ tinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/steindorfer-michael
+p: Michael Steindorfer | Trưởng nhóm | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/steindorfer-michael
 p: Elvira Tschachler | Hành chính | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/tschachler-elvira
 p: Wolfgang G. Voller | CNTT; phó chủ tịch thứ nhất hội đồng người lao động | https://www.oeaw.ac.at/en/iwf/institut/das-team/administration/voller-wolfgang
 
+p: Aljona Blöcker | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/bloecker-aljona
+p: Vikas Soni | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/soni-vikas
+p: Sandipan Borthakur | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/borthakur-sandipan
+p: Pietro Leonardi | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-charakterisierung-und-evolution/leonardi-pietro
+p: Melissa Eberhard | Học viên thạc sĩ | https://www.oeaw.ac.at/en/iwf/institut/das-team/planetenphysik-im-sonnensystem/melissa-eberhard
+p: Georg Blüthner | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/bluethner-georg
+p: Agapitos Dovles | Học viên thạc sĩ | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/dovles-agapitos
+p: Yannis Marx | Học viên thạc sĩ | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/marx-yannis
+p: Sohom Roy | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/roy-sohom
+p: Aditi Upadhyay | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/upadhyay-aditi
+p: Ruoxian Zhou | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/zhou-ruoxian
+p: Parviz Azhdarzadeh | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/azhdarzadeh-parviz
+p: Hadil Hajri | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/hajri-hadil
+p: Tobias Schmidt | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/schmidt-tobias
+p: Daniel Hipp | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/hipp-daniel
+p: Andreas Pollinger | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/pollinger-andreas
+p: Martin Kink | Kỹ sư | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/kink-martin
+p: Barbara Süsser-Rechberger | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/satellite-laser-ranging/suesser-rechberger-barbara
+p: Deepak Bisht | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/bisht-deepak
+p: Linda Giuliani | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/giuliani-linda
+p: Kenneth Goodis Gordon | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/goodis-gordon-kenneth
+p: Andrei Hünemeyer Dullius | Nghiên cứu sinh | https://www.oeaw.ac.at/en/iwf/institut/das-team/exoplaneten-wetter-und-klima/huenemeyer-dullius-andrei
+p: Manuel Scherf | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/protoplanetare-scheiben-und-astrochemie/scherf-manuel
+p: Aneesah Kamran | Nhà khoa học (Scientist) | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraumplasmaphysik/kamran-aneesah
+p: Gabriel Maynard-Hernandez | Kỹ thuật viên | https://www.oeaw.ac.at/en/iwf/institut/das-team/bordcomputer/maynard-hernandez-gabriel
+p: David Felbermayr | Học viên thạc sĩ | https://www.oeaw.ac.at/en/iwf/institut/das-team/weltraummagnetometer/david-felbermayr
 @inst Technische Universität Wien — Department of Geodesy and Geoinformation (Remote Sensing)
 city: wien
 type: university
