@@ -1,5 +1,6 @@
 @city greifswald | Greifswald | 13.38, 54.09
 @city berlin | Berlin | 13.40, 52.52
+@city heidelberg | Heidelberg | 8.67, 49.40
 @city hannover | Hannover | 9.73, 52.38
 @city freiburg | Freiburg im Breisgau | 7.85, 47.99
 @city muenster | Münster | 7.63, 51.96
@@ -736,3 +737,28 @@ p: Imeime Uyo | Nghiên cứu sinh | https://www.ipi.uni-hannover.de/en/institut
 p: Nathanael Hehs | Nhân viên kỹ thuật | https://www.ipi.uni-hannover.de/en/institute/team/nathanael-hehs
 p: Amadeus Langer | Nhân viên kỹ thuật | https://www.ipi.uni-hannover.de/en/langer
 p: Viktoriia Hnatushenko | Giáo sư khách mời | https://www.ipi.uni-hannover.de/en/hnat
+
+@inst Universität Heidelberg — 3DGeo Research Group (Geographisches Institut)
+city: heidelberg
+type: university
+url: https://www.geog.uni-heidelberg.de/en/3dgeo
+research: Xử lý dữ liệu không gian 3D: quét laser (LiDAR) từ mặt đất, drone và máy bay; mô phỏng LiDAR ảo (HELIOS++), theo dõi biến động bề mặt 4D.
+coverage: full
+structure: 
+structureUrl: https://www.geog.uni-heidelberg.de/en/people-at-the-institute?data_table--6611--filter-4=3dgeo-research-group&data_table--6612--filter-4=3dgeo-research-group
+scope: Theo danh sách thành viên nhóm 3DGeo trên trang nhân sự Viện Địa lý (12/2026).
+
+#unit Nhóm 3DGeo
+kind: Nhóm nghiên cứu
+parent: Universität Heidelberg
+topics: LiDAR, đám mây điểm 3D, mô phỏng HELIOS++, biến động bề mặt.
+url: https://www.geog.uni-heidelberg.de/en/3dgeo
+src: https://www.geog.uni-heidelberg.de/en/people-at-the-institute?data_table--6611--filter-4=3dgeo-research-group&data_table--6612--filter-4=3dgeo-research-group
+p: Bernhard Höfle | Giáo sư Xử lý dữ liệu không gian 3D; trưởng nhóm 3DGeo | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/prof-dr-bernhard-hofle
+p: William Albert | Nghiên cứu sinh | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/william-albert
+p: Vanessa Guthier | Nghiên cứu viên | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/vanessa-guthier
+p: Naomi Held | Nhân viên nghiên cứu (Research Associate) | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/naomi-held
+p: Jannik Meyer | Nghiên cứu viên | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/jannik-meyer
+p: Ronald Tabernig | Nghiên cứu sinh | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/ronald-tabernig
+p: Hannah Weiser | Nghiên cứu sinh | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hannah-weiser
+p: Hanna Wörne | Nhân viên nghiên cứu (Research Associate) | https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hanna-worne

@@ -6,6 +6,6 @@
 |---|---|---|---|
 | Vật lý thiên văn | 13.096 ⬆️ 276 | 5.097 ⬆️ 1.141 | 2.636 ⬆️ 102 |
 | Công nghệ vệ tinh | 2.851 ⬆️ 116 | 1.122 ⬆️ 1.091 | 744 ⬆️ 43 |
-| Viễn thám | 1.509 ⬆️ 488 | 997 ⬆️ 990 | 427 ⬆️ 123 |
+| Viễn thám | 1.517 ⬆️ 496 | 1.005 ⬆️ 998 | 428 ⬆️ 124 |
 
 "Hướng dẫn được" tính theo chức danh: giáo sư, phó giáo sư, giảng viên, trưởng nhóm/ban, giám đốc, nghiên cứu viên cao cấp hoặc có biên chế, Docent. Không tính nghiên cứu sinh, học viên, hành chính, kỹ thuật, khách mời, danh dự và người chưa rõ chức danh. Cập nhật bằng `python3 tools/progress.py`.

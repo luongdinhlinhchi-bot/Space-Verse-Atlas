@@ -182,6 +182,86 @@
    ]
   },
   {
+   "id": "heidelberg",
+   "city": "Heidelberg",
+   "coordinates": [
+    8.67,
+    49.4
+   ],
+   "institutions": [
+    {
+     "name": "Universität Heidelberg — 3DGeo Research Group (Geographisches Institut)",
+     "type": "university",
+     "research": "Xử lý dữ liệu không gian 3D: quét laser (LiDAR) từ mặt đất, drone và máy bay; mô phỏng LiDAR ảo (HELIOS++), theo dõi biến động bề mặt 4D.",
+     "url": "https://www.geog.uni-heidelberg.de/en/3dgeo",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute?data_table--6611--filter-4=3dgeo-research-group&data_table--6612--filter-4=3dgeo-research-group",
+     "scopeNote": "Theo danh sách thành viên nhóm 3DGeo trên trang nhân sự Viện Địa lý (12/2026).",
+     "units": [
+      {
+       "name": "Nhóm 3DGeo",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universität Heidelberg",
+       "topics": "LiDAR, đám mây điểm 3D, mô phỏng HELIOS++, biến động bề mặt.",
+       "url": "https://www.geog.uni-heidelberg.de/en/3dgeo",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bernhard Höfle",
+          "role": "Giáo sư Xử lý dữ liệu không gian 3D; trưởng nhóm 3DGeo",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/prof-dr-bernhard-hofle"
+         },
+         {
+          "name": "William Albert",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/william-albert"
+         },
+         {
+          "name": "Vanessa Guthier",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/vanessa-guthier"
+         },
+         {
+          "name": "Naomi Held",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/naomi-held"
+         },
+         {
+          "name": "Jannik Meyer",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/jannik-meyer"
+         },
+         {
+          "name": "Ronald Tabernig",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/ronald-tabernig"
+         },
+         {
+          "name": "Hannah Weiser",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hannah-weiser"
+         },
+         {
+          "name": "Hanna Wörne",
+          "role": "Nhân viên nghiên cứu (Research Associate)",
+          "url": "https://www.geog.uni-heidelberg.de/en/people-at-the-institute/hanna-worne"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geog.uni-heidelberg.de/en/people-at-the-institute?data_table--6611--filter-4=3dgeo-research-group&data_table--6612--filter-4=3dgeo-research-group"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "hannover",
    "city": "Hannover",
    "coordinates": [
