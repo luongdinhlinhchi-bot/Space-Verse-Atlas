@@ -4,8 +4,8 @@
 
 | Lĩnh vực | Số người | Có link cá nhân | Hướng dẫn được |
 |---|---|---|---|
-| Vật lý thiên văn | 12.571 ⬆️ 266 | 4.987 ⬆️ 1.120 | 5.206 ⬆️ 3 |
-| Công nghệ vệ tinh | 2.816 ⬆️ 112 | 1.121 ⬆️ 1.090 | 871 ⬆️ 55 |
+| Vật lý thiên văn | 12.636 ⬆️ 331 | 5.005 ⬆️ 1.138 | 5.267 ⬆️ 64 |
+| Công nghệ vệ tinh | 2.821 ⬆️ 117 | 1.147 ⬆️ 1.116 | 1.017 ⬆️ 201 |
 | Viễn thám | 1.502 ⬆️ 494 | 1.002 ⬆️ 995 | 564 ⬆️ 198 |
 
-"Hướng dẫn được" là người được trang xếp vào nhóm giảng viên và nhà nghiên cứu chính thức (giáo sư, giảng viên, trưởng nhóm, nhà khoa học biên chế...); không tính nghiên cứu sinh, học viên, kỹ thuật, hành chính và người chưa rõ chức danh.
+"Hướng dẫn được" là người được trang xếp vào nhóm giảng viên và nhà nghiên cứu chính thức; không tính nghiên cứu sinh, học viên, kỹ thuật, hành chính và người chưa rõ chức danh. Chi tiết đợt bổ sung người hướng dẫn: coverage/SUPERVISORS.md.

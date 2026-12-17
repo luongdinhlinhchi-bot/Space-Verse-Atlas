@@ -990,124 +990,118 @@ Danh bạ nhân sự. Trực thuộc: Max-Planck-Institut für Radioastronomie.
 
 Nhân sự có trang cá nhân trên các trang bộ phận nghiên cứu, nhóm nghiên cứu, phát triển kỹ thuật và kính Effelsberg của MPIfR.
 
-- Gundolf Wieching — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jan Akin Meister — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andreas Reimann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andre Bauerfeind — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Christiane Davidis — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Holger Homburg — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Petra Kolvenbach — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Uwe Mauer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jörg Züll — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Dirk Brauer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Klaus Bruns — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jannis Nettersheim — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Stefan Neunheuser — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andreas Pesch — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Gundolf Wieching — Kỹ thuật — trưởng bộ phận (Abteilungsleiter) — Elektronik, Technology Development Division
+- Andre Bauerfeind — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Christiane Davidis — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Holger Homburg — Kỹ thuật — tổ trưởng (Gruppenleiter) — Radio-Observatorium Effelsberg, Elektrogruppe
+- Petra Kolvenbach — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Uwe Mauer — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Jörg Züll — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Elektrogruppe
+- Dirk Brauer — Kỹ thuật — tổ trưởng (Werkstattleiter) — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Klaus Bruns — Kỹ thuật — tổ trưởng (Gruppenleiter) — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Jannis Nettersheim — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Stefan Neunheuser — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Andreas Pesch — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
 - Nico Poensgen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Pascal Rose — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Dirk Goebel — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sascha Jung — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Marcus Keseberg — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Ralf Kisky — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andre Kuellenberg — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Wilfried Schmitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Norbert Tacken — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Peter Vogt — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Thomas Wedel — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Orsolya Feher — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Erik Mann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Amit Bansod — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Zegeye Mekasha Kidane — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jörg Klein — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Monika Rutowska — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Walter Schmitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Marco Zier — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Peter Müller — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jinchen Jiang — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Serena Valtolina — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Thomas Abbott — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Lynn Hansen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Kamalpreet Kaur — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Ekaterina Moerova — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Elly M. Berkhuijsen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Axel Jessner — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Ferdinand Juenemann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Pranav Limaye — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Aristeidis Noutsos — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jason Michael Price — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Shalini Sengupta — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Joris Verbiest — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jompoj Wongphecauxson — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Kira Kühn — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Amy Steele — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Björn Adebahr — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Marco Alfonso Alban Morales — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Janik Karoly — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Wonju Kim — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sophia Katharina Krieger — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Xiao Li — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Yiqing Song — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Simone Veronese — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sebastian Arriagada-Neira — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Ewald Brunner — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Alejandra Fernandez-Rio — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Abdul Gani — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Nissia Indradjaja — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Linn Roos — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Vicente Woolvett — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Huixin Zhang — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Mahek Dange — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Fynn Dobrindt — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Ruth Jacobs — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Tanish Nandre — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Eirini Rodiou — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Vishalika Sharma — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Yanhanle Lauryn Zhao — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Veselina Kalinova — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Vanessa Annika Schulz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Veena Vadamattom — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Christine Wilson — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Eva-Ingeborg Schmelmer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Viola Tegethoff — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sujin Eie — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Henrik Silas Alt — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andreas Bell — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Claus Connot — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Matthias Heininger — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Ingo Krämer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Eddy Nußbaum — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Walter Solscheid — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Tammam Alaissami — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Theodore Chang — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Niclas Alexander Esser — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Willem Esterhuyse — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Daniel Fischer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Feng Gao — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Joaquín García — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Tobias Glaubach — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andreas Henseler — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Robin Hürten — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sebastian Hüskes — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Michael Kuntschev — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sonja Lenz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Linus Littauer — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Nick Mutebi — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Michael Nalbach — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Artur Onyszczak — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sreedev Sreekumar Nair — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Sener Türk — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Balazs Viertl — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Tobias Winchen — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Peter Winkelmann — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Jason Wu — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Yanik Yiannakis — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Claus Castenholz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Carlos Duran — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andrej Goerlitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Nicolas Reyes — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Andreas Schmitz — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
-- Boriana Schweikert — Chưa rõ — trang nhân sự MPIfR không ghi chức danh trong danh sách
+- Pascal Rose — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Maschinenbau Gruppe
+- Dirk Goebel — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Sascha Jung — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Marcus Keseberg — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Ralf Kisky — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Andre Kuellenberg — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Wilfried Schmitz — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Norbert Tacken — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Peter Vogt — Kỹ thuật — tổ trưởng (Gruppenleiter) — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Thomas Wedel — Nhân viên kỹ thuật — Radio-Observatorium Effelsberg, Teleskop Operateure
+- Orsolya Feher — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Radio-Observatorium Effelsberg, Wissenschaftlicher Service
+- Erik Mann — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Radio-Observatorium Effelsberg, Wissenschaftlicher Service
+- Amit Bansod — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Zegeye Mekasha Kidane — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Jörg Klein — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Monika Rutowska — Kỹ sư / nhân viên kỹ thuật — Elektronik, Projektgruppe; Effelsberg Systembetrieb
+- Walter Schmitz — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Marco Zier — Kỹ sư / nhân viên kỹ thuật — Radio-Observatorium Effelsberg/Elektronik, Systembetrieb
+- Peter Müller — Khách (Gast) — Radio-Observatorium Effelsberg
+- Jinchen Jiang — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Serena Valtolina — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Thomas Abbott — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Lynn Hansen — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Radioastronomische Fundamentalphysik
+- Kamalpreet Kaur — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Ekaterina Moerova — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Radioastronomische Fundamentalphysik
+- Elly M. Berkhuijsen — Cựu nhân viên, nay là khách thường trực (Ehemaliger Mitarbeiter – Ständiger Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Axel Jessner — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Ferdinand Juenemann — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Pranav Limaye — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Aristeidis Noutsos — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Jason Michael Price — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Shalini Sengupta — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Joris Verbiest — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Jompoj Wongphecauxson — Khách (Gast) — Forschungsabteilung Radioastronomische Fundamentalphysik
+- Amy Steele — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Björn Adebahr — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Marco Alfonso Alban Morales — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Janik Karoly — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Wonju Kim — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Sophia Katharina Krieger — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Xiao Li — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Yiqing Song — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Simone Veronese — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Sebastian Arriagada-Neira — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Ewald Brunner — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Alejandra Fernandez-Rio — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Abdul Gani — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Nissia Indradjaja — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Linn Roos — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Vicente Woolvett — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Huixin Zhang — Nghiên cứu sinh (Doktorand) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Mahek Dange — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Fynn Dobrindt — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Ruth Jacobs — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Tanish Nandre — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Eirini Rodiou — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Vishalika Sharma — Sinh viên thạc sĩ/cử nhân — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Yanhanle Lauryn Zhao — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Veselina Kalinova — Khách (Gast) — Forschungsabteilung Millimeter- und Submillimeter-Astronomie
+- Vanessa Annika Schulz — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Veena Vadamattom — Khách (Gast) — Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Christine Wilson — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Forschungsabteilung Sternentstehung und Galaxienentwicklung
+- Sujin Eie — Nghiên cứu sau tiến sĩ (postdoc) — Forschungsabteilung Radioastronomische Fundamentalphysik (Lise-Meitner-Forschungsgruppe)
+- Henrik Silas Alt — Nghiên cứu sinh (Doktorand) — Digitale Signalverarbeitung, Technology Development Division
+- Andreas Bell — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Technology Development Division
+- Claus Connot — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Matthias Heininger — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Ingo Krämer — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Technology Development Division
+- Eddy Nußbaum — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Walter Solscheid — Kỹ sư / nhân viên kỹ thuật — Digitale Signalverarbeitung, Infrarot-Technologie
+- Tammam Alaissami — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, System Integration Team
+- Theodore Chang — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Niclas Alexander Esser — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Willem Esterhuyse — Kỹ sư / nhân viên kỹ thuật — Project Team
+- Daniel Fischer — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, Mechanical Team
+- Feng Gao — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Joaquín García — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Tobias Glaubach — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Andreas Henseler — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Robin Hürten — Nghiên cứu sinh (Doktorand) — Elektronik, Projektgruppe
+- Sebastian Hüskes — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, System Integration Team
+- Michael Kuntschev — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Sonja Lenz — Kỹ sư / nhân viên kỹ thuật — Technologie-Entwicklung, Technology Team
+- Linus Littauer — Kỹ sư / nhân viên kỹ thuật — Digital Signal & Controls Team
+- Nick Mutebi — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, Mechanical Team
+- Michael Nalbach — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Artur Onyszczak — Kỹ sư / nhân viên kỹ thuật — Technologie-Entwicklung, Technology Team
+- Sreedev Sreekumar Nair — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Sener Türk — Kỹ sư / nhân viên kỹ thuật — Technologie-Entwicklung, Technology Team
+- Balazs Viertl — Kỹ sư / nhân viên kỹ thuật — Mechanical Team, Technology Development Division
+- Tobias Winchen — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Peter Winkelmann — Kỹ sư / nhân viên kỹ thuật — Empfängergruppe, HF Electronics Team
+- Jason Wu — Kỹ sư / nhân viên kỹ thuật — Backend Development, HPC Realtime Processing Team
+- Yanik Yiannakis — Kỹ sư / nhân viên kỹ thuật — Projektgruppe, Project Team
+- Claus Castenholz — Kỹ sư / nhân viên kỹ thuật — Submillimeter-Technologie, Technology Development Division
+- Carlos Duran — Khách (Gast) — Submillimeter-Technologie
+- Andrej Goerlitz — Kỹ sư / nhân viên kỹ thuật — Mechanical Team, Submillimeter-Technologie
+- Nicolas Reyes — Kỹ thuật — tổ trưởng (Teamleiter) — Submillimeter-Technologie, System Integration Team
+- Andreas Schmitz — Kỹ sư / nhân viên kỹ thuật — Submillimeter-Technologie, Technology Team
 
 Nguồn: [1](https://www.mpifr-bonn.mpg.de/forschungsabteilungen).
 
@@ -3887,72 +3881,58 @@ Danh bạ nhân sự. Trực thuộc: Max-Planck-Institut für Astronomie.
 
 Toàn bộ nhân sự theo danh bạ chính thức của MPIA: nhà khoa học, nghiên cứu sinh, kỹ thuật, hành chính và Haus der Astronomie.
 
-- Tobias Adler — Chưa rõ — trang nhân sự không ghi chức danh
+- Tobias Adler — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
 - Nejan Agaya — Học viên nghề
 - Isabel Ahmadvand — Học viên nghề
-- Daniel Ahrer — Chưa rõ — trang nhân sự không ghi chức danh
-- Matthias Alter — Chưa rõ — trang nhân sự không ghi chức danh
+- Daniel Ahrer — Nhân viên kỹ thuật — Các bộ phận kỹ thuật (Technical Departments)
+- Matthias Alter — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
 - Tilmann Althaus — Editor, Sterne und Weltraum
 - Daniel Stephen Anderson — Head of IT
-- Robert Andrassy — Chưa rõ — trang nhân sự không ghi chức danh
+- Robert Andrassy — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Research Group: Planet and Star Formation
 - Cynthia Philine Arend — Học viên thạc sĩ
-- Miriam Axt — Chưa rõ — trang nhân sự không ghi chức danh
-- Jana Baier — Chưa rõ — trang nhân sự không ghi chức danh
-- Santiago Barboza — Chưa rõ — trang nhân sự không ghi chức danh
+- Santiago Barboza — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
 - Capucine Barfety — Nghiên cứu viên sau tiến sĩ
-- Harald Baumeister — Chưa rõ — trang nhân sự không ghi chức danh
-- Nadine Beeres — Chưa rõ — trang nhân sự không ghi chức danh
-- Hannah Beil — Chưa rõ — trang nhân sự không ghi chức danh
+- Harald Baumeister — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
 - Jakob Benda — Học viên nghề
-- Thomas Bertram — Chưa rõ — trang nhân sự không ghi chức danh
-- Björn Binroth — Chưa rõ — trang nhân sự không ghi chức danh
-- Peter Bizenberger — Chưa rõ — trang nhân sự không ghi chức danh
+- Thomas Bertram — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Peter Bizenberger — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Dori Blakely — Nghiên cứu viên sau tiến sĩ
-- Armin Böhm — Chưa rõ — trang nhân sự không ghi chức danh
+- Armin Böhm — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
 - Paul Boley — Nhà khoa học khách mời
-- André Boné — Chưa rõ — trang nhân sự không ghi chức danh
-- Florian Briegel — Chưa rõ — trang nhân sự không ghi chức danh
+- André Boné — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Florian Briegel — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
 - Samantha Brown — Nghiên cứu viên sau tiến sĩ
 - Sigrid Brümmer — Secretary, HdA
-- Conchi Cárdenas Vázquez — Chưa rõ — trang nhân sự không ghi chức danh
+- Conchi Cárdenas Vázquez — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Susanna Casavecchia D'Amico — Assistant to Dr. Myriam Benisty, PFE department
-- Eduardo José Chamorro Villar — Chưa rõ — trang nhân sự không ghi chức danh
-- Hugo Coppejans — Chưa rõ — trang nhân sự không ghi chức danh
-- James Davies — Chưa rõ — trang nhân sự không ghi chức danh
+- Eduardo José Chamorro Villar — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
+- Hugo Coppejans — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- James Davies — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Department: Galaxies and cosmology
 - Franca De Domenico-Langer — Nhân viên khoa học
 - Niall Deacon — Coordinator, OAE
 - Julia Maria Dierich — Sinh viên cử nhân
 - Diane Düe — editorial assistance, SuW
 - Valentine Duhamel — Sinh viên cử nhân
 - Marie Eberhard — Sinh viên cử nhân
-- Monica Ebert — Chưa rõ — trang nhân sự không ghi chức danh
-- Heiko Ehret — Chưa rõ — trang nhân sự không ghi chức danh
+- Monica Ebert — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Heiko Ehret — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
 - Gabriella Fiorentini — Construction coordinator
 - Natalie Fischer — Scientific Staff, HdA
 - Olaf Fischer — Scientific Staff, HdA
-- Alexander Frank — Chưa rõ — trang nhân sự không ghi chức danh
-- Wolfgang Gässler — Chưa rõ — trang nhân sự không ghi chức danh
+- Wolfgang Gässler — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Jonas Göhringer — Nhân viên kỹ thuật
 - Jorge Pérez González — Nghiên cứu sinh
-- Kriti Goyal — Chưa rõ — trang nhân sự không ghi chức danh
-- Roland Gredel — Chưa rõ — trang nhân sự không ghi chức danh
-- Marianne Groß — Chưa rõ — trang nhân sự không ghi chức danh
-- Mario Heitz — Chưa rõ — trang nhân sự không ghi chức danh
+- Roland Gredel — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Observatories
+- Mario Heitz — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
 - Anna Helmke — Học viên thạc sĩ
 - Christelle Hiemstra — Assistant to the Managing Director
-- Ralph Hofferbert — Chưa rõ — trang nhân sự không ghi chức danh
-- Danuta Hoffmann — Chưa rõ — trang nhân sự không ghi chức danh
-- Jörg Hoffmann — Chưa rõ — trang nhân sự không ghi chức danh
-- Saskia Höpfer — Chưa rõ — trang nhân sự không ghi chức danh
+- Ralph Hofferbert — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Antje Hoyer — Secretary, HdA
-- Armin Huber — Chưa rõ — trang nhân sự không ghi chức danh
+- Armin Huber — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
 - Jochen Hust — Học viên nghề
-- Susanne Jacob — Chưa rõ — trang nhân sự không ghi chức danh
 - Cornelia Jäger — Mentor
 - Klaus Jäger — Scientific coordinator
 - Carola Jordan — Assistant to Prof. Laura Kreidberg, APEx department
-- Stefan Kallweit — Chưa rõ — trang nhân sự không ghi chức danh
-- Olesia Kejl — Chưa rõ — trang nhân sự không ghi chức danh
 - Magdalena Kersting — Science Staff, OAE
 - Annika Kluth — Học viên nghề
 - Esther Kolar — Workshop staff, HdA
@@ -3962,89 +3942,72 @@ Toàn bộ nhân sự theo danh bạ chính thức của MPIA: nhà khoa học, 
 - Heidi Korhonen — Head of the Technical Departments, Project Coordinator, Astronomer
 - Serge Krasnokutski — Nhà khoa học khách mời
 - Simon Kraus — Scientific Staff, HdA
-- Sophia Katharina Krieger — Chưa rõ — trang nhân sự không ghi chức danh
-- Simone Kronenwett — Chưa rõ — trang nhân sự không ghi chức danh
-- Martin Kulas — Chưa rõ — trang nhân sự không ghi chức danh
-- Martin Kürster — Chưa rõ — trang nhân sự không ghi chức danh
-- Frank Lang — Chưa rõ — trang nhân sự không ghi chức danh
-- Werner Laun — Chưa rõ — trang nhân sự không ghi chức danh
-- Marc Oliver Lechner — Chưa rõ — trang nhân sự không ghi chức danh
+- Sophia Katharina Krieger — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Department: Galaxies and cosmology; Group: Extragalactic Star Formation
+- Martin Kulas — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Martin Kürster — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Center for Astronomy Education and Outreach, HdA
+- Werner Laun — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Wonki Lee — Nghiên cứu viên sau tiến sĩ
-- Michael Lehmitz — Chưa rõ — trang nhân sự không ghi chức danh
-- Kirill Letunovskii — Chưa rõ — trang nhân sự không ghi chức danh
+- Michael Lehmitz — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Kirill Letunovskii — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Center for Astronomy Education and Outreach, HdA
 - Vanessa Leuschner — Học viên thạc sĩ
-- Beate Licht — Chưa rõ — trang nhân sự không ghi chức danh
 - Carolin Liefke — Deputy Managing scientist, HdA, Deputy Director, OAE
 - Xiaojing Lin — Nghiên cứu viên sau tiến sĩ
 - Rene Litschka — Nhân viên kỹ thuật
 - Colby Malcolm — Nghiên cứu sinh
-- Kiril Maltsev — Chưa rõ — trang nhân sự không ghi chức danh
+- Kiril Maltsev — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Department: Galaxies and cosmology
 - Tomislav Martinovic — Học viên nghề
-- Richard Mathar — Chưa rõ — trang nhân sự không ghi chức danh
-- Tobias Maurer — Chưa rõ — trang nhân sự không ghi chức danh
-- Gerrit Mayer — Chưa rõ — trang nhân sự không ghi chức danh
+- Richard Mathar — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
+- Tobias Maurer — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
 - Mark McCaughrean — Nhà khoa học khách mời
-- Stefan Meister — Chưa rõ — trang nhân sự không ghi chức danh
-- Klaus Meixner — Chưa rõ — trang nhân sự không ghi chức danh
-- Lisa Mirus — Chưa rõ — trang nhân sự không ghi chức danh
-- Lars Mohr — Chưa rõ — trang nhân sự không ghi chức danh
-- Susan Mönch — Chưa rõ — trang nhân sự không ghi chức danh
+- Stefan Meister — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Klaus Meixner — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
+- Lars Mohr — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
 - Marvin zur Mühlen — Nghiên cứu sinh
 - Andreas Müller — Editor-in-chief, Sterne und Weltraum
-- Friedrich Müller — Chưa rõ — trang nhân sự không ghi chức danh
+- Friedrich Müller — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Thomas Müller — Scientific Staff, HdA
 - Carmen Müllerthann — Secretary, HdA
-- Norbert Münch — Chưa rõ — trang nhân sự không ghi chức danh
-- Vianak Naranjo — Chưa rõ — trang nhân sự không ghi chức danh
+- Norbert Münch — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Vianak Naranjo — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Maria Nehajcik — Voluntary Year in Nature (FJN)
 - Judith Neidel — Head of graphics department, MPIA
 - Martin Neumann — Editor, Sterne und Weltraum
-- Udo Neumann — Chưa rõ — trang nhân sự không ghi chức danh
+- Udo Neumann — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
 - Markus Nielbock — Head of Science Media Service, Press and Outreach Officer
-- Maria Pabst — Chưa rõ — trang nhân sự không ghi chức danh
-- Aleksei Pavlov — Chưa rõ — trang nhân sự không ghi chức danh
+- Maria Pabst — Chưa rõ chức danh — trang cá nhân chỉ ghi đơn vị: Center for Astronomy Education and Outreach, HdA
+- Aleksei Pavlov — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
 - Matthias Penselin — teaching staff, HdA
 - Marco Piroth — Chưa rõ — trang nhân sự không ghi chức danh
 - Markus Pössel — Managing scientist, HdA; Senior Outreach Scientist, MPIA, Director, OAE
-- Holger Quast — Chưa rõ — trang nhân sự không ghi chức danh
-- Jose Ricardo Ramos — Chưa rõ — trang nhân sự không ghi chức danh
-- Birgitta Reidel — Chưa rõ — trang nhân sự không ghi chức danh
-- Frank Richter — Chưa rõ — trang nhân sự không ghi chức danh
+- Jose Ricardo Ramos — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
 - Tristan Richter — Học viên nghề
-- Achim Ridinger — Chưa rõ — trang nhân sự không ghi chức danh
-- Christopher Ritz — Chưa rõ — trang nhân sự không ghi chức danh
-- Ralf-Rainer Rohloff — Chưa rõ — trang nhân sự không ghi chức danh
-- Simone Cläre Rosteck — Chưa rõ — trang nhân sự không ghi chức danh
+- Achim Ridinger — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
+- Christopher Ritz — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
+- Ralf-Rainer Rohloff — Nhân viên kỹ thuật — Bộ phận thiết kế kỹ thuật (Engineering design department)
 - Alessandro Ruzza — Nghiên cứu viên sau tiến sĩ
-- Katharina Sadki — Chưa rõ — trang nhân sự không ghi chức danh
 - Saeed Salimpour — Researcher, OAE (Astron. Education)
 - Gwen Sanderson — Organisational Assistant, OAE
 - Jakob Schatz — Học viên nghề
-- Daniela Scheerer — Chưa rõ — trang nhân sự không ghi chức danh
-- Silvia Scheithauer — Chưa rõ — trang nhân sự không ghi chức danh
+- Silvia Scheithauer — Nhân viên kỹ thuật — Bộ phận quản lý thiết bị và dự án (Instrumentation and project managements)
 - Melina Schipke — Voluntary Year in Nature (FJN)
 - Jürgen Schreiber — Nhân viên kỹ thuật
 - Florian Seitz — teaching staff, HdA
-- Tobias Stadler — Chưa rõ — trang nhân sự không ghi chức danh
+- Tobias Stadler — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
 - Jakob Staude — Scientific Staff, HdA
 - Jürgen Steinacker — External cooperation partner
-- Horst Steuer — Chưa rõ — trang nhân sự không ghi chức danh
+- Horst Steuer — Nhân viên kỹ thuật — Bộ phận phần mềm thiết bị và dự án (Instrumentation and project software)
 - Mariko Ellen Stork — Học viên thạc sĩ
 - Yuan-Sen Ting — Nhà khoa học khách mời
-- Jakob Trost — Chưa rõ — trang nhân sự không ghi chức danh
+- Jakob Trost — Nhân viên kỹ thuật — Xưởng cơ khí chính xác (Precision mechanics workshop)
 - Mathias Voss — Administration Manager
 - Magdalena Vukojevic — Student assistant, HdA
 - Sebastian Weber — Responsible electrician
 - Shirui Wei — Nghiên cứu sinh
 - Martin Wetz — teaching staff, HdA
 - Georg Wilke — Science Staff, OAE
-- Britta Witzel — Chưa rõ — trang nhân sự không ghi chức danh
-- Frank Witzel — Chưa rõ — trang nhân sự không ghi chức danh
-- Arnim Wolf — Chưa rõ — trang nhân sự không ghi chức danh
-- Frank Wrhel — Chưa rõ — trang nhân sự không ghi chức danh
+- Frank Wrhel — Nhân viên kỹ thuật — Bộ phận điện tử (Electronics department)
 - Melis Yardimci — Nghiên cứu viên sau tiến sĩ
 - Nina Zhao — Assistant IMPRS
-- Elke Zimmermann — Chưa rõ — trang nhân sự không ghi chức danh
 
 Nguồn: [1](https://www.mpia.de/institute/staff).
 
