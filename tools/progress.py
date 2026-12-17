@@ -1,24 +1,32 @@
 #!/usr/bin/env python3
-"""In bảng tổng tiến độ: số người, số có link cá nhân, số người hướng dẫn được (theo chức danh).
-Dùng sau khi build: DUMP_FIELDS=/tmp/f.json node build.cjs; python3 tools/progress.py /tmp/f.json
-Hướng dẫn được = giáo sư, phó giáo sư, giảng viên, trưởng nhóm/ban, giám đốc, nghiên cứu viên cao cấp/có biên chế, Docent;
-không tính nghiên cứu sinh, học viên, hành chính, kỹ thuật, khách mời, danh dự, chức danh chưa rõ."""
-import json,re,sys,collections
-F=json.load(open(sys.argv[1] if len(sys.argv)>1 else '/tmp/f.json'))
-YES=re.compile(r'giáo sư|giảng viên|trưởng|giám đốc|cao cấp|docent|professor|group leader|head of|director|senior|lecturer|reader|nhân viên khoa học|scientific staff|nghiên cứu viên chính|chủ nhiệm|lãnh đạo|PGS|\bGS\b|Privatdoz|research fellow|primo ricercatore|dirigente di ricerca|nghiên cứu viên biên chế|giám đốc nghiên cứu',re.I)
-NO=re.compile(r'nghiên cứu sinh|học viên|sinh viên|phd student|master|thư ký|hành chính|trợ lý|assistant|kỹ thuật|technical|danh dự|emerit|khách mời|visiting|chưa rõ|cựu|nghỉ hưu|retired|biên tập|editor',re.I)
+"""Bảng tổng tiến độ, đếm GIỐNG HỆT dải số liệu trên trang bản đồ:
+- Số người: số tên khác nhau trong lĩnh vực (một người ở nhiều đơn vị chỉ tính một lần).
+- Có link cá nhân: số tên khác nhau có ít nhất một link chỉ dùng cho riêng người đó.
+- Hướng dẫn được: số tên khác nhau được build.cjs xếp loại 'staff' (giảng viên, nhà khoa học biên chế, trưởng nhóm...).
+Dùng: DUMP_FIELDS=/tmp/f.json node build.cjs; python3 tools/progress.py /tmp/f.json [baseline.json]"""
+import json,sys,unicodedata,collections
+def stats(path):
+    F=json.load(open(path)); out={}
+    for f,D in F.items():
+        rows=[]
+        for c in D.values():
+            for ci in c['cities']:
+                for i in ci['institutions']:
+                    for u in i.get('units',[]):
+                        r=u.get('researchers',{})
+                        rows+= [x for x in r.get('people',[])+r.get('external',[]) if x.get('name')]
+        cnt=collections.Counter(x.get('url') for x in rows)
+        key=lambda x: unicodedata.normalize('NFC',x['name']).lower()
+        P={key(x) for x in rows}; L={key(x) for x in rows if x.get('url') and cnt[x['url']]==1}; S={key(x) for x in rows if x.get('k')=='staff'}
+        out[f]=(len(P),len(L),len(S))
+    return out
 NAMES={'astro':'Vật lý thiên văn','sat':'Công nghệ vệ tinh','rs':'Viễn thám'}
+cur=stats(sys.argv[1] if len(sys.argv)>1 else '/tmp/f.json')
+base=stats(sys.argv[2]) if len(sys.argv)>2 else None
+fmt=lambda n:f'{n:,}'.replace(',','.')
 print('| Lĩnh vực | Số người | Có link cá nhân | Hướng dẫn được |\n|---|---|---|---|')
-for f,D in F.items():
-    ppl=[]
-    def walk(x):
-        if isinstance(x,list): [walk(i) for i in x]
-        elif isinstance(x,dict):
-            for k in ('people','external'):
-                if isinstance(x.get(k),list): ppl.extend(p for p in x[k] if isinstance(p,dict) and p.get('name'))
-            [walk(v) for v in x.values()]
-    walk(D)
-    n=collections.Counter(p.get('url') for p in ppl)
-    pers=sum(1 for p in ppl if p.get('url') and n[p['url']]==1)
-    sup=sum(1 for p in ppl if YES.search(p.get('role') or '') and not NO.search(p.get('role') or ''))
-    print(f"| {NAMES.get(f,f)} | {len(ppl):,} | {pers:,} | {sup:,} |".replace(',', '.'))
+for f in ['astro','sat','rs']:
+    if f not in cur: continue
+    v=cur[f]; b=base.get(f,(0,0,0)) if base else None
+    cells=[fmt(a)+(f' ⬆️ {fmt(a-c)}' if b else '') for a,c in zip(v,b or v)]
+    print(f'| {NAMES[f]} | '+' | '.join(cells)+' |')
