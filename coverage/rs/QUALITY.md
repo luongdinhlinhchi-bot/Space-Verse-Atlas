@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1468 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 637 dòng là người hướng dẫn được.
-- Trung bình (579): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (141): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Cao (1511 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 649 dòng là người hướng dẫn được.
+- Trung bình (647): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Thấp (165): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -40,3 +40,10 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - RSC4Earth (Đại học Leipzig + UFZ): viện mới.
 - Lưu ý: "Researcher", "Scientist", "Wissenschaftliche/r Mitarbeiter/in" được tính là nhân sự nghiên cứu biên chế (hướng dẫn được), giống quy ước các đợt trước; ở nhiều nơi đây có thể là vị trí hợp đồng.
 - Chưa lấy được: ETH Zürich PRS (trang không tải), DLR EOC (không có danh bạ công khai), Đại học Twente qua Pure (Cloudflare).
+
+## Đợt mở rộng tiếp theo (19/12/2026)
+- WSL Birmensdorf (Thụy Sĩ), nhóm Remote Sensing: viện mới, chức danh từ trang cá nhân WSL.
+- Đại học Alcalá (Tây Ban Nha), nhóm Teledetección Ambiental: viện mới, theo danh sách thành viên chính thức của trường.
+- KIT IPF (Karlsruhe): viện mới. Trang chỉ ghi học vị: người có tiến sĩ ghi "Tiến sĩ"; người có M.Sc. để "Chưa rõ chức vụ" và không tính là hướng dẫn được.
+- UMR Espace-Dev (Montpellier và hải ngoại): nhóm STRONG và nghiên cứu sinh có đề tài viễn thám; bỏ các thành viên chuyên điện tử.
+- Không lấy được: UZH EcoVision (bị chặn bot Anubis), ETH PRS (trang không tải). Bern, Jena, Liège, UCLouvain có trang nhỏ hoặc đã có đủ.
