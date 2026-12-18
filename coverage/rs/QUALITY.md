@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1511 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 649 dòng là người hướng dẫn được.
-- Trung bình (647): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (1512 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 650 dòng là người hướng dẫn được.
+- Trung bình (678): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (165): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -47,3 +47,9 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - KIT IPF (Karlsruhe): viện mới. Trang chỉ ghi học vị: người có tiến sĩ ghi "Tiến sĩ"; người có M.Sc. để "Chưa rõ chức vụ" và không tính là hướng dẫn được.
 - UMR Espace-Dev (Montpellier và hải ngoại): nhóm STRONG và nghiên cứu sinh có đề tài viễn thám; bỏ các thành viên chuyên điện tử.
 - Không lấy được: UZH EcoVision (bị chặn bot Anubis), ETH PRS (trang không tải). Bern, Jena, Liège, UCLouvain có trang nhỏ hoặc đã có đủ.
+
+## Đợt 3 ngày 19/12/2026
+- UPV Valencia, nhóm CGAT: viện mới, 18 người theo trang thành viên.
+- Đại học Charles (Praha), nhóm EO4Landscape và trưởng khoa: viện mới.
+- FU Berlin, nhóm Viễn thám và Địa tin học: viện mới; ghế giáo sư đang trống.
+- Đã thử nhưng không lấy được: CNR IMAA và IFAC (không có danh bạ công khai theo viện), BOKU (trang nhân sự đã đổi, báo 404), Viện Thực vật Séc (không ghi chức danh), SGGW và CBK PAN Ba Lan (trang chuyển hướng hoặc không có danh sách).

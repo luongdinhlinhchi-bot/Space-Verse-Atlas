@@ -54,6 +54,71 @@
      "networks": []
     }
    ]
+  },
+  {
+   "id": "praha",
+   "city": "Praha",
+   "coordinates": [
+    14.42,
+    50.07
+   ],
+   "institutions": [
+    {
+     "name": "Univerzita Karlova — Department of Applied Geoinformatics and Cartography (EO4Landscape)",
+     "type": "university",
+     "research": "Khoa Ứng dụng Địa tin học và Bản đồ, Khoa Khoa học tự nhiên Đại học Charles: nhóm EO4Landscape (viễn thám cảnh quan, Sentinel, SAR và học máy) và nhóm quang phổ ảnh; đào tạo thạc sĩ, tiến sĩ Địa tin học, Bản đồ và Viễn thám.",
+     "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/about-the-department",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team",
+     "scopeNote": "Theo trang nhóm EO4Landscape và trang giới thiệu khoa (12/2026). Nhóm quang phổ ảnh và ActiveRS chưa đưa vào.",
+     "units": [
+      {
+       "name": "Nhóm EO4Landscape và lãnh đạo khoa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Univerzita Karlova",
+       "topics": "Viễn thám cảnh quan, Sentinel-1/2, học máy.",
+       "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Přemysl Štych",
+          "role": "Phó giáo sư, trưởng nhóm EO4Landscape (Associate professor and head of the team) — trang nhóm",
+          "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team"
+         },
+         {
+          "name": "Josef Laštovička",
+          "role": "Giáo sư trợ lý và nhà nghiên cứu (assistant professor and researcher) — trang nhóm",
+          "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team"
+         },
+         {
+          "name": "Daniel Paluba",
+          "role": "Nghiên cứu sau tiến sĩ (postdoctoral researcher) — trang nhóm",
+          "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team"
+         },
+         {
+          "name": "Jan Svoboda",
+          "role": "Nghiên cứu sinh và nhà nghiên cứu (Ph.D. candidate and researcher) — trang nhóm",
+          "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team"
+         },
+         {
+          "name": "Lucie Kupková",
+          "role": "Phó giáo sư (doc.), trưởng khoa Ứng dụng Địa tin học và Bản đồ (Head of Department)",
+          "url": "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/about-the-department"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://natur.cuni.cz/en/geography/departments-and-work-places/department-of-applied-geoinformatics-and-cartography/science-and-research/research-teams/eo4landscape/team"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
   }
  ],
  "networks": {},
