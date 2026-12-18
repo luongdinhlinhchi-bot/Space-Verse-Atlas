@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (838 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 397 dòng là người hướng dẫn được.
+- Cao (881 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 414 dòng là người hướng dẫn được.
 - Trung bình (552): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (258): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Thấp (215): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -15,3 +15,9 @@ Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị).
 2. Người chỉ biết qua bài báo còn lại: Ukraine CASRE (5, bài tổng quan 2022), Latvia IES (2, báo cáo 2025), Slovakia Zvolen (2, bài 2024), Zürich RSWS (2: Alexander Damm, Veronika Oehl).
 3. Nguồn cũ: CREAF (bản giới thiệu 2019), Latvia EDI (tài liệu 2021), CzechGlobe (bài trình bày 2022), Ba Lan (báo cáo 2015), GFZ (trang 2019/2022).
 4. Link chung thay vì trang cá nhân: TU Wien (54), Trento (42), Copenhagen (41), PoliMi (38), Valencia (26), Trier (24).
+
+## Đợt sửa 18/12/2026 — nhóm "Thấp"
+- FGI (Phần Lan): 28/28 người đã có chức danh từ trang nhân sự FGI. Người có bằng cao nhất là M.Sc. (kể cả 1 "Senior Research Scientist") được xếp vào nhóm nghiên cứu trẻ, không tính là hướng dẫn được.
+- CESBIO (Pháp): 6/15 người đã cập nhật. 9 người còn lại có trang riêng nhưng trang không ghi chức danh.
+- UiO Oslo (Na Uy): 9/13 người đã cập nhật. Còn Aalstad, van Hove, Schellenberger, Mannerfelt.
+- Còn lại: SLU 35, CREAF 10 (nguồn 2019), Edinburgh 10, LMU 9; đồng tác giả: CASRE 5, IES Latvia 2, Zvolen 2, UZH RSWS 2.
