@@ -73,10 +73,10 @@ city: enschede
 type: university
 url: https://www.utwente.nl/en/itc/
 research: Khoa Khoa học Thông tin địa lý và Quan sát Trái Đất (lập 1950): 6 bộ môn (Khoa học Trái Đất ứng dụng, Quan sát Trái Đất, Xử lý thông tin địa lý, Quản lý tài nguyên thiên nhiên, Quy hoạch, Tài nguyên nước); trung tâm UAV và trung tâm Ứng phó thiên tai.
-coverage: leaders
+coverage: full
 structure: 
 structureUrl: https://www.utwente.nl/en/itc/
-scope: Theo trang tổ chức và tin của ITC (2024–2026).
+scope: Ban lãnh đạo theo trang tổ chức ITC; toàn bộ nhân sự 3 bộ môn LIFE, GAIA, TECH (kể cả CRIB) theo danh bạ people.utwente.nl (12/2026). Bộ môn PLAN (quy hoạch, đất đai) chưa đưa vào. Đã bỏ nhân viên hành chính.
 
 #unit Ban lãnh đạo khoa
 kind: Nhóm nghiên cứu
@@ -87,9 +87,9 @@ src: https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo
 p: Freek van der Meer | Trưởng khoa (từ 04/2020, nhiệm kỳ hai từ 2024) | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
 p: Jaap Zevenbergen | Phó trưởng khoa phụ trách đào tạo (từ 10/2024); giáo sư Quản lý đất đai | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
 p: Lisa Timmerman | Giám đốc điều hành khoa (bổ nhiệm 06/2026) | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
-p: Victor Jetten | Cựu phó trưởng khoa phụ trách đào tạo (đến 09/2024) | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
+p: Victor Jetten | Giáo sư chính thức (Full Professor, danh bạ people.utwente.nl); nguyên phó trưởng khoa phụ trách đào tạo (đến 09/2024) | https://people.utwente.nl/v.g.jetten
 p: Mila Koeva | Phó giáo sư | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
-p: Claudio Persello | Phó giáo sư | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
+p: Claudio Persello | Giáo sư chính thức (Full Professor, danh bạ people.utwente.nl) | https://people.utwente.nl/c.persello
 x: Tom Veldkamp | Cựu trưởng khoa; hiệu trưởng Đại học Twente | https://itc.nl/about-itc/scientific-departments/urban-regional-planning-geo-information-management/mou-signing-ceremony/ITC
 
 #unit Ban lãnh đạo khoa Tài nguyên Môi trường
@@ -98,11 +98,286 @@ parent: University of Twente
 topics: Khoa Tài nguyên Môi trường (ITC).
 url: https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
 src: https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
-p: Wieteke Willemen | Trưởng khoa Tài nguyên Môi trường | https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
-p: Anton Vrieling | Phụ trách mảng Phát triển năng lực | https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
-p: Yijian Zeng | Phụ trách mảng Nghiên cứu | https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
-p: Wietske Bijker | Phụ trách mảng Đào tạo | https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
+p: Wieteke Willemen | Trưởng khoa Tài nguyên Môi trường | https://people.utwente.nl/l.l.willemen
+p: Anton Vrieling | Phụ trách mảng Phát triển năng lực | https://people.utwente.nl/a.vrieling
+p: Yijian Zeng | Phụ trách mảng Nghiên cứu | https://people.utwente.nl/y.zeng
+p: Wietske Bijker | Phụ trách mảng Đào tạo | https://people.utwente.nl/w.bijker
 p: Esther Hondebrink | Trợ lý quản lý/văn phòng | https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/people/
+
+#unit Bộ môn Tài nguyên Môi trường (Environmental Resources, ITC-SCI-LIFE)
+kind: Nhóm nghiên cứu
+parent: University of Twente
+topics: Viễn thám thực vật, nước, đất; hệ sinh thái và tài nguyên môi trường.
+url: https://www.utwente.nl/en/itc/about-itc/scientific-departments/environmental-resources/
+src: https://people.utwente.nl/overview?query=%22ITC-SCI-LIFE%22
+p: Keke Duan | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/k.duan
+p: Qi Sun | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/q.sun
+p: Joman Alshnaikat | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/joman.alshnaikat
+p: Christiaan van der Tol | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/c.vandertol
+p: Yue Dou | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/yue.dou
+p: Maaike Breedveld | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/m.breedveld
+p: Joe Agate | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/j.e.agate
+p: Rui Xie | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/r.xie
+p: Jing Feng | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/j.feng
+p: Andrew Skidmore | Giáo sư danh dự (Professor Emeritus) — danh bạ people.utwente.nl | https://people.utwente.nl/a.k.skidmore
+p: Bob Su | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/z.su
+p: Arno van Lieshout | Giảng viên (Lecturer) — danh bạ people.utwente.nl | https://people.utwente.nl/a.m.vanlieshout
+p: Gabriel Parodi | Giảng viên (Lecturer) — danh bạ people.utwente.nl | https://people.utwente.nl/g.n.parodi
+p: Amira Ahmed | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/a.m.z.ahmed
+p: Roshanak Darvishzadeh Varchehi | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/r.darvish
+p: Frank Osei | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/f.b.osei
+p: Elnaz Neinavaz | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/e.neinavaz
+p: Thomas Groen | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/t.a.groen
+p: Ting Duan | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/t.duan
+p: Suhyb Salama | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/s.salama
+p: Florian Ellsäßer | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/f.j.ellsaesser
+p: Andhika Ariyanto | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.c.ariyanto
+p: Tatenda Dzurume | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/t.dzurume
+p: Zengjing Song | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/z.song
+p: Mostafa Daoud | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/m.g.m.daoud
+p: Margarita Huesca Martinez | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.huescamartinez
+p: Peiyu Lai | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/p.lai
+p: Ziyi Wang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/z.wang-3
+p: Xin Huang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/x.huang-2
+p: Jiangtao Cai | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/j.cai
+p: Haidi Abdullah | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/h.j.abdullah-1
+p: Egor Prikaziuk | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/e.prikaziuk
+p: Michael Marshall | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.t.marshall
+p: Dwi Aji | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/d.s.aji
+p: Andjin Siegenthaler | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/a.siegenthaler
+p: Xuhui Lu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/x.lu
+p: Tiejun Wang | Nhà khoa học chính danh dự (Honorary Principal Scientist) — danh bạ people.utwente.nl | https://people.utwente.nl/t.wang
+p: Daphne van der Wal | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/d.vanderwal
+p: Lorenzo Seguini | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/l.seguini
+p: Novia Arinda Pradisty | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/n.a.pradisty
+p: Michael Schlund | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.schlund
+p: Rosan van Halsema | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/r.vanhalsema
+p: Emily Adams | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/e.c.adams
+p: Rizki Hanintyo | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/r.hanintyo
+p: Prajwal Khanal | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/p.khanal
+p: Yunfei Chen | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/y.chen-8
+p: Walker Kosmidou-Bradley | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/w.t.kosmidoubradley
+p: Nasir Farsad Layegh | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/n.farsadlayegh
+p: Enrico Chiesa | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/enrico.chiesa
+p: Oyetoun Adeyeye | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/o.o.adeyeye
+p: Alice Chilambwe | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/a.chilambwe
+p: Hadi Saputra | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/m.h.saputra
+p: Dima Alrahaife | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/dima.alrahaife
+p: Glen Yali | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/g.yali
+p: Ann Njogu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/ann.njogu
+p: Pim Leber | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/p.leber
+p: Tao Lyu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/tao.lyu
+p: Yudhi Tanasa | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/i.y.tanasa
+p: Cleo van Rijs | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/cleo.vanrijs
+p: Charlynne Jepkosgei | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/c.jepkosgei
+p: Cuicui Zhu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/c.zhu
+p: Sijia Jiang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/s.jiang
+p: Juliette Anema | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/j.anema
+p: Yin Hu | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/yin.hu
+p: Nina Leestemaker | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/nina.leestemaker
+p: Sake Duba | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/sake.duba
+p: Sharon Teyie | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/s.teyie
+p: Benjamin Loloju | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/b.loloju
+p: Bob Sammy Mwende | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/b.s.m.mwende
+p: Arturo Cauba | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.cauba
+p: Leila Hossein Abadi | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/l.hosseinabadi
+p: Anuththara Gunawardana | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/anuththara.gunawardana
+p: Ali Tavakoli | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/ali.tavakoli
+p: Luleka Dlamini | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/l.dlamini
+p: Hao Jiang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/h.jiang
+p: Ruofan Jiang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/ruofan.jiang
+p: Xinyan Liu | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/xinyan.liu
+p: Steena S. | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/steena.stephen
+p: Zhuoran Ma | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/zhuoran.ma
+p: Daniel Arlanzón Quiroz | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/daniel.arlanzon
+p: John Bergado | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/j.r.bergado
+p: Yanjiao Zhang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/yanjiao.zhang
+p: Yitong Ding | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/y.ding
+p: Abel Gonotee | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/abel.gonotee
+p: Kunyu Liang | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/kunyu.liang
+p: Xia Li | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/xia.li
+p: Duanyang Liu | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/duanyang.liu
+p: Jesse Bootsma | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/jesse.bootsma
+p: Lisette de Senerpont Domis | Giáo sư ngoài trường (External Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/l.n.desenerpontdomis
+p: Andy Nelson | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/a.nelson
+
+#unit Bộ môn Khoa học Trái Đất (Geosciences, ITC-SCI-GAIA)
+kind: Nhóm nghiên cứu
+parent: University of Twente
+topics: Viễn thám địa chất, thủy văn, khí quyển; rủi ro thiên tai.
+url: https://www.utwente.nl/en/itc/about-itc/scientific-departments/geosciences/
+src: https://people.utwente.nl/overview?query=%22ITC-SCI-GAIA%22
+p: Andrew Kruczkiewicz | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.kruczkiewicz
+p: Irene Manzella | Phó giáo sư; trưởng Trung tâm Chống chịu thiên tai (Associate Professor, Head of the Centre for Disaster Resilience) — danh bạ people.utwente.nl | https://people.utwente.nl/i.manzella
+p: Wim Bakker | Giảng viên (Lecturer) — danh bạ people.utwente.nl | https://people.utwente.nl/w.h.bakker
+p: Juan Afonso | Học giả khách mời (Guest; chức danh gốc Assoc. Prof.) — danh bạ people.utwente.nl | https://people.utwente.nl/j.c.afonso
+p: Jitse Alsemgeest | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/jitse.alsemgeest
+p: Kemunto Kioko | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/c.k.kioko
+p: Assefa Gedle Azeref | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.g.azeref
+p: Stephen Akinremi | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/s.akinremi
+p: Betelhem Gebretsadik | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/b.w.gebretsadik
+p: Ashok Dahal | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/a.dahal
+p: Andy Subiyantoro | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.subiyantoro
+p: Harald van der Werff | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/h.m.a.vanderwerff
+p: Cees van Westen | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/c.j.vanwesten
+p: Tom Rientjes | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/t.h.m.rientjes
+p: Norman Kerle | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/n.kerle
+p: Mark van der Meijde | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.vandermeijde
+p: Ben Maathuis | Giáo sư trợ lý / quản lý dự án (Assistant Professor / Project Manager) — danh bạ people.utwente.nl | https://people.utwente.nl/b.h.p.maathuis
+p: Janneke Ettema | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/j.ettema
+p: Chris Hecker | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/c.a.hecker
+p: Gerard van der Steenhoven | Giáo sư danh dự (Professor Emeritus) — danh bạ people.utwente.nl | https://people.utwente.nl/g.vandersteenhoven
+p: Wim Timmermans | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/w.j.timmermans
+p: Bart Krol | Giảng viên (Lecturer) — danh bạ people.utwente.nl | https://people.utwente.nl/bart.krol
+p: Biao Lu | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/b.lu
+p: Sahara Sedhain | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/s.sedhain
+p: Islam Fadel | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/i.e.a.m.fadel
+p: Ratna Satyaningsih | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/r.satyaningsih
+p: Carolina Pereira Marghidan | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/c.pereiramarghidan
+p: Adriano Barasal Morales | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/a.barasalmorales
+p: Cecilia Costella-Ros | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/c.v.costella
+p: Aamir Imran | Nghiên cứu sinh (PhD Student) — danh bạ people.utwente.nl | https://people.utwente.nl/a.imran
+p: Muhammad Badar Munir | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/m.b.munir
+p: Camilla Marcatelli | Kỹ thuật viên quang phổ (Spectroscopist) — danh bạ people.utwente.nl | https://people.utwente.nl/c.marcatelli
+p: Roel Bossink | Kỹ thuật viên đào tạo và nghiên cứu (Technician) — danh bạ people.utwente.nl | https://people.utwente.nl/r.a.bossink
+p: Bastian van den Bout | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/b.vandenbout
+p: Junior Kimata | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/j.n.kimata
+p: Marloes Penning de Vries | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.j.m.penningdevries
+p: Maarten van Aalst | Giáo sư ngoài trường (External Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.k.vanaalst
+p: Roelof Rietbroek | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/r.rietbroek
+p: Maria Jaime Sanchez | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/m.c.jaime
+p: Luigi Lombardo | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/l.lombardo
+p: Srinidhi Gadde | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/s.nagaradagadde
+p: Muhammad Jawad | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/m.jawad
+p: Kiana Karimi | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/s.karimi
+p: Amin Shakya | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/a.shakya
+p: Marc van den Homberg | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.j.c.vandenhomberg
+p: Yu Wang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/y.wang-10
+p: Irene Amuron | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/i.i.amuron
+p: Finn Münch | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/f.b.munch
+p: Yanchao Cheng | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/y.cheng-1
+p: Xin Yang | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/xin.yang
+p: Tarlan Khoveiledy | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/tarlan.khoveiledy
+p: Hakan Okay | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/h.b.okay
+p: Mgcini Ncube | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/m.ncube
+p: Jiakuan Wan | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/j.wan-1
+p: Chaofang Zheng | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/chaofang.zheng
+p: Tamara Tóthi | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/tamara.tothi
+p: Faheed Kolaparambil | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/f.j.kolaparambil
+p: Minako Manome | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/minako.manome
+p: Alejandro Ospina Uran | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/alejandro.ospina
+p: Amanuel Gebrekidan | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/amanuel.gebrekidan
+p: Sandra Samantela | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/s.s.samantela
+p: Ali Jamasb | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/a.jamasb
+p: Heet Joshi | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/heet.joshi
+p: Vitor Salomão Recacho | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/v.salomaorecacho
+p: Aris Suwondo | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/aris.suwondo
+p: Abdulaziz Yusuf Ali | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/a.y.ali
+p: Filippo Signora | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/f.signora
+p: Ilya Fomin | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/ilya.fomin
+p: Zahra Hassan | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/z.hassan
+p: Sharon Terhünte | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/s.terhunte
+p: Abdul Ahmadi | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/a.w.ahmadi
+p: Najat Kmeid | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/najat.kmeid
+p: Sachinthani Weeranayake | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/sachinthani.weeranayake
+p: Johnnatan Palacio Cordoba | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/j.a.palacio
+p: Tingxuan Jiang | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/t.jiang
+p: Novi Rahmawati | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/n.rahmawati
+p: Juliane Schillinger | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/j.m.schillinger
+p: Eugene Offerman | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/eugene.offerman
+p: Yao Li | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/yao.li-1
+p: Wenlu Sun | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/wenlu.sun
+p: Janneke de Laat | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/j.i.delaat
+p: Varavarai Suwannapura | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/v.suwannapura
+p: Halil Senol | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/halil.senol
+p: Tawanda Muhamba | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/tawanda.muhamba
+p: Muhammad Rafi | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/m.rafi
+p: Haoxing Zhao | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/haoxing.zhao
+p: Bruno Virgilio Portela | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/bruno.portela
+p: Serena De Luise | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/serena.deluise
+p: Xinyi Zhang | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/xinyi.zhang
+p: Japhet Fungo | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/japhet.fungo
+p: Zhuowei Li | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/zhuowei.li
+p: Bram van Duinen | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/b.vanduinen
+p: Cheryl de Boer | Phó giáo sư; giám đốc chiến lược UT Climate Centre (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/c.deboer
+p: Franziska Tügel | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/franziska.tuegel
+
+#unit Bộ môn Địa tin học (Geoinformatics, ITC-SCI-TECH, gồm CRIB)
+kind: Nhóm nghiên cứu
+parent: University of Twente
+topics: Đo ảnh, LiDAR, UAV, SAR/InSAR, GeoAI, học máy cho ảnh vệ tinh.
+url: https://www.utwente.nl/en/itc/about-itc/scientific-departments/geoinformatics/
+src: https://people.utwente.nl/overview?query=%22ITC-SCI-TECH%22
+p: George Vosselman | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/george.vosselman
+p: Annisa Puspa Kirana | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/puspa.kirana
+p: Mingbo Hong | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/mingbo.hong
+p: Javier Morales Guarin | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/j.morales
+p: Yolla Al Asmar | Giảng viên (Lecturer) — danh bạ people.utwente.nl | https://people.utwente.nl/y.y.q.alasmar
+p: Menno-Jan Kraak | Giáo sư danh dự (Professor Emeritus) — danh bạ people.utwente.nl | https://people.utwente.nl/m.j.kraak
+p: Barend Köbben | Giảng viên chính - nhà nghiên cứu (Senior Lecturer-Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/b.j.kobben
+p: Sander Oude Elberink | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/s.j.oudeelberink
+p: Wan Bakx | Giảng viên chính, phụ trách đào tạo bộ môn Địa tin học (Senior Lecturer) — danh bạ people.utwente.nl | https://people.utwente.nl/j.p.g.bakx
+p: Caroline Gevaert | Học giả khách mời (Guest; chức danh gốc Assoc. Prof.) — danh bạ people.utwente.nl | https://people.utwente.nl/c.m.gevaert
+p: Raul Zurita Milla | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/r.zurita-milla
+p: Ellen-Wien Augustijn | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/p.w.m.augustijn
+p: Rolf de By | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/r.a.deby
+p: Jeroen Grift | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/j.grift
+p: Francesco Nex | Giáo sư chính thức (Full Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/f.nex
+p: Frank Ostermann | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/f.o.ostermann
+p: Rob Lemmens | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/r.l.g.lemmens
+p: Amira Al Balushi | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.d.a.albalushi
+p: Ling Chang | Phó giáo sư (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/ling.chang
+p: Hossein Aghababaei | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/h.aghababaei
+p: Weiqin Jiao | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/w.jiao
+p: Nida Samad | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/n.samad
+p: Enzo Campomanes | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/f.campomanes
+p: Claudia Paris | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/c.paris
+p: Lucas De Oto | Giảng viên / nhà nghiên cứu (Lecturer / Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/l.h.deoto
+p: Farzaneh Dadrass Javan | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/f.dadrassjavan
+p: Mahdi Farnaghi | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.farnaghi
+p: Hao Cheng | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/h.cheng-2
+p: Alfred Stein | Giáo sư danh dự (Professor Emeritus) — danh bạ people.utwente.nl | https://people.utwente.nl/a.stein
+p: Raian Vargas Maretto | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/r.v.maretto
+p: Mariana Belgiu | Phó giáo sư GeoAI và viễn thám đa thời gian (Associate Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.belgiu
+p: Ville Lehtola | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/v.v.lehtola
+p: Mahdi Khodadadzadeh | Giáo sư trợ lý (Assistant Professor) — danh bạ people.utwente.nl | https://people.utwente.nl/m.khodadadzadeh
+p: Zhichong Yang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/z.yang-3
+p: Geethanjali Anjanappa | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/g.anjanappa
+p: Mengmeng Liu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/m.liu-1
+p: Adhitya Bhawiyuga | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/a.bhawiyuga
+p: Selim Iz | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/s.a.iz
+p: Otobong Nse | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/o.u.nse
+p: Senyang Li | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/senyang.li
+p: Sagun Rupakheti | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/sagun.rupakheti
+p: Bedru Tareke | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/b.w.tareke
+p: Adel Abbas | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/a.abbas
+p: Afnindar Fakhrurrozi | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.fakhrurrozi
+p: Timothy Mayer | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/t.j.mayer
+p: Yangyang Cao | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/y.cao-1
+p: Muhammad Affan | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/m.affan
+p: Benjamin van Manen | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/b.r.vanmanen
+p: Tingrui Hu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/t.hu
+p: Anagha Phaniraj | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/anagha.phaniraj
+p: Athithya Loganathan | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.s.loganathan
+p: Kasimir Orlowski | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/kasimir.orlowski
+p: Xinpeng Sun | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/xinpeng.sun
+p: Davide Cardone | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/d.cardone
+p: Alex-Andrei Cuvuliuc | Nghiên cứu sinh (PhD Candidate) — danh bạ people.utwente.nl | https://people.utwente.nl/alex-andrei.cuvuliuc
+p: Yibo Fu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/yibo.fu
+p: Ali Camdal | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/ali.camdal
+p: Yaobin Ma | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/y.ma-1
+p: Rabbia Asghar | Nhà nghiên cứu (Researcher) — danh bạ people.utwente.nl | https://people.utwente.nl/rabbia.asghar
+p: Haiyang Wu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/haiyang.wu
+p: Qing Song | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/q.song
+p: Anqi Kang | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/a.kang
+p: Cheng Chi | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/cheng.chi
+p: Yuchuan Zhou | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/y.zhou-1
+p: Yiyi Liu | Nghiên cứu sinh (PhD Candidate — tài trợ ngoài) — danh bạ people.utwente.nl | https://people.utwente.nl/yiyi.liu
+p: Darlan da Silva | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/darlan.dasilva
+p: Siyuan Zhou | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/siyuan.zhou
+p: Hossein Fekrat | Nhà nghiên cứu khách (Researcher, Guest) — danh bạ people.utwente.nl | https://people.utwente.nl/h.fekrat
+p: Serkan Girgin | Phó giáo sư, trưởng Trung tâm CRIB (Associate Professor, Head of CRIB) — danh bạ people.utwente.nl | https://people.utwente.nl/s.girgin
+p: Bas Retsios | Kỹ sư phát triển CNTT (ICT Developer) — danh bạ people.utwente.nl | https://people.utwente.nl/v.retsios
 
 @inst Wageningen University & Research — Laboratory of Geo-information Science and Remote Sensing (GRS)
 city: wageningen

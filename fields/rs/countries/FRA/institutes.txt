@@ -1,5 +1,6 @@
 @city champs | Champs-sur-Marne | 2.6, 48.85
 @city toulouse | Toulouse | 1.44, 43.6
+@city montpellier | Montpellier | 3.88, 43.61
 
 @inst LASTIG — IGN, Université Gustave Eiffel, ENSG
 city: champs
@@ -17,10 +18,82 @@ parent: LASTIG
 topics: Thu nhận và xử lý dữ liệu viễn thám; đo ảnh.
 url: https://www.umr-lastig.fr
 src: https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne
-p: Bruno Vallet | Giám đốc phòng thí nghiệm (từ 01/2026); trước đó trưởng nhóm ACTE (từ 09/2018) | https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne
-p: Clément Mallet | Cựu giám đốc (2021–2025); tổng biên tập ISPRS Journal of Photogrammetry and Remote Sensing | https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne
-p: Sébastien Giordano | Nghiên cứu viên viễn thám và đo ảnh; thành viên nhóm STRUDEL | https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne
-p: Mathieu Brédif | Nhà nghiên cứu biên chế | https://www.welcometothejungle.com/en/companies/ign/jobs/stage-geolocalisation-de-donnees-2d-et-3d-a-l-aide-de-grands-modeles-de-langage-multimodaux-f-h_champs-sur-marne
+p: Bruno Vallet | Giám đốc phòng thí nghiệm (từ 01/2026); trước đó trưởng nhóm ACTE (từ 09/2018) | https://www.umr-lastig.fr/bruno-vallet
+p: Clément Mallet | Nhà nghiên cứu cấp cao (Senior researcher; DR IGN), nhóm STRUDEL; giám đốc LASTIG giai đoạn 2021–2025; tổng biên tập ISPRS Journal of Photogrammetry and Remote Sensing | https://www.umr-lastig.fr/clement-mallet
+p: Mathieu Brédif | Nhà nghiên cứu (Researcher; CR IGN), nhóm GEOVIS — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/mathieu-bredif
+
+#unit Nhóm ACTE (thu nhận ảnh, đo ảnh, viễn thám, đám mây điểm)
+kind: Nhóm nghiên cứu
+parent: LASTIG
+topics: Đo ảnh, viễn thám quang học và radar, LiDAR, thị giác máy tính địa không gian.
+url: https://www.umr-lastig.fr
+src: https://github.com/umrlastig/lastig_data/blob/master/people.csv
+p: Ayad Lama | Nghiên cứu sinh (PhD student; Doctorante) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Aubin Bettiol | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Camille Billouard | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Laurent Caraffa | Nhà nghiên cứu (Researcher; CR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/laurent-caraffa
+p: Emmanuel Clédat | Giảng viên (Lecturer; Enseignant Chercheur) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/Emmanuel-Cledat
+p: Mehdi Daakir | Nhà nghiên cứu (Researcher; CR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Arthur Delorme | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.ipgp.fr/~delorme/
+p: Pierre-Louis Frison | Giáo sư trợ lý (Assistant Professor; MCF HDR) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/plf_homepage
+p: Bénédicte Fruneau | Giáo sư trợ lý (Assistant Professor; MCF HDR) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/benedicte-fruneau
+p: Sylvain Galopin | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Andrés Gonzalez Moreno | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://crbe.cnrs.fr/annuaire/gonzales-moreno/
+p: Manchun Lei | Nhà nghiên cứu (Researcher; CR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/manchun-lei
+p: Christophe Meynard | Kỹ sư nghiên cứu (Research engineer; Ingénieur de Recherches) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Jean-Michaël Muller | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/jmmuller_lastig_homepage
+p: Ayoub Nassiri | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Alexane Nghien | Nghiên cứu sinh (PhD student; Doctorante) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/alexane-nghien
+p: Jean-Pierre Papelard | Giảng viên (Lecturer; Enseignant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Marc Pierrot-Deseilligny | Nhà nghiên cứu cấp cao (Senior researcher; DR0 MTE) — dữ liệu thành viên LASTIG | https://micmac.ensg.eu/index.php/Marc_Pierrot-Deseilligny
+p: Pierre-Loïc Queffelec | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Ewelina Rupnik | Nhà nghiên cứu (Researcher; CR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/ewelina-rupnik
+p: Karine Tual | Chưa rõ — dữ liệu thành viên LASTIG không ghi chức danh; cấp phòng thí nghiệm — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Teng Wu | Nhà nghiên cứu (Researcher; Chercheur) — dữ liệu thành viên LASTIG | https://whuwuteng.github.io
+p: Abdelhafid Elallaoui | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+
+#unit Nhóm STRUDEL (phân tích lãnh thổ, biến động không gian - thời gian)
+kind: Nhóm nghiên cứu
+parent: LASTIG
+topics: Cấu trúc dữ liệu và mô hình phân tích lãnh thổ, phát hiện biến động, lớp phủ đất, ảnh lịch sử.
+url: https://www.umr-lastig.fr
+src: https://github.com/umrlastig/lastig_data/blob/master/people.csv
+p: Nathalie Abadie | Nhà nghiên cứu (Researcher; CR IGN) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/nathalie-abadie
+p: Guillaume Astruc | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://gastruc.github.io/
+p: Nicolas Audebert | Nhà nghiên cứu (Researcher; CPJ) — dữ liệu thành viên LASTIG | https://nicolas.audebert.at
+p: Yanis Benidir | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://yb23.github.io/
+p: Charly Bernard | Nhà nghiên cứu liên kết (Associate researcher; Chercheur associé) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/charly-bernard
+p: Paul Chapron | Nhà nghiên cứu (Researcher; CR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/paul-chapron
+p: Nesrine Chehata | Giáo sư (Professor; Professeure Ville de Paris) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Maxime Colomb | Nhà nghiên cứu liên kết (Associate researcher; Chercheur associé) — dữ liệu thành viên LASTIG | http://maxime-colomb.eu/
+p: Martin Cubaud | Nhà nghiên cứu liên kết (Associate researcher; Chercheur associé) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/martin-cubaud
+p: Bertrand Duménieu | Nhà nghiên cứu liên kết (Associate researcher; Chercheur associé) — dữ liệu thành viên LASTIG | http://crh.ehess.fr/index.php?5206
+p: Nicolas Gonthier | Nhà nghiên cứu (Researcher; Chercheur) — dữ liệu thành viên LASTIG | https://ngonthier.github.io/
+p: Valérie Gouet-Brunet | Nhà nghiên cứu cấp cao (Senior Researcher; DR1 MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/vgouet
+p: Lou Hamonic | Kỹ sư (Engineer; Ingénieure) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Tristan Hillairet | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Alexandre Hippert-Ferrer | Giảng viên (Lecturer; Enseignant-Chercheur) — dữ liệu thành viên LASTIG | https://ahippert.github.io/
+p: Chadi Jadraque | Kỹ sư (Engineer; Ingénieur) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Laurence Jolivet | Nhà nghiên cứu (Researcher; CR IGN) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/laurence-jolivet
+p: Léopold Jouffroy | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Guillaume Koehl | Kỹ sư (Engineer; Ingénieur) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/guillaume-koehl
+p: Arnaud Le Bris | Giảng viên (Lecturer; Enseignant-Chercheur) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/arnaud-le-bris
+p: Ethan Luong | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Ana-Maria Olteanu-Raimond | Nhà nghiên cứu cấp cao (Senior researcher; DR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/Ana-Maria-Raimond-homepage
+p: Julien Perret | Nhà nghiên cứu cấp cao, trưởng nhóm STRUDEL (Senior researcher - head of STRUDEL team; DR MTE - Responsable de l'équipe STRUDEL) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/julien-perret
+p: Marc Poupée | Giảng viên (Lecturer; Enseignant-Chercheur) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Juste Raimbault | Nghiên cứu viên hợp đồng (Research Fellow; CR MTE) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr/juste-raimbault
+p: Emilie Vautier | Nghiên cứu sinh (PhD student; Doctorante) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Elliot Vincent | Giảng viên (Lecturer; Enseignant-Chercheur) — dữ liệu thành viên LASTIG | https://imagine.enpc.fr/~elliot.vincent/
+p: Florent Le Clerc | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Fabien Lepinay | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Constance Labrunye | Nghiên cứu sinh (PhD student; Doctorante) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Foucauld Vignon | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Louisette Garcin | Giảng viên - nhà nghiên cứu (Lecturer and Researcher; MCF) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: François Saulnier | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Muath Owda | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Joseph Sonnleitner | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
+p: Souhail El-Allaly | Nghiên cứu sinh (PhD student; Doctorant) — dữ liệu thành viên LASTIG | https://www.umr-lastig.fr
 
 @inst CESBIO — Centre d'Études Spatiales de la Biosphère (UMR 5126)
 city: toulouse
@@ -120,3 +193,68 @@ p: Philippe Kubik | Giám đốc Kỹ thuật và Số (từ 09/2026) | https://
 p: Selma Cherchali | Trưởng tiểu ban Nghiên cứu và Quan sát Trái Đất (sous-directrice, CNESMAG 2025) | https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf
 p: Céline Tison | Phó trưởng tiểu ban Campus dữ liệu (sous-directrice adjointe); chuyên gia radar | https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf
 p: Jean-Marc Delvit | Trưởng tiểu ban Đổi mới và Connect (sous-directeur); chuyên gia chất lượng ảnh quan sát Trái Đất | https://cnes.fr/sites/default/files/2025-09/rapport-activite-cnes-2024.pdf
+
+@inst UMR TETIS — Territoires, Environnement, Télédétection et Information Spatiale (INRAE, CIRAD, AgroParisTech, CNRS)
+city: montpellier
+type: institute
+url: https://umr-tetis.cirad.fr/
+research: Đơn vị nghiên cứu hỗn hợp tại Montpellier về toàn bộ chuỗi thông tin không gian: thu nhận và xử lý ảnh viễn thám (quang học, radar, LiDAR), trí tuệ nhân tạo cho viễn thám, nông nghiệp, rừng và đa dạng sinh học.
+coverage: partial
+structure: 
+structureUrl: https://umr-tetis.cirad.fr/unite/annuaire
+scope: Theo danh bạ TETIS (12/2026), chỉ lấy hai nhóm gắn với viễn thám: GOST và IAT. Các nhóm DIAMANT, DYNAMIT, GEOTEXIA và nhân viên hành chính chưa đưa vào.
+
+#unit Nhóm GOST và IAT (viễn thám, trí tuệ nhân tạo cho ảnh vệ tinh)
+kind: Nhóm nghiên cứu
+parent: UMR TETIS
+topics: Viễn thám quang học, radar và LiDAR cho nông nghiệp, rừng, đa dạng sinh học; học sâu cho dữ liệu quan sát Trái Đất.
+url: https://umr-tetis.cirad.fr/organisation/equipes-projet
+src: https://umr-tetis.cirad.fr/unite/annuaire
+p: Samuel Alleaume | Kỹ sư biên chế (Ingénieur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/alleaume-samuel
+p: Eatidal Amin | Nghiên cứu sau tiến sĩ (Post-doc, Chercheure, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/amin-eatidal
+p: Ananthu Aniraj | Nghiên cứu sinh (Doctorant); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/aniraj-ananthu
+p: Nicolas Baghdadi | Nhà nghiên cứu biên chế (Chercheur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/baghdadi-nicolas
+p: Henri Bazzi | Giảng viên - nhà nghiên cứu (Enseignant-Chercheur, AgroParisTech); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/bazzi-henri
+p: Agnès Begue | Nhà nghiên cứu biên chế (Chercheure, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/begue-agnes
+p: Bruno Bio Nikki | Nghiên cứu sinh (Doctorant, CIRAD); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/bio-nikki-bruno
+p: Simon Bonnefoy | Kỹ sư hợp đồng (Ingénieur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/bonnefoy-simon
+p: Nathan Corroyez | Nghiên cứu sinh (Doctorant, INRAE); nhóm GOST/IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/corroyez-nathan
+p: Rémi Cresson | Kỹ sư biên chế (Ingénieur de Recherche, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/cresson-remi
+p: Florian de Boissieu | Kỹ sư biên chế (Ingénieur de Recherche, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/de-boissieu-florian
+p: Alexandre Defossez | Nghiên cứu sinh (Doctorant, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/defossez-alexandre
+p: Stéphane Dupuy | Nhà nghiên cứu biên chế (Chercheur, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/dupuy-stephane
+p: Sylvie Durrieu | Nhà nghiên cứu biên chế (Chercheure, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/durrieu-sylvie
+p: Cofelas Fassinou | Nghiên cứu sinh (Doctorant, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/fassinou-cofelas
+p: Jean-Baptiste Feret | Nhà nghiên cứu biên chế (Chercheur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/feret-jean-baptiste
+p: Noé Flandre | Nghiên cứu sau tiến sĩ (Post-doc, Chercheur INRIA); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/flandre-noe
+p: Cassio Fraga Dantas | Nhà nghiên cứu biên chế (Chercheur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/fraga-dantas-cassio
+p: Raffaele Gaetano | Nhà nghiên cứu biên chế (Chercheur, CIRAD); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/gaetano-raffaele
+p: Sophie Grosse | Nghiên cứu sinh (Doctorant); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/grosse-sophie
+p: Giuseppe Guarino | Nghiên cứu sau tiến sĩ (Post-doc, Ingénieur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/guarino-giuseppe2
+p: Dinh Ho Tong Minh | Nhà nghiên cứu biên chế (Chercheur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/ho-tong-minh-dinh
+p: Dino Ienco | Nhà nghiên cứu biên chế (Chercheur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/ienco-dino
+p: Roberto Interdonato | Nhà nghiên cứu biên chế (Chercheur, CIRAD); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/interdonato-roberto
+p: Christopher Jabea | Nghiên cứu sinh (Doctorant, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/jabea-christopher
+p: Pallavi Jain | Nghiên cứu sau tiến sĩ (Post-doc, Chercheure INRIA); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/jain-pallavi
+p: Lucas Jessel | Kỹ sư hợp đồng (Ingénieur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/jessel-lucas
+p: Audrey Jolivot | Kỹ sư biên chế (Ingénieure en géomatique, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/jolivot-audrey
+p: Ayoob Karami | Kỹ sư hợp đồng (Ingénieur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/karami-ayoob
+p: Valentine Lebourgeois | Nhà nghiên cứu biên chế (Chercheure, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/lebourgeois-valentine
+p: Camille Lelong-Richaud | Nhà nghiên cứu biên chế (Chercheure, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/lelong-richaud-camille
+p: Maxime Lenormand | Nhà nghiên cứu biên chế (Chercheur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/lenormand-maxime
+p: Sandra Luque | Nhà nghiên cứu biên chế (Chercheure, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/luque-sandra
+p: Simon Madec | Nhà nghiên cứu biên chế (Chercheur, CIRAD); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/madec-simon
+p: Saeideh Maleki Najafabadi | Kỹ sư hợp đồng (Ingénieur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/maleki-najafabadi-saeideh
+p: Diégo Marcos Gonzalez | Nhà nghiên cứu biên chế (Chercheur INRIA); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/marcos-gonzalez-diego
+p: Olivier Matte | Kỹ sư biên chế (Ingénieur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/matte-olivier
+p: Judith Nabec | Nghiên cứu sinh (Doctorant, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/nabec-judith
+p: Sami Najem | Nghiên cứu sinh (Doctorant, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/najem-sami
+p: Yasmine Ngadi | Nghiên cứu sau tiến sĩ (Post-doc, Chercheure CNES); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/ngadi-yasmine
+p: Jérôme Pasquet | Giảng viên - nhà nghiên cứu (Enseignant-Chercheur UPV); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/pasquet-jerome
+p: Witold Podlejski | Nghiên cứu sau tiến sĩ (Post-doc, Ingénieur, INRAE); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/podlejski-witold
+p: Manizheh Rajab Pourrahmati | Kỹ sư hợp đồng (Ingénieure, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/rajab-pourrahmati-manizheh
+p: Hugo Riffaud de Turckheim | Nghiên cứu sinh (Doctorant); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/riffaud-de-turckheim-hugo
+p: Anna Roussel | Kỹ sư hợp đồng (Ingénieure, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/roussel-anna
+p: Aurelle Sedegnan | Nghiên cứu sinh (Doctorant, CIRAD); nhóm GOST — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/sedegnan-aurelle
+p: Mohamed Dhia Turki | Kỹ sư hợp đồng (Ingénieur, INRAE); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/turki-mohamed-dhia
+p: Pablo Ubilla-Pavez | Nghiên cứu sinh (Doctorant); nhóm IAT — danh bạ TETIS | https://umr-tetis.cirad.fr/unite/annuaire/ubilla-pavez-pablo
