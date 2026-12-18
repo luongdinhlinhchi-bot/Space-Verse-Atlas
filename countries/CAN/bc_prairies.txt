@@ -1,0 +1,156 @@
+@city victoria | Victoria | -123.37, 48.43
+@city penticton | Penticton | -119.59, 49.50
+@city vancouver | Vancouver | -123.12, 49.28 | -14, -8
+@city burnaby | Burnaby | -122.92, 49.25 | 14, 10
+@city edmonton | Edmonton | -113.49, 53.54
+@city calgary | Calgary | -114.07, 51.04
+@city winnipeg | Winnipeg | -97.14, 49.90
+
+@inst NRC Herzberg Astronomy and Astrophysics Research Centre (DAO)
+city: victoria
+type: institute
+url: https://nrc.canada.ca/
+research: Thiết bị thiên văn và quang học thích ứng (Gemini, TMT, ELT), tiến hóa thiên hà, lỗ đen siêu khối lượng, cụm sao, hình thành sao và khoa học dữ liệu thiên văn (CADC).
+coverage: partial
+structure: Trung tâm Nghiên cứu Thiên văn và Vật lý thiên văn Herzberg thuộc Hội đồng Nghiên cứu Quốc gia Canada (NRC); trụ sở chính tại Đài quan sát Vật lý thiên văn Dominion (DAO), Victoria.
+structureUrl: https://astroherzberg.org/people/
+scope: Đã tổng hợp ban lãnh đạo và các nghiên cứu viên khoa học chính tại cơ sở Victoria theo danh bạ astroherzberg.org/people (12/2026).
+
+#unit Herzberg Astronomy and Astrophysics — Victoria (DAO)
+parent: NRC Canada
+topics: Thiết bị thiên văn, quang học thích ứng, tiến hóa thiên hà, hình thành sao, CADC.
+url: https://astroherzberg.org/people/
+src: https://astroherzberg.org/people/
+p: Luc Simard | Tổng giám đốc (Director-General); nghiên cứu viên | https://astroherzberg.org/people/
+pp: NCV | David Andersen; David Bohlender; Toby Brown; Greg Burley; Patrick Côté; Stephanie Côté; Tim Davidge; James Di Francesco; Sebastien Fabbro; Laura Ferrarese; Wes Fraser; Stephen Gwyn; Doug Henke; Jim Hesser; John Hutchings; Maaike van Kooten; Brenda Matthews; Gerald H. M. Schieven
+pp: PD | Trystyn Berg; Chris Hayes; Chris Mann; Yuki Okoda; William Thompson
+pp: EM | David Crampton; Dennis Crabtree
+x: Elizabeth Griffin | KM | https://astroherzberg.org/people/
+
+@inst University of Victoria – Astronomy Research Centre (ARC) & Dept. of Physics and Astronomy
+city: victoria
+type: university
+url: https://www.uvic.ca/science/physics/
+research: Tiến hóa thiên hà và mô phỏng vũ trụ học, sao nghèo kim loại, thiên văn đa thông tin, vật lý hạt nhân thiên văn và thiết bị thiên văn (liên kết chặt với NRC Herzberg).
+coverage: partial
+structure: Nhóm Thiên văn & Vật lý thiên văn và Trung tâm Nghiên cứu Thiên văn (ARC) thuộc Khoa Vật lý & Thiên văn, Đại học Victoria.
+structureUrl: https://www.uvic.ca/science/physics/
+scope: Đã ghi nhận các giảng viên chủ chốt và cộng tác viên kiêm nhiệm từ NRC Herzberg (12/2026).
+
+#unit Astronomy Research Centre (ARC)
+parent: University of Victoria
+topics: Mô phỏng vũ trụ học, tiến hóa thiên hà, sao nghèo kim loại, vật lý hạt nhân thiên văn.
+url: https://www.uvic.ca/science/physics/
+src: https://www.uvic.ca/science/physics/
+pp: GS | Arif Babul; Sara Ellison; Falk Herwig; Julio Navarro; Kim Venn; Jon Willis; Justin Albert
+xx: LK | Jean-Pierre Veran; Wes Fraser; Chris Willott; Scott Roberts
+x: David Hartwick | EM | https://www.uvic.ca/science/physics/
+
+@inst NRC Herzberg – Dominion Radio Astrophysical Observatory (DRAO)
+city: penticton
+type: institute
+url: https://nrc.canada.ca/
+research: Thiên văn vô tuyến, giao thoa kế vô tuyến, xử lý tín hiệu số/FPGA và vận hành kính thiên văn CHIME (lập bản đồ hydro trung tính & chớp sóng vô tuyến nhanh FRB).
+coverage: partial
+structure: Đài quan sát Vật lý thiên văn Vô tuyến Dominion (DRAO) tại Penticton (British Columbia), trực thuộc NRC Herzberg.
+structureUrl: https://astroherzberg.org/people/
+scope: Đã ghi nhận nhóm cán bộ nghiên cứu và kỹ thuật vô tuyến tại cơ sở Penticton theo danh bạ astroherzberg.org/people (12/2026).
+
+#unit Dominion Radio Astrophysical Observatory (DRAO)
+parent: NRC Herzberg
+topics: Thiên văn vô tuyến, CHIME, giao thoa kế vô tuyến, xử lý tín hiệu số.
+url: https://astroherzberg.org/people/
+src: https://astroherzberg.org/people/
+pp: NCV | Brent Carlson; Sean Dougherty; Andrew Gray; Stephen Harrison; Mohammad Islam
+
+@inst University of British Columbia (UBC) – Department of Physics and Astronomy
+city: vancouver
+type: university
+url: https://phas.ubc.ca/
+research: Vũ trụ học thực nghiệm và lý thuyết (CMB, CHIME), sóng hấp dẫn (LIGO), pulsar, ngoại hành tinh và khoa học hành tinh, hình thành sao và thiên hà.
+coverage: partial
+structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý & Thiên văn (PHAS), Đại học British Columbia.
+structureUrl: https://phas.ubc.ca/
+scope: Đã ghi nhận các giáo sư chủ chốt mảng thiên văn học, vật lý thiên văn và vũ trụ học tại UBC (12/2026).
+
+#unit Astronomy & Astrophysics Group (PHAS)
+parent: University of British Columbia
+topics: Vũ trụ học, CHIME, sóng hấp dẫn (LIGO), pulsar, hành tinh và sao.
+url: https://phas.ubc.ca/
+src: https://phas.ubc.ca/
+p: Jeremy S. Heyl | Trưởng khoa; giáo sư | https://phas.ubc.ca/
+pp: GS | Brett Gladman; Mark Halpern; Paul Hickson; Jaymie Matthews; Harvey Richer; Douglas Scott; Kris Sigurdson; Ingrid Stairs; Allison Man; Jess McIver
+
+@inst Simon Fraser University (SFU) – Department of Physics (Cosmology & Astrophysics Group)
+city: burnaby
+type: university
+url: https://www.sfu.ca/physics/cosmology/
+research: Vũ trụ học lý thuyết và quan sát, năng lượng tối, lạm phát vũ trụ, nền vi sóng vũ trụ (CMB-S4), hấp dẫn và vật chất tối.
+coverage: full
+structure: Nhóm Vũ trụ học và Vật lý thiên văn thuộc Khoa Vật lý, Đại học Simon Fraser (Burnaby).
+structureUrl: https://www.sfu.ca/physics/cosmology/
+scope: Đủ 4 giảng viên nòng cốt của nhóm Vũ trụ học & Vật lý thiên văn SFU (12/2026); chưa gồm postdoc và NCS.
+
+#unit Cosmology and Astrophysics Group
+parent: Simon Fraser University
+topics: Vũ trụ học, CMB, năng lượng tối, lạm phát, vật chất tối.
+url: https://www.sfu.ca/physics/cosmology/
+src: https://www.sfu.ca/physics/cosmology/
+p: Levon Pogosian | GS | https://www.sfu.ca/physics/cosmology/
+p: Andrei Frolov | PGS | https://www.sfu.ca/physics/cosmology/
+pp: TrGS | Gopolang Mohlabeng; Joanna Woo
+
+@inst University of Alberta – Department of Physics (Astrophysics & Gravity)
+city: edmonton
+type: university
+url: https://www.ualberta.ca/en/physics/index.html
+research: Vật lý sao đặc và sao đôi tia X, hình thành sao và môi trường liên sao, vật lý thiên văn hạt nhân, lỗ đen và thuyết tương đối rộng.
+coverage: partial
+structure: Nhóm Vật lý thiên văn và Vật lý hấp dẫn thuộc Khoa Vật lý, Đại học Alberta.
+structureUrl: https://www.ualberta.ca/en/physics/index.html
+scope: Đã ghi nhận các giáo sư chủ chốt mảng vật lý thiên văn và hấp dẫn tại Đại học Alberta (12/2026).
+
+#unit Astrophysics and Gravitational Physics
+parent: University of Alberta
+topics: Sao đặc, tia X, hình thành sao, lỗ đen, hấp dẫn.
+url: https://www.ualberta.ca/en/physics/index.html
+src: https://www.ualberta.ca/en/physics/index.html
+pp: GS | Rodrigo Fernández; Valeri Frolov; Craig Heinke; Natalia Ivanova; Erik Rosolowsky
+
+@inst University of Calgary – Department of Physics and Astronomy
+city: calgary
+type: university
+url: https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+research: Thiên văn vô tuyến và từ trường thiên hà, thiên văn tia X và tàn dư siêu tân tinh, hình thành sao, không gian–plasma và vận hành Đài quan sát Rothney (RAO).
+coverage: full
+structure: Khoa Vật lý và Thiên văn (PHAS), Đại học Calgary; quản lý Đài quan sát Vật lý thiên văn Rothney.
+structureUrl: https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+scope: Đủ danh sách 6 giảng viên nòng cốt mảng Thiên văn & Vật lý thiên văn (kèm một số giảng viên vật lý không gian liên kết) theo danh bạ UCalgary (12/2026); chưa gồm postdoc và NCS.
+
+#unit Astronomy & Astrophysics Group
+parent: University of Calgary
+topics: Thiên văn vô tuyến, tia X, sao đặc, hình thành sao, Đài quan sát Rothney.
+url: https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+src: https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+pp: GS | Jo-Anne Brown; Denis Alan Leahy; Rachid Ouyed; Rene Plume
+p: Jeroen Stil | PGS | https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+p: Phil Langill | Phó giáo sư giảng dạy; Giám đốc Đài quan sát Rothney | https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+xx: LK | Emma Spanswick; Eric Donovan; David Knudsen; Christopher Cully; Johnathan Burchill
+
+@inst University of Manitoba – Department of Physics and Astronomy (Astronomy & Astrophysics)
+city: winnipeg
+type: university
+url: https://umanitoba.ca/
+research: Vật lý thiên văn năng lượng cao (tia X, tàn dư siêu tân tinh, sao neutron), thiên hà và lỗ đen siêu khối lượng, nhiễu loạn từ trường vũ trụ và trực quan hóa dữ liệu thiên văn.
+coverage: full
+structure: Nhóm Thiên văn và Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Đại học Manitoba.
+structureUrl: https://umanitoba.ca/
+scope: Đủ 6 giảng viên nòng cốt mảng Thiên văn & Vật lý thiên văn của Đại học Manitoba (12/2026); chưa gồm postdoc và NCS.
+
+#unit Astronomy & Astrophysics Group
+parent: University of Manitoba
+topics: Vật lý thiên văn năng lượng cao, tàn dư siêu tân tinh, thiên hà, nhiễu loạn vũ trụ.
+url: https://umanitoba.ca/
+src: https://umanitoba.ca/
+p: Samar Safi-Harb | Giáo sư (Canada Research Chair in Extreme Astrophysics) | https://umanitoba.ca/
+pp: GS | Jayanne English; Jason Fiege; Andreas Shalchi; Christopher O'Dea; Tyrone Woods

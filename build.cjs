@@ -1,15 +1,22 @@
 const fs = require('fs');
 const d3 = require('./d3.cjs');
 const data = JSON.parse(fs.readFileSync('countries.geojson','utf8'));
-// World view focused on Europe (all countries with data so far are European).
-const focusFrame = {type:'MultiPoint',coordinates:[[-22,35],[40,35],[-22,70.5],[40,70.5],[10,71.5],[10,34]]};
-const projection = d3.geoConicConformal().parallels([40,65]).rotate([-12,0]).fitExtent([[20,16],[1180,744]],focusFrame).clipExtent([[0,0],[1200,760]]);
-const path = d3.geoPath(projection);
+// World views: Europe (default), North America, and World.
+const focusEu = {type:'MultiPoint',coordinates:[[-22,35],[40,35],[-22,70.5],[40,70.5],[10,71.5],[10,34]]};
+const projEu = d3.geoConicConformal().parallels([40,65]).rotate([-12,0]).fitExtent([[20,16],[1180,744]],focusEu).clipExtent([[0,0],[1200,760]]);
+const pathEu = d3.geoPath(projEu);
+const focusNa = {type:'MultiPoint',coordinates:[[-168,14],[-52,14],[-168,72],[-52,72],[-100,74],[-100,13]]};
+const projNa = d3.geoConicConformal().parallels([25,55]).rotate([98,0]).clipAngle(88).fitExtent([[20,16],[1180,744]],focusNa).clipExtent([[0,0],[1200,760]]);
+const pathNa = d3.geoPath(projNa);
+const projWorld = d3.geoNaturalEarth1().fitExtent([[16,16],[1184,744]],{type:'Sphere'});
+const pathWorld = d3.geoPath(projWorld);
+const roundD = d => (d||'').replace(/-?\d+\.\d+/g, m => (+m).toFixed(1));
+const NA_CODES = new Set(['CAN','USA','MEX','GTM','BLZ','HND','SLV','NIC','CRI','PAN','CUB','JAM','HTI','DOM','BHS','PRI','GRL']);
 // label anchor: pole of inaccessibility (grid search) of the largest projected polygon of a country
-function labelPoint(f){
+function labelPoint(f, proj){
  const geom=f.geometry;const polys=geom.type==='Polygon'?[geom.coordinates]:geom.type==='MultiPolygon'?geom.coordinates:[];
  let best=null,bestA=0;
- for(const poly of polys){const rings=poly.map(r=>r.map(c=>projection(c)).filter(p=>p&&Number.isFinite(p[0])));if(!rings[0]||rings[0].length<3)continue;const a=Math.abs(d3.polygonArea(rings[0]));if(a>bestA){bestA=a;best=rings}}
+ for(const poly of polys){const rings=poly.map(r=>r.map(c=>proj(c)).filter(p=>p&&Number.isFinite(p[0])));if(!rings[0]||rings[0].length<3)continue;const a=Math.abs(d3.polygonArea(rings[0]));if(a>bestA){bestA=a;best=rings}}
  if(!best)return null;
  const outer=best[0];const xs=outer.map(p=>p[0]),ys=outer.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
@@ -204,8 +211,16 @@ const countries = data.features.map(f0 => {
   delete cd.autoView;
  }
  }
- const worldD = path(f); if(!worldD) return ''; const LPO={RUS:[44,57]}; const lp = cds.length ? (LPO[f.properties.ADM0_A3] ? [...projection(LPO[f.properties.ADM0_A3]).map(v=>+v.toFixed(1)),40] : labelPoint(f)) : null;
- return `<path class="country${cd?' has-data':''}" d="${worldD}" data-code="${f.properties.ADM0_A3}" data-detail="${detailPath}" tabindex="0" role="button" aria-label="${esc(name)}" aria-pressed="false" data-name="${esc(name)}" data-name-en="${esc(f.properties.NAME_EN||name)}"${lp?` data-lp="${lp.join(',')}"`:''}><title>${esc(name)}</title></path>`;
+ const code = f.properties.ADM0_A3;
+ const dEu = pathEu(f) || '';
+ const dNa = roundD(pathNa(f));
+ const dWorld = roundD(pathWorld(f));
+ if(!dWorld) return '';
+ const LPO={RUS:[44,57]};
+ const lpEu = cds.length ? (LPO[code] ? [...projEu(LPO[code]).map(v=>+v.toFixed(1)),40] : labelPoint(f, projEu)) : null;
+ const lpNa = cds.length ? labelPoint(f, projNa) : null;
+ const lpWorld = cds.length ? labelPoint(f, projWorld) : null;
+ return `<path class="country${cd?' has-data':''}"${dEu?` d="${dEu}"`:' style="display:none"'} data-d-eu="${dEu}" data-d-na="${dNa}" data-d-world="${dWorld}" data-code="${code}" data-reg="${NA_CODES.has(code)?'na':'eu'}" data-detail="${detailPath}" tabindex="0" role="button" aria-label="${esc(name)}" aria-pressed="false" data-name="${esc(name)}" data-name-en="${esc(f.properties.NAME_EN||name)}"${lpEu?` data-lp="${lpEu.join(',')}" data-lp-eu="${lpEu.join(',')}"`:''}${lpNa?` data-lp-na="${lpNa.join(',')}"`:''}${lpWorld?` data-lp-world="${lpWorld.join(',')}"`:''}><title>${esc(name)}</title></path>`;
 }).join('\n');
 const template = fs.readFileSync('template.html','utf8');
 const I18N = fs.existsSync('i18n/en.json') ? JSON.parse(fs.readFileSync('i18n/en.json','utf8')) : {};
@@ -218,7 +233,7 @@ const I18N = fs.existsSync('i18n/en.json') ? JSON.parse(fs.readFileSync('i18n/en
 }
 for(const F of Object.values(FIELDS)) for(const [code,cd] of Object.entries(F)) if(!cd.cities.every(city => city.point?.every(Number.isFinite))) throw new Error('Missing map coordinates: '+code);
 if(process.env.DUMP_DATA) fs.writeFileSync(process.env.DUMP_DATA, JSON.stringify(countryData)); if(process.env.DUMP_FIELDS) fs.writeFileSync(process.env.DUMP_FIELDS, JSON.stringify(FIELDS));
-fs.writeFileSync('dist/index.html',template.replace('/* VIETNAM LABELS */',JSON.stringify(vietnamLabels)).replace('/* I18N */',JSON.stringify(I18N).replaceAll('<','\\u003c')).replace('/* COUNTRY DATA */',JSON.stringify(FIELDS).replaceAll('<','\\u003c')).replace('<!-- MAP -->',`<path class="ocean" d="${path({type:'Sphere'})}"/><path class="grid" d="${path(d3.geoGraticule10())}"/>${countries}`));
+fs.writeFileSync('dist/index.html',template.replace('/* VIETNAM LABELS */',JSON.stringify(vietnamLabels)).replace('/* I18N */',JSON.stringify(I18N).replaceAll('<','\\u003c')).replace('/* COUNTRY DATA */',JSON.stringify(FIELDS).replaceAll('<','\\u003c')).replace('<!-- MAP -->',`<path id="ocean" class="ocean" d="${pathEu({type:'Sphere'})}" data-d-eu="${pathEu({type:'Sphere'})}" data-d-na="${roundD(pathNa({type:'Sphere'}))}" data-d-world="${roundD(pathWorld({type:'Sphere'}))}"/><path id="grid" class="grid" d="${pathEu(d3.geoGraticule10())}" data-d-eu="${pathEu(d3.geoGraticule10())}" data-d-na="${roundD(pathNa(d3.geoGraticule10()))}" data-d-world="${roundD(pathWorld(d3.geoGraticule10()))}"/>${countries}`));
 console.log(`Built ${data.features.length} country/territory shapes.`);
 const report=['# Các đơn vị nghiên cứu tại 7 cơ quan ở Phần Lan',`\nKiểm tra nguồn chính thức: ${unitData.checked}. Các mục phân biệt nhóm, phòng nghiên cứu, đài và trung tâm; không phải số nhóm độc lập để cộng gộp.\n`];
 for(const city of finland.cities) for(const institution of city.institutions){

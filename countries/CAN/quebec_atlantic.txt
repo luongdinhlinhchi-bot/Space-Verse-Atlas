@@ -1,0 +1,101 @@
+@city montreal | Montréal | -73.57, 45.50
+@city quebec | Thành phố Québec | -71.21, 46.81
+@city sherbrooke | Sherbrooke | -71.89, 45.40
+@city halifax | Halifax | -63.57, 44.65
+
+@inst McGill University – Trottier Space Institute (TSI) & Dept. of Physics
+city: montreal
+type: university
+url: https://www.mcgill.ca/tsi/
+research: Pulsar và sao từ, chớp sóng vô tuyến nhanh (FRB / CHIME), lỗ đen siêu khối lượng (EHT), vũ trụ học vô tuyến 21cm, ngoại hành tinh và sao đặc.
+coverage: partial
+structure: Viện Không gian Trottier (TSI) và nhóm Vật lý thiên văn thuộc Khoa Vật lý, Đại học McGill; giám đốc Vicky Kaspi.
+structureUrl: https://www.mcgill.ca/tsi/
+scope: Đã ghi nhận ban giám đốc và các giáo sư nòng cốt của TSI & Khoa Vật lý McGill (12/2026); chưa gồm postdoc và NCS.
+note: TSI và iREx tổ chức các cơ hội nghiên cứu sau đại học và thực tập mở cho sinh viên quốc tế.
+
+#unit Trottier Space Institute (TSI)
+parent: McGill University
+topics: Pulsar, FRB (CHIME), lỗ đen, vũ trụ học vô tuyến, ngoại hành tinh, sao đặc.
+url: https://www.mcgill.ca/tsi/
+src: https://www.mcgill.ca/tsi/ ; https://www.physics.mcgill.ca/
+p: Vicky Kaspi | Giám đốc TSI; giáo sư | https://www.mcgill.ca/tsi/
+p: Ken Ragan | Phó giám đốc TSI; giáo sư | https://www.mcgill.ca/tsi/
+pp: GS | Jason Hessels; Nicolas Cowan
+pp: PGS | Daryl Haggard; Adrian Liu; Jonathan Sievers; Tracy Webb; Andrew Cumming
+p: Katelin Schutz | TrGS | https://www.mcgill.ca/tsi/
+
+@inst Université de Montréal – Département de physique & Institut Trottier (iREx)
+city: montreal
+type: university
+url: https://phys.umontreal.ca/repertoire-du-departement/professeurs/
+research: Ngoại hành tinh và khí quyển ngoại hành tinh (JWST, NIRISS), thiết bị thiên văn hồng ngoại (SPIRou, NIRPS), sao lùn trắng, vật lý Mặt Trời, cụm thiên hà và AI trong vũ trụ học.
+coverage: partial
+structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý (UdeM), trụ sở chính của Viện Nghiên cứu Ngoại hành tinh Trottier (iREx) và đồng chủ trì Đài quan sát Mont-Mégantic (OMM) & mạng lưới CRAQ.
+structureUrl: https://exoplanetes.umontreal.ca/notre-equipe/
+scope: Đã ghi nhận giám đốc iREx/OMM và các giáo sư chủ chốt tại Khoa Vật lý UdeM (12/2026).
+
+#unit Astrophysique & iREx (Université de Montréal)
+parent: Université de Montréal
+topics: Ngoại hành tinh, thiết bị hồng ngoại (JWST/NIRISS, SPIRou), sao lùn trắng, vật lý Mặt Trời, thiên hà.
+url: https://exoplanetes.umontreal.ca/notre-equipe/
+src: https://phys.umontreal.ca/repertoire-du-departement/professeurs/ ; https://exoplanetes.umontreal.ca/notre-equipe/
+p: René Doyon | Giám đốc iREx & OMM; giáo sư | https://exoplanetes.umontreal.ca/notre-equipe/
+pp: GS | Paul Charbonneau; Julie Hlavacek-Larrondo; David Lafrenière; Nicole St-Louis
+pp: PGS | Björn Benneke; Laurence Perreault Levasseur; Yashar Hezaveh
+p: Étienne Artigau | NCV | https://exoplanetes.umontreal.ca/notre-equipe/
+p: Pierre Bergeron | EM | https://phys.umontreal.ca/repertoire-du-departement/professeurs/
+
+@inst Université Laval – Groupe d'astrophysique (GRAUL)
+city: quebec
+type: university
+url: https://www.ulaval.ca/
+research: Sao khối lượng lớn, phổ hình ảnh 3D và thiết bị quang học thiên văn (SpIOMM/SITELLE), hình thành thiên hà, sao lùn trắng và Đài quan sát Mont-Mégantic.
+coverage: full
+structure: Nhóm Nghiên cứu Vật lý thiên văn Université Laval (GRAUL) thuộc Khoa Vật lý, Kỹ thuật Vật lý và Quang học; thành viên trung tâm CRAQ.
+structureUrl: https://www.ulaval.ca/
+scope: Đủ 6 giáo sư nòng cốt của nhóm Vật lý thiên văn Université Laval (12/2026); chưa gồm postdoc và NCS.
+
+#unit Groupe de recherche en astrophysique (GRAUL)
+parent: Université Laval
+topics: Sao khối lượng lớn, thiết bị quang học thiên văn, tiến hóa thiên hà, sao lùn trắng.
+url: https://www.ulaval.ca/
+src: https://www.ulaval.ca/
+pp: GS | Laurent Drissen; Hugo Martel; Carmelle Robert; Simon Thibault; Marie-Lou Gendron-Marsolais; Patrick Dufour
+
+@inst Bishop's University – Department of Physics and Astronomy
+city: sherbrooke
+type: university
+url: https://www.ubishops.ca/
+research: Ngoại hành tinh và địa chấn học sao, thiên văn đa thông tin (sóng hấp dẫn, kilonova), lỗ đen siêu khối lượng, tương đối tính rộng và tiến hóa sao đôi.
+coverage: full
+structure: Khoa Vật lý và Thiên văn với cụm nghiên cứu Stellar Astrophysics and Relativity (STAR) tại Lennoxville, Sherbrooke; thành viên CRAQ.
+structureUrl: https://www.ubishops.ca/
+scope: Đủ 5 giáo sư nòng cốt và giáo sư danh dự mảng Thiên văn & Tương đối tính tại Đại học Bishop's (12/2026).
+
+#unit Stellar Astrophysics and Relativity (STAR)
+parent: Bishop's University
+topics: Ngoại hành tinh, thiên văn đa thông tin, tương đối tính rộng, vũ trụ học, sao đôi.
+url: https://www.ubishops.ca/
+src: https://www.ubishops.ca/
+p: Jason Rowe | Chủ nhiệm khoa; giáo sư | https://www.ubishops.ca/
+pp: GS | Valerio Faraoni; Ariel Edery
+p: John Ruan | PGS | https://www.ubishops.ca/
+p: Lorne A. Nelson | EM | https://www.ubishops.ca/
+
+@inst Saint Mary's University – Department of Astronomy and Physics (ICA)
+city: halifax
+type: university
+url: https://www.smu.ca/academics/departments/astronomy-and-physics-faculty-and-staff.html
+research: Vật lý thiên văn tính toán (Institute for Computational Astrophysics), tiến hóa thiên hà và cụm thiên hà (JWST/CANUCS), nhân thiên hà hoạt động, sao và khí quyển sao.
+coverage: full
+structure: Khoa Thiên văn và Vật lý cùng Viện Vật lý thiên văn Tính toán (ICA), Đại học Saint Mary's (Halifax).
+structureUrl: https://www.smu.ca/academics/departments/astronomy-and-physics-faculty-and-staff.html
+scope: Đủ 6 giảng viên cơ hữu toàn thời gian của Khoa Thiên văn & Vật lý Saint Mary's (12/2026); chưa gồm postdoc và giảng viên kiêm nhiệm.
+
+#unit Department of Astronomy & Physics / ICA
+parent: Saint Mary's University
+topics: Vật lý thiên văn tính toán, tiến hóa thiên hà, AGN, quang phổ sao.
+url: https://www.smu.ca/academics/departments/astronomy-and-physics-faculty-and-staff.html
+src: https://www.smu.ca/academics/departments/astronomy-and-physics-faculty-and-staff.html
+pp: GS | Luigi Gallo; Ivana Damjanov; Vincent Henault-Brunet; Marcin Sawicki; Ian Short; Rob Thacker

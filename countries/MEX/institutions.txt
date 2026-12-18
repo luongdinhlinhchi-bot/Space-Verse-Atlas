@@ -1,0 +1,212 @@
+@city cdmx | Thành phố México | -99.13, 19.43
+@city ensenada | Ensenada | -116.60, 31.87
+@city tonantzintla | Tonantzintla (Puebla) | -98.31, 19.03 | -14, 10
+@city puebla | Puebla | -98.21, 19.04 | 14, -10
+@city morelia | Morelia | -101.19, 19.70
+@city guanajuato | Guanajuato | -101.26, 21.02 | 12, 8
+@city leon | León | -101.68, 21.12 | -14, -8
+@city guadalajara | Guadalajara | -103.35, 20.67
+@city hermosillo | Hermosillo | -110.97, 29.07
+
+@inst UNAM – Instituto de Astronomía (IA-UNAM, Ciudad Universitaria)
+city: cdmx
+type: institute
+url: https://astronomia.unam.mx/
+research: Thiên văn học ngoài thiên hà và vũ trụ học, vật lý thiên văn năng lượng cao, sao đặc, môi trường liên sao, dòng khí vật lý thiên văn, thiết bị thiên văn.
+coverage: partial
+structure: Viện Nghiên cứu Thiên văn đầu ngành thuộc Đại học Tự trị Quốc gia Mexico (UNAM), trụ sở chính tại Ciudad Universitaria; quản lý Đài quan sát Thiên văn Quốc gia (OAN) tại San Pedro Mártir và Tonantzintla.
+structureUrl: https://astronomia.unam.mx/directorio/
+scope: Đã tổng hợp lãnh đạo và các nhà nghiên cứu chủ chốt ở cơ sở Ciudad Universitaria theo trang chính thức IA-UNAM (12/2026); danh bạ đầy đủ hiển thị tương tác theo bộ lọc cơ sở trên trang web.
+note: Học bổng sau đại học CONAHCYT và chương trình Posgrado en Astrofísica của UNAM mở cho sinh viên quốc tế.
+
+#unit Nghiên cứu viên chủ chốt tại Ciudad Universitaria
+parent: IA-UNAM
+topics: Thiên hà, vũ trụ học, năng lượng cao, sao neutron, môi trường liên sao.
+url: https://astronomia.unam.mx/directorio/
+src: https://astronomia.unam.mx/directorio/
+p: Vladimir Ávila Reese | NCV | https://astronomia.unam.mx/directorio/
+p: William Henry Lee Alardín | NCV | https://astronomia.unam.mx/directorio/
+p: Dany Pierre Page Rollinet | NCV | https://astronomia.unam.mx/directorio/
+p: Xavier Nicolás Hernández Doring | NCV | https://astronomia.unam.mx/directorio/
+p: Silvia Torres Castilleja | EM | https://astronomia.unam.mx/directorio/
+p: Jorge Cantó Illa | EM | https://astronomia.unam.mx/directorio/
+
+@inst UNAM – Instituto de Ciencias Nucleares (ICN)
+city: cdmx
+type: institute
+url: https://www.nucleares.unam.mx/
+research: Tương đối tính số, lỗ đen, sóng hấp dẫn, vũ trụ học lý thuyết và quan sát (năng lượng tối, vật chất tối), vật lý thiên văn năng lượng cao và tia tương đối tính.
+coverage: partial
+structure: Hai bộ môn nghiên cứu liên quan trực tiếp: Departamento de Gravitación y Teoría de Campos và Departamento de Astrofísica, Relatividad y Plasmas thuộc ICN-UNAM.
+structureUrl: https://www.nucleares.unam.mx/
+scope: Đã ghi nhận trưởng bộ môn và các nhà nghiên cứu tiêu biểu của hai bộ môn (12/2026).
+
+#unit Gravitación, Astrofísica, Relatividad y Plasmas
+parent: ICN-UNAM
+topics: Tương đối tính số, vũ trụ học, năng lượng tối, vật lý thiên văn plasma và năng lượng cao.
+url: https://www.nucleares.unam.mx/
+src: https://www.nucleares.unam.mx/
+p: Celia Escamilla Rivera | Trưởng bộ môn Gravitación y Teoría de Campos; nghiên cứu viên | https://www.nucleares.unam.mx/
+p: Fabio De Colle | Trưởng bộ môn Astrofísica, Relatividad y Plasmas; nghiên cứu viên | https://www.nucleares.unam.mx/
+pp: NCV | Miguel Alcubierre Moya; Darío Núñez Zúñiga; Alejandro Cristián Raga Rasmussen; Paola Domínguez Fernández
+
+@inst CINVESTAV – Departamento de Física (Gravitación, Astrofísica y Cosmología)
+city: cdmx
+type: institute
+url: https://www.fis.cinvestav.mx/
+research: Vũ trụ học lý thuyết, vật chất tối trường vô hướng, năng lượng tối, vật lý lỗ đen, hấp dẫn lượng tử và tương đối tính rộng.
+coverage: partial
+structure: Các nhóm nghiên cứu về Hấp dẫn, Vũ trụ học và Vật lý toán thuộc Khoa Vật lý, CINVESTAV (cơ sở Zacatenco, Thành phố México).
+structureUrl: https://www.fis.cinvestav.mx/
+scope: Đã ghi nhận các giáo sư/nghiên cứu viên chủ chốt mảng hấp dẫn và vũ trụ học (12/2026).
+
+#unit Nhóm Hấp dẫn, Vũ trụ học và Vật lý thiên văn lý thuyết
+parent: CINVESTAV
+topics: Vũ trụ học, vật chất tối, lỗ đen, hấp dẫn lượng tử.
+url: https://www.fis.cinvestav.mx/
+src: https://www.fis.cinvestav.mx/
+p: Tonatiuh Matos Chassín | EM | https://www.fis.cinvestav.mx/
+pp: NCV | Eloy Ayón Beato; Merced Montesinos Velásquez; Alonso Contreras-Astorga
+
+@inst UNAM – Instituto de Astronomía, Sede Ensenada (OAN San Pedro Mártir)
+city: ensenada
+type: institute
+url: https://astronomia.unam.mx/sede-ensenada/
+research: Thiên văn quang học và hồng ngoại, tinh vân hành tinh, tiến hóa hóa học thiên hà, hình thành sao và thiết bị cho Đài quan sát Quốc gia San Pedro Mártir.
+coverage: partial
+structure: Cơ sở học thuật tại Ensenada (Baja California) trực thuộc Viện Thiên văn học UNAM, vận hành Đài quan sát Thiên văn Quốc gia San Pedro Mártir (OAN-SPM).
+structureUrl: https://astronomia.unam.mx/directorio/
+scope: Đã ghi nhận các nghiên cứu viên chủ chốt tại cơ sở Ensenada (12/2026).
+
+#unit Sede Académica Ensenada
+parent: IA-UNAM
+topics: Tinh vân hành tinh, hình thành sao, quang phổ học, quan sát tại OAN San Pedro Mártir.
+url: https://astronomia.unam.mx/sede-ensenada/
+src: https://astronomia.unam.mx/directorio/
+pp: NCV | Mauricio Manuel Tapia Ibarguengoitia; José Alberto López García; Michael Gerard Richer
+
+@inst Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE) – Coordinación de Astrofísica
+city: tonantzintla
+type: institute
+url: https://astro.inaoep.mx/
+research: Vật lý thiên văn sao và thiên hà, nhân thiên hà hoạt động (AGN), vũ trụ học milimet và tia gamma; đồng vận hành kính thiên văn vô tuyến milimet đơn lớn nhất thế giới LMT/GTM và đài quan sát HAWC.
+coverage: full
+structure: Ban Vật lý thiên văn thuộc viện nghiên cứu công lập liên bang INAOE tại Tonantzintla, Puebla; điều phối bởi José Ramón Valdés.
+structureUrl: https://astro.inaoep.mx/
+scope: Đủ danh sách 43 nhà nghiên cứu chính thức của Coordinación de Astrofísica theo danh bạ INAOE (12/2026); chưa gồm postdoc và NCS.
+note: Học bổng sau đại học CONAHCYT cho chương trình Thạc sĩ/Tiến sĩ Vật lý thiên văn tại INAOE mở cho sinh viên quốc tế.
+
+#unit Coordinación de Astrofísica
+parent: INAOE
+topics: Vật lý thiên văn sao, thiên hà, AGN, vũ trụ học milimet (LMT/GTM) và tia gamma (HAWC).
+url: https://astro.inaoep.mx/
+src: https://astro.inaoep.mx/
+p: José Ramón Valdés | Điều phối viên (trưởng ban); nghiên cứu viên | https://astro.inaoep.mx/
+pp: NCV | Itziar Aretxaga; Aldo Alberto Batta Márquez; Emanuele Bertone; Alberto Carramiñana Alonso; Esperanza Carrasco Licea; Luis Carrasco Bazúa; Miguel Chávez Dagostino; Vahram Chavushyan; Manuel Gerardo Corona Galindo; Daniel Ferrusca Rodríguez; Arturo Iván Gómez Ruiz; José S. Guichard Romero; David H. Hughes; Anna Lia Longinotti; Omar López Cruz; Abraham Luna Castellanos; Yalia Divakara Mayya; Eric E. Martínez García; Sergio Martínez González; José Eduardo Mendoza Torres; Alfredo Montaña Barbano; Raúl Mújica García; Gisela Ortiz León; Víctor Manuel Patiño Álvarez; Bertha Alicia Porras Juárez; Ivânio Puerari; Elsa Recillas Pishmish; Lino Héctor Rodríguez Merino; Mónica Rodríguez; R. Iván Rodríguez Montoya; Daniel Rosa González; Fernando Fabián Rosales Ortega; David Omar Sánchez Argüelles; Sergiy Silich; Guillermo Tenorio Tagle; Elena Terlevich; Roberto Giovanni Terlevich; Ibrahim Daniel Torres Aguilar; Miguel Velázquez de la Rosa Becerra; Olga Vega Casanova; Manuel Zamora Avilés; Javier Zaragoza Cardiel
+
+@inst Benemérita Universidad Autónoma de Puebla (BUAP) – Facultad de Ciencias Físico Matemáticas
+city: puebla
+type: university
+url: https://www.fcfm.buap.mx/
+research: Vật lý thiên văn hạt, tia gamma năng lượng cực cao (đài quan sát HAWC) và tia vũ trụ (đài quan sát Pierre Auger).
+coverage: partial
+structure: Các nhóm nghiên cứu về vật lý hạt cơ bản và vật lý thiên văn hạt thuộc Khoa Toán–Lý (FCFM), Đại học Tự trị Puebla.
+structureUrl: https://www.fcfm.buap.mx/
+scope: Đã ghi nhận các nhà nghiên cứu chủ chốt tham gia dự án HAWC và Pierre Auger (12/2026).
+
+#unit Nhóm Vật lý thiên văn hạt (HAWC & Pierre Auger)
+parent: FCFM-BUAP
+topics: Tia gamma, tia vũ trụ năng lượng cao, HAWC, Pierre Auger.
+url: https://www.fcfm.buap.mx/
+src: https://www.fcfm.buap.mx/
+pp: GS | Humberto Salazar Ibargüen; Arturo Fernández Téllez; Mario Rodríguez Cahuantzi
+
+@inst UNAM – Instituto de Radioastronomía y Astrofísica (IRyA)
+city: morelia
+type: institute
+url: https://www.irya.unam.mx/web/en/researchers.html
+research: Thiên văn vô tuyến và dưới milimet, hình thành sao, đĩa tiền hành tinh, môi trường liên sao, từ thủy động lực học, sao tiến hóa, thiên hà và năng lượng cao.
+coverage: full
+structure: Viện Nghiên cứu Thiên văn Vô tuyến và Vật lý Thiên văn độc lập thuộc UNAM tại cơ sở Morelia (Michoacán).
+structureUrl: https://www.irya.unam.mx/web/en/researchers.html
+scope: Đủ danh sách 23 nghiên cứu viên chính thức và emérito theo trang Research Staff của IRyA (12/2026); chưa gồm cán bộ kỹ thuật học thuật, postdoc và NCS.
+
+#unit Research Staff (Investigadores)
+parent: IRyA-UNAM
+topics: Radioastronomy, hình thành sao, môi trường liên sao, tiến hóa sao, thiên hà, năng lượng cao.
+url: https://www.irya.unam.mx/web/en/researchers.html
+src: https://www.irya.unam.mx/web/en/researchers.html ; https://www.irya.unam.mx/web/es/investigadores.html
+p: Luis Felipe Rodríguez Jorge | EM | https://www.irya.unam.mx/web/en/researchers.html
+p: Estela Susana Lizano Soberón | EM | https://www.irya.unam.mx/web/en/researchers.html
+pp: NCV | Sarah Jane Arthur; Javier Ballesteros Paredes; Gustavo Ramón Bruzual Alfonzo; Carlos Carrasco González; Bernardo Cervantes Sodi; Vladimir Escalante Ramírez; Jacopo Fritz; Roberto Galván Madrid; Adriana Gazol Patiño; Ramandeep Gill; Gilberto Carlos Gómez Reyes; Omaira González Martín; Eric Faustino Jiménez Andrade; Stan Kurtz; Laurent Loinard; Antonio Moreno Corral; Aina Palau Puigvert; Alice Pasetto; Sundar Srinivasan; Jesús Alberto Toalá; Enrique Cristián Vázquez-Semadeni; Luis Alberto Zapata González
+
+@inst Universidad de Guanajuato – Departamento de Astronomía (DAUG)
+city: guanajuato
+type: university
+url: https://www.astro.ugto.mx/
+research: Thiên văn ngoài thiên hà, cụm và siêu cụm thiên hà, cấu trúc quy mô lớn của vũ trụ, AGN, vật lý thiên văn sao và đĩa bồi tụ.
+coverage: full
+structure: Khoa Thiên văn học tại cơ sở Guanajuato; đào tạo Thạc sĩ và Tiến sĩ Vật lý thiên văn, đồng thời kết nối với dự án LSST/Vera C. Rubin và DESI.
+structureUrl: https://www.astro.ugto.mx/
+scope: Đủ danh sách 8 giáo sư/nghiên cứu viên chính thức (Profesores de Tiempo Completo) trên trang Investigadores của DAUG (12/2026); chưa gồm cán bộ hỗ trợ, postdoc và NCS.
+
+#unit Departamento de Astronomía
+parent: Universidad de Guanajuato
+topics: Thiên văn ngoài thiên hà, cụm thiên hà, AGN, vật lý sao.
+url: https://www.astro.ugto.mx/
+src: https://www.astro.ugto.mx/
+p: Heinz Andernach | EM | https://www.astro.ugto.mx/
+pp: GS | Héctor Bravo Alfaro; César A. Caretta; Roger Coziol; Dennis Jack; Solai Jeyakumar; Erick Nagel Vega; Carlos A. Rodríguez-Rico
+
+@inst Universidad de Guanajuato – División de Ciencias e Ingenierías, Campus León (Cosmología y Gravitación)
+city: leon
+type: university
+url: https://www.ugto.mx/
+research: Vũ trụ học lý thuyết và quan sát, vật chất tối, năng lượng tối, hấp dẫn biến đổi, tham gia khảo sát DESI và Vera C. Rubin Observatory (LSST-MX).
+coverage: partial
+structure: Nhóm Vũ trụ học và Hấp dẫn tại Khoa Vật lý (División de Ciencias e Ingenierías, cơ sở León), Đại học Guanajuato.
+structureUrl: https://www.ugto.mx/
+scope: Đã ghi nhận các giáo sư/nghiên cứu viên nòng cốt mảng vũ trụ học của DCI Campus León (12/2026).
+
+#unit Grupo de Cosmología y Gravitación
+parent: DCI Campus León, UG
+topics: Vũ trụ học, vật chất tối, năng lượng tối, DESI, LSST.
+url: https://www.ugto.mx/
+src: https://www.ugto.mx/
+pp: GS | Luis Arturo Ureña López; Alma Xóchitl González Morales; Gustavo Niz Quevedo
+
+@inst Universidad de Guadalajara – Instituto de Astronomía y Meteorología (IAM)
+city: guadalajara
+type: university
+url: https://iam.cucei.udg.mx/
+research: Tinh vân hành tinh, thiên văn hồng ngoại, sao khối lượng lớn, cụm sao, thiên văn ngoài thiên hà và môi trường liên sao.
+coverage: full
+structure: Viện Thiên văn và Khí tượng thuộc Trung tâm Khoa học Chính xác và Kỹ thuật (CUCEI), Đại học Guadalajara.
+structureUrl: https://iam.cucei.udg.mx/
+scope: Đủ 8 nhà nghiên cứu nhóm Thiên văn / Vật lý thiên văn theo cổng thông tin IAM-UdeG (12/2026); không tính nhóm khí tượng và chưa gồm sinh viên.
+
+#unit Grupo de Astronomía y Astrofísica
+parent: IAM – CUCEI, UdeG
+topics: Tinh vân hành tinh, thiên văn hồng ngoại, sao khối lượng lớn, thiên hà.
+url: https://iam.cucei.udg.mx/
+src: https://iam.cucei.udg.mx/
+pp: NCV | Alberto Nigoche Netro; Durruty Jesús de Alba Martínez; Gerardo Ramos Larios; Jaime Francisco Almaguer Medina; Luis José Herminio Corral Escobedo; Ramón Alejandro Márquez Lugo; Simon Nicholas Kemp; Silvana Guadalupe Navarro Jiménez
+
+@inst Universidad de Sonora (UNISON) – Área de Astronomía (DIFUS)
+city: hermosillo
+type: university
+url: https://difus.unison.mx/
+research: Vật lý thiên văn ngoài thiên hà, động lực học và tương tác thiên hà, vật lý sao và mô hình hóa thiên văn.
+coverage: full
+structure: Nhóm Academia de Astronomía thuộc Khoa Nghiên cứu Vật lý (DIFUS), Đại học Sonora.
+structureUrl: https://difus.unison.mx/
+scope: Đủ 6 thành viên của Academia de Astronomía theo trang DIFUS-UNISON (12/2026).
+
+#unit Academia de Astronomía
+parent: DIFUS – UNISON
+topics: Thiên hà tương tác, vật lý thiên văn ngoài thiên hà, mô hình hóa vật lý thiên văn.
+url: https://difus.unison.mx/
+src: https://difus.unison.mx/
+p: Brenda Olivia Pérez Rendón | Trưởng nhóm (Presidente de la Academia); giáo sư | https://difus.unison.mx/
+pp: GS | Sergio Barraza Félix; Lorenzo Olguín Ruiz; Julio Saucedo Morales; María Eugenia Contreras Martínez
+x: Anton Lipovka | LK | https://difus.unison.mx/
