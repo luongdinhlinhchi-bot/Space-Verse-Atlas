@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (930 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 421 dòng là người hướng dẫn được.
-- Trung bình (557): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (144): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Cao (1468 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 637 dòng là người hướng dẫn được.
+- Trung bình (579): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Thấp (141): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -27,3 +27,16 @@ Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị).
 - Bỏ 10 người chỉ biết qua bài báo (CASRE 5, IES Latvia 2, Zvolen 2, Oehl 1). Damm (UZH): Giáo sư theo trang nhân sự.
 - Quy tắc chức danh: trợ lý nghiên cứu (không có tiến sĩ) và cán bộ hành chính chuyển sang nhóm kỹ thuật/hỗ trợ, không tính hướng dẫn.
 - Còn lại: Edinburgh 8 (trang EEO cũ), Lund 7 (chỉ qua cổng dự án), UZH 7 trang không ghi chức vụ, NCEO "cộng sự nghiên cứu" chưa rõ cấp.
+
+## Đợt mở rộng 19/12/2026 — các danh bạ lớn còn thiếu
+Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, kèm chức danh theo nguồn.
+- ITC, Đại học Twente (Hà Lan): toàn bộ 3 bộ môn LIFE, GAIA, TECH (kể cả CRIB) theo danh bạ people.utwente.nl. Bộ môn PLAN (quy hoạch, đất đai) chưa đưa vào; bỏ nhân viên hành chính.
+- Eurac Research, Viện Quan sát Trái Đất (Bolzano, Ý): viện mới, 32 người.
+- HU Berlin EOLab: từ trang nhóm eolab.geographie.hu-berlin.de (trang khoa bị chặn bot nên không dùng).
+- LASTIG (Pháp): nhóm ACTE và STRUDEL theo dữ liệu thành viên chính thức của phòng (kho GitHub umrlastig/lastig_data, cập nhật 12/2026). Bỏ Giordano vì dữ liệu ghi đã rời (2020).
+- UMR TETIS (Montpellier): viện mới; chỉ nhóm GOST và IAT.
+- NCEO (Anh): danh bạ NCEO, xếp theo đơn vị đặt người (Leicester, Reading, Edinburgh, Leeds, KCL và các đơn vị khác dưới NCEO).
+- Z_GIS, Đại học Salzburg (Áo): viện mới; chức danh lấy từ trang cá nhân từng người; bỏ hành chính, trợ lý sinh viên, giảng viên ngoài và nhóm hỗ trợ UNIGIS.
+- RSC4Earth (Đại học Leipzig + UFZ): viện mới.
+- Lưu ý: "Researcher", "Scientist", "Wissenschaftliche/r Mitarbeiter/in" được tính là nhân sự nghiên cứu biên chế (hướng dẫn được), giống quy ước các đợt trước; ở nhiều nơi đây có thể là vị trí hợp đồng.
+- Chưa lấy được: ETH Zürich PRS (trang không tải), DLR EOC (không có danh bạ công khai), Đại học Twente qua Pure (Cloudflare).
