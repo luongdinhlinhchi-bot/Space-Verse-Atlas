@@ -375,6 +375,180 @@
    ]
   },
   {
+   "id": "perugia",
+   "city": "Perugia",
+   "coordinates": [
+    12.39,
+    43.11
+   ],
+   "institutions": [
+    {
+     "name": "CNR — Istituto di Ricerca per la Protezione Idrogeologica (IRPI), các nhóm viễn thám",
+     "type": "institute",
+     "research": "Viện Nghiên cứu Bảo vệ Địa chất - Thủy văn của CNR: nhóm Viễn thám liên ngành (GIT), nhóm Giám sát địa tai biến (Torino) và nhóm thủy văn vệ tinh (Perugia; độ ẩm đất và mưa từ vệ tinh, SM2RAIN).",
+     "url": "https://www.irpi.cnr.it/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.irpi.cnr.it/en/gruppo-di-ricerca/",
+     "scopeNote": "Thành viên các trang nhóm GIT và Geo-monitoring, cộng ba người làm thủy văn vệ tinh có trang cá nhân nói rõ về viễn thám; chức danh lấy từ trang cá nhân IRPI (12/2026).",
+     "units": [
+      {
+       "name": "Nhóm Viễn thám liên ngành (GIT)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRPI",
+       "topics": "Viễn thám sạt lở, lũ, thủy văn; ảnh vệ tinh độ phân giải rất cao.",
+       "url": "https://www.irpi.cnr.it/en/gruppo-di-ricerca/interdisciplinary-remote-sensing-group-git/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rosa Maria Cavalli",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/cavalli-rosa-maria/"
+         },
+         {
+          "name": "Francesca Ardizzone",
+          "role": "Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/ardizzone-francesca/"
+         },
+         {
+          "name": "Maria Teresa Brunetti",
+          "role": "Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/brunetti-maria-teresa/"
+         },
+         {
+          "name": "Giuseppe Esposito",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/esposito-giuseppe/"
+         },
+         {
+          "name": "Federica Fiorucci",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/fiorucci-federica/"
+         },
+         {
+          "name": "Massimo Melillo",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/melillo-massimo/"
+         },
+         {
+          "name": "Angelica Tarpanelli",
+          "role": "Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/tarpanelli-angelica/"
+         },
+         {
+          "name": "Luca Pisano",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Cosenza — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/pisano-luca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irpi.cnr.it/en/gruppo-di-ricerca/interdisciplinary-remote-sensing-group-git/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Nhóm Giám sát địa tai biến (Geo-monitoring, Torino)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRPI",
+       "topics": "Giám sát sạt lở bằng radar mặt đất, đo ảnh, UAV, InSAR.",
+       "url": "https://www.irpi.cnr.it/en/gruppo-di-ricerca/geo-monitoring/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniele Giordan",
+          "role": "Giám đốc nghiên cứu (Research Director); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/giordan-daniele/"
+         },
+         {
+          "name": "Davide Notti",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/notti-davide/"
+         },
+         {
+          "name": "Paolo Allasia",
+          "role": "Senior Technologist (kỹ sư nghiên cứu chính CNR); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/allasia-paolo/"
+         },
+         {
+          "name": "Marco Baldo",
+          "role": "Kỹ thuật viên (Technical Collaborator); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/baldo-marco/"
+         },
+         {
+          "name": "Danilo Francesco Stefano Godone",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/godone-danilo-francesco-stefano/"
+         },
+         {
+          "name": "Martina Cignetti",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/cignetti-martina-carolina-agnese/"
+         },
+         {
+          "name": "Diego Guenzi",
+          "role": "Technologist (kỹ sư nghiên cứu CNR); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/guenzi-diego/"
+         },
+         {
+          "name": "Niccolò Dematteis",
+          "role": "Technologist (kỹ sư nghiên cứu CNR); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/dematteis-niccolo/"
+         },
+         {
+          "name": "Davide Cardone",
+          "role": "Nghiên cứu viên hợp đồng (Assegnista di Ricerca); văn phòng Torino — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/davidecardonecnr-it-2/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irpi.cnr.it/en/gruppo-di-ricerca/geo-monitoring/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Thủy văn vệ tinh (Perugia)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRPI",
+       "topics": "Độ ẩm đất, mưa và lưu lượng sông từ vệ tinh.",
+       "url": "https://www.irpi.cnr.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luca Brocca",
+          "role": "Giám đốc nghiên cứu (Research Director); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/brocca-luca/"
+         },
+         {
+          "name": "Christian Massari",
+          "role": "Nghiên cứu viên chính (Senior Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/massari-christian/"
+         },
+         {
+          "name": "Sara Modanesi",
+          "role": "Nghiên cứu viên biên chế (Researcher); văn phòng Perugia — trang nhân sự IRPI",
+          "url": "https://www.irpi.cnr.it/en/persona/modanesi-sara/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irpi.cnr.it/en/persona/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "tito",
    "city": "Tito Scalo (Potenza)",
    "coordinates": [
@@ -2254,6 +2428,196 @@
         "external": [],
         "sources": [
          "https://cercauniversita.mur.gov.it/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CNR — Istituto di Scienze dell'Atmosfera e del Clima (ISAC), viễn thám khí quyển",
+     "type": "institute",
+     "research": "Viện Khoa học Khí quyển và Khí hậu của CNR: nhóm Kỹ thuật viễn thám cho khoa học quan sát Trái Đất (RESTEOS), khí tượng vệ tinh (mây, mưa, vi sóng thụ động).",
+     "url": "https://www.isac.cnr.it/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.isac.cnr.it/en/group/resteos/",
+     "scopeNote": "Danh bạ ISAC không ghi người thuộc nhóm nào, nên chỉ đưa người phụ trách nhóm RESTEOS và những người có CV trên trang ISAC nói rõ đang làm khí tượng vệ tinh.",
+     "units": [
+      {
+       "name": "Viễn thám khí quyển và khí tượng vệ tinh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISAC",
+       "topics": "Viễn thám mây và mưa, radar thời tiết, vi sóng thụ động.",
+       "url": "https://www.isac.cnr.it/en/group/resteos/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luca Baldini",
+          "role": "Nghiên cứu viên chính (Primo ricercatore), Roma; người phụ trách nhóm RESTEOS — trang nhân sự ISAC",
+          "url": "https://www.isac.cnr.it/en/staff/?userid=a4d7c467-017f-4737-bda2-f61ce722d727"
+         },
+         {
+          "name": "Sante Laviola",
+          "role": "Nhà khoa học cấp cao (Senior Scientist), khí tượng vệ tinh — CV trên trang ISAC (11/2025)",
+          "url": "https://www.isac.cnr.it/wp-content/uploads/2025/11/Sante-Laviola-CV.pdf"
+         },
+         {
+          "name": "Elsa Cattani",
+          "role": "Nghiên cứu viên biên chế (full-time researcher), viễn thám mây và mưa — CV trên trang ISAC (2025)",
+          "url": "https://webtest.isac.cnr.it/wp-content/uploads/2025/09/Cattani_CV.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.isac.cnr.it/en/group/resteos/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CNR — Istituto di Scienze Marine (ISMAR), cơ sở Roma (hải dương học vệ tinh)",
+     "type": "institute",
+     "research": "Cơ sở Roma của Viện Khoa học Biển CNR, nơi đặt nhóm hải dương học vệ tinh (trước đây là GOS của ISAC): nhiệt độ mặt biển và màu nước biển từ vệ tinh, sản phẩm Copernicus Marine, lidar vệ tinh.",
+     "url": "https://www.ismar.cnr.it/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://explore.cnr.it/resource/orgunit/350156",
+     "scopeNote": "Toàn bộ nhân sự biên chế cơ sở Roma theo danh bạ CNR UNIFIND (12/2026); một số người làm mô hình hải dương chứ không thuần viễn thám. Không đưa nhân viên vận hành.",
+     "units": [
+      {
+       "name": "Nhân sự ISMAR Roma",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ISMAR",
+       "topics": "Nhiệt độ mặt biển, màu nước biển, quang học biển từ vệ tinh.",
+       "url": "https://www.ismar.cnr.it/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Bellacicco",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F180886"
+         },
+         {
+          "name": "Francesco Bignami",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3414"
+         },
+         {
+          "name": "Vittorio Ernesto Brando",
+          "role": "Giám đốc nghiên cứu (Dirigente di ricerca) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F9935"
+         },
+         {
+          "name": "Daniele Ciani",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F209106"
+         },
+         {
+          "name": "Simone Colella",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F11191"
+         },
+         {
+          "name": "Emma Giovanna D'Acunzo",
+          "role": "Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F13233"
+         },
+         {
+          "name": "Annalisa Di Cicco",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F184371"
+         },
+         {
+          "name": "Davide Dionisi",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F102649"
+         },
+         {
+          "name": "Federico Falcini",
+          "role": "Nghiên cứu viên chính (Primo ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F71294"
+         },
+         {
+          "name": "Vega Forneris",
+          "role": "Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F158218"
+         },
+         {
+          "name": "Flavio La Padula",
+          "role": "Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F194388"
+         },
+         {
+          "name": "Guglielmo Lacorata",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F4645"
+         },
+         {
+          "name": "Angela Landolfi",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F231412"
+         },
+         {
+          "name": "Gian Luigi Liberti",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F3044"
+         },
+         {
+          "name": "Emanuele Organelli",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F234345"
+         },
+         {
+          "name": "Andrea Pisano",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F104281"
+         },
+         {
+          "name": "Roberto Scaccia",
+          "role": "Kỹ thuật viên (Collaboratore Tecnico E.R.) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F151270"
+         },
+         {
+          "name": "Andrea Storto",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F236442"
+         },
+         {
+          "name": "Cristina Tronconi",
+          "role": "Tecnologo (kỹ sư nghiên cứu CNR) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F81285"
+         },
+         {
+          "name": "Gianluca Volpe",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F50538"
+         },
+         {
+          "name": "Chunxue Yang",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F203495"
+         },
+         {
+          "name": "Maria Laura Zoffoli",
+          "role": "Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F243832"
+         },
+         {
+          "name": "Rosalia Santoleri",
+          "role": "Chưa rõ chức danh hiện tại (danh bạ CNR ghi \"Altro\"); từng trưởng nhóm vệ tinh hải dương GOS",
+          "url": "https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F6410"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://explore.cnr.it/resource/orgunit/350156"
         ],
         "note": "",
         "checked": "2026-12-06"

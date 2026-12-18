@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1632 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 738 dòng là người hướng dẫn được.
+- Cao (1677 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 773 dòng là người hướng dẫn được.
 - Trung bình (678): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (165): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Thấp (166): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -59,3 +59,9 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - CNR IFAC (Firenze): chỉ 21 người thuộc đơn vị viễn thám (danh sách CNIT), chức danh từ UNIFIND (orgunit 350046).
 - Quy ước: "Tecnologo" của CNR xếp vào nhóm kỹ sư (giống INAF), không tính là hướng dẫn được.
 - Có thể làm tiếp bằng UNIFIND: các nhóm viễn thám của ISAC, IRPI, ISMAR, IIA, IBE (cần danh sách nhóm để lọc).
+
+## Đợt 5 ngày 19/12/2026 — các viện CNR khác
+- CNR IRPI: nhóm Viễn thám liên ngành (GIT), nhóm Giám sát địa tai biến (Torino) và 3 người làm thủy văn vệ tinh; chức danh từ trang cá nhân IRPI.
+- CNR ISMAR cơ sở Roma (hải dương học vệ tinh): toàn bộ biên chế theo UNIFIND; Santoleri để "Chưa rõ" vì danh bạ chỉ ghi "Altro".
+- CNR ISAC: danh bạ không ghi người thuộc nhóm nào, nên chỉ lấy người phụ trách nhóm RESTEOS và 2 người có CV nói rõ khí tượng vệ tinh.
+- CNR IIA: trang nhóm Quan sát Trái Đất chỉ nêu 1 đầu mối, chưa đưa vào.
