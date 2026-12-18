@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (881 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 414 dòng là người hướng dẫn được.
-- Trung bình (552): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (215): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Cao (930 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 421 dòng là người hướng dẫn được.
+- Trung bình (557): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Thấp (144): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -20,4 +20,10 @@ Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị).
 - FGI (Phần Lan): 28/28 người đã có chức danh từ trang nhân sự FGI. Người có bằng cao nhất là M.Sc. (kể cả 1 "Senior Research Scientist") được xếp vào nhóm nghiên cứu trẻ, không tính là hướng dẫn được.
 - CESBIO (Pháp): 6/15 người đã cập nhật. 9 người còn lại có trang riêng nhưng trang không ghi chức danh.
 - UiO Oslo (Na Uy): 9/13 người đã cập nhật. Còn Aalstad, van Hove, Schellenberger, Mannerfelt.
-- Còn lại: SLU 35, CREAF 10 (nguồn 2019), Edinburgh 10, LMU 9; đồng tác giả: CASRE 5, IES Latvia 2, Zvolen 2, UZH RSWS 2.
+- SLU (Thụy Điển): 20 người có chức danh từ trang cá nhân. 5 người có trang nhưng trang không ghi chức danh; 1 trang không tải được (Huo).
+- CREAF: chuyển sang trang nhóm hiện tại; bỏ 7 người chỉ có trong bản giới thiệu 2019; 3 người còn trên trang nhưng chỉ ghi "Participant".
+- LMU: 8 trang chỉ ghi bằng cấp (M.Sc./M.Eng./B.Sc.), đã ghi rõ là chưa có tiến sĩ.
+- Leeds: 6 người có trang trong thư mục nghiên cứu sinh (PGR).
+- Bỏ 10 người chỉ biết qua bài báo (CASRE 5, IES Latvia 2, Zvolen 2, Oehl 1). Damm (UZH): Giáo sư theo trang nhân sự.
+- Quy tắc chức danh: trợ lý nghiên cứu (không có tiến sĩ) và cán bộ hành chính chuyển sang nhóm kỹ thuật/hỗ trợ, không tính hướng dẫn.
+- Còn lại: Edinburgh 8 (trang EEO cũ), Lund 7 (chỉ qua cổng dự án), UZH 7 trang không ghi chức vụ, NCEO "cộng sự nghiên cứu" chưa rõ cấp.
