@@ -1,7 +1,7 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1512 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 650 dòng là người hướng dẫn được.
+- Cao (1632 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 738 dòng là người hướng dẫn được.
 - Trung bình (678): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (165): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
@@ -53,3 +53,9 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - Đại học Charles (Praha), nhóm EO4Landscape và trưởng khoa: viện mới.
 - FU Berlin, nhóm Viễn thám và Địa tin học: viện mới; ghế giáo sư đang trống.
 - Đã thử nhưng không lấy được: CNR IMAA và IFAC (không có danh bạ công khai theo viện), BOKU (trang nhân sự đã đổi, báo 404), Viện Thực vật Séc (không ghi chức danh), SGGW và CBK PAN Ba Lan (trang chuyển hướng hoặc không có danh sách).
+
+## Đợt 4 ngày 19/12/2026 — danh bạ CNR UNIFIND
+- CNR IMAA (nay là IMIOT, Potenza): toàn bộ nhân sự biên chế theo danh bạ UNIFIND (orgunit 350093). Đây là viện chuyên về phương pháp quan sát Trái Đất.
+- CNR IFAC (Firenze): chỉ 21 người thuộc đơn vị viễn thám (danh sách CNIT), chức danh từ UNIFIND (orgunit 350046).
+- Quy ước: "Tecnologo" của CNR xếp vào nhóm kỹ sư (giống INAF), không tính là hướng dẫn được.
+- Có thể làm tiếp bằng UNIFIND: các nhóm viễn thám của ISAC, IRPI, ISMAR, IIA, IBE (cần danh sách nhóm để lọc).
