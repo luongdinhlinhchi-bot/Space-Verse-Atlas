@@ -11,18 +11,18 @@
     {
      "name": "UNAM – Instituto de Astronomía (IA-UNAM, Ciudad Universitaria)",
      "type": "institute",
-     "research": "Thiên văn học ngoài thiên hà và vũ trụ học, vật lý thiên văn năng lượng cao, sao đặc, môi trường liên sao, dòng khí vật lý thiên văn, thiết bị thiên văn.",
+     "research": "Thiên văn học ngoài thiên hà và vũ trụ học, vật lý thiên văn năng lượng cao, sao đặc, môi trường liên sao, dòng khí vật lý thiên văn, động lực học thiên hà, thiết bị thiên văn.",
      "url": "https://astronomia.unam.mx/",
      "coverage": "partial",
-     "structure": "Viện Nghiên cứu Thiên văn đầu ngành thuộc Đại học Tự trị Quốc gia Mexico (UNAM), trụ sở chính tại Ciudad Universitaria; quản lý Đài quan sát Thiên văn Quốc gia (OAN) tại San Pedro Mártir và Tonantzintla.",
+     "structure": "Viện Nghiên cứu Thiên văn đầu ngành thuộc Đại học Tự trị Quốc gia Mexico (UNAM), trụ sở chính tại Ciudad Universitaria; quản lý các bộ môn DAEC, DAGP, DEMI, DATA, Bộ môn Thiết bị thiên văn (DI) và các đài quan sát quốc gia (OAN-SPM, OAN-Tonantzintla).",
      "structureUrl": "https://astronomia.unam.mx/directorio/",
-     "scopeNote": "Đã tổng hợp tổng cộng 24 nhân sự (ban lãnh đạo, các giáo sư danh dự và nhà nghiên cứu chủ chốt) ở cơ sở Ciudad Universitaria theo trang chính thức IA-UNAM (12/2026); danh bạ đầy đủ hiển thị tương tác theo bộ lọc cơ sở trên trang web.",
+     "scopeNote": "Đã mở rộng tổng hợp 45 nhân sự đang hoạt động (41 nhà nghiên cứu / giáo sư danh dự và 4 cán bộ kỹ thuật thiết bị thiên văn) tại cơ sở Ciudad Universitaria theo danh bạ chính thức và các trang bộ môn IA-UNAM (12/2026); đã loại bỏ hai giáo sư danh dự vừa qua đời năm 2026. Chưa liệt kê đầy đủ posdoc và NCS.",
      "units": [
       {
-       "name": "Nghiên cứu viên chủ chốt tại Ciudad Universitaria",
+       "name": "Nghiên cứu viên chủ chốt (DAEC, DAGP, DEMI, DATA)",
        "kind": "Nhóm nghiên cứu",
        "parent": "IA-UNAM",
-       "topics": "Thiên hà, vũ trụ học, năng lượng cao, sao neutron, môi trường liên sao.",
+       "topics": "Thiên hà, AGN, vũ trụ học, năng lượng cao, sao neutron, sao biến quang, môi trường liên sao, vật lý thiên văn lý thuyết.",
        "url": "https://astronomia.unam.mx/directorio/",
        "researchers": {
         "people": [
@@ -30,6 +30,11 @@
           "name": "Yair Emmanuel Krongold Herrera",
           "role": "Giám đốc",
           "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Jorge Karolt Barrera Ballesteros",
+          "role": "Đại diện địa phương Posgrado en Astrofísica (IA-CU); NCV",
+          "url": "https://astronomia.unam.mx/posgrado-astrofisica-cu/"
          },
          {
           "name": "Vladimir Ávila Reese",
@@ -52,12 +57,37 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Alan Morgan Watson Forster",
+          "role": "Trưởng Bộ môn Tính toán; NCV",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "Aldo Rodríguez Puebla",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Alejandro Cruz Osorio",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Alejandro Farah Simón",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "Antonio Peimbert Torres",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Armando Arellano Ferro",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Castalia Alenka Negrete Peñaloza",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -72,6 +102,21 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Héctor Ibarra Medel",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Héctor Manuel Hernández Toledo",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Héctor Manuel Velázquez",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "Irene Antonia Cruz-González Espinosa",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
@@ -82,7 +127,22 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "José Antonio de Diego Onsurbe",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "José Antonio García Barreto",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "José Antonio Vázquez Mata",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "José de Jesús González González",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -97,12 +157,27 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Luis Alberto Martínez Medina",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Marco Antonio Martos Núñez de Cáceres",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "María Leticia Carigi Delgado",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
           "name": "María Magdalena González Sánchez",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Mariana Cano Díaz",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -117,7 +192,22 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
-          "name": "Sergio Mendoza",
+          "name": "Roberto Alejandro Ruelas Mayorga",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Sébastien Mickael Marc Fromenteau",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Sergio Mendoza Ramos",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Valeri Orlov",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -127,12 +217,7 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
-          "name": "Jorge Cantó Illa",
-          "role": "Danh dự (emeritus)",
-          "url": "https://astronomia.unam.mx/directorio/"
-         },
-         {
-          "name": "Deborah Dultzin Kessler",
+          "name": "Margarita Eugenia del Socorro Rosado Solís",
           "role": "Danh dự (emeritus)",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -149,6 +234,44 @@
         ],
         "external": [],
         "sources": [
+         "https://astronomia.unam.mx/directorio/",
+         "https://astronomia.unam.mx/posgrado-astrofisica-cu/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Departamento de Instrumentación (Sede Ciudad Universitaria)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IA-UNAM",
+       "topics": "Thiết bị thiên văn, quang học thiên văn, cơ khí chính xác và điều khiển kính thiên văn.",
+       "url": "https://astronomia.unam.mx/directorio/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ana Carolina Keiman Freire",
+          "role": "Trưởng bộ môn Thiết bị thiên văn (CU); TN",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Fernando Garfias Macedo",
+          "role": "Thư ký kỹ thuật; TN",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Luis Carlos Álvarez Núñez",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Oscar Armando Chapa Hernández",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astronomia.unam.mx/directorio/"
+         }
+        ],
+        "external": [],
+        "sources": [
          "https://astronomia.unam.mx/directorio/"
         ],
         "note": "",
@@ -157,53 +280,43 @@
       }
      ],
      "networks": [],
-     "note": "Học bổng sau đại học CONAHCYT và chương trình Posgrado en Astrofísica của UNAM mở cho sinh viên quốc tế."
+     "note": "Học bổng sau đại học CONAHCYT và chương trình Posgrado en Astrofísica của UNAM mở cho sinh viên quốc tế. Hai nhà nghiên cứu danh dự kỳ cựu của viện là Deborah Dultzin Kessler (1945–2026) và Jorge Cantó Illa (1950–2026) đã qua đời trong năm 2026."
     },
     {
      "name": "UNAM – Instituto de Ciencias Nucleares (ICN)",
      "type": "institute",
-     "research": "Tương đối tính số, lỗ đen, sóng hấp dẫn, vũ trụ học lý thuyết và quan sát (năng lượng tối, vật chất tối), vật lý thiên văn năng lượng cao và tia tương đối tính.",
+     "research": "Tương đối tính số, lỗ đen, sóng hấp dẫn, vũ trụ học lý thuyết và quan sát (năng lượng tối, vật chất tối), vật lý thiên văn năng lượng cao, tia tương đối tính và vật lý hạt thiên văn (neutrino, tia vũ trụ, GRB).",
      "url": "https://www.nucleares.unam.mx/",
      "coverage": "partial",
-     "structure": "Hai bộ môn nghiên cứu liên quan trực tiếp: Departamento de Gravitación y Teoría de Campos và Departamento de Astrofísica, Relatividad y Plasmas thuộc ICN-UNAM.",
+     "structure": "Ba bộ môn nghiên cứu liên quan trực tiếp: Departamento de Gravitación y Teoría de Campos, Departamento de Astrofísica, Relatividad y Plasmas và Departamento de Física de Altas Energías thuộc ICN-UNAM.",
      "structureUrl": "https://www.nucleares.unam.mx/",
-     "scopeNote": "Đã ghi nhận trưởng bộ môn và 18 nhà nghiên cứu tiêu biểu của hai bộ môn Gravitación y Teoría de Campos và Astrofísica, Relatividad y Plasmas (12/2026).",
+     "scopeNote": "Đã tổng hợp 31 nhà nghiên cứu thuộc các bộ môn Gravitación y Teoría de Campos (15), Astrofísica, Relatividad y Plasmas (10) và nhóm vật lý hạt thiên văn thuộc Física de Altas Energías (6) theo danh bạ ICN-UNAM (12/2026); chưa gồm posdoc và NCS.",
      "units": [
       {
-       "name": "Gravitación, Astrofísica, Relatividad y Plasmas",
+       "name": "Departamento de Gravitación y Teoría de Campos",
        "kind": "Nhóm nghiên cứu",
        "parent": "ICN-UNAM",
-       "topics": "Tương đối tính số, vũ trụ học, năng lượng tối, vật lý thiên văn plasma và năng lượng cao.",
+       "topics": "Tương đối tính số, lỗ đen, sóng hấp dẫn, vũ trụ học, lý thuyết dây và hấp dẫn lượng tử.",
        "url": "https://www.nucleares.unam.mx/",
        "researchers": {
         "people": [
          {
+          "name": "Wolfgang Peter Bietenholz",
+          "role": "Phụ trách bộ môn; NCV",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
           "name": "Celia Escamilla Rivera",
-          "role": "Trưởng bộ môn Gravitación y Teoría de Campos; nghiên cứu viên",
+          "role": "Trưởng bộ môn (kết nối nghiên cứu vũ trụ học); NCV",
           "url": "https://www.nucleares.unam.mx/"
          },
          {
-          "name": "Fabio De Colle",
-          "role": "Trưởng bộ môn Astrofísica, Relatividad y Plasmas; nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Alejandro Cristián Raga Rasmussen",
+          "name": "Alberto Güijosa Hidalgo",
           "role": "Nghiên cứu viên",
           "url": "https://www.nucleares.unam.mx/"
          },
          {
-          "name": "Alejandro Esquivel",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Antígona Segura Peralta",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Ary Rodríguez González",
+          "name": "Alexandre V. Turbiner",
           "role": "Nghiên cứu viên",
           "url": "https://www.nucleares.unam.mx/"
          },
@@ -213,17 +326,17 @@
           "url": "https://www.nucleares.unam.mx/"
          },
          {
-          "name": "Daniel Sudarsky",
+          "name": "Christopher Rhodes Stephens Stephens",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Daniel Sudarsky Saionz",
           "role": "Nghiên cứu viên",
           "url": "https://www.nucleares.unam.mx/"
          },
          {
           "name": "Darío Núñez Zúñiga",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Diego López Cámara",
           "role": "Nghiên cứu viên",
           "url": "https://www.nucleares.unam.mx/"
          },
@@ -234,11 +347,6 @@
          },
          {
           "name": "Hernando Quevedo Cubillos",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Juan Claudio Toledo Roy",
           "role": "Nghiên cứu viên",
           "url": "https://www.nucleares.unam.mx/"
          },
@@ -258,17 +366,7 @@
           "url": "https://www.nucleares.unam.mx/"
          },
          {
-          "name": "Pablo Velázquez",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Paola Domínguez Fernández",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.nucleares.unam.mx/"
-         },
-         {
-          "name": "Verónica Lora Castellanos",
+          "name": "Roberto Allan Sussman Livovsky",
           "role": "Nghiên cứu viên",
           "url": "https://www.nucleares.unam.mx/"
          },
@@ -285,6 +383,213 @@
         "note": "",
         "checked": "2026-12-19"
        }
+      },
+      {
+       "name": "Departamento de Astrofísica, Relatividad y Plasmas",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICN-UNAM",
+       "topics": "Vật lý thiên văn plasma, tia tương đối tính, GRB, siêu tân tinh, astrobiology và động lực học thiên hà.",
+       "url": "https://www.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabio De Colle",
+          "role": "Trưởng bộ môn Astrofísica, Relatividad y Plasmas; NCV",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Alejandro Cristián Raga Rasmussen",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Alejandro Esquivel Salazar",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Antígona Segura Peralta",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Ary Rodríguez González",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Diego López Cámara Ramírez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Juan Claudio Toledo Roy",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Pablo Velázquez Brito",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Paola Domínguez Fernández",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Verónica Lora Castellanos",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nucleares.unam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Departamento de Física de Altas Energías (Astropartículas)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICN-UNAM",
+       "topics": "Hạt thiên văn, neutrino vũ trụ, tia vũ trụ, tia gamma (GRB) và hiện tượng học năng lượng cao.",
+       "url": "https://www.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexis Armando Aguilar Arévalo",
+          "role": "Trưởng bộ môn Física de Altas Energías; NCV",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Gustavo Adolfo Medina Tanco",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Juan Carlos D'Olivo Sáez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Luis Fernando Urrutia Ríos",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Lukas Nellen Filla",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         },
+         {
+          "name": "Sarira Sahu",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.nucleares.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.nucleares.unam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM – Instituto de Física (IFUNAM)",
+     "type": "institute",
+     "research": "Vũ trụ học quan sát và lý thuyết (DESI, năng lượng tối, vật chất tối, lạm phát vũ trụ), vật lý thiên văn tia gamma năng lượng cực cao và tia vũ trụ (Phòng thí nghiệm Quốc gia HAWC).",
+     "url": "https://www.fisica.unam.mx/",
+     "coverage": "partial",
+     "structure": "Các nhóm nghiên cứu về Vũ trụ học (dẫn đầu tham gia DESI tại Mexico) và nhóm Vật lý thiên văn năng lượng cao (Laboratorio Nacional HAWC) thuộc Viện Vật lý, UNAM (Ciudad Universitaria).",
+     "structureUrl": "https://www.fisica.unam.mx/",
+     "scopeNote": "Đã ghi nhận 9 nhà nghiên cứu chính thuộc nhóm Vũ trụ học/DESI và nhóm HAWC tại IFUNAM (12/2026); chưa gồm các bộ môn vật lý vật chất ngưng tụ hay posdoc/NCS.",
+     "units": [
+      {
+       "name": "Grupo de Cosmología y DESI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFUNAM",
+       "topics": "Năng lượng tối, vật chất tối, dao động âm baryon (BAO), DESI, lạm phát vũ trụ và lỗ đen nguyên thủy.",
+       "url": "https://www.fisica.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Axel Ricardo de la Macorra Pettersson Moriel",
+          "role": "Trưởng nhóm DESI Mexico; NCV",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Jaime Besprosvany Fridzon",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Marcos Alejandro García García",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Mariana Vargas Magaña",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Saúl Noé Ramos Sánchez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fisica.unam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Laboratorio Nacional HAWC (IFUNAM)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFUNAM",
+       "topics": "Tia gamma TeV, tia vũ trụ năng lượng cực cao, đài quan sát HAWC.",
+       "url": "https://www.fisica.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrés Sandoval Espinosa",
+          "role": "Trưởng nhóm HAWC tại IFUNAM; NCV",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Ernesto Belmont Moreno",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Hermes León Vargas",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "José Rubén Alfaro Molina",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fisica.unam.mx/",
+         "https://hawc-observatory.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
       }
      ],
      "networks": []
@@ -292,18 +597,18 @@
     {
      "name": "CINVESTAV – Departamento de Física (Gravitación, Astrofísica y Cosmología)",
      "type": "institute",
-     "research": "Vũ trụ học lý thuyết, vật chất tối trường vô hướng, năng lượng tối, vật lý lỗ đen, hấp dẫn lượng tử và tương đối tính rộng.",
+     "research": "Vũ trụ học lý thuyết và quan sát (DESI, LSST/DESC), vật chất tối trường vô hướng, năng lượng tối, vật lý lỗ đen, hấp dẫn lượng tử, tương đối tính rộng và vật lý hạt thiên văn.",
      "url": "https://www.fis.cinvestav.mx/",
      "coverage": "partial",
-     "structure": "Các nhóm nghiên cứu về Hấp dẫn, Vũ trụ học và Vật lý toán thuộc Khoa Vật lý, CINVESTAV (cơ sở Zacatenco, Thành phố México).",
+     "structure": "Các nhóm nghiên cứu về Hấp dẫn, Vũ trụ học, Vật lý toán và Altas Energías liên quan thuộc Khoa Vật lý, CINVESTAV (cơ sở Zacatenco, Thành phố México).",
      "structureUrl": "https://www.fis.cinvestav.mx/",
-     "scopeNote": "Đã ghi nhận 9 giáo sư và nghiên cứu viên chủ chốt mảng hấp dẫn, lỗ đen và vũ trụ học tại CINVESTAV (12/2026).",
+     "scopeNote": "Đã ghi nhận 10 giáo sư/nghiên cứu viên (gồm trưởng khoa vật lý liên kết mảng hạt năng lượng cao và 9 nhà nghiên cứu mảng hấp dẫn–vũ trụ học) tại CINVESTAV Zacatenco (12/2026); chưa gồm posdoc và NCS.",
      "units": [
       {
        "name": "Nhóm Hấp dẫn, Vũ trụ học và Vật lý thiên văn lý thuyết",
        "kind": "Nhóm nghiên cứu",
        "parent": "CINVESTAV",
-       "topics": "Vũ trụ học, vật chất tối, lỗ đen, hấp dẫn lượng tử.",
+       "topics": "Vũ trụ học, vật chất tối, năng lượng tối, lỗ đen, hấp dẫn lượng tử, DESI, LSST.",
        "url": "https://www.fis.cinvestav.mx/",
        "researchers": {
         "people": [
@@ -353,9 +658,422 @@
           "url": "https://www.fis.cinvestav.mx/"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Eduard De La Cruz Burelo",
+          "role": "Trưởng khoa Vật lý (vật lý hạt năng lượng cao / hạt thiên văn); NCV",
+          "url": "https://www.fis.cinvestav.mx/"
+         }
+        ],
         "sources": [
          "https://www.fis.cinvestav.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidad Autónoma Metropolitana – Unidad Iztapalapa (UAM-I)",
+     "type": "university",
+     "research": "Hấp dẫn và vũ trụ học, lỗ đen, sóng hấp dẫn, tương đối tính rộng, hấp dẫn lượng tử, siêu hấp dẫn và lý thuyết trường.",
+     "url": "https://fisica.izt.uam.mx/academicos/",
+     "coverage": "full",
+     "structure": "Khu vực nghiên cứu Gravitación y Cosmología thuộc Khoa Vật lý (División de Ciencias Básicas e Ingeniería), UAM Unidad Iztapalapa.",
+     "structureUrl": "https://fisica.izt.uam.mx/academicos/",
+     "scopeNote": "Đủ 9 giáo sư/nghiên cứu viên (gồm 1 giáo sư thỉnh giảng) của Área de Gravitación y Cosmología thuộc Khoa Vật lý UAM-I (12/2026); chưa gồm sinh viên sau đại học.",
+     "units": [
+      {
+       "name": "Área de Gravitación y Cosmología",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Departamento de Física, UAM-I",
+       "topics": "Vũ trụ học, lỗ đen, sóng hấp dẫn, hấp dẫn lượng tử, tương đối tính rộng.",
+       "url": "https://fisica.izt.uam.mx/academicos/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Hugo Aurelio Morales Técotl",
+          "role": "Trưởng nhóm (Jefe de Área); GS",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Abel Camacho Quintana",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Alfredo Macías Álvarez",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Eckehard W. Mielke",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Luis Octavio Pimentel Rico",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Marco Antonio Maceda Santamaría",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Pablo Chauvet Alducin",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         },
+         {
+          "name": "Román Linares Romero",
+          "role": "Giáo sư",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Ricardo Chávez Murillo",
+          "role": "Giảng viên",
+          "url": "https://fisica.izt.uam.mx/academicos/"
+         }
+        ],
+        "sources": [
+         "https://fisica.izt.uam.mx/academicos/",
+         "https://cbi.izt.uam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Instituto Politécnico Nacional (IPN) – ESFM & CIC",
+     "type": "university",
+     "research": "Động lực học thiên hà, vật chất tối, thiên văn học vô tuyến, vũ trụ học và phát triển hệ thống giám sát/phân tích dữ liệu cho đài quan sát tia gamma HAWC.",
+     "url": "https://esfm.ipn.mx/",
+     "coverage": "partial",
+     "structure": "Hướng Astrofísica & Gravitación trong chương trình sau đại học SEPI-ESFM và nhóm nghiên cứu phối hợp dự án HAWC tại Centro de Investigación en Computación (CIC-IPN).",
+     "structureUrl": "https://sepi.esfm.ipn.mx/",
+     "scopeNote": "Đã ghi nhận 3 giảng viên/nhà nghiên cứu tiêu biểu mảng vật lý thiên văn ngoài thiên hà, vũ trụ học và HAWC tại IPN (12/2026); chưa có danh bạ đầy đủ nhóm gravitación của ESFM.",
+     "units": [
+      {
+       "name": "Escuela Superior de Física y Matemáticas (ESFM)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IPN",
+       "topics": "Thiên hà, khí ion hóa, vật chất tối, vô tuyến thiên văn và vũ trụ học.",
+       "url": "https://esfm.ipn.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Isaura Luisa Fuentes Carrera",
+          "role": "Điều phối hướng Vật lý thiên văn (SEPI-ESFM); GS",
+          "url": "https://esfm.ipn.mx/"
+         },
+         {
+          "name": "Gerardo Ortega Cervantes",
+          "role": "Giáo sư",
+          "url": "https://esfm.ipn.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://esfm.ipn.mx/",
+         "https://sepi.esfm.ipn.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Centro de Investigación en Computación (CIC-IPN, nhóm HAWC)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IPN",
+       "topics": "Tia gamma, tia vũ trụ, phân tích dữ liệu và hệ thống giám sát đài quan sát HAWC.",
+       "url": "https://www.ipn.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jesús Alberto Martínez Castro",
+          "role": "Giáo sư",
+          "url": "https://www.ipn.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://hawc-observatory.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    1,
+    -1
+   ]
+  },
+  {
+   "id": "colima",
+   "city": "Colima",
+   "coordinates": [
+    -103.72,
+    19.24
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Colima (UCOL) – CUICBAS & Facultad de Ciencias",
+     "type": "university",
+     "research": "Vũ trụ học lý thuyết, hấp dẫn, sóng hấp dẫn, vũ trụ sơ khai, lý thuyết trường và vật lý hạt năng lượng cao (CA-56 Física Teórica).",
+     "url": "https://www.ucol.mx/",
+     "coverage": "partial",
+     "structure": "Trung tâm Nghiên cứu Khoa học Cơ bản (CUICBAS) và Khoa Khoa học, Đại học Colima.",
+     "structureUrl": "https://www.ucol.mx/",
+     "scopeNote": "Đã ghi nhận 7 giáo sư/nhà nghiên cứu thuộc nhóm CA-56 Física Teórica tại CUICBAS/Facultad de Ciencias (gồm cả chuyên gia vũ trụ học và các cộng tác viên lý thuyết trường/hạt năng lượng cao) (12/2026).",
+     "units": [
+      {
+       "name": "CA-56 Física Teórica (Cosmología, Gravitación y Partículas)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CUICBAS – UCOL",
+       "topics": "Vũ trụ học, hấp dẫn, sóng hấp dẫn, lý thuyết trường và hạt cơ bản.",
+       "url": "https://www.ucol.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "César Augusto Terrero Escalante",
+          "role": "Chuyên gia vũ trụ học và hấp dẫn; GS",
+          "url": "https://www.ucol.mx/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Alexander James Stuart",
+          "role": "Giáo sư",
+          "url": "https://www.ucol.mx/"
+         },
+         {
+          "name": "Alfredo Aranda Fernández",
+          "role": "Giáo sư",
+          "url": "https://www.ucol.mx/"
+         },
+         {
+          "name": "Christoph Peter Hofmann Schranz",
+          "role": "Giáo sư",
+          "url": "https://www.ucol.mx/"
+         },
+         {
+          "name": "María Elena Tejeda Yeomans",
+          "role": "Giáo sư",
+          "url": "https://www.ucol.mx/"
+         },
+         {
+          "name": "Paolo Amore Sarotti",
+          "role": "Giáo sư",
+          "url": "https://www.ucol.mx/"
+         },
+         {
+          "name": "Sujoy Kumar Modak",
+          "role": "Giáo sư",
+          "url": "https://www.ucol.mx/"
+         }
+        ],
+        "sources": [
+         "https://www.ucol.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cuernavaca",
+   "city": "Cuernavaca",
+   "coordinates": [
+    -99.22,
+    18.92
+   ],
+   "institutions": [
+    {
+     "name": "UNAM – Instituto de Ciencias Físicas (ICF-UNAM)",
+     "type": "institute",
+     "research": "Vũ trụ học lý thuyết và quan sát (DESI, Vera C. Rubin/LSST, Planck), năng lượng tối, hấp dẫn biến đổi, lạm phát vũ trụ, đĩa tiền hành tinh, động lực học chất lưu và tiến hóa sao.",
+     "url": "https://www.fis.unam.mx/gruposastycos",
+     "coverage": "full",
+     "structure": "Nhóm Astrofísica y Cosmología thuộc Viện Khoa học Vật lý (ICF), UNAM tại khuôn viên Cuernavaca (Morelos); là một cơ sở đào tạo của Posgrado en Astrofísica UNAM.",
+     "structureUrl": "https://www.fis.unam.mx/gruposastycos",
+     "scopeNote": "Đủ 8 nhà nghiên cứu chính thức của Grupo de Astrofísica y Cosmología tại ICF-UNAM (12/2026); chưa gồm posdoc và NCS.",
+     "units": [
+      {
+       "name": "Grupo de Astrofísica y Cosmología",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICF-UNAM",
+       "topics": "Năng lượng tối, hấp dẫn biến đổi, cấu trúc quy mô lớn, đĩa tiền hành tinh, DESI, LSST, Planck.",
+       "url": "https://www.fis.unam.mx/gruposastycos",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Carlos Hidalgo Cuéllar",
+          "role": "Đại diện Posgrado en Astrofísica tại ICF; NCV",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "Alejandro Avilés Cervantes",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "Christophe Roger Jacques Morisset",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "Frédéric Sylvain Masset",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "Gloria Koenigsberger Horowitz",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "José Alberto Vázquez González",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "Juan Carlos Degollado Daza",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         },
+         {
+          "name": "Gabriel Germán Velarde",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fis.unam.mx/gruposastycos"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fis.unam.mx/gruposastycos"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "culiacan",
+   "city": "Culiacán",
+   "coordinates": [
+    -107.39,
+    24.81
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de Sinaloa (UAS) – FCFM & FACITE",
+     "type": "university",
+     "research": "Hấp dẫn, vật lý toán, năng lượng cao, thiên văn ngoài thiên hà, vũ trụ học, hình thành sao, môi trường liên sao và quang phổ học.",
+     "url": "https://www.uas.edu.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm nghiên cứu UAS-CA-176 (Gravitación, Física-Matemática y Altas Energías) thuộc FCFM và bộ môn Thiên văn/Vật lý thiên văn thuộc FACITE (nay tích hợp sang FACINE), UAS.",
+     "structureUrl": "https://www.uas.edu.mx/",
+     "scopeNote": "Đã ghi nhận 10 giáo sư/nhà nghiên cứu (5 tại FCFM và 5 tại FACITE/FACINE) (12/2026); chưa gồm sinh viên cao học.",
+     "units": [
+      {
+       "name": "FCFM – UAS-CA-176 (Gravitación, Física-Matemática y Altas Energías)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FCFM-UAS",
+       "topics": "Hấp dẫn, vật lý toán, vật lý năng lượng cao.",
+       "url": "https://www.uas.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Edgar Alejandro León Espinoza",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Ildefonso León Monzón",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Juan Antonio Nieto García",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Pedro Luis Manuel Podesta Lerma",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Roger José Hernández Pinto",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uas.edu.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "FACITE – Área de Astronomía y Astrofísica",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FACITE/FACINE-UAS",
+       "topics": "Hình thành sao, môi trường liên sao, quang phổ, thiên văn ngoài thiên hà và vũ trụ học.",
+       "url": "https://www.uas.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christopher Añorve Solano",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Giannina Dalle Mese Zavala",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Jesús López Hernández",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Tatiana Nikolaevna Kokina Yurova",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         },
+         {
+          "name": "Xóchitl Guadalupe Torres Carrillo",
+          "role": "Giáo sư",
+          "url": "https://www.uas.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uas.edu.mx/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -377,33 +1095,43 @@
     {
      "name": "UNAM – Instituto de Astronomía, Sede Ensenada (OAN San Pedro Mártir)",
      "type": "institute",
-     "research": "Thiên văn quang học và hồng ngoại, tinh vân hành tinh, tiến hóa hóa học thiên hà, hình thành sao và thiết bị cho Đài quan sát Quốc gia San Pedro Mártir.",
+     "research": "Thiên văn quang học và hồng ngoại, tinh vân hành tinh, tiến hóa hóa học thiên hà, hình thành sao, tia vũ trụ và thiết bị cho Đài quan sát Quốc gia San Pedro Mártir.",
      "url": "https://astronomia.unam.mx/sede-ensenada/",
      "coverage": "partial",
      "structure": "Cơ sở học thuật tại Ensenada (Baja California) trực thuộc Viện Thiên văn học UNAM, vận hành Đài quan sát Thiên văn Quốc gia San Pedro Mártir (OAN-SPM).",
      "structureUrl": "https://astronomia.unam.mx/directorio/",
-     "scopeNote": "Đã ghi nhận trưởng đơn vị, lãnh đạo OAN-SPM và 15 nghiên cứu viên chủ chốt tại cơ sở Ensenada (12/2026).",
+     "scopeNote": "Đã mở rộng tổng hợp 27 nhân sự (trưởng đơn vị, lãnh đạo OAN-SPM, 24 nhà nghiên cứu và 1 trưởng bộ môn thiết bị OAN-SPM) tại cơ sở Ensenada (12/2026); chưa liệt kê đầy đủ kỹ thuật viên, posdoc và NCS.",
      "units": [
       {
        "name": "Sede Académica Ensenada",
        "kind": "Nhóm nghiên cứu",
        "parent": "IA-UNAM",
-       "topics": "Tinh vân hành tinh, hình thành sao, quang phổ học, quan sát tại OAN San Pedro Mártir.",
+       "topics": "Tinh vân hành tinh, hình thành sao, quang phổ học, tia vũ trụ, quan sát tại OAN San Pedro Mártir.",
        "url": "https://astronomia.unam.mx/sede-ensenada/",
        "researchers": {
         "people": [
          {
           "name": "Michael Gerard Richer",
-          "role": "Trưởng đơn vị học thuật Ensenada; nghiên cứu viên",
+          "role": "Trưởng đơn vị học thuật Ensenada; NCV",
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
           "name": "David Salomé Hiriart García",
-          "role": "Trưởng đài quan sát OAN-SPM; nghiên cứu viên",
+          "role": "Trưởng đài quan sát OAN-SPM; NCV",
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Aida Kirichenko",
+          "role": "Đại diện địa phương Posgrado en Astrofísica (Ensenada); NCV",
+          "url": "https://astronomia.unam.mx/posgrado-astrofisica-cu/"
+         },
+         {
           "name": "Aida Hortensia Nava Bencheikh",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Artem Aguichine",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -428,7 +1156,12 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
-          "name": "Jesús Hernández Alarcón",
+          "name": "Jesús Omar Hernández Alarcón",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Joel Humberto Castro Chacón",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -443,6 +1176,11 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Karina Carolina Maucó Coronado",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "Laurence Sabin",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
@@ -453,7 +1191,22 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Lucia Adame Villanueva",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Luis Alberto Aguilar Chiu",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "Maria de los Angeles Pérez Villegas",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "María Teresa García Díaz",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
          },
@@ -468,6 +1221,16 @@
           "url": "https://astronomia.unam.mx/directorio/"
          },
          {
+          "name": "Noemie Anne Beatrice Globus",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Raúl Michel Murillo",
+          "role": "Nghiên cứu viên",
+          "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
           "name": "Roberto Vázquez Meza",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
@@ -476,11 +1239,1442 @@
           "name": "Sebastián Francisco Sánchez Sánchez",
           "role": "Nghiên cứu viên",
           "url": "https://astronomia.unam.mx/directorio/"
+         },
+         {
+          "name": "Francisco Fermín Murillo Bracamontes",
+          "role": "Trưởng bộ môn Thiết bị thiên văn (OAN-SPM); TN",
+          "url": "https://astronomia.unam.mx/directorio/"
          }
         ],
         "external": [],
         "sources": [
          "https://astronomia.unam.mx/directorio/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guadalajara",
+   "city": "Guadalajara",
+   "coordinates": [
+    -103.35,
+    20.67
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Guadalajara – Instituto de Astronomía y Meteorología (IAM)",
+     "type": "university",
+     "research": "Tinh vân hành tinh, thiên văn hồng ngoại, sao khối lượng lớn, cụm sao, thiên văn ngoài thiên hà và môi trường liên sao.",
+     "url": "https://iam.cucei.udg.mx/",
+     "coverage": "full",
+     "structure": "Viện Thiên văn và Khí tượng thuộc Trung tâm Khoa học Chính xác và Kỹ thuật (CUCEI), Đại học Guadalajara.",
+     "structureUrl": "https://iam.cucei.udg.mx/",
+     "scopeNote": "Đủ 8 nhà nghiên cứu nhóm Thiên văn / Vật lý thiên văn theo cổng thông tin IAM-UdeG (12/2026); không tính nhóm khí tượng và chưa gồm sinh viên.",
+     "units": [
+      {
+       "name": "Grupo de Astronomía y Astrofísica",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAM – CUCEI, UdeG",
+       "topics": "Tinh vân hành tinh, thiên văn hồng ngoại, sao khối lượng lớn, thiên hà.",
+       "url": "https://iam.cucei.udg.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Nigoche Netro",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Durruty Jesús de Alba Martínez",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Gerardo Ramos Larios",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Jaime Francisco Almaguer Medina",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Luis José Herminio Corral Escobedo",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Ramón Alejandro Márquez Lugo",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Simon Nicholas Kemp",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         },
+         {
+          "name": "Silvana Guadalupe Navarro Jiménez",
+          "role": "Nghiên cứu viên",
+          "url": "https://iam.cucei.udg.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iam.cucei.udg.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guanajuato",
+   "city": "Guanajuato",
+   "coordinates": [
+    -101.26,
+    21.02
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Guanajuato – Departamento de Astronomía (DAUG)",
+     "type": "university",
+     "research": "Thiên văn ngoài thiên hà, cụm và siêu cụm thiên hà, cấu trúc quy mô lớn của vũ trụ, AGN, vật lý thiên văn sao và đĩa bồi tụ.",
+     "url": "https://www.astro.ugto.mx/",
+     "coverage": "full",
+     "structure": "Khoa Thiên văn học tại cơ sở Guanajuato; đào tạo Thạc sĩ và Tiến sĩ Vật lý thiên văn, đồng thời kết nối với dự án LSST/Vera C. Rubin và DESI.",
+     "structureUrl": "https://www.astro.ugto.mx/",
+     "scopeNote": "Đủ danh sách 8 giáo sư/nghiên cứu viên chính thức, 1 posdoc (từ 01/2026) và 16 NCS tiến sĩ (tổng 25 người) theo trang DAUG và mục Posgrado (12/2026); chưa gồm học viên thạc sĩ.",
+     "units": [
+      {
+       "name": "Departamento de Astronomía (Investigadores)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Universidad de Guanajuato",
+       "topics": "Thiên văn ngoài thiên hà, cụm thiên hà, AGN, vật lý sao.",
+       "url": "https://www.astro.ugto.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Heinz Andernach",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "Héctor Bravo Alfaro",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "César A. Caretta",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "Roger Coziol",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "Dennis Jack",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "Solai Jeyakumar",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "Erick Nagel Vega",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         },
+         {
+          "name": "Carlos A. Rodríguez-Rico",
+          "role": "Giáo sư",
+          "url": "https://www.astro.ugto.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.ugto.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Post-Docs y Estudiantes de Doctorado",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DAUG, UG",
+       "topics": "Thiên văn ngoài thiên hà, AGN, cụm thiên hà, tiến hóa sao.",
+       "url": "https://www.astro.ugto.mx/index.php/posgrado",
+       "researchers": {
+        "people": [
+         {
+          "name": "Karla Alejandra Cutiva Álvarez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Abdías Morales Vargas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Aitor Carlos Robleto Orús",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Carlos Jared Figueroa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Edwin Andrés Quintero Salazar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Faiber Danilo Rosas Portilla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Fernando Jesús Romero Cruz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Harold Edinson Viveros Delgado",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Iris del Carmen Santiago Bautista",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Jairo Alberto Mendoza Vargas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Johan Manuel Zúñiga Collazos",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Lauren Melissa Flor Torres",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Martha Margarita López Gutiérrez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Missael Alejandro Hernández Huerta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Raquel Nohemy Mejía Espinoza",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Sebastián Camilo Morales Gutiérrez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         },
+         {
+          "name": "Yoganarasimhan Venkatapathy",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.astro.ugto.mx/index.php/posgrado"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.astro.ugto.mx/index.php/posgrado"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": "hermosillo",
+   "city": "Hermosillo",
+   "coordinates": [
+    -110.97,
+    29.07
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Sonora (UNISON) – DIFUS (Astronomía & Física Teórica)",
+     "type": "university",
+     "research": "Vật lý thiên văn ngoài thiên hà, động lực học và tương tác thiên hà, vật lý sao, mô hình hóa thiên văn và vật lý lý thuyết/năng lượng cao.",
+     "url": "https://difus.unison.mx/",
+     "coverage": "full",
+     "structure": "Academia de Astronomía thuộc DIFUS và nhóm Academia de Física Teórica liên quan tại Đại học Sonora.",
+     "structureUrl": "https://difus.unison.mx/",
+     "scopeNote": "Đủ 6 thành viên Academia de Astronomía và 5 giáo sư hiện đang công tác tại Academia de Física Teórica (tổng 11 người) (12/2026); đã chuyển María Elena Tejeda Yeomans sang Universidad de Colima (nơi bà công tác từ 2018).",
+     "units": [
+      {
+       "name": "Academia de Astronomía",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DIFUS – UNISON",
+       "topics": "Thiên hà tương tác, vật lý thiên văn ngoài thiên hà, mô hình hóa vật lý thiên văn.",
+       "url": "https://difus.unison.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Brenda Olivia Pérez Rendón",
+          "role": "Trưởng nhóm (Presidente de la Academia); GS",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "Sergio Barraza Félix",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "Lorenzo Olguín Ruiz",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "Julio Saucedo Morales",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "María Eugenia Contreras Martínez",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Anton Lipovka",
+          "role": "Thành viên liên kết",
+          "url": "https://difus.unison.mx/"
+         }
+        ],
+        "sources": [
+         "https://difus.unison.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Academia de Física Teórica (mảng liên quan)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Departamento de Física – UNISON",
+       "topics": "Vật lý lý thuyết, tương tác cơ bản, hạt năng lượng cao và vũ trụ học.",
+       "url": "https://difus.unison.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rodrigo Arturo Rosas Burgos",
+          "role": "Trưởng nhóm (Presidente de la Academia); GS",
+          "url": "https://difus.unison.mx/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Adalberto Corella Madueño",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "Arnulfo Castellanos Moreno",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "Carlos Antonio Calcáneo Roldán",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         },
+         {
+          "name": "Ezequiel Rodríguez Jáuregui",
+          "role": "Giáo sư",
+          "url": "https://difus.unison.mx/"
+         }
+        ],
+        "sources": [
+         "https://difus.unison.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leon",
+   "city": "León",
+   "coordinates": [
+    -101.68,
+    21.12
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Guanajuato – División de Ciencias e Ingenierías, Campus León (Cosmología y Gravitación)",
+     "type": "university",
+     "research": "Vũ trụ học lý thuyết và quan sát, vật chất tối, năng lượng tối, hấp dẫn biến đổi, hấp dẫn lượng tử, lý thuyết dây, vật lý hạt năng lượng cao; đồng sáng lập LSST-MX và tham gia DESI.",
+     "url": "https://www.ugto.mx/campusleon/dci",
+     "coverage": "partial",
+     "structure": "Khoa Vật lý (División de Ciencias e Ingenierías, cơ sở León), Đại học Guanajuato.",
+     "structureUrl": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica",
+     "scopeNote": "Đã mở rộng ghi nhận 18 giáo sư/nghiên cứu viên mảng vũ trụ học, hấp dẫn, lý thuyết dây và vật lý năng lượng cao của Khoa Vật lý DCI Campus León (12/2026); chưa gồm posdoc và sinh viên.",
+     "units": [
+      {
+       "name": "Grupo de Cosmología, Gravitación y Altas Energías",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "DCI Campus León, UG",
+       "topics": "Vũ trụ học, vật chất tối, năng lượng tối, hấp dẫn lượng tử, lý thuyết dây, DESI, LSST.",
+       "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Socorro García Díaz",
+          "role": "Trưởng khoa Vật lý; GS",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Octavio José Obregón Díaz",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Alberto Díez Tejedor",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Alma Xóchitl González Morales",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Argelia Bernal Bautista",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Carlos Alberto Vaquera Araujo",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Carlos Herman Wiechers Medina",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "David Delepine",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Georfrey Humberto Israel Maury Cuna",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Gustavo Niz Quevedo",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Juan Barranco Monarca",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Juan Samuel Sebastián Durán Gómez",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Lorena Berenice Velázquez Ibarra",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Luis Arturo Ureña López",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Mauro Napsuciale Mendivil",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Nana Geraldine Cabo Bizet",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Óscar Gerardo Loaiza Brito",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         },
+         {
+          "name": "Oscar Miguel Sabido Moreno",
+          "role": "Giáo sư",
+          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -1,
+    0
+   ]
+  },
+  {
+   "id": "monterrey",
+   "city": "Monterrey",
+   "coordinates": [
+    -100.32,
+    25.69
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de Nuevo León (UANL) – FCFM (Cuerpo Académico de Astrofísica)",
+     "type": "university",
+     "research": "Vật lý thiên văn hành tinh, thiết bị thiên văn và quan sát tại Đài quan sát Thiên văn Đại học (Iturbide, Nuevo León).",
+     "url": "https://www.fcfm.uanl.mx/",
+     "coverage": "full",
+     "structure": "Nhóm nghiên cứu cấp cao UANL-CA-348 (Astrofísica) thuộc Khoa Toán–Lý (FCFM), Đại học Tự trị Nuevo León.",
+     "structureUrl": "https://www.fcfm.uanl.mx/",
+     "scopeNote": "Đủ 7 giáo sư/nghiên cứu viên của UANL-CA-348 và 1 giáo sư sáng lập Observatorio Astronómico Universitario (tổng 8 người) (12/2026).",
+     "units": [
+      {
+       "name": "Cuerpo Académico de Astrofísica (UANL-CA-348)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FCFM-UANL",
+       "topics": "Vật lý thiên văn hành tinh, thiết bị thiên văn, quan sát thiên văn.",
+       "url": "https://www.fcfm.uanl.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Enrique Pérez León",
+          "role": "Trưởng nhóm (UANL-CA-348); GS",
+          "url": "https://www.fcfm.uanl.mx/"
+         },
+         {
+          "name": "Andrés Alberto Avilés Alvarado",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.uanl.mx/"
+         },
+         {
+          "name": "Carlos Esteban Chávez Pech",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.uanl.mx/"
+         },
+         {
+          "name": "Esmeralda Romero Hernández",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.uanl.mx/"
+         },
+         {
+          "name": "Flor Araceli García Castillo",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.uanl.mx/"
+         },
+         {
+          "name": "Francisco Javier Tamayo Amaya",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.uanl.mx/"
+         },
+         {
+          "name": "Sandra Angélica Ayala Gómez",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.uanl.mx/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Eduardo Gerardo Pérez Tijerina",
+          "role": "GS sáng lập/thúc đẩy Observatorio Astronómico Universitario; GS",
+          "url": "https://www.fcfm.uanl.mx/"
+         }
+        ],
+        "sources": [
+         "https://www.fcfm.uanl.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "morelia",
+   "city": "Morelia",
+   "coordinates": [
+    -101.19,
+    19.7
+   ],
+   "institutions": [
+    {
+     "name": "UNAM – Instituto de Radioastronomía y Astrofísica (IRyA)",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến và dưới milimet, hình thành sao, đĩa tiền hành tinh, môi trường liên sao, từ thủy động lực học, sao tiến hóa, thiên hà và năng lượng cao.",
+     "url": "https://www.irya.unam.mx/web/en/researchers.html",
+     "coverage": "full",
+     "structure": "Viện Nghiên cứu Thiên văn Vô tuyến và Vật lý Thiên văn độc lập thuộc UNAM tại cơ sở Morelia (Michoacán).",
+     "structureUrl": "https://www.irya.unam.mx/web/en/researchers.html",
+     "scopeNote": "Đủ danh sách 27 nghiên cứu viên chính thức và emérito, 12 posdoc, 25 NCS tiến sĩ và 6 cán bộ kỹ thuật học thuật (tổng 70 người) theo các danh bạ chính thức của IRyA (12/2026); chưa gồm học viên thạc sĩ.",
+     "units": [
+      {
+       "name": "Research Staff (Investigadores)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRyA-UNAM",
+       "topics": "Thiên văn vô tuyến, hình thành sao, môi trường liên sao, tiến hóa sao, thiên hà, năng lượng cao.",
+       "url": "https://www.irya.unam.mx/web/en/researchers.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luis Felipe Rodríguez Jorge",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Estela Susana Lizano Soberón",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Sarah Jane Arthur",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Javier Ballesteros Paredes",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Gustavo Ramón Bruzual Alfonzo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Carlos Carrasco González",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Bernardo Cervantes Sodi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Vladimir Escalante Ramírez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Jacopo Fritz",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Roberto Galván Madrid",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Adriana Gazol Patiño",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Ramandeep Gill",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Gilberto Carlos Gómez Reyes",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Ricardo Francisco González Domínguez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Rosa Amelia González López-Lira",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Omaira González Martín",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "William John Henney",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Eric Faustino Jiménez Andrade",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Stan Kurtz",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Laurent Loinard",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Antonio Moreno Corral",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Aina Palau Puigvert",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Alice Pasetto",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Sundar Srinivasan",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Jesús Alberto Toalá",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Enrique Cristián Vázquez-Semadeni",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         },
+         {
+          "name": "Luis Alberto Zapata González",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irya.unam.mx/web/en/researchers.html",
+         "https://www.irya.unam.mx/web/es/investigadores.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Postdocs (Posdoctorados)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRyA-UNAM",
+       "topics": "Thiên văn ngoài thiên hà, môi trường liên sao, hình thành sao, hóa học thiên văn, năng lượng cao.",
+       "url": "https://www.irya.unam.mx/web/index.php/people/postdocs",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alfonso Trejo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Asuka Kuwata",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Donaji Esparza-Arredondo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Erik Aquino-Ortiz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Estrella Guzmán Ccolque",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Javier García-Vázquez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Jesús Miguel Jáquez-Domínguez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Juan Manuel Islas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Katerina Klos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Omar Sergio Rojas-García",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Pedro Rubén Rivera-Ortiz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         },
+         {
+          "name": "Raúl Felipe Maldonado-Sánchez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.irya.unam.mx/web/index.php/people/postdocs"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irya.unam.mx/web/index.php/people/postdocs"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Doctoral Students (Estudiantes de doctorado)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRyA-UNAM",
+       "topics": "Vật lý thiên văn vô tuyến, hình thành sao, môi trường liên sao, thiên hà.",
+       "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adriana Gallardo Acevedo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Alejandro Guzmán-Ortega",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Blanca Mariana Rivas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Brissa Gómez Miller",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Cesar David Aguirre Gutiérrez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Diego Alejandro Vasquez Torres",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Elizandro Huipe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Esmeralda Drouaillet",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Esteban Alejandro Orozco Sánchez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Javiera Carolina Salinas Cornejo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Jetzael Cuazosón Gómez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Johanan Ramírez de Arellano López",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Juan Fernando Rivera Pérez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Karla Alejandra Gutiérrez Dávila",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Karol Angélica Chim Ramírez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Mariana Juárez Gama",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Mauricio González Servín",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Miguel Ángel Vega",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Omar Vilchis",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Ricardo Hernández Garnica",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Roberto Reyes Cabañas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Rubén Patricio Guerrero-Gamboa",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Rudy Alberto Rivera-Soto",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Shubham Tushar Chury",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         },
+         {
+          "name": "Valeria Quintero Ortega",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irya.unam.mx/web/index.php/people/doctoral-students"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Técnicos académicos",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IRyA-UNAM",
+       "topics": "Hạ tầng tính toán thiên văn, cụm máy chủ, phần mềm khoa học và truyền thông khoa học.",
+       "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alfonso Ginori González",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+         },
+         {
+          "name": "Daniel Jacobo Díaz González",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+         },
+         {
+          "name": "Gilberto Zavala Pérez",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+         },
+         {
+          "name": "Leonardo Arroyo Lira",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+         },
+         {
+          "name": "Miguel Espejel Cruz",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+         },
+         {
+          "name": "René Alberto Ortega Minakata",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.irya.unam.mx/web/index.php/people/tecnicos-academicos"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidad Michoacana de San Nicolás de Hidalgo (UMSNH) – Instituto de Física y Matemáticas (IFM)",
+     "type": "university",
+     "research": "Tương đối tính số, vật lý lỗ đen, vật chất tối, hấp dẫn lượng tử, vũ trụ học, lý thuyết trường và tia vũ trụ (liên kết Auger/HAWC).",
+     "url": "https://www.ifm.umich.mx/",
+     "coverage": "partial",
+     "structure": "Các hướng nghiên cứu Física Estadística, Gravitación y Sistemas Complejos và Física Computacional thuộc Viện Vật lý và Toán học (IFM-UMSNH) tại Morelia.",
+     "structureUrl": "https://www.ifm.umich.mx/",
+     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu chủ chốt mảng hấp dẫn, tương đối tính số và vật lý tính toán/vũ trụ học tại IFM-UMSNH (12/2026); chưa gồm posdoc và NCS.",
+     "units": [
+      {
+       "name": "Gravitación, Relatividad Numérica y Astrofísica",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFM-UMSNH",
+       "topics": "Tương đối tính số, lỗ đen, vật chất tối, vũ trụ học và lý thuyết trường.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alfredo Raya Montaño",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Francisco Shidartha Guzmán Murillo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "José Antonio González Cervera",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Luca Tessieri",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Olivier Charles Albert Sarbach",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Thomas Zannias",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Ulises Nucamendi Gómez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Umberto Cotti Gollini",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifm.umich.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ocoyoacac",
+   "city": "Ocoyoacac",
+   "coordinates": [
+    -99.46,
+    19.27
+   ],
+   "institutions": [
+    {
+     "name": "Instituto Nacional de Investigaciones Nucleares (ININ)",
+     "type": "institute",
+     "research": "Vũ trụ học lý thuyết và quan sát, mô hình hấp dẫn thay thế, vật chất tối và năng lượng tối qua khảo sát thiên hà DESI.",
+     "url": "https://www.gob.mx/inin",
+     "coverage": "partial",
+     "structure": "Nghiên cứu vũ trụ học và hấp dẫn gắn với dự án quốc tế DESI tại trung tâm nghiên cứu hạt nhân liên bang ININ (Ocoyoacac, Bang México).",
+     "structureUrl": "https://www.gob.mx/inin",
+     "scopeNote": "Đã ghi nhận 1 nhà nghiên cứu chủ chốt tiên phong cho sự tham gia của Mexico trong hợp tác quốc tế DESI (12/2026).",
+     "units": [
+      {
+       "name": "Vũ trụ học & DESI",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ININ",
+       "topics": "Hấp dẫn biến đổi, năng lượng tối, vật chất tối, DESI.",
+       "url": "https://www.gob.mx/inin",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jorge Luis Cervantes Cota",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.gob.mx/inin"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gob.mx/inin"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -2,
+    0
+   ]
+  },
+  {
+   "id": "pachuca",
+   "city": "Pachuca",
+   "coordinates": [
+    -98.76,
+    20.1
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma del Estado de Hidalgo (UAEH) – ICBI (Gravitación y HAWC)",
+     "type": "university",
+     "research": "Hấp dẫn và vật lý toán (UAEH-CA-108), lỗ đen, tia gamma và phát hiện gián tiếp vật chất tối (WIMPs) qua đài quan sát HAWC.",
+     "url": "https://www.uaeh.edu.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm nghiên cứu UAEH-CA-108 (Gravitación y Física Matemática) thuộc Viện Khoa học Cơ bản và Kỹ thuật (ICBI), UAEH tại Pachuca.",
+     "structureUrl": "https://www.uaeh.edu.mx/",
+     "scopeNote": "Đã ghi nhận 5 giáo sư/nhà nghiên cứu mảng hấp dẫn, vật lý thiên văn và HAWC tại UAEH (12/2026).",
+     "units": [
+      {
+       "name": "UAEH-CA-108: Gravitación, Física Matemática y HAWC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICBI-UAEH",
+       "topics": "Hấp dẫn, lỗ đen, tia gamma, vật chất tối (HAWC).",
+       "url": "https://www.uaeh.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Luis Alberto López Suárez",
+          "role": "Giáo sư",
+          "url": "https://www.uaeh.edu.mx/"
+         },
+         {
+          "name": "Omar Pedraza Ortega",
+          "role": "Giáo sư",
+          "url": "https://www.uaeh.edu.mx/"
+         },
+         {
+          "name": "Pedro Amado Miranda Romagnoli",
+          "role": "Giáo sư",
+          "url": "https://www.uaeh.edu.mx/"
+         },
+         {
+          "name": "Victoria Elizabeth Cerón Ángeles",
+          "role": "Giáo sư",
+          "url": "https://www.uaeh.edu.mx/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Silvia Patricia Ambrocio Cruz",
+          "role": "Escuela Superior de Tlahuelilpan (vật lý thiên văn / lỗ đen); GS",
+          "url": "https://www.uaeh.edu.mx/"
+         }
+        ],
+        "sources": [
+         "https://www.uaeh.edu.mx/",
+         "https://hawc-observatory.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidad Politécnica de Pachuca (UPP) – Grupo HAWC",
+     "type": "university",
+     "research": "Hợp tác phát triển kỹ thuật và phân tích dữ liệu tia vũ trụ năng lượng siêu cao trong dự án quốc tế HAWC.",
+     "url": "https://www.upp.edu.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm giảng viên/nhà nghiên cứu tham gia mạng lưới hợp tác HAWC tại UPP (Hidalgo).",
+     "structureUrl": "https://www.upp.edu.mx/",
+     "scopeNote": "Đã ghi nhận 2 giáo sư/nhà nghiên cứu đại diện UPP trong hợp tác HAWC (12/2026).",
+     "units": [
+      {
+       "name": "Colaboración HAWC (UPP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UPP",
+       "topics": "Tia vũ trụ năng lượng siêu cao, HAWC.",
+       "url": "https://www.upp.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eucario Gonzalo Pérez Pérez",
+          "role": "Giáo sư",
+          "url": "https://www.upp.edu.mx/"
+         },
+         {
+          "name": "Gilgamesh Luis Raya",
+          "role": "Giáo sư",
+          "url": "https://www.upp.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.upp.edu.mx/",
+         "https://hawc-observatory.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "puebla",
+   "city": "Puebla",
+   "coordinates": [
+    -98.21,
+    19.04
+   ],
+   "institutions": [
+    {
+     "name": "Benemérita Universidad Autónoma de Puebla (BUAP) – FCFM & IFUAP",
+     "type": "university",
+     "research": "Vật lý thiên văn hạt, tia gamma năng lượng cực cao (HAWC), tia vũ trụ (Pierre Auger), lý thuyết trường, hấp dẫn và vũ trụ học lý thuyết.",
+     "url": "https://www.fcfm.buap.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm Vật lý thiên văn hạt thuộc Khoa Toán–Lý (FCFM) và nhóm nghiên cứu trọng điểm Teoría de Campos, Gravitación y Cosmología (BUAP-CA-345) thuộc Viện Vật lý IFUAP.",
+     "structureUrl": "https://www.ifuap.buap.mx/",
+     "scopeNote": "Đã tổng hợp 11 giáo sư/nhà nghiên cứu (7 thuộc FCFM mảng HAWC/Pierre Auger và 4 thuộc IFUAP mảng hấp dẫn, lý thuyết trường và vũ trụ học) (12/2026); chưa gồm sinh viên và posdoc.",
+     "units": [
+      {
+       "name": "FCFM – Nhóm Vật lý thiên văn hạt (HAWC & Pierre Auger)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "FCFM-BUAP",
+       "topics": "Tia gamma, tia vũ trụ năng lượng cao, HAWC, Pierre Auger.",
+       "url": "https://www.fcfm.buap.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arturo Fernández Téllez",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         },
+         {
+          "name": "Cupatitzio Ramírez Romero",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         },
+         {
+          "name": "Eduardo Moreno Barbosa",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         },
+         {
+          "name": "Enrique Varela Carlos",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         },
+         {
+          "name": "Humberto Salazar Ibargüen",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         },
+         {
+          "name": "Mario Rodríguez Cahuantzi",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         },
+         {
+          "name": "Oscar Mario Martínez Bravo",
+          "role": "Giáo sư",
+          "url": "https://www.fcfm.buap.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fcfm.buap.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "IFUAP – Teoría de Campos, Gravitación y Cosmología (BUAP-CA-345)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFUAP-BUAP",
+       "topics": "Hấp dẫn, vũ trụ học, năng lượng tối, chiều phụ, lý thuyết trường và tương đối tính rộng.",
+       "url": "https://www.ifuap.buap.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roberto Cartas Fuentevilla",
+          "role": "Trưởng nhóm (BUAP-CA-345); NCV",
+          "url": "https://www.ifuap.buap.mx/"
+         },
+         {
+          "name": "Alberto Escalante Hernández",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifuap.buap.mx/"
+         },
+         {
+          "name": "Alfredo Herrera Aguilar",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifuap.buap.mx/"
+         },
+         {
+          "name": "Gerardo Francisco Torres del Castillo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifuap.buap.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifuap.buap.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    4,
+    0
+   ]
+  },
+  {
+   "id": "slp",
+   "city": "San Luis Potosí",
+   "coordinates": [
+    -100.98,
+    22.16
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de San Luis Potosí (UASLP) – Khoa học dữ liệu Thiên văn (LSST/Roman)",
+     "type": "university",
+     "research": "Phân tích dữ liệu thiên văn quy mô lớn, chuỗi thời gian đường cong ánh sáng, thấu kính hấp dẫn và vật chất tối (hợp tác Vera C. Rubin Observatory và Nancy Grace Roman Space Telescope).",
+     "url": "https://www.uaslp.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm liên ngành tại Khoa Kỹ thuật / CIEP phối hợp với IA-UNAM trong mạng lưới LSST-MX.",
+     "structureUrl": "https://www.uaslp.mx/",
+     "scopeNote": "Đã ghi nhận 1 giáo sư chủ nhiệm hợp tác Vera C. Rubin và Roman Space Telescope tại UASLP (12/2026); không bao gồm các bộ môn kỹ thuật khác.",
+     "units": [
+      {
+       "name": "Astroinformática (Rubin / Roman)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Facultad de Ingeniería / CIEP – UASLP",
+       "topics": "Thấu kính hấp dẫn, vật chất tối, trí tuệ nhân tạo cho thiên văn học, LSST, Roman.",
+       "url": "https://www.uaslp.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Carlos Cuevas Tello",
+          "role": "Trưởng nhóm hợp tác Vera C. Rubin / Roman tại UASLP; GS",
+          "url": "https://www.uaslp.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uaslp.mx/",
+         "https://lsstmx.org/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -502,15 +2696,15 @@
     {
      "name": "Instituto Nacional de Astrofísica, Óptica y Electrónica (INAOE) – Coordinación de Astrofísica",
      "type": "institute",
-     "research": "Vật lý thiên văn sao và thiên hà, nhân thiên hà hoạt động (AGN), vũ trụ học milimet và tia gamma; đồng vận hành kính thiên văn vô tuyến milimet đơn lớn nhất thế giới LMT/GTM và đài quan sát HAWC.",
+     "research": "Vật lý thiên văn sao và thiên hà, nhân thiên hà hoạt động (AGN), vũ trụ học milimet và tia gamma; đồng vận hành kính thiên văn vô tuyến milimet LMT/GTM, đài quan sát HAWC và Đài quan sát Vật lý thiên văn Guillermo Haro (OAGH, Cananea).",
      "url": "https://astro.inaoep.mx/",
-     "coverage": "full",
-     "structure": "Ban Vật lý thiên văn thuộc viện nghiên cứu công lập liên bang INAOE tại Tonantzintla, Puebla; điều phối bởi José Ramón Valdés.",
+     "coverage": "partial",
+     "structure": "Ban Vật lý thiên văn thuộc viện nghiên cứu công lập liên bang INAOE tại Tonantzintla (Puebla), kèm cơ sở OAGH tại Cananea (Sonora).",
      "structureUrl": "https://astro.inaoep.mx/",
-     "scopeNote": "Đủ danh sách 43 nhà nghiên cứu chính thức của Coordinación de Astrofísica theo danh bạ INAOE (12/2026); chưa gồm postdoc và NCS.",
+     "scopeNote": "Đủ 43 nhà nghiên cứu chính thức, 9 posdoc, 6 kỹ thuật viên nghiên cứu tại Tonantzintla, 14 nhân sự Delegación Cananea (OAGH) và 13 NCS tiến sĩ tiêu biểu (tổng 85 người) theo danh bạ INAOE (12/2026); danh sách NCS tiến sĩ chỉ là một phần các khóa gần đây.",
      "units": [
       {
-       "name": "Coordinación de Astrofísica",
+       "name": "Coordinación de Astrofísica (Investigadores)",
        "kind": "Nhóm nghiên cứu",
        "parent": "INAOE",
        "topics": "Vật lý thiên văn sao, thiên hà, AGN, vũ trụ học milimet (LMT/GTM) và tia gamma (HAWC).",
@@ -519,7 +2713,7 @@
         "people": [
          {
           "name": "José Ramón Valdés",
-          "role": "Điều phối viên (trưởng ban); nghiên cứu viên",
+          "role": "Điều phối viên (trưởng ban); NCV",
           "url": "https://astro.inaoep.mx/"
          },
          {
@@ -740,6 +2934,285 @@
         "note": "",
         "checked": "2026-12-19"
        }
+      },
+      {
+       "name": "Postdoctorados",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAOE",
+       "topics": "Tiến hóa sao, thiên hà ngoài, AGN, vũ trụ học, thiết bị thiên văn và tia vũ trụ.",
+       "url": "https://astro.inaoep.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ana Luisa González Morán",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Dan Josué Deras Badillo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Emmanuel Ríos López",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Ismael Martínez Ramos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Jonatan Michimani García",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Mario Alberto Yépez Rivera",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Miriam Eugenia Gudiño Yáñez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Tania Mayte Buendía Ríos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Tomás Capistrán Rojas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://astro.inaoep.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.inaoep.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Estudiantes de Doctorado (một phần)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAOE",
+       "topics": "Gom cụm thiên hà, hình thành sao, từ trường đám mây phân tử, thiết bị milimet, AGN tia X.",
+       "url": "https://astro.inaoep.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Edgar Peralta",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Edmundo Aguilar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Gisela Domínguez Guzmán",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Jael Nora Rojas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "José M. Olmedo Aguilar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Joshua E. Lara Sabala",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Luis Andrés Hernández Cruz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Luis F. Tapia Schiavon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Luisa Cardona Torres",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Mauricio Elías Chávez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Mauricio Portilla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Juan S. Palacios Fonseca",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Pedro A. Ovando Ramírez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://astro.inaoep.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.inaoep.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Técnicos en Investigación (Tonantzintla)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAOE",
+       "topics": "Kính Schmidt Tonantzintla, thiết bị hồng ngoại/milimet và năng lượng cao.",
+       "url": "https://astro.inaoep.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Agustín Márquez Limón",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Guillermo Cerdan Hernández",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Gustavo Amílcar Escobedo López",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Jesús Contreras Rodríguez",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Jorge Reyes Meléndez",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Noemi Sánchez Medel",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.inaoep.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Delegación Cananea (OAGH)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "INAOE",
+       "topics": "Vận hành và bảo trì Đài quan sát Vật lý thiên văn Guillermo Haro (2,1 m).",
+       "url": "https://astro.inaoep.mx/",
+       "location": "Cananea, Sonora",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergio Noriega Nieblas",
+          "role": "Phụ trách cơ sở Cananea; kỹ sư trưởng",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Alma Rossío Corella Morales",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Carlos Gilberto Valenzuela Holguín",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Francisco Javier Bermúdez Ozuna",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Gerardo Miramón Mendoza",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Javier Martínez Carranza",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Jesús Antonio García Verdugo",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "José Rafael Villa Contreras",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Juan Gabriel Tánori Madrid",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Luis Ashley Félix Gudiño",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Luis Fernando Villalobos Lomelí",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Mario Francisco Newman Villa",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Noé Francisco Madero Corrales",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         },
+         {
+          "name": "Raúl González Holguín",
+          "role": "Trưởng nhóm nghiên cứu",
+          "url": "https://astro.inaoep.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.inaoep.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
       }
      ],
      "networks": [],
@@ -747,564 +3220,219 @@
     }
    ],
    "offset": [
-    -14,
-    10
+    -4,
+    0
    ]
   },
   {
-   "id": "puebla",
-   "city": "Puebla",
+   "id": "tuxtla",
+   "city": "Tuxtla Gutiérrez",
    "coordinates": [
-    -98.21,
-    19.04
+    -93.12,
+    16.75
    ],
    "institutions": [
     {
-     "name": "Benemérita Universidad Autónoma de Puebla (BUAP) – Facultad de Ciencias Físico Matemáticas",
+     "name": "Universidad Autónoma de Chiapas (UNACH) – FCFM & MCTP",
      "type": "university",
-     "research": "Vật lý thiên văn hạt, tia gamma năng lượng cực cao (đài quan sát HAWC) và tia vũ trụ (đài quan sát Pierre Auger).",
-     "url": "https://www.fcfm.buap.mx/",
+     "research": "Vật lý lý thuyết, hấp dẫn, vũ trụ học, nhiễu loạn vũ trụ, vật chất tối, vật lý thiên văn năng lượng cao, tia gamma (HAWC) và sao đặc.",
+     "url": "https://www.unach.mx/",
      "coverage": "partial",
-     "structure": "Các nhóm nghiên cứu về vật lý hạt cơ bản và vật lý thiên văn hạt thuộc Khoa Toán–Lý (FCFM), Đại học Tự trị Puebla.",
-     "structureUrl": "https://www.fcfm.buap.mx/",
-     "scopeNote": "Đã ghi nhận 6 giáo sư và nhà nghiên cứu chủ chốt tham gia dự án HAWC và Pierre Auger tại FCFM-BUAP (12/2026).",
+     "structure": "Các nhóm nghiên cứu về Vật lý lý thuyết/Hấp dẫn và Vật lý thiên văn/Năng lượng cao tại FCFM-UNACH phối hợp chặt chẽ với Centro Mesoamericano de Física Teórica (MCTP, trụ sở liên kết ICTP).",
+     "structureUrl": "https://mctp.mx/",
+     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu (7 thuộc FCFM-UNACH và 1 liên kết MCTP) (12/2026); chưa gồm học viên cao học và posdoc.",
      "units": [
       {
-       "name": "Nhóm Vật lý thiên văn hạt (HAWC & Pierre Auger)",
+       "name": "FCFM & MCTP – Gravitación, Cosmología y Astrofísica",
        "kind": "Nhóm nghiên cứu",
-       "parent": "FCFM-BUAP",
-       "topics": "Tia gamma, tia vũ trụ năng lượng cao, HAWC, Pierre Auger.",
-       "url": "https://www.fcfm.buap.mx/",
+       "parent": "UNACH / MCTP",
+       "topics": "Hấp dẫn, vũ trụ học, vật chất tối, tia gamma (HAWC), sao đặc.",
+       "url": "https://mctp.mx/",
        "researchers": {
         "people": [
          {
-          "name": "Arturo Fernández Téllez",
+          "name": "César Álvarez Ochoa",
           "role": "Giáo sư",
-          "url": "https://www.fcfm.buap.mx/"
+          "url": "https://mctp.mx/"
          },
          {
-          "name": "Cupatitzio Ramírez Romero",
+          "name": "Filiberto Hueyotl Zahuantitla",
           "role": "Giáo sư",
-          "url": "https://www.fcfm.buap.mx/"
+          "url": "https://mctp.mx/"
          },
          {
-          "name": "Enrique Varela Carlos",
+          "name": "Oscar Vázquez Rodríguez",
           "role": "Giáo sư",
-          "url": "https://www.fcfm.buap.mx/"
+          "url": "https://mctp.mx/"
          },
          {
-          "name": "Humberto Salazar Ibargüen",
+          "name": "Pavel Castro Villarreal",
           "role": "Giáo sư",
-          "url": "https://www.fcfm.buap.mx/"
+          "url": "https://mctp.mx/"
          },
          {
-          "name": "Mario Rodríguez Cahuantzi",
+          "name": "Roberto Arceo Reyes",
           "role": "Giáo sư",
-          "url": "https://www.fcfm.buap.mx/"
+          "url": "https://mctp.mx/"
          },
          {
-          "name": "Oscar Mario Martínez Bravo",
+          "name": "Sendic Estrada Jiménez",
           "role": "Giáo sư",
-          "url": "https://www.fcfm.buap.mx/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.fcfm.buap.mx/"
-        ],
-        "note": "",
-        "checked": "2026-12-19"
-       }
-      }
-     ],
-     "networks": []
-    }
-   ],
-   "offset": [
-    14,
-    -10
-   ]
-  },
-  {
-   "id": "morelia",
-   "city": "Morelia",
-   "coordinates": [
-    -101.19,
-    19.7
-   ],
-   "institutions": [
-    {
-     "name": "UNAM – Instituto de Radioastronomía y Astrofísica (IRyA)",
-     "type": "institute",
-     "research": "Thiên văn vô tuyến và dưới milimet, hình thành sao, đĩa tiền hành tinh, môi trường liên sao, từ thủy động lực học, sao tiến hóa, thiên hà và năng lượng cao.",
-     "url": "https://www.irya.unam.mx/web/en/researchers.html",
-     "coverage": "full",
-     "structure": "Viện Nghiên cứu Thiên văn Vô tuyến và Vật lý Thiên văn độc lập thuộc UNAM tại cơ sở Morelia (Michoacán).",
-     "structureUrl": "https://www.irya.unam.mx/web/en/researchers.html",
-     "scopeNote": "Đủ danh sách 23 nghiên cứu viên chính thức và emérito theo trang Research Staff của IRyA (12/2026); chưa gồm cán bộ kỹ thuật học thuật, postdoc và NCS.",
-     "units": [
-      {
-       "name": "Research Staff (Investigadores)",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "IRyA-UNAM",
-       "topics": "Radioastronomy, hình thành sao, môi trường liên sao, tiến hóa sao, thiên hà, năng lượng cao.",
-       "url": "https://www.irya.unam.mx/web/en/researchers.html",
-       "researchers": {
-        "people": [
-         {
-          "name": "Luis Felipe Rodríguez Jorge",
-          "role": "Danh dự (emeritus)",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
+          "url": "https://mctp.mx/"
          },
          {
-          "name": "Estela Susana Lizano Soberón",
-          "role": "Danh dự (emeritus)",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Sarah Jane Arthur",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Javier Ballesteros Paredes",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Gustavo Ramón Bruzual Alfonzo",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Carlos Carrasco González",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Bernardo Cervantes Sodi",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Vladimir Escalante Ramírez",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Jacopo Fritz",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Roberto Galván Madrid",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Adriana Gazol Patiño",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Ramandeep Gill",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Gilberto Carlos Gómez Reyes",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Omaira González Martín",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Eric Faustino Jiménez Andrade",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Stan Kurtz",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Laurent Loinard",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Antonio Moreno Corral",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Aina Palau Puigvert",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Alice Pasetto",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Sundar Srinivasan",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Jesús Alberto Toalá",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Enrique Cristián Vázquez-Semadeni",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         },
-         {
-          "name": "Luis Alberto Zapata González",
-          "role": "Nghiên cứu viên",
-          "url": "https://www.irya.unam.mx/web/en/researchers.html"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.irya.unam.mx/web/en/researchers.html",
-         "https://www.irya.unam.mx/web/es/investigadores.html"
-        ],
-        "note": "",
-        "checked": "2026-12-19"
-       }
-      }
-     ],
-     "networks": []
-    }
-   ]
-  },
-  {
-   "id": "guanajuato",
-   "city": "Guanajuato",
-   "coordinates": [
-    -101.26,
-    21.02
-   ],
-   "institutions": [
-    {
-     "name": "Universidad de Guanajuato – Departamento de Astronomía (DAUG)",
-     "type": "university",
-     "research": "Thiên văn ngoài thiên hà, cụm và siêu cụm thiên hà, cấu trúc quy mô lớn của vũ trụ, AGN, vật lý thiên văn sao và đĩa bồi tụ.",
-     "url": "https://www.astro.ugto.mx/",
-     "coverage": "full",
-     "structure": "Khoa Thiên văn học tại cơ sở Guanajuato; đào tạo Thạc sĩ và Tiến sĩ Vật lý thiên văn, đồng thời kết nối với dự án LSST/Vera C. Rubin và DESI.",
-     "structureUrl": "https://www.astro.ugto.mx/",
-     "scopeNote": "Đủ danh sách 8 giáo sư/nghiên cứu viên chính thức (Profesores de Tiempo Completo) trên trang Investigadores của DAUG (12/2026); chưa gồm cán bộ hỗ trợ, postdoc và NCS.",
-     "units": [
-      {
-       "name": "Departamento de Astronomía",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "Universidad de Guanajuato",
-       "topics": "Thiên văn ngoài thiên hà, cụm thiên hà, AGN, vật lý sao.",
-       "url": "https://www.astro.ugto.mx/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Heinz Andernach",
-          "role": "Danh dự (emeritus)",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "Héctor Bravo Alfaro",
+          "name": "Karen Salomé Caballero Mora",
           "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "César A. Caretta",
-          "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "Roger Coziol",
-          "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "Dennis Jack",
-          "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "Solai Jeyakumar",
-          "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "Erick Nagel Vega",
-          "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         },
-         {
-          "name": "Carlos A. Rodríguez-Rico",
-          "role": "Giáo sư",
-          "url": "https://www.astro.ugto.mx/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.astro.ugto.mx/"
-        ],
-        "note": "",
-        "checked": "2026-12-19"
-       }
-      }
-     ],
-     "networks": []
-    }
-   ],
-   "offset": [
-    12,
-    8
-   ]
-  },
-  {
-   "id": "leon",
-   "city": "León",
-   "coordinates": [
-    -101.68,
-    21.12
-   ],
-   "institutions": [
-    {
-     "name": "Universidad de Guanajuato – División de Ciencias e Ingenierías, Campus León (Cosmología y Gravitación)",
-     "type": "university",
-     "research": "Vũ trụ học lý thuyết và quan sát, vật chất tối, năng lượng tối, hấp dẫn biến đổi, hấp dẫn lượng tử, lý thuyết dây, tham gia khảo sát DESI và Vera C. Rubin Observatory (LSST-MX).",
-     "url": "https://www.ugto.mx/campusleon/dci",
-     "coverage": "partial",
-     "structure": "Nhóm Vũ trụ học, Hấp dẫn và Vật lý toán tại Khoa Vật lý (División de Ciencias e Ingenierías, cơ sở León), Đại học Guanajuato.",
-     "structureUrl": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica",
-     "scopeNote": "Đã ghi nhận 10 giáo sư và giáo sư danh dự mảng vũ trụ học, hấp dẫn và vật lý lý thuyết của DCI Campus León (12/2026).",
-     "units": [
-      {
-       "name": "Grupo de Cosmología y Gravitación",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "DCI Campus León, UG",
-       "topics": "Vũ trụ học, vật chất tối, năng lượng tối, hấp dẫn lượng tử, DESI, LSST.",
-       "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica",
-       "researchers": {
-        "people": [
-         {
-          "name": "Alberto Díez Tejedor",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Alma Xóchitl González Morales",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Georfrey Humberto Israel Maury Cuna",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Gustavo Niz Quevedo",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "José Socorro García Díaz",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Luis Arturo Ureña López",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Nana Geraldine Cabo Bizet",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Óscar Gerardo Loaiza Brito",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Oscar Miguel Sabido Moreno",
-          "role": "Giáo sư",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         },
-         {
-          "name": "Octavio José Obregón Díaz",
-          "role": "Danh dự (emeritus)",
-          "url": "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://www.ugto.mx/campusleon/dci/departamento-de-fisica"
-        ],
-        "note": "",
-        "checked": "2026-12-19"
-       }
-      }
-     ],
-     "networks": []
-    }
-   ],
-   "offset": [
-    -14,
-    -8
-   ]
-  },
-  {
-   "id": "guadalajara",
-   "city": "Guadalajara",
-   "coordinates": [
-    -103.35,
-    20.67
-   ],
-   "institutions": [
-    {
-     "name": "Universidad de Guadalajara – Instituto de Astronomía y Meteorología (IAM)",
-     "type": "university",
-     "research": "Tinh vân hành tinh, thiên văn hồng ngoại, sao khối lượng lớn, cụm sao, thiên văn ngoài thiên hà và môi trường liên sao.",
-     "url": "https://iam.cucei.udg.mx/",
-     "coverage": "full",
-     "structure": "Viện Thiên văn và Khí tượng thuộc Trung tâm Khoa học Chính xác và Kỹ thuật (CUCEI), Đại học Guadalajara.",
-     "structureUrl": "https://iam.cucei.udg.mx/",
-     "scopeNote": "Đủ 8 nhà nghiên cứu nhóm Thiên văn / Vật lý thiên văn theo cổng thông tin IAM-UdeG (12/2026); không tính nhóm khí tượng và chưa gồm sinh viên.",
-     "units": [
-      {
-       "name": "Grupo de Astronomía y Astrofísica",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "IAM – CUCEI, UdeG",
-       "topics": "Tinh vân hành tinh, thiên văn hồng ngoại, sao khối lượng lớn, thiên hà.",
-       "url": "https://iam.cucei.udg.mx/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Alberto Nigoche Netro",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Durruty Jesús de Alba Martínez",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Gerardo Ramos Larios",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Jaime Francisco Almaguer Medina",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Luis José Herminio Corral Escobedo",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Ramón Alejandro Márquez Lugo",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Simon Nicholas Kemp",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         },
-         {
-          "name": "Silvana Guadalupe Navarro Jiménez",
-          "role": "Nghiên cứu viên",
-          "url": "https://iam.cucei.udg.mx/"
-         }
-        ],
-        "external": [],
-        "sources": [
-         "https://iam.cucei.udg.mx/"
-        ],
-        "note": "",
-        "checked": "2026-12-19"
-       }
-      }
-     ],
-     "networks": []
-    }
-   ]
-  },
-  {
-   "id": "hermosillo",
-   "city": "Hermosillo",
-   "coordinates": [
-    -110.97,
-    29.07
-   ],
-   "institutions": [
-    {
-     "name": "Universidad de Sonora (UNISON) – Área de Astronomía (DIFUS)",
-     "type": "university",
-     "research": "Vật lý thiên văn ngoài thiên hà, động lực học và tương tác thiên hà, vật lý sao và mô hình hóa thiên văn.",
-     "url": "https://difus.unison.mx/",
-     "coverage": "full",
-     "structure": "Nhóm Academia de Astronomía thuộc Khoa Nghiên cứu Vật lý (DIFUS), Đại học Sonora.",
-     "structureUrl": "https://difus.unison.mx/",
-     "scopeNote": "Đủ 6 thành viên của Academia de Astronomía theo trang DIFUS-UNISON (12/2026).",
-     "units": [
-      {
-       "name": "Academia de Astronomía",
-       "kind": "Nhóm nghiên cứu",
-       "parent": "DIFUS – UNISON",
-       "topics": "Thiên hà tương tác, vật lý thiên văn ngoài thiên hà, mô hình hóa vật lý thiên văn.",
-       "url": "https://difus.unison.mx/",
-       "researchers": {
-        "people": [
-         {
-          "name": "Brenda Olivia Pérez Rendón",
-          "role": "Trưởng nhóm (Presidente de la Academia); giáo sư",
-          "url": "https://difus.unison.mx/"
-         },
-         {
-          "name": "Sergio Barraza Félix",
-          "role": "Giáo sư",
-          "url": "https://difus.unison.mx/"
-         },
-         {
-          "name": "Lorenzo Olguín Ruiz",
-          "role": "Giáo sư",
-          "url": "https://difus.unison.mx/"
-         },
-         {
-          "name": "Julio Saucedo Morales",
-          "role": "Giáo sư",
-          "url": "https://difus.unison.mx/"
-         },
-         {
-          "name": "María Eugenia Contreras Martínez",
-          "role": "Giáo sư",
-          "url": "https://difus.unison.mx/"
+          "url": "https://mctp.mx/"
          }
         ],
         "external": [
          {
-          "name": "Anton Lipovka",
-          "role": "Thành viên liên kết",
-          "url": "https://difus.unison.mx/"
+          "name": "Jorge Hiram Mastache de los Santos",
+          "role": "Liên kết MCTP / vũ trụ học; NCV",
+          "url": "https://mctp.mx/"
          }
         ],
         "sources": [
-         "https://difus.unison.mx/"
+         "https://mctp.mx/",
+         "https://www.unach.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "zacatecas",
+   "city": "Zacatecas",
+   "coordinates": [
+    -102.58,
+    22.77
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de Zacatecas (UAZ) – Unidad Académica de Física",
+     "type": "university",
+     "research": "Vũ trụ học lý thuyết, hấp dẫn biến đổi, sóng hấp dẫn, lỗ đen, sao đặc và thiên văn quan sát tại Đài quan sát Thiên văn UAF-UAZ.",
+     "url": "https://www.uaz.edu.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm Grupo de Investigación en Cosmología y Gravitación và Đài quan sát Thiên văn thuộc Unidad Académica de Física (UAF-UAZ).",
+     "structureUrl": "https://www.uaz.edu.mx/",
+     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu (gồm phụ trách đài quan sát) và 8 nghiên cứu viên posdoc (tổng 16 người) (12/2026); chưa gồm NCS.",
+     "units": [
+      {
+       "name": "Grupo de Cosmología y Gravitación (Profesores)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UAF-UAZ",
+       "topics": "Hấp dẫn biến đổi, vũ trụ học, vật lý toán và thiên văn quan sát.",
+       "url": "https://www.uaz.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alejandro Birgilio Gutiérrez Rodríguez",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Carlos Alberto Ortiz González",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Javier Fernando Chagoya Saldaña",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Jorge Alberto Vargas Téllez",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "José de Jesús Araiza Ibarra",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "José Juan Ortega Sígala",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Julio César López Domínguez",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "José Luis Saucedo",
+          "role": "Phụ trách Observatorio Astronómico UAF-UAZ; GS",
+          "url": "https://www.uaz.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uaz.edu.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Investigadores Posdoctorales",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UAF-UAZ",
+       "topics": "Sóng hấp dẫn, lỗ đen, hấp dẫn lượng tử, sao đặc và mô hình hấp dẫn biến đổi.",
+       "url": "https://www.uaz.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Isaac Díaz Saldaña",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Armando Andrés Roque Estrada",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Arturo Agustín Ortiz Hernández",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "David Antonio Pérez Carlos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Eligio Cruz Albaro",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Emmanuel de la O Cuevas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Mario Alejandro Herrera Amante",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Wilfredo Yupanqui Carpio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uaz.edu.mx/"
         ],
         "note": "",
         "checked": "2026-12-19"

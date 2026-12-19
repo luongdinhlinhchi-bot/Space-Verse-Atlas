@@ -1,10 +1,3 @@
-@city toronto | Toronto | -79.38, 43.65
-@city waterloo | Waterloo | -80.52, 43.47 | -4, -14
-@city kingston | Kingston | -76.48, 44.23
-@city hamilton | Hamilton | -79.87, 43.26 | 8, 12
-@city london | London (ON) | -81.25, 42.98 | -10, 6
-@city ottawa | Ottawa | -75.69, 45.42
-@city peterborough | Peterborough | -78.32, 44.30
 
 @inst University of Toronto – David A. Dunlap Department of Astronomy & Astrophysics (DAA)
 city: toronto
@@ -12,9 +5,9 @@ type: university
 url: https://www.astro.utoronto.ca/people/faculty/
 research: Vũ trụ học quan sát và lý thuyết, động lực học Ngân Hà và vật chất tối, ngoại hành tinh, sao đặc, từ trường vũ trụ, thống kê thiên văn và thiết bị quan sát.
 coverage: partial
-structure: Khoa Thiên văn & Vật lý thiên văn thuộc Đại học Toronto (gồm cơ sở St. George và UTSC); phối hợp chặt chẽ với CITA và Viện Dunlap.
+structure: Khoa Thiên văn & Vật lý thiên văn thuộc Đại học Toronto (gồm cơ sở St. George và UTSC); phối hợp chặt chẽ với CITA, Viện Dunlap và nhóm Astrostatistics Research Team (ART).
 structureUrl: https://www.astro.utoronto.ca/people/faculty/
-scope: Đã ghi nhận 28 giáo sư và giáo sư danh dự chủ chốt trên trang danh bạ giảng viên DAA (12/2026); chưa bao gồm toàn bộ postdoc, NCS và cán bộ giảng dạy.
+scope: Đã ghi nhận 29 giảng viên và giáo sư danh dự, 4 nghiên cứu viên sau tiến sĩ cùng 25 nghiên cứu sinh/thành viên nhóm nghiên cứu từ danh bạ DAA và ART (12/2026); chưa bao gồm toàn bộ NCS và học viên của khoa.
 
 #unit Faculty of Astronomy & Astrophysics
 parent: University of Toronto
@@ -23,8 +16,22 @@ url: https://www.astro.utoronto.ca/people/faculty/
 src: https://www.astro.utoronto.ca/people/faculty/
 pp: GS | Barth Netterfield; Bryan Gaensler; Christopher Matzner; Dae-Sik Moon; Jo Bovy; Keith Vanderlinde; Kristen Menou; Marten van Kerkwijk; Norman Murray; Pawel Artymowicz; Peter Martin; Ray Carlberg; Roberto Abraham; Yanqin Wu
 pp: PGS | Diana Valencia; Gwendolyn Eadie; Hanno Rein; Maria Drout; Michael Reid; Renée Hložek; Suresh Sivanandam
-pp: TrGS | Adam Hincks; Field Rogers; Joshua S. Speagle; Juan Mena-Parra; Laurie Rousseau-Nepton; Ting Li
+pp: TrGS | Adam Hincks; Field Rogers; Joshua S. Speagle; Juan Mena-Parra; Laurie Rousseau-Nepton; Seiji Fujimoto; Ting Li
 p: John R. Percy | EM | https://www.astro.utoronto.ca/people/faculty/
+
+#unit Postdoctoral Fellows (DAA & ART)
+parent: University of Toronto
+topics: Thiên hà sơ khai, thống kê thiên văn, khoa học dữ liệu vũ trụ, JWST, ALMA.
+url: https://www.astro.utoronto.ca/people/post-doctoral-fellows/
+src: https://www.astro.utoronto.ca/people/post-doctoral-fellows/ ; https://www.astrostatuoft.com/
+pp: PD | Qinyue Fei; Kevin McKinnon; Christian Kragh Jespersen; Maryum Sayeed
+
+#unit Graduate Students & ART Researchers
+parent: University of Toronto
+topics: Sao đặc, tiến hóa sao đôi, động lực học Ngân Hà, thống kê thiên văn, sóng hấp dẫn.
+url: https://www.astro.utoronto.ca/people/graduate-students/
+src: https://www.astro.utoronto.ca/people/graduate-students/ ; https://www.astrostatuoft.com/
+pp: NCS | Alyssa Atkinson; Shannon Bowes; Zhuoya Cao; Sophia Da Costa; Nasser Mohammed; Simran Nerval; Gabriel Pfaffman; Gurman Sachdeva; Alicia Savelli; Aryanna Schiebelbein; Benjamin Scully; Christian Thompson; Christine Hao; Erika Hornecker; Emily Hu; Nolan Koblischke; Alexander Laroche; Mattias Lazda; Phil Van-Lane; Mairead Heiger; Sam Berek; Anika Slizewski; Duo Xu; Ian Zhang; Isabelle Huang
 
 @inst Canadian Institute for Theoretical Astrophysics (CITA)
 city: toronto
@@ -34,7 +41,7 @@ research: Vũ trụ học lý thuyết, nền vi sóng vũ trụ (CMB), sóng h�
 coverage: partial
 structure: Viện Nghiên cứu Quốc gia về Vật lý thiên văn Lý thuyết đặt tại Đại học Toronto, tài trợ chính bởi NSERC.
 structureUrl: https://www.cita.utoronto.ca/
-scope: Đã ghi nhận giám đốc lâm thời và 7 giáo sư nòng cốt của CITA (12/2026); chưa gồm danh sách đông đảo nghiên cứu viên sau tiến sĩ (CITA Fellows).
+scope: Đã ghi nhận ban giám đốc, 9 giáo sư nòng cốt và 15 nghiên cứu viên sau tiến sĩ (CITA Fellows) (12/2026); chưa gồm toàn bộ khách mời ngắn hạn và học viên.
 note: Có chương trình thực tập nghiên cứu hè cho sinh viên đại học (CITA/SURP) mở cho ứng viên quốc tế.
 
 #unit CITA Faculty
@@ -45,6 +52,14 @@ src: https://www.cita.utoronto.ca/
 p: Shantanu Basu | Giám đốc lâm thời; giáo sư | https://www.cita.utoronto.ca/
 p: J. Richard Bond | EM | https://www.cita.utoronto.ca/
 pp: GS | Christopher Thompson; Harald Pfeiffer; Juna Kollmeier; Norman Murray; Peter Martin; Ue-Li Pen
+pp: TrGS | Maya Fishbach; Bart Ripperda
+
+#unit CITA Postdoctoral Fellows
+parent: Canadian Institute for Theoretical Astrophysics
+topics: Vũ trụ học, sóng hấp dẫn, động lực học hành tinh/thiên hà, magnetohydrodynamics.
+url: https://www.cita.utoronto.ca/
+src: https://www.cita.utoronto.ca/
+pp: PD | Sam Hadden; Jennifer Chan; Philippe Landry; Labani Mallick; Kevin McKinnon; Aditya Vijaykumar; Janusz Dewberry; Yanlong Shi; Gibwa Musoke; Neige Frankel; Huanqing Chen; Rimpei Chiba; Pavan Vynatheya; Aris Lalakos; James Beattie
 
 @inst Dunlap Institute for Astronomy & Astrophysics
 city: toronto
@@ -54,7 +69,7 @@ research: Chế tạo thiết bị thiên văn mặt đất và không gian (h�
 coverage: partial
 structure: Viện Nghiên cứu Thiên văn & Vật lý thiên văn Dunlap đặt tại Đại học Toronto; giám đốc Suresh Sivanandam.
 structureUrl: https://www.dunlap.utoronto.ca/people/
-scope: Đã ghi nhận ban giám đốc và 10 giảng viên, nghiên cứu viên nòng cốt liên kết trực tiếp với Viện Dunlap (12/2026).
+scope: Đã ghi nhận ban giám đốc, 10 giảng viên/nhà nghiên cứu nòng cốt, 11 Dunlap Fellows/postdoc/nghiên cứu viên và 3 nhân sự kỹ thuật phòng thí nghiệm (12/2026).
 note: Chương trình Thực tập Nghiên cứu Hè (SURP) phối hợp cùng DAA và CITA hàng năm nhận sinh viên quốc tế (trả lương/hỗ trợ).
 
 #unit Dunlap Faculty & Leadership
@@ -68,25 +83,41 @@ p: Maria Drout | PGS | https://www.dunlap.utoronto.ca/people/
 pp: TrGS | Field Rogers; Juan Mena-Parra; Laurie Rousseau-Nepton
 p: Shaojie Chen | NCV | https://www.dunlap.utoronto.ca/people/
 
+#unit Dunlap Fellows, Postdocs & Technical Staff
+parent: Dunlap Institute for Astronomy & Astrophysics
+topics: Thiên văn quan sát, khảo sát bầu trời, phát triển thiết bị và phần mềm thiên văn.
+url: https://www.dunlap.utoronto.ca/people/
+src: https://www.dunlap.utoronto.ca/people/
+pp: PD | Jacqueline Antwi-Danso; Yoshihisa Asada; Arnab Chakraborty; Biprateep Dey; Ryan Dungee; Tanveer Karim; Ronan Kerr; Albert Lau; Bobby Pascua; Nikki Noughani
+p: Lerato Sebokolodi | NCV | https://www.dunlap.utoronto.ca/people/
+p: Tim Burrow | Quản lý phòng thí nghiệm | https://www.dunlap.utoronto.ca/people/
+p: Stipe Milisa | Chuyên viên CNTT | https://www.dunlap.utoronto.ca/people/
+p: Andre Renard | Kỹ thuật viên | https://www.dunlap.utoronto.ca/people/
+
 @inst York University – Department of Physics and Astronomy
 city: toronto
 type: university
 url: https://www.yorku.ca/
-research: Quasar và lỗ đen siêu khối lượng, tiến hóa thiên hà, vật lý hành tinh và vận hành Đài quan sát Allan I. Carswell.
+research: Quasar và lỗ đen siêu khối lượng, tiến hóa thiên hà, vật lý hành tinh, vũ trụ học và vận hành Đài quan sát Allan I. Carswell.
 coverage: partial
 structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Đại học York.
 structureUrl: https://www.yorku.ca/
-scope: Đã ghi nhận 3 giảng viên hoạt động và 3 giáo sư danh dự mảng thiên văn học và lãnh đạo Đài quan sát Allan I. Carswell (12/2026).
+scope: Đã ghi nhận 5 giảng viên hoạt động, 1 giảng viên kiêm nhiệm, 3 giáo sư danh dự, 2 nghiên cứu viên/postdoc và 1 đại diện nghiên cứu sinh mảng thiên văn học (12/2026).
 
 #unit Astronomy & Astrophysics Group
 parent: York University
-topics: Quasar, lỗ đen siêu khối lượng, tiến hóa thiên hà, thiên văn quan sát.
+topics: Quasar, lỗ đen siêu khối lượng, tiến hóa thiên hà, thiên văn quan sát, vũ trụ học.
 url: https://www.yorku.ca/
 src: https://www.yorku.ca/
 p: Patrick Hall | Giáo sư; chủ nhiệm chương trình | https://www.yorku.ca/
-p: Adam Muzzin | GS | https://www.yorku.ca/
+pp: GS | Adam Muzzin; Norbert Bartel
+p: Matthew Johnson | PGS | https://www.yorku.ca/
 p: Elaina Hyde | Phó giáo sư giảng dạy; Giám đốc Đài quan sát Allan I. Carswell | https://www.yorku.ca/
+x: Katherine Mack | LK | https://www.yorku.ca/
 pp: EM | Marshall McCall; Michael De Robertis; Paul Delaney
+p: Michael Bietenholz | NCV | https://www.yorku.ca/
+p: Yaqi Han | PD | https://www.yorku.ca/
+p: Coral Hillel | NCS | https://www.yorku.ca/
 
 @inst Perimeter Institute for Theoretical Physics (Cosmology & Strong Gravity)
 city: waterloo
@@ -96,7 +127,7 @@ research: Vũ trụ học lý thuyết, vũ trụ sơ khai, hấp dẫn mạnh v
 coverage: partial
 structure: Viện Vật lý Lý thuyết Độc lập Perimeter tại Waterloo; tập hợp các nhóm Cosmology, Strong Gravity và Quantum Gravity.
 structureUrl: https://perimeterinstitute.ca/people
-scope: Đã ghi nhận 13 giáo sư nghiên cứu, giảng viên, giáo sư danh dự và cộng tác viên nòng cốt thuộc nhóm Cosmology & Strong Gravity của Perimeter (12/2026).
+scope: Đã ghi nhận 17 giáo sư nghiên cứu, giảng viên liên kết và danh dự cùng 11 nghiên cứu viên sau tiến sĩ và 1 nhà nghiên cứu thuộc hai nhóm Cosmology và Strong Gravity của Perimeter (12/2026); chưa gồm toàn bộ học viên PSI và NCS.
 note: Học bổng Thạc sĩ PSI (Perimeter Scholars International) và chương trình thực tập hè Undergraduate Student Program tài trợ toàn phần và mở rộng cho sinh viên quốc tế, gồm Việt Nam.
 
 #unit Cosmology & Strong Gravity Faculty
@@ -104,54 +135,126 @@ parent: Perimeter Institute
 topics: Vũ trụ học lý thuyết, hấp dẫn mạnh, lỗ đen, vật lý thiên văn hạt.
 url: https://perimeterinstitute.ca/cosmology
 src: https://perimeterinstitute.ca/people ; https://perimeterinstitute.ca/cosmology
-pp: NCV | Junwu Huang; Kendrick Smith; Luis Lehner; Neal Dalal; William East
+pp: NCV | Junwu Huang; Kendrick Smith; Latham Boyle; Luis Lehner; Neal Dalal; William East
 p: Katherine Mack | Giáo sư phụ trách truyền thông khoa học (Hawking Chair) | https://perimeterinstitute.ca/people
 p: Ghazal Geshnizjani | GV | https://perimeterinstitute.ca/people
 p: Lee Smolin | EM | https://perimeterinstitute.ca/people
-xx: LK | Avery Broderick; Daniel Siegel; Huan Yang; Neil Turok; Niayesh Afshordi
+xx: LK | Avery Broderick; Daniel Siegel; Huan Yang; Neil Turok; Niayesh Afshordi; Sergey Sibiryakov; Ue-Li Pen; Will Percival
+
+#unit Cosmology & Strong Gravity Postdoctoral Researchers
+parent: Perimeter Institute
+topics: Sóng hấp dẫn, lỗ đen, vũ trụ sơ khai, vật chất tối, tương đối tính số.
+url: https://perimeterinstitute.ca/people
+src: https://perimeterinstitute.ca/people
+pp: PD | Marina De Amicis; Tamara Evstafyeva; Ania Liu; Selim Hotinli; Encieh Erfani; Caio B. de S. Nascimento; Mohamad Shalaby; Suroor Seher Gandhi; Uddipan Banik; James Gurian; Luciano Combi
+p: Job Feldbrugge | NCV | https://perimeterinstitute.ca/people
 
 @inst University of Waterloo – Waterloo Centre for Astrophysics (WCA)
 city: waterloo
 type: university
-url: https://uwaterloo.ca/astrophysics-centre/people
+url: https://uwaterloo.ca/astrophysics-centre/our-people
 research: Vũ trụ học quan sát (DESI, Euclid), lỗ đen siêu khối lượng (EHT), cụm thiên hà, bản đồ trường hấp dẫn yếu và vật lý lý thuyết hấp dẫn.
 coverage: partial
 structure: Trung tâm Vật lý thiên văn Waterloo thuộc Đại học Waterloo; phối hợp trực tiếp với Perimeter Institute.
-structureUrl: https://uwaterloo.ca/astrophysics-centre/people
-scope: Đã ghi nhận giám đốc và 14 giảng viên, thành viên liên kết nòng cốt của WCA (12/2026); chưa gồm postdoc và NCS.
+structureUrl: https://uwaterloo.ca/astrophysics-centre/contacts
+scope: Đã ghi nhận giám đốc, 14 giảng viên/thành viên liên kết, 6 nghiên cứu viên sau tiến sĩ, 6 nghiên cứu sinh tiến sĩ và 4 học viên thạc sĩ theo danh bạ WCA (12/2026).
 
 #unit Waterloo Centre for Astrophysics
 parent: University of Waterloo
 topics: Vũ trụ học (DESI, Euclid), lỗ đen (EHT), cụm thiên hà, hấp dẫn.
-url: https://uwaterloo.ca/astrophysics-centre/people
-src: https://uwaterloo.ca/astrophysics-centre/people
-p: Will Percival | Giám đốc; giáo sư | https://uwaterloo.ca/astrophysics-centre/people
+url: https://uwaterloo.ca/astrophysics-centre/our-people
+src: https://uwaterloo.ca/astrophysics-centre/our-people ; https://uwaterloo.ca/astrophysics-centre/contacts
+p: Will Percival | Giám đốc; giáo sư | https://uwaterloo.ca/astrophysics-centre/our-people
 pp: GS | Achim Kempf; Brian McNamara; Michael Balogh; Michael Hudson; Niayesh Afshordi; Robert B. Mann
 pp: PGS | Avery Broderick; Eduardo Martín-Martínez
-p: Lisa Dang | TrGS | https://uwaterloo.ca/astrophysics-centre/people
-p: Richard Epp | GV | https://uwaterloo.ca/astrophysics-centre/people
+p: Lisa Dang | TrGS | https://uwaterloo.ca/astrophysics-centre/our-people
+p: Richard Epp | GV | https://uwaterloo.ca/astrophysics-centre/our-people
 xx: LK | Dustin Lang; Ghazal Geshnizjani; Katherine Mack; Michel Fich
+
+#unit WCA Postdoctoral Fellows & Graduate Students
+parent: Waterloo Centre for Astrophysics
+topics: Vũ trụ học quan sát, lỗ đen, năng lượng tối, hấp dẫn yếu, ngoại hành tinh.
+url: https://uwaterloo.ca/astrophysics-centre/contacts
+src: https://uwaterloo.ca/astrophysics-centre/contacts
+pp: PD | Skylar Grayson; Roan Haggar; David Li; Mengqi Lu; Anwesh Majumder; Mark Maus
+pp: Nghiên cứu sinh tiến sĩ | Bek Herz; Hans Hopkins; Julie Kalna; Dorsa Sadat Hosseini Khajouei; Hardik Kuralkar; Ruolin Liu
+pp: Học viên thạc sĩ | Luosi Huang; Owen Lammert; Harrison Li; Jack Lindner
 
 @inst Queen's University – Department of Physics, Engineering Physics & Astronomy
 city: kingston
 type: university
-url: https://www.queensu.ca/
-research: Vật lý thiên văn hạt và đa thông tin (McDonald Institute), tiến hóa thiên hà, hình thành sao, từ trường sao và vật chất tối.
-coverage: full
+url: https://www.queensu.ca/physics/
+research: Vật lý thiên văn hạt và đa thông tin (McDonald Institute, SNO+, SNOLAB), tiến hóa thiên hà, hình thành sao, từ trường sao và vật chất tối.
+coverage: partial
 structure: Nhóm Thiên văn, Vật lý thiên văn, Tương đối tính & Vật lý thiên văn hạt thuộc Đại học Queen's (cùng đối tác Royal Military College và Viện McDonald).
-structureUrl: https://www.queensu.ca/
-scope: Đủ danh sách giảng viên nòng cốt và giáo sư danh dự mảng thiên văn/vật lý thiên văn hạt theo trang khoa (12/2026); chưa gồm postdoc và NCS.
+structureUrl: https://www.queensu.ca/physics/
+scope: Đã ghi nhận 27 giảng viên/danh dự/kiêm nhiệm, 8 nghiên cứu viên sau tiến sĩ và 8 nghiên cứu sinh tiến sĩ mảng thiên văn và vật lý thiên văn hạt tại Queen's (12/2026); chưa bao gồm toàn bộ học viên thạc sĩ.
 
 #unit Astronomy, Astrophysics, Relativity & Particle Astrophysics
 parent: Queen's University
 topics: Vật lý thiên văn hạt, thiên hà, hình thành sao, từ trường sao, vật chất tối.
-url: https://www.queensu.ca/
-src: https://www.queensu.ca/
-pp: GS | Stéphane Courteau; Kristine Spekkens; Lawrence Widrow
-pp: PGS | Joe Bramante; Laura Fissel; Aaron Vincent
-p: Nahee Park | TrGS | https://www.queensu.ca/
-x: Gregg A. Wade | LK | https://www.queensu.ca/
-pp: EM | Martin Duncan; David Hanes; Richard Henriksen; Judith Irwin; Kayll Lake
+url: https://www.queensu.ca/physics/
+src: https://www.queensu.ca/physics/
+pp: GS | Stéphane Courteau; Kristine Spekkens; Lawrence Widrow; Mark C. Chen; Jodi Cooley; Philippe Di Stefano; Kyle Leach; Tony Noble
+pp: PGS | Joe Bramante; Laura Fissel; Aaron Vincent; Ken Clark; Guillaume Giroux; Sarah Sadavoy; Alex Wright
+pp: TrGS | Nahee Park; Michela Lai
+xx: LK | Gregg A. Wade; Christine Kraus
+pp: EM | Martin Duncan; David Hanes; Richard Henriksen; Judith Irwin; Kayll Lake; Boris Castel; Gilles Gerbier; Arthur B. McDonald
+
+#unit Postdoctoral Researchers & PhD Candidates
+parent: Queen's University
+topics: Vật chất tối, neutrino, hình thành sao (QStar), thiên văn tia gamma, thiên hà.
+url: https://www.queensu.ca/physics/
+src: https://www.queensu.ca/physics/
+pp: PD | Hazhir Aliahmadi; Ryan Bayes; Benjamin Broerman; Christopher Cappiello; Mike Chen; Melissa Diamond; Erin Ewart; Qinrui Liu
+pp: Nghiên cứu sinh tiến sĩ | Akanksha Bij; James Barron; Neal Avis Kozar; Julian Caza; Emily Adams; Anthony Allega; Mayukh Bagchi; Minya Bai
+
+@inst Arthur B. McDonald Canadian Astroparticle Physics Research Institute
+city: kingston
+type: institute
+url: https://mcdonaldinstitute.ca/
+research: Mạng lưới nghiên cứu vật lý thiên văn hạt quốc gia Canada kết nối các thí nghiệm vật chất tối, neutrino và thiết bị nền thấp (SNOLAB, SNO+, DEAP-3600, nEXO, PICO).
+coverage: partial
+structure: Viện nghiên cứu quốc gia đặt trụ sở tại Đại học Queen's (Kingston), liên kết 13 trường đại học và các phòng thí nghiệm SNOLAB, TRIUMF, Perimeter.
+structureUrl: https://mcdonaldinstitute.ca/
+scope: Đã ghi nhận 4 thành viên ban giám đốc, 6 cán bộ điều hành/kỹ thuật, 1 giáo sư danh dự và 5 giảng viên/nhà khoa học mạng lưới tiêu biểu (12/2026).
+
+#unit McDonald Institute Leadership, Staff & Network Scientists
+parent: Arthur B. McDonald Canadian Astroparticle Physics Research Institute
+topics: Vật lý thiên văn hạt, vật chất tối, neutrino, kỹ thuật đầu dò nền thấp.
+url: https://mcdonaldinstitute.ca/
+src: https://mcdonaldinstitute.ca/
+p: Tony Noble | Giám đốc khoa học; giáo sư | https://mcdonaldinstitute.ca/
+p: Mark Richardson | Phó giám đốc vận hành | https://mcdonaldinstitute.ca/
+p: Edward Thomas | Phó giám đốc đối ngoại | https://mcdonaldinstitute.ca/
+p: Koby Dering | Giám đốc kỹ thuật | https://mcdonaldinstitute.ca/
+p: Mariam Nii-Aponsah | Điều phối viên nhân sự và hành chính | https://mcdonaldinstitute.ca/
+p: Alexandra Pedersen | Quản lý phát triển năng lực EDII | https://mcdonaldinstitute.ca/
+p: Zachary Kenny | Chuyên viên truyền thông | https://mcdonaldinstitute.ca/
+p: Nik Arora | Chuyên viên giáo dục và phổ biến khoa học | https://mcdonaldinstitute.ca/
+p: Jonathan Corbett | Kỹ sư thiết kế | https://mcdonaldinstitute.ca/
+p: Benjamin Smithers | Nhà khoa học đầu dò (TRIUMF) | https://mcdonaldinstitute.ca/
+p: Arthur B. McDonald | EM | https://mcdonaldinstitute.ca/
+xx: LK | Ken Clark; Levente Balogh; Joseph Bramante; Miriam Diamond; Guillaume Giroux
+
+@inst Royal Military College of Canada (RMC) – Dept. of Physics and Space Science
+city: kingston
+type: university
+url: https://www.rmc-cmr.ca/en
+research: Từ trường sao (sứ mệnh BRITE-Constellation), vật lý không gian, thời tiết không gian, khí quyển trên cao và thiên văn học liên kết với Queen's.
+coverage: full
+structure: Nhóm Khoa học Không gian thuộc Khoa Vật lý và Khoa học Không gian, Cao đẳng Quân sự Hoàng gia Canada (Kingston, Ontario).
+structureUrl: https://www.rmc-cmr.ca/en
+scope: Đủ 6 giảng viên nòng cốt và 2 giảng viên kiêm nhiệm của nhóm Space Sciences tại RMC (12/2026).
+
+#unit Space Sciences Research Group
+parent: Royal Military College of Canada
+topics: Từ trường sao, BRITE-Constellation, vật lý không gian, khí quyển trên cao.
+url: https://www.rmc-cmr.ca/en
+src: https://www.rmc-cmr.ca/en
+p: L. Sangalli | Trưởng khoa; giáo sư | https://www.rmc-cmr.ca/en
+pp: GS | Gregg A. Wade; Konstantin Kabin; Issouf Kafando; Jean-Marc Noël; Ron Vincent
+xx: LK | Kristine Spekkens; Jason Fiege
 
 @inst McMaster University – Department of Physics and Astronomy
 city: hamilton
@@ -161,7 +264,7 @@ research: Vật lý thiên văn hạt nhân, hình thành sao và hành tinh, ng
 coverage: full
 structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Đại học McMaster; chủ nhiệm khoa Alison Sills.
 structureUrl: https://www.mcmaster.ca/
-scope: Đủ danh sách 9 giảng viên hoạt động và 1 giáo sư danh dự tiêu biểu mảng Thiên văn & Vật lý thiên văn (12/2026); chưa gồm postdoc và NCS.
+scope: Đủ 7 giảng viên hoạt động, 5 giáo sư danh dự và 1 nghiên cứu sinh tiêu biểu mảng Thiên văn & Vật lý thiên văn (12/2026); chưa gồm toàn bộ postdoc và NCS.
 
 #unit Astronomy & Astrophysics Group
 parent: McMaster University
@@ -171,45 +274,126 @@ src: https://www.mcmaster.ca/
 p: Alison Sills | Chủ nhiệm khoa; giáo sư | https://www.mcmaster.ca/
 pp: GS | Alan Chen; James Wadsley; Christine Wilson
 p: Laura C. Parker | PGS | https://www.mcmaster.ca/
-pp: TrGS | Romain Cloutier; Fereshteh Rajabi
-pp: EM | Ralph E. Pudritz; Douglas L. Welch; William E. Harris
+pp: TrGS | Ryan Cloutier; Fereshteh Rajabi
+pp: EM | Ralph E. Pudritz; Douglas L. Welch; William E. Harris; Hugh M. Couchman; Peter G. Sutherland
+p: Nicole Gromek | Nghiên cứu sinh tiến sĩ | https://www.mcmaster.ca/
 
 @inst Western University – Department of Physics and Astronomy
 city: london
 type: university
-url: https://physics.uwo.ca/
+url: https://physics.uwo.ca/people/index.html
 research: Hình thành sao, đĩa tiền hành tinh, ngoại hành tinh và sao lùn nâu, môi trường liên sao (PAH/JWST), vật lý thiên thạch và thiên văn ngoài thiên hà.
 coverage: partial
 structure: Nhóm Thiên văn học thuộc Khoa Vật lý và Thiên văn (gắn kết với Institute for Earth and Space Exploration), Đại học Western.
-structureUrl: https://physics.uwo.ca/
-scope: Đã ghi nhận 13 giáo sư chủ chốt mảng thiên văn học, vật lý hành tinh và vật lý thiên thạch tại Đại học Western (12/2026).
+structureUrl: https://physics.uwo.ca/people/index.html
+scope: Đã ghi nhận 13 giáo sư chủ chốt, 5 nghiên cứu viên sau tiến sĩ, 5 nhà khoa học/kỹ thuật viên và 10 nghiên cứu sinh/học viên mảng thiên văn và vật lý hành tinh tại Đại học Western (12/2026).
 
 #unit Astronomy & Planetary Physics Group
 parent: Western University
 topics: Hình thành sao, ngoại hành tinh, môi trường liên sao, vật lý thiên thạch, thiên hà.
 url: https://physics.uwo.ca/
-src: https://physics.uwo.ca/
+src: https://physics.uwo.ca/people/index.html
 pp: GS | Aaron Sigut; Carol Jones; Els Peeters; Jan Cami; Margaret Campbell-Brown; Martin Houde; Paul Wiegert; Pauline Barmby; Peter G. Brown; Sarah Gallagher; Shantanu Basu; Stanimir Metchev
 p: Gordon Osinski | PGS | https://physics.uwo.ca/
+
+#unit Postdocs, Research Scientists & Graduate Students
+parent: Western University
+topics: Quasar, sao lùn nâu, hóa học thiên văn (PAH/JWST), vật lý thiên thạch, Đài quan sát Elginfield.
+url: https://physics.uwo.ca/people/index.html
+src: https://physics.uwo.ca/people/index.html
+pp: PD | Paula Moraga Baez; Aromal Pathayappura; Junyan Zhang; Alexander Ebenbichler; Dries Van De Putte
+pp: NCV | Denis Vida; Robert Weryk
+p: Zbyszek Krzeminski | Kỹ thuật viên nghiên cứu | https://physics.uwo.ca/people/index.html
+p: Connor Martz | Kỹ thuật viên (Elginfield Observatory) | https://physics.uwo.ca/people/index.html
+p: Michael Mazur | Kỹ thuật viên (Elginfield Observatory) | https://physics.uwo.ca/people/index.html
+pp: Nghiên cứu sinh tiến sĩ | Ariel Chitan; Nicholas Clark; Debayan Das; Logan Dewsnap; Tammy Do; Alice Guerras; Bethany Schefter; Simon Van Schuylenbergh
+pp: Học viên thạc sĩ | Samuel Daza Rodriguez; Erica Roscue
+
+@inst University of Guelph – Department of Physics (Astrophysics & Gravitation)
+city: guelph
+type: university
+url: https://www.uoguelph.ca/physics/
+research: Hấp dẫn và thuyết tương đối rộng, lỗ đen, sao neutron, vật lý thiên văn hạt nhân, thám hiểm Sao Hỏa (APXS trên Curiosity/Perseverance) và tương đối tính số.
+coverage: full
+structure: Nhóm Vật lý thiên văn & Hấp dẫn thuộc Khoa Vật lý, Đại học Guelph; có hợp tác chặt chẽ với Perimeter Institute.
+structureUrl: https://www.uoguelph.ca/physics/
+scope: Đủ 5 giảng viên nòng cốt và 2 giảng viên liên kết Perimeter của nhóm Astrophysics & Gravitation tại Đại học Guelph (12/2026); chưa gồm postdoc và NCS.
+
+#unit Astrophysics and Gravitation Group
+parent: University of Guelph
+topics: Thuyết tương đối rộng, lỗ đen, sao neutron, vật lý thiên văn hạt nhân, thám hiểm Sao Hỏa.
+url: https://www.uoguelph.ca/physics/
+src: https://www.uoguelph.ca/physics/
+pp: GS | Eric Poisson; Alexandros Gezerlis; Ralf Gellert
+p: Liliana Caballero | PGS | https://www.uoguelph.ca/physics/
+p: Jordan Wilson-Gerow | NCV | https://www.uoguelph.ca/physics/
+xx: LK | Daniel Siegel; Huan Yang
+
+@inst SNOLAB
+city: sudbury
+type: institute
+url: https://www.snolab.ca/
+research: Phòng thí nghiệm ngầm sâu chuyên về vật lý thiên văn hạt: săn tìm vật chất tối (DEAP-3600, SuperCDMS, PICO), neutrino Mặt Trời/siêu tân tinh (SNO+) và phân rã beta kép không neutrino (nEXO).
+coverage: partial
+structure: Phòng thí nghiệm vật lý ngầm sâu quốc gia Canada đặt tại mỏ Vale Creighton, Sudbury (Ontario).
+structureUrl: https://www.snolab.ca/
+scope: Đã ghi nhận giám đốc điều hành cùng 7 nhà khoa học nghiên cứu và cộng tác viên chủ chốt tại SNOLAB (12/2026); chưa gồm toàn bộ kỹ sư và nghiên cứu sinh lưu trú.
+
+#unit SNOLAB Astroparticle Physics Scientists
+parent: SNOLAB
+topics: Vật chất tối, neutrino, vật lý nền cực thấp, DEAP-3600, SuperCDMS, SNO+.
+url: https://www.snolab.ca/
+src: https://www.snolab.ca/
+p: Jodi Cooley | Giám đốc điều hành; giáo sư | https://www.snolab.ca/
+pp: NCV | Silvia Scorza; Chris Jillings; Nasim Fatemighomi; Raymond Bunker; Jeter Hall; Christine Kraus
+x: Mark Boulay | LK | https://www.snolab.ca/
+
+@inst Laurentian University – Department of Physics (Particle Astrophysics)
+city: sudbury
+type: university
+url: https://laurentian.ca/
+research: Vật lý thiên văn hạt thực nghiệm (SNOLAB), tìm kiếm trực tiếp vật chất tối (PICO/PICASSO), phân rã beta kép không neutrino (EXO/nEXO) và đo phóng xạ nền siêu thấp.
+coverage: partial
+structure: Nhóm Vật lý thiên văn hạt thuộc Khoa Vật lý, Đại học Laurentian (Sudbury, Ontario).
+structureUrl: https://laurentian.ca/
+scope: Đã ghi nhận 3 giảng viên và giáo sư danh dự chủ chốt mảng vật lý thiên văn hạt tại Đại học Laurentian (12/2026).
+
+#unit Particle Astrophysics Group
+parent: Laurentian University
+topics: Vật chất tối (PICO/PICASSO), neutrino, EXO/nEXO, vật lý nền thấp.
+url: https://laurentian.ca/
+src: https://laurentian.ca/
+p: Ubi Whichoski | Trưởng khoa; giáo sư | https://laurentian.ca/
+p: Caio Licciardi | GS | https://laurentian.ca/
+p: Jacques Farine | EM | https://laurentian.ca/
 
 @inst Carleton University – Department of Physics (Astroparticle Physics & Cosmology)
 city: ottawa
 type: university
-url: https://carleton.ca/
+url: https://carleton.ca/physics/
 research: Vật lý thiên văn hạt thực nghiệm (SNOLAB, DEAP, SNO+), tìm kiếm vật chất tối, neutrino, vật lý hạt vượt Mô hình Chuẩn và vũ trụ học lý thuyết.
 coverage: partial
 structure: Nhóm Vật lý thiên văn hạt thực nghiệm (APEX) và Vật lý hạt–vũ trụ học lý thuyết thuộc Khoa Vật lý, Đại học Carleton (Ottawa).
-structureUrl: https://carleton.ca/
-scope: Đã ghi nhận trưởng khoa và 9 giáo sư mảng vật lý thiên văn hạt, vật chất tối và vũ trụ học tại Đại học Carleton (12/2026).
+structureUrl: https://carleton.ca/physics/
+scope: Đã ghi nhận trưởng khoa, 10 giáo sư, 6 nghiên cứu viên sau tiến sĩ/nghiên cứu viên và 10 nghiên cứu sinh/học viên mảng vật lý thiên văn hạt và vũ trụ học tại Đại học Carleton (12/2026).
 
 #unit Astroparticle Physics & Theoretical Cosmology Group
 parent: Carleton University
 topics: Vật chất tối (SNOLAB), neutrino, vật lý thiên văn hạt, vũ trụ học lý thuyết.
-url: https://carleton.ca/
-src: https://carleton.ca/
-p: Kevin Graham | Trưởng khoa; giáo sư | https://carleton.ca/
-pp: GS | Alain Bellerive; Daniel Stolarski; Mark Boulay; Razvan Gornea; Thomas Grégoire; Thomas Koffas
+url: https://carleton.ca/physics/
+src: https://carleton.ca/physics/
+p: Kevin Graham | Trưởng khoa; giáo sư | https://carleton.ca/physics/
+pp: GS | Alain Bellerive; Daniel Stolarski; Heather Logan; Mark Boulay; Razvan Gornea; Thomas Grégoire; Thomas Koffas
 pp: PGS | Seyda Ipek; Simon Viel; Yue Zhang
+
+#unit Postdocs, Research Associates & Graduate Students
+parent: Carleton University
+topics: Vật chất tối, axion, chuyển pha vũ trụ, nEXO, DEAP-3600.
+url: https://carleton.ca/physics/
+src: https://carleton.ca/physics/
+pp: PD | Saniya Heeba; Drona Vatsyayan
+pp: NCV | Ankit Gaur; Shivam Garg; Fatemeh Akbari; Robert Collister
+pp: NCS | Srobona Basak; Kimia Ghanaatpisheh; Camilla Mupo; Lauren Enright; Clara Lightheart; Eyal Roseshter; Will Kyte; Devon Leskiw; Zach Saunders; Cyrus Robertson Orkish
 
 @inst University of Ottawa – Department of Physics
 city: ottawa
@@ -231,16 +415,16 @@ x: Rajendra Gupta | LK | https://www.uottawa.ca/
 @inst Trent University – Department of Physics & Astronomy
 city: peterborough
 type: university
-url: https://www.trentu.ca/
+url: https://www.trentu.ca/physics/
 research: Thiên văn học quan sát, tiến hóa thiên hà, sáp nhập thiên hà và động lực học cụm thiên hà lùn.
 coverage: partial
 structure: Khoa Vật lý và Thiên văn học, Đại học Trent (Peterborough, Ontario).
-structureUrl: https://www.trentu.ca/
+structureUrl: https://www.trentu.ca/physics/
 scope: Đã ghi nhận giáo sư phụ trách mảng thiên văn học và vật lý thiên văn tại Đại học Trent (12/2026).
 
 #unit Astronomy & Astrophysics
 parent: Trent University
 topics: Thiên văn quan sát, tiến hóa thiên hà, sáp nhập thiên hà.
-url: https://www.trentu.ca/
-src: https://www.trentu.ca/
-p: David R. Patton | GS | https://www.trentu.ca/
+url: https://www.trentu.ca/physics/
+src: https://www.trentu.ca/physics/
+p: David R. Patton | GS | https://www.trentu.ca/physics/

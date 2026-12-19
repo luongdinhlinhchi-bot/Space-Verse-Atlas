@@ -1,3 +1,4 @@
+
 @inst University of Chicago – Department of Astronomy & Astrophysics / KICP
 city: chicago
 type: university
@@ -6,19 +7,20 @@ research: Vũ trụ học quan sát và lý thuyết, nền vi sóng vũ trụ (
 coverage: partial
 structure: Gồm Khoa Thiên văn & Vật lý thiên văn (A&A) và Viện Vật lý Vũ trụ Kavli (KICP) tại Trung tâm Nghiên cứu William Eckhardt (ERC), phối hợp chặt chẽ với Khoa Vật lý, Viện Enrico Fermi, Fermilab và Argonne.
 structureUrl: https://erc-directory.astro.uchicago.edu/
-scope: Đã ghi nhận ban lãnh đạo, phần lớn giảng viên chính thức, giáo sư nghiên cứu và giáo sư danh dự của A&A cùng các thành viên cao cấp chủ chốt của KICP (12/2026); chưa bao gồm toàn bộ nghiên cứu viên sau tiến sĩ và nghiên cứu sinh.
+scope: Đã ghi nhận ban lãnh đạo, giảng viên chính thức, giáo sư nghiên cứu, nhà khoa học nghiên cứu, các nghiên cứu viên sau tiến sĩ (bao gồm Burbidge, Brinson, Schmidt AI và KICP Fellows 2025–2026) cùng giáo sư danh dự của A&A và KICP (12/2026); chưa bao gồm toàn bộ nghiên cứu sinh.
 note: Chủ nhiệm khoa A&A là John E. Carlstrom (2025–2028); Giám đốc KICP là Abigail G. Vieregg.
 
 #unit Department of Astronomy & Astrophysics
 parent: University of Chicago
 topics: Ngoại hành tinh, vũ trụ học, hình thành thiên hà, sóng hấp dẫn, vật lý thiên văn năng lượng cao, thiết bị thiên văn.
 url: https://astro.uchicago.edu/
-src: https://astro.uchicago.edu/ ; https://erc-directory.astro.uchicago.edu/
+src: https://astro.uchicago.edu/people/ ; https://erc-directory.astro.uchicago.edu/
 p: John E. Carlstrom | TN | https://astro.uchicago.edu/
 pp: GS | Jacob L. Bean; Bradford A. Benson; Hsiao-Wen Chen; Scott Dodelson; Alex Drlica-Wagner; Juan Estrada; Daniel C. Fabrycky; Wendy L. Freedman; Michael D. Gladders; Nickolay Y. Gnedin; Daniel E. Holz; Wayne Hu; Eliza Kempton; Edward W. Kolb; Andrey V. Kravtsov; Jeffrey McMahon; Paolo Privitera; Abigail G. Vieregg; Fausto Cattaneo
 pp: PGS | Damiano Caprioli; Chihway Chang; Gordan Krnjaic; Leslie Rogers; Irina Zhuravleva
 pp: TrGS | Alexander Ji; Austin Joyce; Harley Katz; Jamie Law-Smith; Diana Powell; Jessica Zebrowski
-pp: NCV | Vikram Dwarkadas; Richard Kessler; Rahul Datta; Cosmin Deaconu; Eric Oberla; Alexandra Rahlin
+pp: NCV | Thomas Crawford; Rahul Datta; Cosmin Deaconu; Daniel Dutcher; Vikram Dwarkadas; Richard Kessler; Juliang "Jules" Li; Eric Oberla; Yuuki Omori; Alexandra Rahlin
+pp: PD | Sanah Bhimani; Ludwig Boess; Collin Cherubim; Julian Cuevas-Zepeda; Tanya Das; Dominika Ďurovčíková; George Filippatos; Konstantin Gerbig; Daniel Gilman; Ryan Golant; Bikash Kharel; Anna Kofman; Agustin Lapi; Tommy Chi Ho Lau; Santiago Perez; Caroline Piaulet-Ghorayeb; Ellen Price; Michael Radica; Michael Zhang
 pp: EM | Edward J. Kibblewhite; Arieh Konigl; Richard G. Kron; Donald Q. Lamb; Stephan S. Meyer; Angela V. Olinto; Michael S. Turner
 
 #unit Kavli Institute for Cosmological Physics (KICP)
@@ -26,11 +28,13 @@ kind: center
 parent: University of Chicago
 topics: Vũ trụ học lý thuyết và thực nghiệm, CMB, vật chất tối, neutrino vũ trụ, khảo sát bầu trời.
 url: https://kicp.uchicago.edu/people/
-src: https://kicp.uchicago.edu/people/ ; https://erc-directory.astro.uchicago.edu/
+src: https://kicp.uchicago.edu/people/ ; https://kavlicosmo.uchicago.edu/ ; https://erc-directory.astro.uchicago.edu/
 p: Abigail G. Vieregg | GD | https://kicp.uchicago.edu/people/
 pp: GS | Bradford A. Benson; Marcela Carena; John E. Carlstrom; Hsiao-Wen Chen; Juan I. Collar; Scott Dodelson; Alex Drlica-Wagner; Wendy L. Freedman; Joshua A. Frieman; Michael D. Gladders; Nickolay Y. Gnedin; Luca Grandi; Craig J. Hogan; Daniel E. Holz; Daniel Hooper; Wayne Hu; Andrey V. Kravtsov; Paolo Privitera
 pp: PGS | Chihway Chang; Clarence L. Chang
 pp: TrGS | Harley Katz
+pp: NCV | Thomas Crawford; Daniel Dutcher; Juliang "Jules" Li; Yuuki Omori
+pp: PD | Santiago Agui Salcedo; Kai-Feng Chen; Julian Cuevas-Zepeda; George Filippatos; Hannah Fronenberg; Daniel Gilman; Erin Healy; Nicholas Huang; Marianne Moore; Darcy Newmark; Zihao Xu
 pp: EM | Angela V. Olinto; Michael S. Turner
 
 @inst Northwestern University – CIERA
@@ -41,7 +45,7 @@ research: Sóng hấp dẫn và thiên văn đa sứ giả, sao đặc và lỗ 
 coverage: partial
 structure: Trung tâm Khám phá và Nghiên cứu Liên ngành về Vật lý thiên văn (CIERA) thuộc Đại học Northwestern, liên kết giảng viên từ Khoa Vật lý & Thiên văn, Khoa học Máy tính và các khoa kỹ thuật.
 structureUrl: https://ciera.northwestern.edu/directory/
-scope: Đã ghi nhận ban giám đốc, giảng viên nòng cốt (Core Faculty), giảng viên nghiên cứu và một số giảng viên liên kết (Associate Faculty) của CIERA (12/2026); chưa bao gồm toàn bộ nghiên cứu viên sau tiến sĩ và học viên.
+scope: Đã ghi nhận ban giám đốc, giảng viên nòng cốt (Core Faculty), giảng viên nghiên cứu, giảng viên liên kết (Associate Faculty) và các nghiên cứu viên sau tiến sĩ / fellows (CIERA, Lindheimer, Hubble, Brinson, N3AS, 51 Pegasi b) của CIERA (12/2026); chưa bao gồm toàn bộ học viên cao học.
 
 #unit CIERA Core & Research Faculty
 kind: center
@@ -56,6 +60,15 @@ pp: PGS | Wen-fai Fong; John Joseph Carrasco
 pp: TrGS | Adam Miller; Allison Strom; Jason Wang; Emma Alexander
 pp: NCV | Mark Gorski; L. Clifton Johnson; Charlie Kilpatrick; Tjitske Starkenburg; Kung-yi Su
 
+#unit CIERA Postdoctoral Fellows & Associates
+kind: group
+parent: Northwestern University
+topics: Sóng hấp dẫn, sao đặc, ngoại hành tinh, tiến hóa thiên hà, thiên văn thời gian thực, vật lý sao.
+url: https://ciera.northwestern.edu/directory/
+src: https://ciera.northwestern.edu/directory/
+pp: PD | Aneesh Baburaj; William O. Balmer; Leïla Bessila; Maria Luisa Buzzo; Florentin Daniel; Shanika Galaudage; Ish Gupta; Chih-Chun Hsu; James Johnson; Fulya Kıroğlu; Lindsey Kwok; Yijia Li; Tim Miller; Christopher O'Connor; Anarya Ray; Noah Rogers; Sanaea Rose; Nicholas Rui; Sunil Simha; Gokul Srinivasaragavan; Guochao Sun; Samantha Wu
+pp: LK | Jason Hinkle
+
 #unit CIERA Associate Faculty
 kind: group
 parent: Northwestern University
@@ -64,15 +77,15 @@ url: https://ciera.northwestern.edu/directory/
 src: https://ciera.northwestern.edu/directory/
 pp: LK | Deborah Brown; André de Gouvêa; Alexander Edison; Tim Kovachy; Daniel Horton; Elvira Mulyukova; Suzan van der Lee; Jian Cao; Selim Shahriar; SonBinh T. Nguyen; Aaron Geller; Lois Trautvetter
 
-@inst University of Illinois Urbana-Champaign (UIUC) – Department of Astronomy
+@inst University of Illinois Urbana-Champaign (UIUC) – Department of Astronomy & ICASU
 city: urbana
 type: university
 url: https://astro.illinois.edu/
-research: Vật lý thiên văn hạt nhân, vũ trụ học và khảo sát thiên văn lớn, lỗ đen và đĩa bồi tụ, thiên văn vô tuyến, quasar, siêu tân tinh, hình thành sao và ngoại hành tinh.
+research: Vật lý thiên văn hạt nhân, vũ trụ học và khảo sát thiên văn lớn, lỗ đen và đĩa bồi tụ, thiên văn vô tuyến, quasar, siêu tân tinh, sóng hấp dẫn, tương đối tính số, hình thành sao và ngoại hành tinh.
 coverage: full
-structure: Khoa Thiên văn thuộc Đại học Illinois Urbana-Champaign, phối hợp cùng Trung tâm Khảo sát Vật lý thiên văn (CAPS) và NCSA.
+structure: Khoa Thiên văn thuộc Đại học Illinois Urbana-Champaign, phối hợp cùng Trung tâm Khảo sát Vật lý thiên văn (CAPS), Trung tâm Nghiên cứu Tiên tiến về Vũ trụ Illinois (ICASU) và NCSA.
 structureUrl: https://astro.illinois.edu/
-scope: Đã ghi nhận đầy đủ danh sách giảng viên chính thức, giảng viên giảng dạy, nghiên cứu, liên kết, thỉnh giảng và danh dự từ trang danh bạ khoa Thiên văn UIUC (12/2026); chưa gồm postdoc và NCS.
+scope: Đã ghi nhận đầy đủ giảng viên chính thức, giảng viên giảng dạy, nghiên cứu, liên kết, danh dự, nghiên cứu viên sau tiến sĩ (bao gồm CAPS & NHFP Einstein Fellows) của Khoa Thiên văn cùng giảng viên nòng cốt ICASU (12/2026); chưa gồm nghiên cứu sinh.
 
 #unit Department of Astronomy Faculty
 parent: University of Illinois Urbana-Champaign
@@ -87,45 +100,77 @@ pp: NCV | Matias Carrasco Kind
 pp: LK | Amanda Winans; Robert J. Brunner; Siegfried Eggl; Eliu Antonio Huerta Escudero
 pp: EM | You-Hua Chu; Richard M. Crutcher; Helene R. Dickel; John R. Dickel; Robert A. Gruendl; Frederick Lamb; Susan A. Lamb; Edmund C. Sutton; Jon J. Thaler; Laird A. Thompson; Ronald F. Webbink
 
-@inst University of Michigan – Department of Astronomy
+#unit Astronomy Postdoctoral Researchers & CAPS Fellows
+kind: group
+parent: University of Illinois Urbana-Champaign
+topics: Khảo sát thiên văn lớn, siêu tân tinh, thiên văn thời gian thực, vũ trụ học, ngoại hành tinh.
+url: https://astro.illinois.edu/
+src: https://astro.illinois.edu/ ; https://caps.ncsa.illinois.edu/
+pp: PD | Karolina Garcia; Arran Gross; Jason Hinkle; Ayan Mitra; Samaresh Mondal; Jack O'Brien; Zhiwei Pan; Kedar A. Phadke; Cynthia Trendafilova; Mathilde Van Cuyck; Erik Wasleske
+
+#unit ICASU – Physics Cosmology & Gravitation Faculty
+kind: center
+parent: University of Illinois Urbana-Champaign
+topics: Tương đối tính rộng, sóng hấp dẫn, CMB, vũ trụ học, vật lý hạt nhân và thiên văn năng lượng cao.
+url: https://icasu.illinois.edu/
+src: https://icasu.illinois.edu/ ; https://physics.illinois.edu/
+p: Nicolas Yunes | GD | https://icasu.illinois.edu/
+pp: GS | Peter Adshead; Gordon A. Baym; Douglas H. Beck; Patrick I. Draper; Aida X. El-Khadra; Thomas Faulkner; Gilbert Holder; Kay Kirkpatrick; Gabriele La Nave; Robert G. Leigh; Jorge Jose Leite Noronha, Jr.; Matthias Grosse Perdekamp; Stuart L. Shapiro
+pp: PGS | Jeffrey P. Filippini
+pp: LK | Roland Haas
+
+@inst University of Michigan – Department of Astronomy & Physics
 city: ann_arbor
 type: university
 url: https://lsa.umich.edu/astronomy/people/faculty.html
-research: Hình thành và tiến hóa thiên hà, môi trường liên sao và ngoại hành tinh, lỗ đen siêu khối lượng, vật lý thiên văn tia X, sao và cụm sao, giao thoa kế quang học.
+research: Hình thành và tiến hóa thiên hà, vũ trụ học và năng lượng tối (DES/DESI), môi trường liên sao và ngoại hành tinh, lỗ đen siêu khối lượng, vật lý thiên văn tia X, sao và cụm sao, giao thoa kế quang học.
 coverage: partial
-structure: Khoa Thiên văn thuộc Trường Văn học, Khoa học và Nghệ thuật (LSA), Đại học Michigan.
-structureUrl: https://lsa.umich.edu/astronomy/people/faculty.html
-scope: Đã ghi nhận chủ nhiệm khoa, các phó chủ nhiệm, giảng viên chính thức và một số giáo sư danh dự trên trang danh bạ LSA Astronomy (12/2026); một số chức danh cụ thể có thể cập nhật thêm trên trang khoa.
+structure: Khoa Thiên văn cùng nhóm Vũ trụ học & Vật lý thiên văn thuộc Khoa Vật lý, Trường Văn học, Khoa học và Nghệ thuật (LSA), Đại học Michigan.
+structureUrl: https://lsa.umich.edu/astronomy/people/directory.html
+scope: Đã ghi nhận chủ nhiệm khoa, giảng viên chính thức, nghiên cứu viên sau tiến sĩ, một số giáo sư danh dự của Khoa Thiên văn và nhóm Vũ trụ học/Vật lý thiên văn Khoa Vật lý (12/2026); chưa bao gồm toàn bộ postdoc Khoa Vật lý và nghiên cứu sinh.
 
 #unit Department of Astronomy Faculty
 parent: University of Michigan
 topics: Tiến hóa thiên hà, ngoại hành tinh, lỗ đen, vật lý thiên văn tia X, đĩa tiền hành tinh, giao thoa kế quang học.
 url: https://lsa.umich.edu/astronomy/people/faculty.html
-src: https://lsa.umich.edu/astronomy/people/faculty.html
+src: https://lsa.umich.edu/astronomy/people/faculty.html ; https://lsa.umich.edu/astronomy/people/postdoctoral-researchers.html
 p: Michael Meyer | TN | https://lsa.umich.edu/astronomy/people/faculty.html
 pp: GS | Eric Bell; Keren Sharon; Edwin Bergin; Joel Bregman; Nuria Calvet; Elena Gallo; Oleg Gnedin; Mario Mateo; Christopher Miller; Jon Miller; John Monnier; Sally Oey; Emily Rauscher; Mateusz Ruszkowski; Monica Valluri
 pp: PGS | Lia Corrales; Kayhan Gultekin
 pp: TrGS | Sean Johnson
+pp: PD | Doyee Byun; Cody Carr; Catherine Cerny; Joseph (Hyunseop) Choi; Missagh Mehdipour; David Moutard; Dieu Nguyen; Logan Pearce; Jamila Taaki; Taylor Tobin; Yisheng Tu; Fan Zou
 pp: EM | Hugh Aller; Lee Hartmann; Douglas O. Richstone
+
+#unit Physics – Cosmology & Astrophysics
+kind: group
+parent: University of Michigan
+topics: Vũ trụ học lý thuyết và quan sát, năng lượng tối (DES/DESI), cụm thiên hà, vật chất tối, hệ Mặt Trời ngoài.
+url: https://lsa.umich.edu/physics
+src: https://lsa.umich.edu/physics
+pp: GS | August Evrard; Dragan Huterer
+pp: NCV | Michael Schubnell
+pp: EM | Carl Akerlof; David Gerdes; Gregory Tarlé
 
 @inst Michigan State University – Dept. of Physics & Astronomy / FRIB
 city: east_lansing
 type: university
 url: https://pa.msu.edu/research/astronomy-astrophysics/
-research: Vật lý thiên văn hạt nhân thực nghiệm và lý thuyết, siêu tân tinh và sao đặc, cụm thiên hà, ngoại hành tinh, thiên văn thời gian thực và vũ trụ học tính toán.
+research: Vật lý thiên văn hạt nhân thực nghiệm và lý thuyết, siêu tân tinh và sao đặc, cụm thiên hà, ngoại hành tinh, vật lý thiên văn neutrino (IceCube), thiên văn thời gian thực và vũ trụ học tính toán.
 coverage: partial
 structure: Gồm Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn cùng mảng Vật lý thiên văn hạt nhân tại Cơ sở Chùm Đồng vị Hiếm (FRIB).
 structureUrl: https://pa.msu.edu/directory/
-scope: Đã ghi nhận các giảng viên chính thức, giáo sư danh dự nhóm Thiên văn & Vật lý thiên văn cùng các giảng viên nòng cốt mảng vật lý thiên văn hạt nhân tại FRIB (12/2026).
+scope: Đã ghi nhận các giảng viên chính thức, nghiên cứu viên sau tiến sĩ và giáo sư danh dự nhóm Thiên văn & Vật lý thiên văn cùng giảng viên nòng cốt mảng vật lý thiên văn hạt nhân tại FRIB (12/2026); chưa gồm toàn bộ postdoc FRIB và nghiên cứu sinh.
 
 #unit Astronomy & Astrophysics Group
 kind: group
 parent: Michigan State University
-topics: Siêu tân tinh, cụm thiên hà, ngoại hành tinh, thiên văn vô tuyến, vũ trụ học tính toán, sao đặc.
+topics: Siêu tân tinh, cụm thiên hà, ngoại hành tinh, thiên văn vô tuyến, neutrino (IceCube), CMB, vũ trụ học tính toán, sao đặc.
 url: https://astro.msu.edu/people/faculty.php
-src: https://astro.msu.edu/people/faculty.php ; https://pa.msu.edu/research/astronomy-astrophysics/
-pp: GS | Edward Brown; Laura Chomiuk; Sean Couch; Megan Donahue; Brian O'Shea; Jay Strader; Mark Voit; Steve Zepf
-pp: TrGS | Adina Feinstein; Seth Jacobson; Wolfgang Kerzendorf; Joey Rodriguez; Darryl Seligman
+src: https://astro.msu.edu/people/faculty.php ; https://pa.msu.edu/directory/
+pp: GS | Edward Brown; Laura Chomiuk; Sean Couch; Tyce R. DeYoung; Megan Donahue; Brian O'Shea; Jay Strader; Mark Voit; Steve Zepf
+pp: PGS | Nathan Whitehorn
+pp: TrGS | Adina Feinstein; Seth Jacobson; Wolfgang Kerzendorf; Joey Rodriguez; Darryl Seligman; Shuo Zhang
+pp: PD | Madison T. Brady; Sierra Casten; Peter Allen Craig; Connor McClellan; Matthew Murphy; Kwangmin Oh; Joshua Shields; Sarah Villanova Borges
 pp: EM | Jack Baldwin; Tim Beers; Ed Loh; Horace Smith; Robert Stein
 
 #unit FRIB Nuclear Astrophysics Faculty
@@ -141,19 +186,19 @@ pp: LK | Fernando Montes
 city: columbus
 type: university
 url: https://astronomy.osu.edu/people
-research: Vũ trụ học và vật lý thiên văn hạt, ngoại hành tinh, thiên văn quan sát và khảo sát bầu trời (ASAS-SN, SDSS), tiến hóa sao và thiên hà, siêu tân tinh, vật lý thiên văn năng lượng cao.
+research: Vũ trụ học và vật lý thiên văn hạt, ngoại hành tinh, thiên văn quan sát và khảo sát bầu trời (ASAS-SN, SDSS), tiến hóa sao và thiên hà, siêu tân tinh, vật lý thiên văn năng lượng cao và neutrino.
 coverage: partial
 structure: Gồm Khoa Thiên văn và Trung tâm Vũ trụ học và Vật lý thiên văn hạt (CCAPP) liên kết hai khoa Thiên văn và Vật lý tại Đại học Bang Ohio.
-structureUrl: https://ccapp.osu.edu/
-scope: Đã ghi nhận ban lãnh đạo, danh sách giảng viên chính thức, giảng viên nghiên cứu của Khoa Thiên văn và các thành viên nòng cốt của CCAPP (12/2026); chưa bao gồm toàn bộ CCAPP Fellows và nghiên cứu sinh.
+structureUrl: https://ccapp.osu.edu/people
+scope: Đã ghi nhận ban lãnh đạo, giảng viên chính thức, giảng viên nghiên cứu của Khoa Thiên văn cùng các thành viên giảng viên và CCAPP Fellows/Postdocs 2024–2026 (12/2026); chưa bao gồm toàn bộ nghiên cứu viên sau tiến sĩ khác của Khoa Thiên văn và nghiên cứu sinh.
 
 #unit Department of Astronomy
 parent: The Ohio State University
-topics: Vũ trụ học, ngoại hành tinh, khảo sát bầu trời, sao và thiên hà, siêu tân tinh, phổ học thiên văn.
+topics: Vũ trụ học, ngoại hành tinh, khảo sát bầu trời, khảo cổ học Ngân Hà, sao và thiên hà, siêu tân tinh, phổ học thiên văn.
 url: https://astronomy.osu.edu/people
 src: https://astronomy.osu.edu/people
 p: Todd A. Thompson | TN | https://astronomy.osu.edu/people
-pp: GS | Adam Leroy; John F. Beacom; Scott Gaudi; Chris Hirata; Christopher Kochanek; Paul Martini; Smita Mathur; Annika Peter; Marc Pinsonneault; Richard W. Pogge; Anil Pradhan; Barbara Ryden; Krzysztof Stanek; David H. Weinberg
+pp: GS | Adam Leroy; John F. Beacom; Scott Gaudi; Chris Hirata; Jennifer Johnson; Christopher Kochanek; Paul Martini; Smita Mathur; Annika Peter; Marc Pinsonneault; Richard W. Pogge; Anil Pradhan; Barbara Ryden; Krzysztof Stanek; David H. Weinberg
 pp: PGS | Wayne Schlingman; Donald Terndrup; Yuan-Sen Ting; Ji Wang; Michael Stamatikos
 pp: NCV | Ashley Ross; Dan Wilkins
 
@@ -161,12 +206,14 @@ pp: NCV | Ashley Ross; Dan Wilkins
 kind: center
 parent: The Ohio State University
 topics: Vũ trụ học quan sát và lý thuyết, vật chất tối, neutrino vũ trụ, tia vũ trụ, vật lý thiên văn năng lượng cao.
-url: https://ccapp.osu.edu/
-src: https://ccapp.osu.edu/
-p: David H. Weinberg | GD | https://ccapp.osu.edu/
-pp: GS | John F. Beacom; Chris Hirata; Christopher Kochanek; Barbara Ryden; Krzysztof Stanek; Todd A. Thompson
+url: https://ccapp.osu.edu/people
+src: https://ccapp.osu.edu/people
+p: David H. Weinberg | GD | https://ccapp.osu.edu/people
+pp: GS | John F. Beacom; Amy Connolly; Chris Hirata; Klaus Honscheid; Christopher Kochanek; Paul Martini; Barbara Ryden; Krzysztof Stanek; Todd A. Thompson
 pp: PGS | Yuan-Sen Ting
+pp: TrGS | Kaeli Hughes
 pp: NCV | Dan Wilkins
+pp: PD | Quin Abarr; Lucas Beaufore; Federico Berlfein; Bill Chen; Xinyi Chen; Paramita Dasgupta; Justin Flaherty; Rasmi E. Hajjar Munoz; Hiram Herrera; Claire Lamman; Lucy Lu; Chloe Richards; Ce Sui; Kevin Vockerodt; Claire Ye
 
 @inst Case Western Reserve University – Department of Astronomy
 city: cleveland
@@ -193,8 +240,8 @@ pp: EM | R. Earle Luck; Heather Morrison
 kind: group
 parent: Case Western Reserve University
 topics: Nền vi sóng vũ trụ (CMB), tia vũ trụ năng lượng cao, vật chất tối, vũ trụ học lý thuyết và thực nghiệm.
-url: https://case.edu/artsci/astronomy/
-src: https://case.edu/artsci/astronomy/
+url: https://physics.case.edu
+src: https://case.edu/artsci/astronomy/ ; https://physics.case.edu
 pp: GS | Corbin Covault; John Ruhl; Glenn Starkman; Cyrus Taylor
 pp: PGS | Ben Monreal
 pp: TrGS | Johanna Nagy
@@ -207,7 +254,7 @@ research: Quần thể sao và hóa học sao, cụm sao cầu, tiến hóa thi�
 coverage: full
 structure: Khoa Thiên văn thuộc Đại học Indiana Bloomington, phối hợp chương trình liên khoa về Vật lý thiên văn.
 structureUrl: https://directory.iu.edu/departments/IU-BLOOMINGTON/ASTRONOMY,-DEPARTMENT-OF
-scope: Đã ghi nhận toàn bộ giảng viên chính thức, giảng viên thỉnh giảng, nhà khoa học và giáo sư danh dự từ trang danh bạ Khoa Thiên văn IU Bloomington (12/2026).
+scope: Đã ghi nhận toàn bộ giảng viên chính thức, giảng viên thỉnh giảng, nhà khoa học, nghiên cứu viên sau tiến sĩ (bao gồm Sullivan Prize Fellows) và giáo sư danh dự từ trang danh bạ Khoa Thiên văn IU Bloomington (12/2026).
 
 #unit Department of Astronomy Faculty
 parent: Indiana University Bloomington
@@ -218,7 +265,8 @@ p: Catherine A. Pilachowski | TN | https://astro.indiana.edu/
 pp: GS | Constantine P. Deliyannis; Phyllis M. Lugger; John J. Salzer; Enrico Vesperini
 pp: PGS | Katherine Rhode
 pp: TrGS | Cristobal Petrovich; Songhu Wang
-pp: NCV | Samir Salim; Alec Martin
+pp: NCV | Zachary G. Maas; Alec Martin; Samir Salim
+pp: PD | Abdurro'uf; Hareesh Gautham Bhaskar; Caleb Choban; Yuan-Zhe Dai; Alessandro Della Croce; Michele Scalco; Mallory Thorp; Xian-Yu Wang
 pp: LK | Nickolas Pingel
 pp: EM | Haldan N. Cohn; Richard H. Durisen; Eileen D. Friel
 
@@ -230,35 +278,36 @@ research: Vật lý thiên văn hạt nhân, khảo cổ học Ngân Hà và hó
 coverage: full
 structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, liên kết với Trung tâm CANDU và Viện ISNAP.
 structureUrl: https://physics.nd.edu/
-scope: Đã ghi nhận đầy đủ các giảng viên mảng Thiên văn & Vật lý thiên văn và Vật lý thiên văn hạt nhân trên trang chính thức Khoa Vật lý & Thiên văn Notre Dame (12/2026).
+scope: Đã ghi nhận đầy đủ các giảng viên mảng Thiên văn & Vật lý thiên văn và Vật lý thiên văn hạt nhân cùng các nghiên cứu viên sau tiến sĩ đã xác minh trên trang chính thức Khoa Vật lý & Thiên văn Notre Dame (12/2026).
 
 #unit Astronomy & Astrophysics Group
 kind: group
 parent: University of Notre Dame
 topics: Vật lý thiên văn hạt nhân, khảo cổ học Ngân Hà, ngoại hành tinh, siêu tân tinh, vũ trụ học, sóng hấp dẫn.
 url: https://physics.nd.edu/
-src: https://physics.nd.edu/
+src: https://physics.nd.edu/ ; https://physics.nd.edu/people/postdoctoral-research-associates-postdoctoral-fellows-research-associates/
 pp: GS | Dinshaw Balsara; Jeffery Chilcote; Justin Crepp; Peter Garnavich; J. Christopher Howk; Evan Kirby; Nicolas Lehner; Grant Mathews; Rebecca Surman; Lauren Weiss
 pp: NCV | Lan Nguyen; Lara Arielle Phillips; Wanpeng Tan
+pp: PD | Roman Gerasimov; Mengke Li
 pp: EM | Timothy Beers
 
 @inst Purdue University – Dept. of Physics and Astronomy (Astrophysics & Cosmology)
 city: west_lafayette
 type: university
 url: https://www.physics.purdue.edu/research/experimental/astrophysics.php
-research: Tiến hóa thiên hà và khảo sát vũ trụ sâu, siêu tân tinh và tàn tích sao nặng, nền vi sóng vũ trụ, hóa học thiên văn, vật lý thiên văn plasma năng lượng cao và vũ trụ học sơ khai.
+research: Tiến hóa thiên hà và khảo sát vũ trụ sâu, siêu tân tinh và tàn tích sao nặng, nền vi sóng vũ trụ, hóa học thiên văn, vật lý thiên văn plasma năng lượng cao, vật chất tối (XENON/Windchime) và vũ trụ học sơ khai.
 coverage: full
-structure: Nhóm Vật lý thiên văn & Tương đối tính (thực nghiệm và lý thuyết) thuộc Khoa Vật lý và Thiên văn, Đại học Purdue.
+structure: Nhóm Vật lý thiên văn & Tương đối tính (thực nghiệm và lý thuyết) và mảng vật chất tối thuộc Khoa Vật lý và Thiên văn, Đại học Purdue.
 structureUrl: https://www.physics.purdue.edu/people/faculty/index.php
-scope: Đã ghi nhận đầy đủ các giảng viên mảng Vật lý thiên văn thực nghiệm và lý thuyết từ trang nghiên cứu chính thức của Khoa Vật lý & Thiên văn Purdue (12/2026).
+scope: Đã ghi nhận đầy đủ các giảng viên mảng Vật lý thiên văn thực nghiệm, lý thuyết và vật lý thiên văn hạt/vật chất tối từ trang chính thức của Khoa Vật lý & Thiên văn Purdue (12/2026).
 
 #unit Astrophysics & Relativity Group
 kind: group
 parent: Purdue University
-topics: Tiến hóa thiên hà, siêu tân tinh, CMB, hóa học thiên văn, vật lý thiên văn plasma, chớp tia gamma, vũ trụ học.
+topics: Tiến hóa thiên hà, siêu tân tinh, CMB, hóa học thiên văn, vật lý thiên văn plasma, chớp tia gamma, vật chất tối, vũ trụ học.
 url: https://www.physics.purdue.edu/research/experimental/astrophysics.php
-src: https://www.physics.purdue.edu/research/experimental/astrophysics.php
-pp: GS | Kyoung-Soo Lee; Miaoyuan Liu; Danny Milisavljevic; John Peterson; Merel van 't Hoff; Paul Duffell; Dimitrios Giannios; Sergei Khlebnikov; Maxim Lyutikov; Abigail Polin
+src: https://www.physics.purdue.edu/research/experimental/astrophysics.php ; https://www.physics.purdue.edu/people/faculty/index.php
+pp: GS | Kyoung-Soo Lee; Rafael F. Lang; Miaoyuan Liu; Danny Milisavljevic; John Peterson; Merel van 't Hoff; Paul Duffell; Dimitrios Giannios; Sergei Khlebnikov; Maxim Lyutikov; Abigail Polin
 
 @inst University of Wisconsin–Madison – Dept. of Astronomy & WIPAC
 city: madison
@@ -268,16 +317,19 @@ research: Thiên văn Ngân Hà và môi trường liên sao, vật lý thiên v
 coverage: partial
 structure: Gồm Khoa Thiên văn tại Sterling Hall và Trung tâm Vật lý thiên văn hạt IceCube Wisconsin (WIPAC) thuộc Đại học Wisconsin–Madison.
 structureUrl: https://wipac.wisc.edu/people/faculty/
-scope: Đã ghi nhận các giảng viên chính thức chủ chốt của Khoa Thiên văn và danh sách giảng viên nòng cốt của WIPAC (12/2026); chưa bao gồm toàn bộ danh sách nghiên cứu viên, postdoc và giảng viên danh dự.
+scope: Đã ghi nhận giảng viên chính thức, nhà khoa học nghiên cứu, một số nghiên cứu viên sau tiến sĩ và giáo sư danh dự của Khoa Thiên văn cùng giảng viên, nhà khoa học và postdocs của WIPAC (12/2026); chưa bao gồm toàn bộ nghiên cứu viên sau tiến sĩ và nghiên cứu sinh.
 
 #unit Department of Astronomy
 parent: University of Wisconsin–Madison
 topics: Thiên văn Ngân Hà, vật lý thiên văn năng lượng cao, động lực học thiên hà, MHD, tiến hóa thiên hà, ngoại hành tinh, sao.
 url: https://www.astro.wisc.edu/
-src: https://www.astro.wisc.edu/
+src: https://www.astro.wisc.edu/people/directory/ ; https://www.astro.wisc.edu/people/type/post-docs/
 p: Snežana Stanimirović | TN | https://www.astro.wisc.edu/
 pp: GS | Sebastian Heinz; Elena D'Onghia; Alex Lazarian; Matthew Bershady; Richard Townsend; Christy Tremonti; Robert Mathieu; Ellen Zweibel
 pp: TrGS | Catherine Grier; Juliette Becker; Melinda Soares-Furtado
+pp: NCV | Marina Orio; Jeff Percival; Marsha Wolf
+pp: PD | Eric Van Clepper; Abygail Waggoner
+pp: EM | Joseph Cassinelli; Kenneth Nordsieck; Linda Sparke
 
 #unit Wisconsin IceCube Particle Astrophysics Center (WIPAC)
 kind: center
@@ -289,6 +341,8 @@ p: Dan Hooper | GD | https://wipac.wisc.edu/people/faculty/
 pp: GS | Francis Halzen; Albrecht Karle; Justin Vandenbroucke
 pp: PGS | Ke Fang
 pp: TrGS | Lu Lu
+pp: NCV | James Braun; Dmitry Chirkin; Paolo Desiati; Juan Carlos Diaz-Velez; Michael DuVernois; Kotoyo Hoshina; Yuya Makino; Delia Tosi; Chris Wendt; Tianlu Yuan
+pp: PD | Toni Bertolez-Martinez; Gabriele Montefalcone
 
 @inst University of Wisconsin–Milwaukee – Center for Gravitation, Cosmology & Astrophysics (CGCA)
 city: milwaukee
@@ -298,7 +352,7 @@ research: Sóng hấp dẫn (LIGO, mảng định thời pulsar), lỗ đen và 
 coverage: full
 structure: Trung tâm Hấp dẫn, Vũ trụ học và Vật lý thiên văn Leonard E. Parker (CGCA) thuộc Đại học Wisconsin–Milwaukee.
 structureUrl: https://cgca.uwm.edu/members/
-scope: Đã ghi nhận đầy đủ ban giám đốc, giảng viên nòng cốt, giảng viên thỉnh giảng, danh dự và các nhà khoa học nhân viên trên trang CGCA Members (12/2026); chưa gồm postdoc và nghiên cứu sinh.
+scope: Đã ghi nhận đầy đủ ban giám đốc, giảng viên nòng cốt, giảng viên thỉnh giảng, danh dự, nhà khoa học nhân viên và nghiên cứu viên sau tiến sĩ trên trang CGCA Members (12/2026); chưa gồm nghiên cứu sinh.
 
 #unit CGCA Faculty & Scientists
 kind: center
@@ -312,6 +366,7 @@ pp: TrGS | Lia Medeiros; Sarah Vigeland
 pp: LK | Bruce Allen; Warren Anderson
 pp: EM | John Friedman
 pp: NCV | Jean Creighton; Patrick Brockill; Duncan Meacher; Michael Manske
+pp: PD | Pratyasha Gitika
 
 @inst University of Minnesota – Minnesota Institute for Astrophysics (MIfA)
 city: minneapolis
@@ -321,7 +376,7 @@ research: Vũ trụ học và CMB, sóng hấp dẫn, thiên văn hồng ngoại
 coverage: partial
 structure: Viện Vật lý thiên văn Minnesota (MIfA) thuộc Trường Vật lý và Thiên văn, Đại học Minnesota.
 structureUrl: https://cse.umn.edu/mifa/faculty
-scope: Đã ghi nhận giám đốc, phần lớn giảng viên chính thức và một số giáo sư danh dự trên trang danh bạ MIfA (12/2026); chưa gồm toàn bộ postdoc và nghiên cứu sinh.
+scope: Đã ghi nhận giám đốc, phần lớn giảng viên chính thức, giáo sư danh dự, nhà nghiên cứu chuyên môn và danh sách nghiên cứu viên sau tiến sĩ từ các trang danh bạ MIfA (12/2026); chưa gồm nghiên cứu sinh.
 
 #unit MIfA Faculty
 kind: institute
@@ -335,6 +390,15 @@ pp: PGS | Patrick Kelly; Michael Coughlin; Lindsay Glesener
 pp: TrGS | Charles Law; Ben Margalit; Ali Sulaiman
 pp: EM | Cynthia Cattell; Kris D. Davidson; Roberta M. Humphreys
 
+#unit MIfA Researchers & Postdoctoral Fellows
+kind: group
+parent: University of Minnesota
+topics: Nghiên cứu thiết bị không gian, vũ trụ học, sóng hấp dẫn, sao và tiến hóa thiên hà.
+url: https://cse.umn.edu/mifa/postdoctoral-researchers
+src: https://cse.umn.edu/mifa/postdoctoral-researchers ; https://cse.umn.edu/mifa/professional-academic-researchers
+pp: NCV | Leo Raymond Conforti; John M. Della Costa; John Dombeck; Keith Goetz; Ethan S. Gramowski; Antoine Le Calloch; Sneha Maharjan
+pp: PD | Matt Anderson; Kristopher Cooper; Birendra Dhanasingham; Thomas Donlon; Sadie Suzanne Elliott; Wondwossen Eshetu; Mandeep Singh Gill; Lily Hanson; Thuong Hoang; Wenqi Ke; Alexandra Maskarine Le Reste; Bharath Chowdhary Nagam
+
 @inst Iowa State University – Dept. of Physics and Astronomy (Astrophysics)
 city: ames
 type: university
@@ -343,7 +407,7 @@ research: Vật lý thiên văn hạt và thiên văn tia gamma năng lượng r
 coverage: full
 structure: Nhóm Thiên văn học, Vật lý thiên văn và Vật lý thiên văn hạt thuộc Khoa Vật lý và Thiên văn, Đại học Bang Iowa.
 structureUrl: https://www.physastro.iastate.edu/
-scope: Đã ghi nhận đầy đủ các giảng viên chính thức và giáo sư danh dự mảng Thiên văn & Vật lý thiên văn trên trang Khoa Vật lý và Thiên văn ISU (12/2026).
+scope: Đã ghi nhận đầy đủ các giảng viên chính thức, giáo sư danh dự và các nghiên cứu viên sau tiến sĩ đã xác minh mảng Thiên văn & Vật lý thiên văn hạt trên trang Khoa Vật lý và Thiên văn ISU (12/2026).
 
 #unit Astronomy & Particle Astrophysics Group
 kind: group
@@ -354,29 +418,31 @@ src: https://www.physastro.iastate.edu/
 p: Frank Krennrich | TN | https://www.physastro.iastate.edu/
 pp: GS | Charles Kerton
 pp: PGS | Amanda Weinstein; Jacob Simon
+pp: PD | Marius Lehmann; Cathal Edward Sweeney
 pp: EM | Steve Kawaler; Curtis Struck; Lee Anne Willson
 
 @inst University of Iowa – Dept. of Physics and Astronomy
 city: iowa_city
 type: university
 url: https://physics.uiowa.edu/research/astronomy-and-astrophysics
-research: Thiết bị thiên văn tia cực tím/tia X, hình thành và tiến hóa thiên hà, gió sao và sao nặng, thiên văn vô tuyến và tâm Ngân Hà, quần thể sao, vật lý plasma không gian.
+research: Thiết bị thiên văn tia cực tím/tia X, hình thành và tiến hóa thiên hà, gió sao và sao nặng, thiên văn vô tuyến và tâm Ngân Hà, quần thể sao, neutrino năng lượng cao và vật lý plasma không gian.
 coverage: full
 structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Đại học Iowa.
 structureUrl: https://physics.uiowa.edu/people/faculty
-scope: Đã ghi nhận đầy đủ các giảng viên mảng Thiên văn & Vật lý thiên văn từ trang danh bạ chính thức Đại học Iowa (12/2026).
+scope: Đã ghi nhận đầy đủ các giảng viên mảng Thiên văn, Vật lý thiên văn và Vật lý thiên văn hạt từ trang danh bạ chính thức Đại học Iowa (12/2026).
 
 #unit Astronomy & Astrophysics Group
 kind: group
 parent: University of Iowa
-topics: Thiết bị UV và tia X, tiến hóa thiên hà, gió sao, tâm Ngân Hà, quần thể sao, plasma không gian.
+topics: Thiết bị UV và tia X, tiến hóa thiên hà, gió sao, tâm Ngân Hà, quần thể sao, neutrino vũ trụ, plasma không gian.
 url: https://physics.uiowa.edu/research/astronomy-and-astrophysics
 src: https://physics.uiowa.edu/research/astronomy-and-astrophysics ; https://physics.uiowa.edu/people/faculty
 p: Gregory G. Howes | TN | https://physics.uiowa.edu/people/faculty
-pp: GS | Kenneth G. Gayley; Jasper S. Halekas; Cornelia C. Lang
+pp: GS | Kenneth G. Gayley; Jasper S. Halekas; Cornelia C. Lang; Mary Hall Reno
 pp: PGS | Casey DeRoo; Hai Fu
 pp: TrGS | David Nataf
 pp: NCV | Dustin Swarm; Elizabeth Tolman
+pp: EM | Robert Mutel
 
 @inst Washington University in St. Louis – McDonnell Center for the Space Sciences
 city: st_louis
@@ -386,7 +452,7 @@ research: Vật lý thiên văn năng lượng cao (tia X, tia gamma, tia vũ tr
 coverage: partial
 structure: Trung tâm Khoa học Không gian McDonnell (MCSS) thuộc Đại học Washington tại St. Louis, liên kết giảng viên từ Khoa Vật lý và Khoa Khoa học Trái đất, Môi trường & Hành tinh (EEPS).
 structureUrl: https://mcss.washu.edu/people
-scope: Đã ghi nhận ban giám đốc, các thành viên giảng viên chủ chốt (Faculty Fellows) từ mảng Vật lý thiên văn/Vũ trụ học và Khoa học hành tinh cùng giáo sư danh dự của MCSS (12/2026); chưa gồm toàn bộ postdoc và học viên MCSS Fellows.
+scope: Đã ghi nhận ban giám đốc, các thành viên giảng viên chủ chốt (Faculty Fellows), nhà khoa học/kỹ sư nghiên cứu, nghiên cứu viên sau tiến sĩ (bao gồm McDonnell & Jaynes Fellows) và giáo sư danh dự của MCSS (12/2026); chưa gồm nghiên cứu sinh.
 
 #unit MCSS Leadership & Astrophysics Faculty
 kind: center
@@ -395,8 +461,217 @@ topics: Tia X, tia gamma, tia vũ trụ, sao neutron, lỗ đen, vũ trụ học
 url: https://mcss.washu.edu/people
 src: https://mcss.washu.edu/people ; https://physics.washu.edu/people
 p: Catherine Johnson | GD | https://mcss.washu.edu/people
-pp: GS | Mark G. Alford; James H. Buckley; Jeffrey G. Catalano; Ramanath Cowsik; Jonathan I. Katz; Henric Krawczynski; William B. McKinnon
-pp: PGS | Bhupal Dev; Manel Errando
+pp: GS | Mark G. Alford; James H. Buckley; Jeffrey G. Catalano; Ramanath Cowsik; Willem H. Dickhoff; David A. Fike; Jonathan I. Katz; Henric Krawczynski; William B. McKinnon
+pp: PGS | Alexander S. Bradley; Paul Byrne; Bhupal Dev; Manel Errando
 pp: TrGS | Alex Chen; Tansu Daylan; Francesc Ferrer; Yajie Yuan
-pp: NCV | Michael Nowak; Brian Rauch; Sachiko Amari; Jeffrey Gillis-Davis
+pp: NCV | Sachiko Amari; W. Robert Binns; Richard Bose; Paul Carpenter; Hélène Craigg; Jeffrey Gillis-Davis; Michael Nowak; Brian Rauch
+pp: PD | Farzaneh Aziz Zanjani; Christopher Cappiello; John Christian; Maria Dawid; Vedant Dhruv
 pp: EM | Bradley L. Jolliff; Martin Israel
+
+@inst University of Kansas – Dept. of Physics and Astronomy
+city: lawrence
+type: university
+url: https://physics.ku.edu/
+research: Ngoại hành tinh, tiến hóa thiên hà và AGN, quang phổ vô tuyến/hồng ngoại tâm thiên hà, vũ trụ học, vật lý plasma không gian và vật lý thiên văn hạt.
+coverage: full
+structure: Nhóm Thiên văn học, Vật lý thiên văn và Vũ trụ học thuộc Khoa Vật lý và Thiên văn, Đại học Kansas.
+structureUrl: https://physics.ku.edu/astro-personnel
+scope: Đã ghi nhận đầy đủ các giảng viên chính thức, giáo sư danh dự và nghiên cứu viên sau tiến sĩ mảng Thiên văn, Vật lý thiên văn và Vật lý thiên văn hạt từ trang danh bạ KU (12/2026).
+
+#unit Astronomy, Astrophysics & Cosmology Group
+kind: group
+parent: University of Kansas
+topics: Ngoại hành tinh, tiến hóa thiên hà, AGN, tâm thiên hà, vũ trụ học, vật lý thiên văn hạt.
+url: https://physics.ku.edu/astro-personnel
+src: https://physics.ku.edu/ ; https://physics.ku.edu/astro-personnel
+pp: GS | Dave Besson; Mikhail Medvedev; Gregory Rudnick
+pp: PGS | Ian Crossfield; Allison Kirkpatrick; Elisabeth Mills
+pp: PD | Shoukat Ali; Bren Backhaus; Hayley Beltz; Ekrem M. Esmer; Oliver Hamil; Mohammad Ful Hossain Seikh
+pp: EM | Thomas Cravens; Hume Feldman
+
+@inst University of Missouri – Dept. of Physics and Astronomy
+city: columbia_mo
+type: university
+url: https://physics.missouri.edu/research/astrophysics-and-general-relativity
+research: Tiến hóa thiên hà và vũ trụ sơ khai, bụi vũ trụ và môi trường liên sao, tương đối tính rộng và vật lý thiên văn tương đối tính, vũ trụ học.
+coverage: full
+structure: Nhóm Vật lý thiên văn & Tương đối tính rộng thuộc Khoa Vật lý và Thiên văn, Đại học Missouri (Columbia).
+structureUrl: https://physics.missouri.edu/research/astrophysics-and-general-relativity
+scope: Đã ghi nhận đầy đủ các giảng viên chính thức và giáo sư danh dự nhóm Vật lý thiên văn & Tương đối tính rộng trên trang Khoa Vật lý và Thiên văn MU (12/2026).
+
+#unit Astrophysics & General Relativity Group
+kind: group
+parent: University of Missouri
+topics: Tiến hóa thiên hà, vũ trụ sơ khai, bụi vũ trụ, môi trường liên sao, tương đối tính rộng, sóng hấp dẫn.
+url: https://physics.missouri.edu/research/astrophysics-and-general-relativity
+src: https://physics.missouri.edu/research/astrophysics-and-general-relativity
+pp: GS | Sergei Kopeikin; Aigen Li; Haojing Yan
+pp: PGS | Yicheng Guo
+pp: TrGS | Charles Steinhardt
+pp: EM | Bahram Mashhoon; Charles Peterson
+
+@inst University of Nebraska–Lincoln – Dept. of Physics and Astronomy
+city: lincoln_ne
+type: university
+url: https://physics.unl.edu/
+research: Đĩa tiền hành tinh và hình thành hành tinh, vũ trụ học hạt, thiên văn neutrino năng lượng siêu cao (RNO-G) và giáo dục thiên văn.
+coverage: full
+structure: Mảng Thiên văn học, Vũ trụ học hạt và Vật lý thiên văn neutrino thuộc Khoa Vật lý và Thiên văn, Đại học Nebraska–Lincoln.
+structureUrl: https://physics.unl.edu/
+scope: Đã ghi nhận các giảng viên hoạt động và danh dự mảng thiên văn học, vũ trụ học hạt và neutrino vũ trụ trên trang Khoa Vật lý và Thiên văn UNL (12/2026).
+
+#unit Astronomy & Particle Cosmology Group
+kind: group
+parent: University of Nebraska–Lincoln
+topics: Đĩa tiền hành tinh, vũ trụ học hạt, neutrino năng lượng siêu cao, thiên văn học.
+url: https://physics.unl.edu/
+src: https://physics.unl.edu/
+pp: GV | Evan Rich
+pp: LK | Peisi Huang; Ilya Kravchenko
+pp: EM | Kam-Ching Leung; Edward Schmidt; Norman Simon
+
+@inst University of Cincinnati – Dept. of Physics
+city: cincinnati
+type: university
+url: https://www.artsci.uc.edu/content/artsci/natural-sciences/physics.html
+research: Vũ trụ học thực nghiệm (CMB/BICEP), cụm thiên hà và thấu kính hấp dẫn, năng lượng tối và cấu trúc quy mô lớn (DES/LSST), hình thành sao nặng và thiên văn hồng ngoại.
+coverage: full
+structure: Nhóm Vật lý thiên văn & Vũ trụ học thuộc Khoa Vật lý, Trường Nghệ thuật và Khoa học, Đại học Cincinnati.
+structureUrl: https://www.artsci.uc.edu/content/artsci/natural-sciences/physics.html
+scope: Đã ghi nhận đầy đủ các giảng viên chính thức, liên kết và giáo sư danh dự mảng Vật lý thiên văn & Vũ trụ học tại Đại học Cincinnati (12/2026).
+
+#unit Astrophysics & Cosmology Group
+kind: group
+parent: University of Cincinnati
+topics: Nền vi sóng vũ trụ (CMB), cụm thiên hà, thấu kính hấp dẫn, năng lượng tối, LSST/DES, hình thành sao.
+url: https://www.artsci.uc.edu/content/artsci/natural-sciences/physics.html
+src: https://www.artsci.uc.edu/content/artsci/natural-sciences/physics.html
+pp: GS | Philip C. Argyres
+pp: PGS | Matthew Bayliss; Colin Bischoff
+pp: TrGS | Helen Meskhidze; Jessie Muir
+pp: EM | Margaret Hanson; Michael Sitko
+
+@inst University of Toledo – Dept. of Physics and Astronomy (Ritter Astrophysical Research Center)
+city: toledo
+type: university
+url: https://www.utoledo.edu/nsm/physast/
+research: Hình thành sao và hành tinh, sao lùn nâu, tiến hóa thiên hà và phản hồi lỗ đen, thiên văn hồng ngoại, môi trường liên sao và mô phỏng vũ trụ học.
+coverage: full
+structure: Trung tâm Nghiên cứu Vật lý thiên văn Ritter (RARC) và nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Đại học Toledo.
+structureUrl: https://www.utoledo.edu/nsm/physast/
+scope: Đã ghi nhận đầy đủ ban lãnh đạo, giảng viên chính thức, giảng viên giảng dạy, nghiên cứu viên sau tiến sĩ và giáo sư danh dự tại RARC / UToledo (12/2026).
+
+#unit Ritter Astrophysical Research Center (RARC)
+kind: center
+parent: University of Toledo
+topics: Hình thành sao, sao lùn nâu, thiên văn hồng ngoại, tiến hóa thiên hà, lỗ đen, môi trường liên sao, vũ trụ học.
+url: https://www.utoledo.edu/nsm/physast/
+src: https://www.utoledo.edu/nsm/physast/
+p: J.D. Smith | GD | https://www.utoledo.edu/nsm/physast/
+pp: GS | Rupali Chandar; Michael Cushing; S. Thomas Megeath
+pp: PGS | Anne Medling; Eli Visbal
+pp: GV | Jillian Bornak
+pp: PD | Ming-yi Lin; Himanshu Tyagi
+pp: EM | Lawrence Anderson-Huang; Jon Bjorkman; Karen Bjorkman; Bernard Bopp; Steven Federman; Philip James; Nancy Morrison; Adolf Witt
+
+@inst Ohio University – Dept. of Physics and Astronomy (Astrophysical Institute)
+city: athens_oh
+type: university
+url: https://www.ohio.edu/cas/astrophysical-institute
+research: Vũ trụ học và năng lượng tối (DESI), vật chất tối và thấu kính hấp dẫn yếu, siêu tân tinh và biến cố vũ trụ, vật lý thiên văn hạt nhân và sao neutron.
+coverage: full
+structure: Viện Vật lý thiên văn (Astrophysical Institute) thuộc Khoa Vật lý và Thiên văn, Trường Nghệ thuật và Khoa học, Đại học Ohio, phối hợp với Phòng thí nghiệm Gia tốc Edwards.
+structureUrl: https://www.ohio.edu/directory/physics-astronomy
+scope: Đã ghi nhận ban lãnh đạo và các giảng viên nòng cốt của Viện Vật lý thiên văn và mảng Vật lý thiên văn hạt nhân tại Đại học Ohio (12/2026).
+
+#unit Astrophysical Institute
+kind: institute
+parent: Ohio University
+topics: Năng lượng tối (DESI), vật chất tối, thấu kính hấp dẫn, siêu tân tinh, vật lý thiên văn hạt nhân, sao neutron.
+url: https://www.ohio.edu/cas/astrophysical-institute
+src: https://www.ohio.edu/cas/astrophysical-institute ; https://www.ohio.edu/directory/physics-astronomy
+p: Hee-Jong Seo | GD | https://www.ohio.edu/cas/astrophysical-institute
+pp: GS | Carl R. Brune; Doug Clowe; Daniel Phillips; Madappa Prakash
+pp: PGS | Ryan Chornock; Zachary Meisel
+pp: TrGS | Sujeong Lee
+pp: EM | Joseph Shields
+
+@inst Bowling Green State University – Dept. of Physics and Astronomy
+city: bowling_green_oh
+type: university
+url: https://www.bgsu.edu/arts-sciences/physics-and-astronomy.html
+research: Vật lý thiên văn sao, sao biến quang RR Lyrae và cụm sao cầu, thiên văn học Hệ Mặt Trời và tiểu hành tinh, khí quyển và thành phần hóa học sao.
+coverage: full
+structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn cùng Cung thiên văn BGSU.
+structureUrl: https://www.bgsu.edu/arts-sciences/physics-and-astronomy.html
+scope: Đã ghi nhận đầy đủ các giảng viên hoạt động và giáo sư danh dự mảng Thiên văn & Vật lý thiên văn của BGSU (12/2026).
+
+#unit Astronomy & Astrophysics Group
+kind: group
+parent: Bowling Green State University
+topics: Vật lý thiên văn sao, sao biến quang, cụm sao cầu, tiểu hành tinh, giáo dục thiên văn.
+url: https://www.bgsu.edu/arts-sciences/physics-and-astronomy.html
+src: https://www.bgsu.edu/arts-sciences/physics-and-astronomy.html
+p: Andrew C. Layden | TN | https://www.bgsu.edu/arts-sciences/physics-and-astronomy.html
+pp: TrGS | Andrew J. McNeill
+pp: GV | Kate Dellenbusch
+pp: EM | John Laird
+
+@inst Wayne State University – Dept. of Physics and Astronomy
+city: detroit
+type: university
+url: https://clas.wayne.edu/physics
+research: Vật lý thiên văn năng lượng cao (tia X), lỗ đen siêu khối lượng và nhân thiên hà hoạt động (AGN), sao neutron, đĩa bồi tụ và hệ sao đôi tia X.
+coverage: full
+structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Trường Nghệ thuật và Khoa học Tự do, Đại học Bang Wayne.
+structureUrl: https://clas.wayne.edu/physics
+scope: Đã ghi nhận đầy đủ các giảng viên chính thức mảng Thiên văn & Vật lý thiên văn trên trang Khoa Vật lý và Thiên văn Wayne State (12/2026).
+
+#unit Astronomy & Astrophysics Group
+kind: group
+parent: Wayne State University
+topics: Tia X, lỗ đen siêu khối lượng, AGN, sao neutron, hệ sao đôi tia X.
+url: https://clas.wayne.edu/physics
+src: https://clas.wayne.edu/physics
+pp: GS | Ed Cackett
+pp: TrGS | Tonima Ananna; Renee Ludlam
+
+@inst Illinois Institute of Technology – Dept. of Physics
+city: chicago
+type: university
+url: https://www.iit.edu/academics/programs/physics-phd
+research: Vật lý thiên văn tính toán và năng lượng cao, siêu tân tinh, sáp nhập sao đặc và tổng hợp nguyên tố r-process, hệ sao đôi và quần thể sao, quasar và thiên hà hoạt động.
+coverage: full
+structure: Mảng Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý, Viện Công nghệ Illinois (Chicago).
+structureUrl: https://www.iit.edu/academics/programs/physics-bs
+scope: Đã ghi nhận các giảng viên chính thức, nghiên cứu, giảng dạy và giáo sư danh dự mảng Vật lý thiên văn/Thiên văn học tại IIT (12/2026).
+
+#unit Astrophysics & Astronomy Faculty
+kind: group
+parent: Illinois Institute of Technology
+topics: Vật lý thiên văn tính toán, siêu tân tinh, r-process, sao đôi, quasar.
+url: https://www.iit.edu/academics/programs/physics-phd
+src: https://www.iit.edu/academics/programs/physics-phd
+pp: TrGS | Emily Leiner
+pp: GV | Goni Halevi
+pp: NCV | Timothy Hobbs
+pp: EM | Sally Laurent-Muehleisen
+
+@inst Kansas State University – Dept. of Physics (Cosmology)
+city: manhattan_ks
+type: university
+url: https://www.phys.ksu.edu/
+research: Vũ trụ học lý thuyết và quan sát, năng lượng tối động lực học, cấu trúc quy mô lớn (SDSS, DESI, Euclid, Roman), lạm phát vũ trụ và kiểm định tương đối tính rộng.
+coverage: full
+structure: Nhóm Vũ trụ học và Vật lý thiên văn hạt thuộc Khoa Vật lý, Đại học Bang Kansas.
+structureUrl: https://www.phys.ksu.edu/
+scope: Đã ghi nhận đầy đủ các giảng viên chính thức và nghiên cứu viên sau tiến sĩ nhóm Vũ trụ học thuộc Khoa Vật lý K-State (12/2026).
+
+#unit Cosmology & Astroparticle Physics Group
+kind: group
+parent: Kansas State University
+topics: Năng lượng tối, cấu trúc quy mô lớn, DESI, Euclid, Roman, CMB, kiểm định tương đối tính rộng.
+url: https://www.phys.ksu.edu/
+src: https://www.phys.ksu.edu/
+pp: GS | Bharat Ratra; Lado Samushia
+pp: PD | Zachery Brown
