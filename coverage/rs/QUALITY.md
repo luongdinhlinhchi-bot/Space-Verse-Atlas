@@ -1,7 +1,7 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (2643 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1666 dòng là người hướng dẫn được.
+- Cao (2732 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1755 dòng là người hướng dẫn được.
 - Trung bình (805): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (178): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
@@ -105,3 +105,8 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 
 ## Đợt 12 ngày 19/12/2026 — Séc (theses.cz)
 - Nguồn: theses.cz, cổng luận án của các trường Séc. Lấy người hướng dẫn (vedoucí) luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, UAV, lidar, InSAR, siêu phổ) bảo vệ 2019–2026; bỏ luận án rigorózní, đề tài y tế, nghệ thuật, vô tuyến, ôzôn. Thêm 25 người ở 6 trường; link là trang luận án (không phải trang cá nhân).
+
+## Đợt 13 ngày 19/12/2026 — Pháp, người hướng dẫn luận án 2010–2018 vẫn còn hoạt động
+- Lấy người hướng dẫn luận án viễn thám bảo vệ 2010–2018 trên theses.fr, nhưng chỉ khi họ vẫn xuất hiện trong luận án từ 2021 trở đi (hướng dẫn, phản biện, thành viên hoặc chủ tịch hội đồng). Cách này loại người đã nghỉ hưu hoặc rời ngành. Thêm 89 người; 167 người đã có sẵn.
+- Đã bỏ 39 người vì đề tài không phải viễn thám (y sinh, quang học, vật liệu, robot, lịch sử) hoặc làm việc ở nước ngoài.
+- Đã thử thêm người phản biện (rapporteur) luận án viễn thám: gần như tất cả đã có trong dữ liệu hoặc chưa từng hướng dẫn luận án viễn thám, nên không thêm. Mảng Pháp coi như đã quét gần hết.
