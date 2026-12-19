@@ -7,6 +7,12 @@
 @city edinburgh | Edinburgh | -3.19, 55.95
 @city leicester | Leicester | -1.13, 52.64
 @city southampton | Southampton | -1.40, 50.93
+@city cambridge | Cambridge | 0.12, 52.21
+@city oxford | Oxford | -1.26, 51.75
+@city liverpool | Liverpool | -2.98, 53.41
+@city manchester | Manchester | -2.24, 53.48
+@city plymouth | Plymouth | -4.14, 50.38
+@city durham | Durham | -1.57, 54.78
 
 @inst University of Aberdeen — Geography & Environment, CCC research group
 city: aberdeen
@@ -198,6 +204,14 @@ p: Ailish Graham | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) — da
 p: Richard Pope | Nghiên cứu viên (Research Fellow) (Senior Research Fellow) — danh bạ NCEO | https://www.nceo.ac.uk/contact-us/people/richard-pope/
 p: Chris Wilson | Nhà khoa học (Senior Research Scientist) — danh bạ NCEO | https://www.nceo.ac.uk/contact-us/people/chris-wilson/
 
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+parent: University of Leeds
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Ryan Neely | Chủ nhiệm dự án NERC đang chạy (Project lead): Next Generation Moveable Scanning Cloud Radar | https://gtr.ukri.org/find-research-and-innovation/person/fc118914-03a0-43ce-a193-f6ed70d4923a
+
 @inst University of Reading — Department of Meteorology (Earth Observation and Space division)
 city: reading
 type: university
@@ -300,6 +314,14 @@ p: Robbie Ramsay | Chuyên viên thiết bị quan sát Trái Đất | https://w
 p: Luke Smallman | Nghiên cứu viên — động lực carbon trên cạn | https://www.nceo.ac.uk/contact-us/people/dr-luke-smallman/
 p: Susie Sun | Nghiên cứu sau tiến sĩ — thành phần khí quyển | https://www.nceo.ac.uk/contact-us/people/susie-sun/
 p: Fei Yao | Nhà khoa học nghiên cứu | https://www.nceo.ac.uk/contact-us/people/fei-yao/
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+parent: University of Edinburgh
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Qi Ou | Chủ nhiệm dự án NERC đang chạy (Project lead): Groundwater Observation By InSAR in the Gobi Desert (GOBI) | https://gtr.ukri.org/find-research-and-innovation/person/9afecbf4-bff2-48a9-b0e2-d19fa734785e
 
 @inst National Centre for Earth Observation (NCEO)
 city: leicester
@@ -508,3 +530,126 @@ p: Daniela Rivera-Marin | Nghiên cứu viên Viễn thám (Research Fellow in R
 p: Getachew Mulualem | Nghiên cứu viên (Research Fellow), viễn thám hạn hán và cây trồng — trang Southampton Geospatial | https://www.southampton.ac.uk/people/66555n/doctor-getachew-mulualem
 p: Somnath Paramanik | Nghiên cứu viên (Research Fellow), viễn thám siêu phổ và LiDAR — trang Southampton Geospatial | https://www.southampton.ac.uk/people/659rnl/doctor-somnath-paramanik
 p: Gareth Roberts | Phó giáo sư (Associate Professor), giám sát cháy bằng quan sát Trái Đất quang học và nhiệt — trang dự án | https://www.southampton.ac.uk/research/projects/hill-drm-fao
+
+@inst University of Cambridge — chủ nhiệm dự án UKRI về viễn thám
+city: cambridge
+type: university
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Emily Lines | Nghiên cứu viên độc lập (UKRI Future Leaders Fellow): Next generation forest dynamics modelling using remote sensing data | https://gtr.ukri.org/find-research-and-innovation/person/d1766723-6a0b-4664-bea0-b39f0e748dd8
+p: Eloy de Lera Acedo | Chủ nhiệm dự án UKRI đang chạy (Project lead): GLITTER — GNSS-R satellite Earth observation | https://gtr.ukri.org/find-research-and-innovation/person/981e2017-4a21-4994-8ff1-0fb9d4831913
+
+@inst University of Oxford — chủ nhiệm dự án UKRI về viễn thám
+city: oxford
+type: university
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Jesús Aguirre Gutiérrez | Nghiên cứu viên độc lập (NERC Fellowship): tropical forest responses to climate, remote sensing and traits | https://gtr.ukri.org/find-research-and-innovation/person/9005e3f6-e74a-418d-aa08-66af95cfa0a9
+p: Andrew Hector | Chủ nhiệm dự án NERC đang chạy (Project lead): Combining long-term field data and remote sensing to test tree diversity effects | https://gtr.ukri.org/find-research-and-innovation/person/4e103e63-4c64-4bec-bd8b-0d137f630a20
+p: Isabelle Taylor | Nghiên cứu viên độc lập (NERC Fellowship): Enhancing our understanding of volcanic clouds using long-term satellite records | https://gtr.ukri.org/find-research-and-innovation/person/ffb93d99-2c2c-40cc-a8a3-ffb3a85ae6e6
+p: Philip Stier | Chủ nhiệm phía Oxford (Project manager) dự án Horizon Europe: Earth Observation & Weather Data Federation with AI Embeddings | https://gtr.ukri.org/find-research-and-innovation/person/eaff753d-27c5-409f-99c9-a2c5aed8c066
+
+@inst Imperial College London — chủ nhiệm dự án UKRI về viễn thám
+city: london
+type: university
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Pablo Sanchez Martinez | Nghiên cứu viên độc lập (Fellowship): Integrating Remote Sensing and Functional Traits to Detect Climate-Driven Change | https://gtr.ukri.org/find-research-and-innovation/person/d99e5338-3f9e-4370-be37-28cbd77e32c6
+
+@inst University of Liverpool — chủ nhiệm dự án UKRI về viễn thám
+city: liverpool
+type: university
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Nicoletta Leonardi | Nghiên cứu viên độc lập (EPSRC Fellowship): Engineering with Nature — AI, remote sensing and coastal modelling | https://gtr.ukri.org/find-research-and-innovation/person/faf2489e-4829-4986-8cf0-22fb6625d765
+
+@inst University of Manchester — chủ nhiệm dự án UKRI về viễn thám
+city: manchester
+type: university
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Rose Pritchard | Chủ nhiệm dự án ESRC đang chạy (Project lead): JEO4C — Just Earth Observation for Conservation | https://gtr.ukri.org/find-research-and-innovation/person/33f519a3-7140-4af2-8101-0eb6f17590f1
+
+@inst Plymouth Marine Laboratory — Earth Observation
+city: plymouth
+type: institute
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Aser Mata | Chủ nhiệm dự án NERC đang chạy (Project lead): remotely piloted aerial Green LiDAR for shallow-water bathymetry | https://gtr.ukri.org/find-research-and-innovation/person/4468b869-7914-43e4-8931-03a1ddd93e86
+
+@inst Durham University — chủ nhiệm dự án UKRI về viễn thám
+city: durham
+type: university
+url: https://gtr.ukri.org/
+research: Đơn vị có người đứng tên dự án viễn thám đang được UKRI tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gtr.ukri.org/
+scope: Chỉ gồm người đứng tên dự án viễn thám còn hiệu lực theo Gateway to Research (UKRI), 12/2026.
+
+#unit Chủ nhiệm dự án UKRI về viễn thám (GtR)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được UKRI tài trợ.
+url: https://gtr.ukri.org/
+src: https://gtr.ukri.org/
+p: Richard Brown | Chủ nhiệm dự án NERC đang chạy (Project lead): High Resolution Radar Imaging of Pyroclastic Density Currents | https://gtr.ukri.org/find-research-and-innovation/person/0f9b7841-ca92-4e54-827a-5e4820f497bf

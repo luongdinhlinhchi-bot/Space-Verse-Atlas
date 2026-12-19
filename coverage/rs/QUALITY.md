@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1741 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 828 dòng là người hướng dẫn được.
-- Trung bình (705): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (1792 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 843 dòng là người hướng dẫn được.
+- Trung bình (733): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (166): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -72,3 +72,12 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - Quy ước mới: chủ nhiệm dự án DFG/SNSF có học vị tiến sĩ được tính là hướng dẫn được (quỹ yêu cầu người nộp có tiến sĩ). Người giữ học bổng sau tiến sĩ vẫn là postdoc.
 - IRISA OBELIX (Vannes, Pháp): đội học máy cho ảnh viễn thám, theo trang "The team in 2026"; bỏ thành viên cũ.
 - Đại học Southampton (Anh): nhóm quan sát Trái Đất, 7 người.
+
+## Đợt 7 ngày 19/12/2026
+- UKRI Gateway to Research (Anh): người đứng tên dự án viễn thám còn hiệu lực; bỏ dự án công ty (Innovate UK), học bổng nghiên cứu sinh, vật lý không gian, thông tin quang và thiết bị không phải viễn thám. Người giữ học bổng nghiên cứu (Fellowship) xếp là postdoc.
+- Đại học Ghent, H-CEL (Bỉ): thủy văn vệ tinh, theo trang Staff; bỏ hành chính và nhà nghiên cứu bên ngoài.
+- KNMI R&D Satellite Observations (Hà Lan): chỉ 10 người có trang cá nhân công khai (phòng khoảng 55 FTE).
+- TU Berlin RSiM: lấy được trang Team mới (rsim.berlin). Research Associate có "Dr." xếp postdoc; chưa ghi tiến sĩ xếp nghiên cứu sinh.
+- Đại học Warszawa: phòng viễn thám (phòng 106) và người làm UAV; bỏ người làm bản đồ học và thành viên cũ.
+- Sửa công cụ thêm người: hai người cùng họ và cùng chữ cái đầu của tên từng bị coi là một người (Ochtyra); đã thêm lại thủ công.
+- Không vào được: BEYOND/NOA (trang từ chối truy cập), CAVElab Ghent (trang cũ đã gỡ).

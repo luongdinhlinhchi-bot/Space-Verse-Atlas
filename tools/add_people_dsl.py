@@ -30,6 +30,7 @@ for l in open(pf):
     k=key(n)
     if k in idx:
         for i in idx[k]:
+            if i<0: continue
             tag,rest=L[i].split(': ',1); parts=rest.split(' | ')
             ch=False
             if GENERIC.match(parts[1]) and r: parts[1]=r; ch=True
