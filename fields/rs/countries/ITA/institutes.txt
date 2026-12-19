@@ -31,6 +31,10 @@
 @city pescara | Pescara | 14.21, 42.46
 @city brescia | Brescia | 10.23, 45.54
 @city bolzano | Bolzano | 11.35, 46.50
+@city venezia | Venezia | 12.33, 45.44
+@city benevento | Benevento | 14.78, 41.13
+@city sassari | Sassari | 8.56, 40.73
+@city novedrate | Novedrate | 9.12, 45.70
 
 @inst Politecnico di Milano — Remote Sensing (DEIB) and GEOlab (Geomatics and Earth Observation)
 city: milano
@@ -1224,3 +1228,164 @@ p: Gianluca Volpe | Nghiên cứu viên biên chế (Ricercatore) — danh bạ 
 p: Chunxue Yang | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F203495
 p: Maria Laura Zoffoli | Nghiên cứu viên biên chế (Ricercatore) — danh bạ CNR UNIFIND | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F243832
 p: Rosalia Santoleri | Chưa rõ chức danh hiện tại (danh bạ CNR ghi "Altro"); từng trưởng nhóm vệ tinh hải dương GOS | https://explore.cnr.it/individual?uri=http%3A%2F%2Firises.cnr.it%2Fresource%2Fperson%2F6410
+
+@inst Università IUAV di VENEZIA — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: venezia
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Caterina Balletti | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Culture del progetto | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Francesco Guerra | Giáo sư (Professore Ordinario), ngành Geomatica (CEAR-04/A); khoa: Culture del progetto | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Politecnico di TORINO — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: torino
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Filiberto Chiabrando | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Elisabetta Colucci | Nghiên cứu viên hợp đồng (Ricercatore a tempo determinato, tipo A), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Fabio Giulio Tonolo | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Fulvio Rinaudo | Giáo sư (Professore Ordinario), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Marco Roggero | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Giulia Sammartano | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Antonia Teresa Spano' | Giáo sư (Professore Ordinario), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Lorenzo Teppati Lose' | Nghiên cứu viên hợp đồng (Ricercatore a tempo determinato, tipo A), ngành Geomatica (CEAR-04/A); khoa: ARCHITETTURA E DESIGN | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Univ. Telematica "GIUSTINO FORTUNATO" — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: benevento
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Matteo Cutugno | Nghiên cứu viên hợp đồng (Ricercatore a tempo determinato, tipo A), ngành Geomatica (CEAR-04/A); khoa: UNIVERSITA' TELEMATICA GIUSTINO FORTUNATO | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst BOLOGNA — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: bologna
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Marco Dubbini | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Storia Culture Civiltà | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst UNICUSANO - Telematica Roma — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: roma
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Francesca Giannone | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: INGEGNERIA | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst PALERMO — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: palermo
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Patrizia Midulla | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Architettura (DARCH) | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst SASSARI — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: sassari
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Erica Nocerino | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: Scienze Umanistiche e Sociali | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst Univ. Telematica "E-CAMPUS" — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: novedrate
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Giacomo Patrucco | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: DIPARTIMENTO E-CAMPUS | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+
+@inst PADOVA — giảng viên ngành Geomatica (CEAR-04/A, danh bạ MUR)
+city: padova
+type: university
+url: https://cercauniversita.mur.gov.it/
+research: Ngành Geomatica (đo ảnh, viễn thám, GNSS, quét laser, GIS) theo mã ngành chính thức CEAR-04/A của Bộ Đại học và Nghiên cứu Ý.
+coverage: full
+structure: 
+structureUrl: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+scope: Toàn bộ giảng viên và nghiên cứu viên đang công tác thuộc ngành CEAR-04/A theo danh bạ MUR (12/2026). Đây là phạm vi mở rộng: ngành Geomatica gồm cả người làm trắc địa, GNSS và di sản, không chỉ viễn thám.
+
+#unit Giảng viên ngành Geomatica (CEAR-04/A)
+kind: Nhóm nghiên cứu
+topics: Geomatica: đo ảnh, viễn thám, GNSS
+url: 
+src: https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0
+p: Giuseppe Salemi | Phó giáo sư (Professore Associato), ngành Geomatica (CEAR-04/A); khoa: BENI CULTURALI: ARCHEOLOGIA, STORIA DELL'ARTE, DEL CINEMA E DELLA MUSICA (DBC) | https://cercauniversita.mur.gov.it/export-docenti?statoRuolo=0&genere=A&ateneo=ALL&servizioAltroAteneo=0&gsd24=ALL&ssd24=CEAR-04/A&facolta=00&ssd2015=0000&area=0000&macrosettore2015=0000&settoreConcorsuale2015=0000&situazioni=0

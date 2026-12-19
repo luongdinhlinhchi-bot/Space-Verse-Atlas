@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1823 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 849 dòng là người hướng dẫn được.
-- Trung bình (781): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (2598 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1624 dòng là người hướng dẫn được.
+- Trung bình (798): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (178): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -90,3 +90,10 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - AGH Kraków (Ba Lan): nhóm đo ảnh và viễn thám môi trường; bỏ 2 người làm sinh thái; người chỉ có M.Sc. để "Chưa rõ".
 - Aberystwyth (Anh), nhóm EOED: người trong mục "Staff and PhD Researchers" không ghi vai trò để "Chưa rõ".
 - Wageningen GRS: đối chiếu danh sách mới, không có người mới (đã đủ từ trước).
+
+## Đợt 9 ngày 19/12/2026 — người hướng dẫn luận án ở Pháp (theses.fr)
+- Nguồn: theses.fr, cơ sở dữ liệu luận án tiến sĩ quốc gia của Pháp. Lấy người hướng dẫn chính hoặc đồng hướng dẫn (directeur de thèse) của luận án đã bảo vệ từ 2019 hoặc đang thực hiện, có tên đề tài hoặc từ khóa về viễn thám, ảnh vệ tinh, quan sát Trái Đất, SAR/InSAR, siêu phổ, lidar, đo cao vệ tinh, SWOT, IASI, SMOS, GRACE, màu nước biển, radar thời tiết.
+- Ở Pháp, muốn đứng tên hướng dẫn luận án phải có bằng HDR (hoặc được miễn), nên những người này được tính là "hướng dẫn được". Link là trang người trên theses.fr.
+- Đã bỏ: phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot và xe tự hành, thiên văn, hành tinh, viễn thông; người làm việc ở nước ngoài (đồng hướng dẫn quốc tế); lãnh thổ hải ngoại (ngoài phạm vi châu Âu của bản đồ); khoảng 70 người được lọc thủ công vì đề tài là ảnh y tế, vật liệu, di sản, robot.
+- Người đã có trong dữ liệu (cùng tên) thì không thêm lại.
+- Ý (MUR, ngành Geomatica CEAR-04/A): đối chiếu danh bạ chính thức 142 người; 125 người đã có từ trước, thêm 17 người còn thiếu.
