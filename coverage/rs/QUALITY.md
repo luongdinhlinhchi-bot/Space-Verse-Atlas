@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1677 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 773 dòng là người hướng dẫn được.
-- Trung bình (678): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (1741 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 828 dòng là người hướng dẫn được.
+- Trung bình (705): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (166): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -65,3 +65,10 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - CNR ISMAR cơ sở Roma (hải dương học vệ tinh): toàn bộ biên chế theo UNIFIND; Santoleri để "Chưa rõ" vì danh bạ chỉ ghi "Altro".
 - CNR ISAC: danh bạ không ghi người thuộc nhóm nào, nên chỉ lấy người phụ trách nhóm RESTEOS và 2 người có CV nói rõ khí tượng vệ tinh.
 - CNR IIA: trang nhóm Quan sát Trái Đất chỉ nêu 1 đầu mối, chưa đưa vào.
+
+## Đợt 6 ngày 19/12/2026 — chủ nhiệm dự án được tài trợ
+- DFG GEPRIS (Đức): chủ nhiệm hoặc trưởng tiểu dự án của các dự án viễn thám còn chạy (kết thúc từ 2026 trở đi). Lọc chặt theo tên dự án; bỏ người làm GNSS tầng điện ly, Galileo, trọng lực, hiệu chỉnh máy quét laser, hành tinh và tin học thuần. Link là trang người trên GEPRIS.
+- SNSF Data Portal (Thụy Sĩ): người đứng tên dự án viễn thám còn hiệu lực sau 12/2026; bỏ dự án chỉ nhắc tới vệ tinh ở bối cảnh tài chính, kinh doanh, khảo cổ, xuất bản sách.
+- Quy ước mới: chủ nhiệm dự án DFG/SNSF có học vị tiến sĩ được tính là hướng dẫn được (quỹ yêu cầu người nộp có tiến sĩ). Người giữ học bổng sau tiến sĩ vẫn là postdoc.
+- IRISA OBELIX (Vannes, Pháp): đội học máy cho ảnh viễn thám, theo trang "The team in 2026"; bỏ thành viên cũ.
+- Đại học Southampton (Anh): nhóm quan sát Trái Đất, 7 người.

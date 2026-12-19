@@ -227,6 +227,86 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "ETH Zürich — chủ nhiệm dự án SNSF về viễn thám (Forest Resources Management; Chair of Earth Observation and Remote Sensing)",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.",
+     "url": "https://data.snf.ch/grants",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://data.snf.ch/grants",
+     "scopeNote": "Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Verena Griess",
+          "role": "Giáo sư (Forest Resources Management, ETH); chủ nhiệm dự án SNSF đang chạy: Identifying tree species in RGB aerial images and terrestrial LiDAR using Deep Learning; Sinergia forest vitality monitoring",
+          "url": "https://data.snf.ch/grants/person/789376"
+         },
+         {
+          "name": "Othmar Frey",
+          "role": "Nhà khoa học (ETH Zürich / Gamma Remote Sensing); chủ nhiệm dự án SNSF SPIRIT đang chạy: landslide hazard assessment from SAR time series",
+          "url": "https://data.snf.ch/grants/person/595549"
+         },
+         {
+          "name": "Yuxing Chen",
+          "role": "Nghiên cứu viên sau tiến sĩ (SNSF Swiss Postdoctoral Fellowship): In-context learning with remote sensing foundation models",
+          "url": "https://data.snf.ch/grants/person/894614"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Agroscope — viễn thám nông nghiệp",
+     "type": "institute",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.",
+     "url": "https://data.snf.ch/grants",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://data.snf.ch/grants",
+     "scopeNote": "Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Helge Aasen",
+          "role": "Nhà nghiên cứu (Agroscope); chủ nhiệm dự án SNSF đang chạy: WHEAT.AI — Agronomic Intelligence at Landscape Scale with Earth Observation",
+          "url": "https://data.snf.ch/grants/person/730825"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -460,6 +540,213 @@
         "external": [],
         "sources": [
          "https://www.wsl.ch/en/about-wsl/organisation/research-units/land-change-science/remote-sensing/"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      },
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "WSL",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Fonti",
+          "role": "Nhà khoa học cấp cao WSL; chủ nhiệm dự án SNSF đang chạy: Calibrating Earth Observation-based impacts of drought on mountain forests",
+          "url": "https://data.snf.ch/grants/person/136890"
+         },
+         {
+          "name": "Petra D'Odorico",
+          "role": "Nhà nghiên cứu WSL; chủ nhiệm dự án SNSF đang chạy: Phenotyping for adaptation — drone-based high-throughput screening of tree phenology",
+          "url": "https://data.snf.ch/grants/person/633852"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "geneve",
+   "city": "Genève",
+   "coordinates": [
+    6.14,
+    46.2
+   ],
+   "institutions": [
+    {
+     "name": "Université de Genève — Institute for Environmental Sciences, EnviroSPACE / GRID-Geneva",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.",
+     "url": "https://data.snf.ch/grants",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://data.snf.ch/grants",
+     "scopeNote": "Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Grégory Giuliani",
+          "role": "Nhà nghiên cứu, chủ nhiệm dự án SNSF đang chạy: DT4LC — Digital Twin Models for Land Cover Change Detection (Ukrainian-Swiss JRP)",
+          "url": "https://data.snf.ch/grants/person/655173"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "yverdon",
+   "city": "Yverdon-les-Bains",
+   "coordinates": [
+    6.64,
+    46.78
+   ],
+   "institutions": [
+    {
+     "name": "HES-SO (HEIG-VD) — chủ nhiệm dự án SNSF về viễn thám",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.",
+     "url": "https://data.snf.ch/grants",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://data.snf.ch/grants",
+     "scopeNote": "Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andres Perez-Uribe",
+          "role": "Giáo sư (HES-SO); chủ nhiệm dự án SNSF CHIST-ERA đang chạy: MultiGIS4Rivers — multidimensional data analysis for river ecosystems",
+          "url": "https://data.snf.ch/grants/person/112519"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "dubendorf",
+   "city": "Dübendorf",
+   "coordinates": [
+    8.62,
+    47.4
+   ],
+   "institutions": [
+    {
+     "name": "Empa — Laboratory for Air Pollution / Environmental Technology (viễn thám vệ tinh khí thải)",
+     "type": "institute",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.",
+     "url": "https://data.snf.ch/grants",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://data.snf.ch/grants",
+     "scopeNote": "Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gerrit Kuhlmann",
+          "role": "Nhà khoa học (Empa); chủ nhiệm dự án SNSF đang chạy: STEPS — Satellite-based Tracking of global CO2 and NOx Emissions of Point Sources",
+          "url": "https://data.snf.ch/grants/person/682884"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "biel",
+   "city": "Biel/Bienne",
+   "coordinates": [
+    7.25,
+    47.14
+   ],
+   "institutions": [
+    {
+     "name": "Berner Fachhochschule (BFH) — viễn thám và dữ liệu gỗ",
+     "type": "university",
+     "research": "Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.",
+     "url": "https://data.snf.ch/grants",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://data.snf.ch/grants",
+     "scopeNote": "Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.",
+     "units": [
+      {
+       "name": "Chủ nhiệm dự án SNSF về viễn thám",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Dự án viễn thám đang được SNSF tài trợ.",
+       "url": "https://data.snf.ch/grants",
+       "researchers": {
+        "people": [
+         {
+          "name": "Estelle Noyer",
+          "role": "Nhà nghiên cứu (BFH); chủ nhiệm dự án SNSF Bridge đang chạy: Single Tree Data Fusion — integrating remote sensing and non-destructive testing data",
+          "url": "https://data.snf.ch/grants/person/870110"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://data.snf.ch/grants"
         ],
         "note": "",
         "checked": "2026-12-06"

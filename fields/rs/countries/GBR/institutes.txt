@@ -6,6 +6,7 @@
 @city reading | Reading | -0.97, 51.44
 @city edinburgh | Edinburgh | -3.19, 55.95
 @city leicester | Leicester | -1.13, 52.64
+@city southampton | Southampton | -1.40, 50.93
 
 @inst University of Aberdeen — Geography & Environment, CCC research group
 city: aberdeen
@@ -483,3 +484,27 @@ p: Daniel Hewett | Giám đốc vận hành | https://www.nceo.ac.uk/contact-us/
 p: Tara Thompson | Quản lý truyền thông và gắn kết | https://www.nceo.ac.uk/contact-us/people/tara-thompson/
 p: Abigail Marie Waring | Nhà khoa học quan sát Trái Đất và khí hậu (nhiệt độ bề mặt đất) | https://www.nceo.ac.uk/contact-us/people/abigail-marie-waring/
 p: John Remedios | Giám đốc khoa học (lãnh đạo NCEO) (NCEO Executive Director) — danh bạ NCEO | https://www.nceo.ac.uk/contact-us/people/professor-john-remedios/
+
+@inst University of Southampton — School of Geography and Environmental Science (Earth observation, Southampton Geospatial)
+city: southampton
+type: university
+url: https://www.southampton.ac.uk/research/institutes-centres/southampton-geospatial/our-people
+research: Nhóm viễn thám của Khoa Địa lý và Khoa học Môi trường (Southampton): vật hậu học từ vệ tinh, thủy văn và viễn thám, cháy rừng, nông nghiệp.
+coverage: partial
+structure: 
+structureUrl: https://www.southampton.ac.uk/research/institutes-centres/southampton-geospatial/our-people
+scope: Từ trang Southampton Geospatial, chỉ lấy người có hướng nghiên cứu ghi rõ viễn thám hoặc quan sát Trái Đất (12/2026), cộng 1 người từ trang dự án.
+
+#unit Nhóm viễn thám
+kind: Nhóm nghiên cứu
+parent: University of Southampton
+topics: Vật hậu học vệ tinh, thủy văn, cháy rừng, nông nghiệp.
+url: https://www.southampton.ac.uk/research/institutes-centres/southampton-geospatial/our-people
+src: https://www.southampton.ac.uk/research/institutes-centres/southampton-geospatial/our-people
+p: Jadu Dash | Giáo sư Viễn thám, trưởng khoa (Professor of Remote Sensing; Head of School) — trang Southampton Geospatial | https://www.southampton.ac.uk/people/5wzysq/professor-jadu-dash
+p: Justin Sheffield | Giáo sư Thủy văn và Viễn thám (Professor of Hydrology & Remote Sensing) — trang Southampton Geospatial | https://www.southampton.ac.uk/people/5xgbk7/professor-justin-sheffield
+p: Booker Ogutu | Phó giáo sư (Associate Professor), truy xuất biến sinh - địa vật lý từ dữ liệu quan sát Trái Đất — trang Southampton Geospatial | https://www.southampton.ac.uk/people/5xdpyy/doctor-booker-ogutu
+p: Daniela Rivera-Marin | Nghiên cứu viên Viễn thám (Research Fellow in Remote Sensing) — trang Southampton Geospatial | https://www.southampton.ac.uk/people/669cgh/doctor-daniela-rivera-marin
+p: Getachew Mulualem | Nghiên cứu viên (Research Fellow), viễn thám hạn hán và cây trồng — trang Southampton Geospatial | https://www.southampton.ac.uk/people/66555n/doctor-getachew-mulualem
+p: Somnath Paramanik | Nghiên cứu viên (Research Fellow), viễn thám siêu phổ và LiDAR — trang Southampton Geospatial | https://www.southampton.ac.uk/people/659rnl/doctor-somnath-paramanik
+p: Gareth Roberts | Phó giáo sư (Associate Professor), giám sát cháy bằng quan sát Trái Đất quang học và nhiệt — trang dự án | https://www.southampton.ac.uk/research/projects/hill-drm-fao

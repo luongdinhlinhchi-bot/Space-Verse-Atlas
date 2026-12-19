@@ -19,6 +19,14 @@
 @city stuttgart | Stuttgart | 9.18, 48.78
 @city leipzig | Leipzig | 12.37, 51.34
 @city karlsruhe | Karlsruhe | 8.40, 49.01
+@city marburg | Marburg | 8.77, 50.81
+@city goettingen | Göttingen | 9.93, 51.54
+@city offenbach | Offenbach am Main | 8.77, 50.10
+@city cottbus | Cottbus | 14.33, 51.76
+@city koeln | Köln | 6.96, 50.94
+@city krefeld | Krefeld | 6.56, 51.33
+@city erlangen | Erlangen | 11.00, 49.60
+@city braunschweig | Braunschweig | 10.52, 52.27
 
 @inst Universität Greifswald — Earth Observation and Geoinformation Science Lab
 city: greifswald
@@ -268,6 +276,17 @@ p: Maximilian Ringel | Nghiên cứu sinh | https://seaice.uni-bremen.de/christi
 p: Linxin Zhang | Nghiên cứu sinh | https://seaice.uni-bremen.de/christine-pohl
 p: Martin Bathmann | Nghiên cứu sinh | https://seaice.uni-bremen.de/christine-pohl
 
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+parent: Universität Bremen
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Heinrich Bovensmann | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: MAMAP-2D: Imaging atmospheric CO2 and CH4 distributions with passive remote sensing [442831673] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik / Abteilung Atmosphärenphysik und -chemie | https://gepris.dfg.de/person/1685615
+p: Hartmut Bösch | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote sensing of aerosols in the Arctic from satellite observations [289641948] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik / Abteilung Atmosphärenphysik und -chemie | https://gepris.dfg.de/person/174348078
+p: John Philip Burrows | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote sensing of aerosols in the Arctic from satellite observations [289641948] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik / Abteilung Atmosphärenphysik und -chemie | https://gepris.dfg.de/person/1021923
+p: Marco Vountas | Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Remote sensing of aerosols in the Arctic from satellite observations [289641948] — GEPRIS, đơn vị: Universität Bremen / Institut für Umweltphysik (IUP) | https://gepris.dfg.de/person/189570003
+
 @inst Technische Universität München — Chair of Data Science in Earth Observation (SiPEO)
 city: muenchen
 type: university
@@ -473,6 +492,16 @@ topics: Phân tích chuỗi thời gian vệ tinh, biến động bề mặt đ�
 url: https://www.geographie.uni-wuerzburg.de/en/fernerkundung/staff/prof-dr-claudia-kuenzer
 src: https://www.geographie.uni-wuerzburg.de/en/fernerkundung/staff/prof-dr-claudia-kuenzer
 p: Claudia Künzer | Giáo sư viễn thám (Đại học Würzburg); giám đốc ban Động lực bề mặt đất, EOC | https://www.geographie.uni-wuerzburg.de/en/fernerkundung/staff/prof-dr-claudia-kuenzer
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+parent: DLR
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Sandro Martinis | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Integrated Multi-Scale Monitoring of Vulnerable Beach-Dune Systems by Satellite Remote Sensing [580515952] — GEPRIS, đơn vị: Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR) / Oberpfaffenhofen / Deutsches Fernerkundungsdatenzentrum | https://gepris.dfg.de/person/507739837
+p: Thomas Jagdhuber | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Remote sensing of vegetation canopy properties (P02) [533895086] — GEPRIS, đơn vị: Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR) / Oberpfaffenhofen / Institut für Hochfrequenztechnik und Radarsysteme | https://gepris.dfg.de/person/497214905
+p: Sahra Abdullahi | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Penetration bias in interferometric X-band SAR elevation models [457342986] — GEPRIS, đơn vị: Deutsches Zentrum für Luft- und Raumfahrt e.V. (DLR) / Oberpfaffenhofen / Deutsches Fernerkundungsdatenzentrum (DFD) | https://gepris.dfg.de/person/449804797
 
 @inst GFZ Helmholtz-Zentrum für Geoforschung — Section 1.4 Remote Sensing and Geoinformatics
 city: potsdam
@@ -1040,3 +1069,395 @@ p: Hua Jiang | Nhà nghiên cứu (Researcher) — trang nhân sự nhóm | http
 p: Jonathan Költzow | Nhà nghiên cứu (Researcher) — trang nhân sự nhóm | https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html
 p: Christopher Schiller | Nhà nghiên cứu (Researcher) — trang nhân sự nhóm | https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html
 p: Benjamin Stöckigt | Nhà nghiên cứu (Researcher) — trang nhân sự nhóm | https://www.geo.fu-berlin.de/en/geog/fachrichtungen/geoinformatik/mitarbeiter/index.html
+
+@inst Albert-Ludwigs-Universität Freiburg — chủ nhiệm dự án DFG về viễn thám (các khoa khác)
+city: freiburg
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Barbara Koch | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote assessment of chlorophyll fluorescence as indicator for canopy vitality using UAVs [505875844] — GEPRIS, đơn vị: Albert-Ludwigs-Universität Freiburg / Institut für Forstwissenschaften / Professur für Fernerkundung und Landschaftsinformationssysteme | https://gepris.dfg.de/person/1395272
+p: Alexander Reiterer | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Remote assessment of chlorophyll fluorescence as indicator for canopy vitality using UAVs [505875844] — GEPRIS, đơn vị: Albert-Ludwigs-Universität Freiburg / Technische Fakultät / Institut für Nachhaltige Technische Systeme (INATECH) | https://gepris.dfg.de/person/71063133
+p: Ronny Rotbarth | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: From Satellites to Tree Rings: multi-source early warning [580813903] — GEPRIS, đơn vị: Albert-Ludwigs-Universität Freiburg / Institut für Forstwissenschaften / Professur für Waldbau | https://gepris.dfg.de/person/580711010
+
+@inst Philipps-Universität Marburg — Klimageographie und Umweltmodellierung / Laboratory for Climatology and Remote Sensing (LCRS)
+city: marburg
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Alexander Kokhanovsky | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Hyperspectral remote sensing of polar regions using EnMAP [562569824] — GEPRIS, đơn vị: Philipps-Universität Marburg / Fachgebiet Klimageographie und Umweltmodellierung | https://gepris.dfg.de/person/53571681
+p: Jörg Bendix | Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Philipps-Universität Marburg / Fachgebiet Klimageographie und Umweltmodellierung | https://gepris.dfg.de/person/1375829
+p: Sebastian Egli | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: A new longterm satellite fog climatology for Europe [449977557] — GEPRIS, đơn vị: Philipps-Universität Marburg / Labor für Climatology and Remote Sensing (LCRS) | https://gepris.dfg.de/person/441469710
+
+@inst Universität Bonn — Institut für Geodäsie und Geoinformation (chủ nhiệm dự án DFG về viễn thám)
+city: bonn
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Ribana Roscher | Giáo sư; chủ nhiệm dự án DFG đang chạy: MapInWild: Mapping and Interpreting Wilderness from Space [458156377] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation / Lehrstuhl für Machine Learning in Agriculture | https://gepris.dfg.de/person/255146391
+p: Jürgen Kusche | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Multi-technique vertical land motion from InSAR and geodetic data [524616797] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation | https://gepris.dfg.de/person/1579119
+p: Makan Karegar | Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Surface water dynamics using new generation satellite altimetry [495857882] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation | https://gepris.dfg.de/person/433633667
+p: Heiner Kuhlmann | Giáo sư; chủ nhiệm dự án DFG đang chạy: Calibration of Laser Scanners (P 02) [518820245] — GEPRIS, đơn vị: Rheinische Friedrich-Wilhelms-Universität Bonn / Institut für Geodäsie und Geoinformation | https://gepris.dfg.de/person/1717211
+
+@inst HAWK Hochschule für angewandte Wissenschaft und Kunst — Fakultät Ressourcenmanagement (Göttingen)
+city: goettingen
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Paul Magdon | Giáo sư; chủ nhiệm dự án DFG đang chạy: Core Project 3: Instrumentation and Remote Sensing [193897623] — GEPRIS, đơn vị: HAWK Hochschule für angewandte Wissenschaft und Kunst Hildesheim/Holzminden/Göttingen / Fakultät Ressourcenmanagement | https://gepris.dfg.de/person/277993131
+
+@inst Deutscher Wetterdienst (DWD) — viễn thám vệ tinh
+city: offenbach
+type: institute
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Martin Stengel | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Satellite-based cloud remote sensing & 3D effects (P4) [534020578] — GEPRIS, đơn vị: Deutscher Wetterdienst (DWD) | https://gepris.dfg.de/person/513052292
+
+@inst Georg-August-Universität Göttingen — Abteilung Waldinventur und Fernerkundung
+city: goettingen
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Christoph Kleinn | Giáo sư; chủ nhiệm dự án DFG đang chạy: Core Project 3: Instrumentation and Remote Sensing [193897623] — GEPRIS, đơn vị: Georg-August-Universität Göttingen / Burckhardt-Institut / Abteilung Waldinventur und Fernerkundung | https://gepris.dfg.de/person/1354167
+
+@inst Leibniz-Institut für Troposphärenforschung (TROPOS) — Abteilung Fernerkundung atmosphärischer Prozesse
+city: leipzig
+type: institute
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Anja Hünerbein | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Satellite-based cloud remote sensing & 3D effects (P4) [534020578] — GEPRIS, đơn vị: Leibniz-Institut für Troposphärenforschung e.V. (TROPOS) / Abteilung Fernerkundung atmosphärischer Prozesse | https://gepris.dfg.de/person/18243194
+p: Andreas Macke | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Leibniz-Institut für Troposphärenforschung e.V. (TROPOS) | https://gepris.dfg.de/person/1653098
+p: Hartwig Deneke | Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Leibniz-Institut für Troposphärenforschung e.V. (TROPOS) / Abteilung Fernerkundung atmosphärischer Prozesse | https://gepris.dfg.de/person/221909651
+
+@inst Universität Leipzig — Leipziger Institut für Meteorologie (viễn thám khí quyển)
+city: leipzig
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Kevin Wolf | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Filling spatial and temporal gaps of satellite-based retrievals of vegetation indices [582922396] — GEPRIS, đơn vị: Universität Leipzig / Fakultät für Physik und Erdsystemwissenschaften / Leipziger Institut für Meteorologie | https://gepris.dfg.de/person/575545070
+p: André Ehrlich | Tiến sĩ; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Universität Leipzig / Leipziger Institut für Meteorologie | https://gepris.dfg.de/person/17485001
+p: Matthias Tesche | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Properties of in-cirrus contrails from airborne remote-sensing data (PICARD) [520829878] — GEPRIS, đơn vị: Universität Leipzig / Leipziger Institut für Meteorologie | https://gepris.dfg.de/person/427947351
+
+@inst BTU Cottbus-Senftenberg — Fachgebiet Atmosphärische Prozesse
+city: cottbus
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Katja Trachte | Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Brandenburgische Technische Universität Cottbus-Senftenberg / Fachgebiet Atmosphärische Prozesse | https://gepris.dfg.de/person/227694061
+
+@inst Technische Universität München — chủ nhiệm dự án DFG về viễn thám (các khoa khác)
+city: muenchen
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Thomas Knoke | Giáo sư; chủ nhiệm dự án DFG đang chạy: Observations, Remote Sensing, plot based modelling and socio-economic scenarios (Syn A1) [559448322] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur für Waldinventur und nachhaltige Nutzung | https://gepris.dfg.de/person/1815437
+p: Katharina Anders | Giáo sư; chủ nhiệm dự án DFG đang chạy: Integrated Multi-Scale Monitoring of Vulnerable Beach-Dune Systems by Satellite Remote Sensing [580515952] — GEPRIS, đơn vị: Technische Universität München / TUM School of Engineering and Design / Professur für Fernerkundungsanwendungen | https://gepris.dfg.de/person/517206656
+p: Cornelius Senf | Giáo sư; chủ nhiệm dự án DFG đang chạy: Quantifying changes in forest structure and their impact on microclimate [509915426] — GEPRIS, đơn vị: Technische Universität München / TUM School of Life Sciences / Professur Earth Observation for Ecosystem Management | https://gepris.dfg.de/person/314224320
+p: Denise Dettmering | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut | https://gepris.dfg.de/person/233469947
+p: Felix Müller | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Exploitation of novel SWOT data for polar ocean applications (ESPOLA) [563438082] — GEPRIS, đơn vị: Technische Universität München / Deutsches Geodätisches Forschungsinstitut | https://gepris.dfg.de/person/507806725
+p: Christoph Holst | Giáo sư; chủ nhiệm dự án DFG đang chạy: 3D vibration response of structures from terrestrial laser scanning [536704264] — GEPRIS, đơn vị: Technische Universität München / Lehrstuhl für Ingenieurgeodäsie | https://gepris.dfg.de/person/490898317
+
+@inst Universität der Bundeswehr München — Professur für Erdbeobachtung
+city: muenchen
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Michael Schmitt | Giáo sư; chủ nhiệm dự án DFG đang chạy: MapInWild: Mapping and Interpreting Wilderness from Space [458156377] — GEPRIS, đơn vị: Universität der Bundeswehr München / Fakultät für Luft- und Raumfahrttechnik / Professur für Erdbeobachtung | https://gepris.dfg.de/person/318556166
+
+@inst Bayerische Akademie der Wissenschaften — Kommission für Erdmessung und Glaziologie
+city: muenchen
+type: institute
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Christoph Mayer | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Combining glaciological field surveys, remote sensing and regional climate modelling [530581485] — GEPRIS, đơn vị: Bayerische Akademie der Wissenschaften / Kommission für Erdmessung und Glaziologie | https://gepris.dfg.de/person/1873579
+
+@inst Universität Stuttgart — Geodätisches Institut (GIS)
+city: stuttgart
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Nico Sneeuw | Giáo sư; chủ nhiệm dự án DFG đang chạy: Estimation of river discharge and surface water storage from spaceborne data [397592801] — GEPRIS, đơn vị: Universität Stuttgart / Geodätisches Institut (GIS) | https://gepris.dfg.de/person/1639968
+p: Mohammad javad Tourian | Giảng viên PD (Privatdozent), tiến sĩ; chủ nhiệm dự án DFG đang chạy: Estimation of river discharge and surface water storage from spaceborne data [397592801] — GEPRIS, đơn vị: Universität Stuttgart / Geodätisches Institut (GIS) | https://gepris.dfg.de/person/292820170
+
+@inst Universität zu Köln — Institut für Geophysik und Meteorologie, AG Integrierte Fernerkundung
+city: koeln
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Susanne Crewell | Giáo sư; trưởng tiểu dự án dự án DFG đang chạy: Arctic mixed-phase clouds characterized by airborne remote sensing [289642019] — GEPRIS, đơn vị: Universität zu Köln / Institut für Geophysik und Meteorologie / Arbeitsgruppe Integrierte Fernerkundung | https://gepris.dfg.de/person/1589484
+
+@inst Technische Universität Dresden — Institut für Photogrammetrie und Fernerkundung
+city: dresden
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Hans-Gerd Maas | Giáo sư; chủ nhiệm dự án DFG đang chạy: Vegetation structure and change from multi-echo and full-waveform laser scanning [519022036] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Photogrammetrie und Fernerkundung | https://gepris.dfg.de/person/1770888
+p: Anne Bienert | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Vegetation structure and change from multi-echo and full-waveform laser scanning [519022036] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Photogrammetrie und Fernerkundung | https://gepris.dfg.de/person/320228488
+
+@inst Hochschule Niederrhein — Institut für Mustererkennung (iPattern)
+city: krefeld
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Steffen Goebbels | Giáo sư; chủ nhiệm dự án DFG đang chạy: Detailed 3D building models for the land registry from remote sensing data [565633716] — GEPRIS, đơn vị: Hochschule Niederrhein / Institut für Mustererkennung (iPattern) | https://gepris.dfg.de/person/542658622
+
+@inst Technische Universität Dresden — Institut für Planetare Geodäsie (đo cao vệ tinh)
+city: dresden
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Martin Horwath | Giáo sư; chủ nhiệm dự án DFG đang chạy: Antarctic Ice Sheet change through innovations in satellite altimetry [562161246] — GEPRIS, đơn vị: Technische Universität Dresden / Institut für Planetare Geodäsie | https://gepris.dfg.de/person/85235096
+
+@inst Alfred-Wegener-Institut — Sektion Glaziologie (viễn thám băng)
+city: bremerhaven
+type: institute
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Ole Zeising | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Basal melting of Antarctic ice shelves: advancing satellite remote sensing [582012805] — GEPRIS, đơn vị: Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung / Sektion Glaziologie | https://gepris.dfg.de/person/572472068
+
+@inst Friedrich-Alexander-Universität Erlangen-Nürnberg — Institut für Geographie (viễn thám băng hà)
+city: erlangen
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Christian Sommer | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Multi-sensor time series analysis of glacier elevation change from space [589965816] — GEPRIS, đơn vị: Friedrich-Alexander-Universität Erlangen-Nürnberg / Institut für Geographie | https://gepris.dfg.de/person/556509067
+
+@inst Technische Universität Braunschweig — Institut für Geodäsie und Photogrammetrie
+city: braunschweig
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Markus Gerke | Giáo sư; chủ nhiệm dự án DFG đang chạy: Optical 3D-bridge-inspect: UAV-based inspection of complex infrastructure [501682769] — GEPRIS, đơn vị: Technische Universität Braunschweig / Institut für Geodäsie und Photogrammetrie | https://gepris.dfg.de/person/21910669
+
+@inst Karlsruher Institut für Technologie (KIT) — Institut für Geographie und Geoökologie (IFGG)
+city: karlsruhe
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Johannes Antenor Senn | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: RAINER – Remote sensing based area wide prediction of forest vegetation [568805599] — GEPRIS, đơn vị: Karlsruher Institut für Technologie / Institut für Geographie und Geoökologie (IFGG) | https://gepris.dfg.de/person/534021249
+
+@inst Leibniz Universität Hannover — Institut für Meteorologie und Klimatologie
+city: hannover
+type: university
+url: https://gepris.dfg.de/
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Nghiên cứu Đức (DFG) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://gepris.dfg.de/
+scope: Chỉ gồm chủ nhiệm hoặc trưởng tiểu dự án của các dự án DFG đang chạy (kết thúc từ 2026 trở đi) có chủ đề viễn thám, theo cơ sở dữ liệu GEPRIS (12/2026).
+
+#unit Chủ nhiệm dự án DFG về viễn thám (GEPRIS)
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được DFG tài trợ.
+url: https://gepris.dfg.de/
+src: https://gepris.dfg.de/
+p: Gael Kermarrec | Tiến sĩ; chủ nhiệm dự án DFG đang chạy: Statistical tests for deformation from terrestrial laser scanning (STUBA_TLS) [436402386] — GEPRIS, đơn vị: Gottfried Wilhelm Leibniz Universität Hannover / Institut für Meteorologie und Klimatologie | https://gepris.dfg.de/person/414010019

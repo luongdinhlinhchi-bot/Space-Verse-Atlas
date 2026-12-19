@@ -1,5 +1,9 @@
 @city zuerich | Zürich | 8.54, 47.37
 @city birmensdorf | Birmensdorf | 8.44, 47.36
+@city geneve | Genève | 6.14, 46.20
+@city yverdon | Yverdon-les-Bains | 6.64, 46.78
+@city dubendorf | Dübendorf | 8.62, 47.40
+@city biel | Biel/Bienne | 7.25, 47.14
 
 @inst Universität Zürich — Remote Sensing Laboratories (RSL)
 city: zuerich
@@ -112,3 +116,116 @@ p: Zuyuan Wang | Nhân sự khoa học (Scientific staff member) — trang nhân
 p: Lars Waser | Nhà khoa học nghiên cứu cấp cao (Senior Research Scientist) — trang nhân sự WSL | https://www.wsl.ch/en/staff/waser/
 p: Dominique Weber | Nhân viên kỹ thuật (Technical staff member) — trang nhân sự WSL | https://www.wsl.ch/en/staff/weberdom/
 p: Clare Webster | Nhân sự khoa học (Scientific staff member); có tên trên trang nhóm Remote Sensing, trang cá nhân ghi nhóm khác — trang nhân sự WSL | https://www.wsl.ch/en/staff/webster/
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+parent: WSL
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Patrick Fonti | Nhà khoa học cấp cao WSL; chủ nhiệm dự án SNSF đang chạy: Calibrating Earth Observation-based impacts of drought on mountain forests | https://data.snf.ch/grants/person/136890
+p: Petra D'Odorico | Nhà nghiên cứu WSL; chủ nhiệm dự án SNSF đang chạy: Phenotyping for adaptation — drone-based high-throughput screening of tree phenology | https://data.snf.ch/grants/person/633852
+
+@inst ETH Zürich — chủ nhiệm dự án SNSF về viễn thám (Forest Resources Management; Chair of Earth Observation and Remote Sensing)
+city: zuerich
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Verena Griess | Giáo sư (Forest Resources Management, ETH); chủ nhiệm dự án SNSF đang chạy: Identifying tree species in RGB aerial images and terrestrial LiDAR using Deep Learning; Sinergia forest vitality monitoring | https://data.snf.ch/grants/person/789376
+p: Othmar Frey | Nhà khoa học (ETH Zürich / Gamma Remote Sensing); chủ nhiệm dự án SNSF SPIRIT đang chạy: landslide hazard assessment from SAR time series | https://data.snf.ch/grants/person/595549
+p: Yuxing Chen | Nghiên cứu viên sau tiến sĩ (SNSF Swiss Postdoctoral Fellowship): In-context learning with remote sensing foundation models | https://data.snf.ch/grants/person/894614
+
+@inst Université de Genève — Institute for Environmental Sciences, EnviroSPACE / GRID-Geneva
+city: geneve
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Grégory Giuliani | Nhà nghiên cứu, chủ nhiệm dự án SNSF đang chạy: DT4LC — Digital Twin Models for Land Cover Change Detection (Ukrainian-Swiss JRP) | https://data.snf.ch/grants/person/655173
+
+@inst HES-SO (HEIG-VD) — chủ nhiệm dự án SNSF về viễn thám
+city: yverdon
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Andres Perez-Uribe | Giáo sư (HES-SO); chủ nhiệm dự án SNSF CHIST-ERA đang chạy: MultiGIS4Rivers — multidimensional data analysis for river ecosystems | https://data.snf.ch/grants/person/112519
+
+@inst Agroscope — viễn thám nông nghiệp
+city: zuerich
+type: institute
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Helge Aasen | Nhà nghiên cứu (Agroscope); chủ nhiệm dự án SNSF đang chạy: WHEAT.AI — Agronomic Intelligence at Landscape Scale with Earth Observation | https://data.snf.ch/grants/person/730825
+
+@inst Empa — Laboratory for Air Pollution / Environmental Technology (viễn thám vệ tinh khí thải)
+city: dubendorf
+type: institute
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Gerrit Kuhlmann | Nhà khoa học (Empa); chủ nhiệm dự án SNSF đang chạy: STEPS — Satellite-based Tracking of global CO2 and NOx Emissions of Point Sources | https://data.snf.ch/grants/person/682884
+
+@inst Berner Fachhochschule (BFH) — viễn thám và dữ liệu gỗ
+city: biel
+type: university
+url: https://data.snf.ch/grants
+research: Đơn vị có chủ nhiệm dự án viễn thám đang được Quỹ Khoa học Quốc gia Thụy Sĩ (SNSF) tài trợ.
+coverage: limited
+structure: 
+structureUrl: https://data.snf.ch/grants
+scope: Chỉ gồm người đứng tên dự án SNSF có chủ đề viễn thám, còn hiệu lực sau 12/2026, theo SNSF Data Portal.
+
+#unit Chủ nhiệm dự án SNSF về viễn thám
+kind: Nhóm nghiên cứu
+topics: Dự án viễn thám đang được SNSF tài trợ.
+url: https://data.snf.ch/grants
+src: https://data.snf.ch/grants
+p: Estelle Noyer | Nhà nghiên cứu (BFH); chủ nhiệm dự án SNSF Bridge đang chạy: Single Tree Data Fusion — integrating remote sensing and non-destructive testing data | https://data.snf.ch/grants/person/870110
