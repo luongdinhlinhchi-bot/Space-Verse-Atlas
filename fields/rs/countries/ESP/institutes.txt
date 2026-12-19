@@ -1,6 +1,8 @@
 @city bellaterra | Bellaterra (Cerdanyola del Vallès) | 2.1, 41.5
 @city valencia | València | -0.38, 39.47
 @city alcala | Alcalá de Henares | -3.36, 40.48
+@city barcelona | Barcelona | 2.17, 41.39
+@city caceres | Cáceres | -6.37, 39.47
 
 @inst CREAF — GRUMETS (Methods and Applications in Remote Sensing and GIS)
 city: bellaterra
@@ -140,3 +142,114 @@ p: Ausiàs Roch Talens | Nghiên cứu sinh (PhD Student in Geomatics Engineerin
 p: Alejandro Diéguez López | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
 p: Víctor González Romero | Nghiên cứu sinh (PhD Student in Geomatics Engineering) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
 p: Juan Jose Valero Fernández | Nhà nghiên cứu (Researcher) — trang nhóm CGAT | https://cgat.webs.upv.es/people/
+
+@inst Universitat Politècnica de Catalunya (UPC) — Remote Sensing Lab (RSLab), CommSensLab, Khoa Lý thuyết Tín hiệu và Truyền thông
+city: barcelona
+type: university
+url: https://tsc.upc.edu/es/investigacion/grupos-de-investigacion/rslab
+research: Viễn thám vi sóng chủ động (SAR, giao thoa SAR, phân cực) và thụ động (bức xạ kế tổng hợp khẩu độ cho SMOS, GNSS-R), vệ tinh nano.
+coverage: partial
+structure: 
+structureUrl: https://tsc.upc.edu/es/investigacion/grupos-de-investigacion/rslab
+scope: Giảng viên nhóm viễn thám thụ động (PRS) và chủ động (ARS); danh sách nghiên cứu sinh trên trang PRS đã cũ nên không lấy.
+
+#unit Nhóm Viễn thám thụ động (PRS)
+kind: Nhóm nghiên cứu
+topics: Bức xạ kế vi sóng tổng hợp khẩu độ (SMOS/MIRAS), GNSS-R, nhiễu RFI, vệ tinh nano
+url: https://prs.upc.edu/350-2/faculty/
+src: https://prs.upc.edu/350-2/faculty/
+p: Ignasi Corbella | Giáo sư (Full Professor) | https://prs.upc.edu/350-2/faculty/
+p: Francesc Torres | Giáo sư (Full Professor) | https://prs.upc.edu/350-2/faculty/
+p: Adriano Camps | Giáo sư (Full Professor); đồng trưởng nhóm | https://prs.upc.edu/?p=448
+p: Nuria Duffo | Phó giáo sư (Associate Professor) | https://prs.upc.edu/350-2/faculty/
+p: Mercedes Vall-Llossera | Phó giáo sư (Associate Professor) | https://prs.upc.edu/350-2/faculty/
+p: Hyuk Park | Trợ lý giáo sư (Assistant Professor) | https://prs.upc.edu/350-2/faculty/
+
+#unit Nhóm Viễn thám chủ động (ARS)
+kind: Nhóm nghiên cứu
+topics: Xử lý SAR, giao thoa SAR tán xạ bền vững, SAR phân cực, radar mây và mưa, SAR trên drone
+url: https://ars.upc.edu/people
+src: https://ars.upc.edu/people
+p: Albert Aguasca | Phó giáo sư (Assoc. Prof.) | https://ars.upc.edu/people
+p: Antoni Broquetas | Giáo sư (Full Prof.) | https://ars.upc.edu/people
+p: Xavier Fabregas | Phó giáo sư (Assoc. Prof.) | https://ars.upc.edu/people
+p: Jordi J. Mallorqui | Giáo sư (Full Prof.) | https://ars.upc.edu/people
+p: Xavier Carreño | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Jinglong Liu | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Mireia Mas | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Jorge Nicolás | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+p: Ruochen Wu | Nghiên cứu sinh (PhD student) | https://ars.upc.edu/people
+
+@inst Universitat de València — các nhóm nghiên cứu viễn thám (Khoa Vật lý Trái Đất và Nhiệt động lực học; Sổ đăng ký nhóm nghiên cứu GIUV)
+city: valencia
+type: university
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html
+research: Các nhóm viễn thám nhiệt, viễn thám môi trường, quan trắc thảm thực vật và học máy cho dữ liệu vệ tinh tại Valencia.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Danh sách thành viên chính thức trong sổ đăng ký nhóm nghiên cứu (REIUV) của Universitat de València; chỉ giữ thành viên thuộc UV, bỏ cộng tác viên ngoài trường.
+
+#unit Grupo de Teledetección Ambiental (UV-ERS)
+kind: Nhóm nghiên cứu
+topics: Biến khí hậu thiết yếu từ ảnh vệ tinh, dòng carbon, động thái thảm thực vật, phổ học thực địa
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+p: Ernesto Lopez Baeza | Giáo sư danh dự (profesor honorario); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+p: Adrian Jimenez Guisado | Nhà nghiên cứu (personal investigador); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=1908
+
+#unit Grupo de Teledetección Térmica
+kind: Nhóm nghiên cứu
+topics: Nhiệt độ bề mặt đất và biển, độ phát xạ, hiệu chỉnh và kiểm định cảm biến hồng ngoại nhiệt (Sentinel-3)
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+p: Enric Valor i Mico | Giáo sư (catedràtic d'universitat); trưởng nhóm; theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+p: Vicente Garcia Santos | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2035
+
+#unit Unidad de Cambio Global (UCG)
+kind: Nhóm nghiên cứu
+topics: Thuật toán vận hành ước tính nhiệt độ bề mặt đất và biển, độ phát xạ, albedo từ vệ tinh
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2075
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2075
+p: Jose Antonio Sobrino Rodriguez | Giáo sư (catedràtic d'universitat); trưởng nhóm; theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2075
+
+#unit Grupo de Procesado de Señales e Imágenes (ISP)
+kind: Nhóm nghiên cứu
+topics: Học máy cho khoa học Trái Đất, viễn thám quang học và vi sóng
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Javier Calpe Maravilla | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Jesus Malo Lopez | Giáo sư (catedràtic d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Valero Laparra Perez-Muelas | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Ana Belen Ruescas Orient | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Adrian Perez Suay | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+p: Maria Piles Guillem | Phó giáo sư (titular d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2092
+
+#unit Laboratorio de Observación de la Tierra (LOT)
+kind: Nhóm nghiên cứu
+topics: Quan trắc thảm thực vật bằng viễn thám quang học và huỳnh quang diệp lục (FLEX)
+url: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+src: https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Jesus Valeriano Delegido Gomez | Giáo sư (catedràtic d'universitat); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Shari Romina Jooselijne van Wittenberghe | Nhà nghiên cứu (personal investigador); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Miguel Morata Dolz | Cán bộ kỹ thuật hỗ trợ nghiên cứu (personal de suport a la investigació); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+p: Barbara Alvado Arranz | Nghiên cứu sinh (estudiante de doctorado); theo sổ đăng ký nhóm nghiên cứu của Universitat de València | https://www.uv.es/uvweb/universidad/es/investigacion-transferencia/uv/grupos-investigacion-1286006201707.html?p2=2131
+
+@inst Universidad de Extremadura — Hyperspectral Computing Laboratory (HyperComp), Khoa Công nghệ Máy tính và Truyền thông
+city: caceres
+type: university
+url: https://www2.umbc.edu/rssipl/people/aplaza/Main.htm
+research: Phân tích ảnh siêu phổ viễn thám, học sâu và tính toán hiệu năng cao cho quan sát Trái Đất.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Theo trang hồ sơ và CV cá nhân của từng người; nhóm không có trang danh sách thành viên công khai.
+
+#unit HyperComp
+kind: Nhóm nghiên cứu
+topics: Siêu phổ, học sâu, tính toán song song
+url: 
+src: 
+p: Antonio Plaza | Giáo sư (Full Professor / Catedrático de Universidad); trưởng phòng thí nghiệm HyperComp | https://www2.umbc.edu/rssipl/people/aplaza/Main.htm
+p: Javier Plaza Miguel | Giáo sư (Full Professor / Catedrático de Universidad) | https://www2.umbc.edu/rssipl/people/jplaza
+p: Juan Mario Haut | Phó giáo sư (Associate Professor / Profesor Contratado Doctor) | https://mhaut.github.io/cv

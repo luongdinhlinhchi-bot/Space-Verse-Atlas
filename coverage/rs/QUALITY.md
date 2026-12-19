@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (2732 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1755 dòng là người hướng dẫn được.
-- Trung bình (805): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (178): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Cao (2744 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1766 dòng là người hướng dẫn được.
+- Trung bình (835): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Thấp (180): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -110,3 +110,10 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - Lấy người hướng dẫn luận án viễn thám bảo vệ 2010–2018 trên theses.fr, nhưng chỉ khi họ vẫn xuất hiện trong luận án từ 2021 trở đi (hướng dẫn, phản biện, thành viên hoặc chủ tịch hội đồng). Cách này loại người đã nghỉ hưu hoặc rời ngành. Thêm 89 người; 167 người đã có sẵn.
 - Đã bỏ 39 người vì đề tài không phải viễn thám (y sinh, quang học, vật liệu, robot, lịch sử) hoặc làm việc ở nước ngoài.
 - Đã thử thêm người phản biện (rapporteur) luận án viễn thám: gần như tất cả đã có trong dữ liệu hoặc chưa từng hướng dẫn luận án viễn thám, nên không thêm. Mảng Pháp coi như đã quét gần hết.
+
+## Đợt 14 ngày 19/12/2026 — Tây Ban Nha và Ý, theo danh sách nhóm của trường
+- Valencia: lấy từ sổ đăng ký nhóm nghiên cứu chính thức của Universitat de València (5 nhóm viễn thám: UV-ERS, Teledetección Térmica, UCG, LOT, ISP), có chức danh cho từng người. Người đã có sẵn từ trang giảng viên thạc sĩ viễn thám thì không thêm lại; bỏ cộng tác viên ngoài trường.
+- Barcelona: UPC RSLab, gồm giảng viên nhóm viễn thám thụ động (PRS) và nhóm viễn thám chủ động (ARS, có cả nghiên cứu sinh hiện tại). Danh sách nghiên cứu sinh của PRS là từ 2018–2020 nên không lấy.
+- Cáceres: HyperComp (Universidad de Extremadura), theo hồ sơ cá nhân.
+- Ý: Pavia (phòng thí nghiệm viễn thông và viễn thám), Napoli Federico II (nhóm SAR, theo CV và danh sách đơn vị CNIT; hai người không rõ chức danh ghi "Chưa rõ"), Tor Vergata (EO Lab) và Sapienza (LabEarthObs).
+- Không lấy được: cơ sở dữ liệu luận án TESEO và Dialnet (trình duyệt không mở được), cổng nghiên cứu UAB (có kiểm tra chống bot).
