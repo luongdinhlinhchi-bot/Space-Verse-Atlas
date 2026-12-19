@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (2598 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1624 dòng là người hướng dẫn được.
-- Trung bình (798): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (2618 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1641 dòng là người hướng dẫn được.
+- Trung bình (805): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (178): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -97,3 +97,8 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - Đã bỏ: phòng thí nghiệm y sinh, vật liệu, quang học thuần, robot và xe tự hành, thiên văn, hành tinh, viễn thông; người làm việc ở nước ngoài (đồng hướng dẫn quốc tế); lãnh thổ hải ngoại (ngoài phạm vi châu Âu của bản đồ); khoảng 70 người được lọc thủ công vì đề tài là ảnh y tế, vật liệu, di sản, robot.
 - Người đã có trong dữ liệu (cùng tên) thì không thêm lại.
 - Ý (MUR, ngành Geomatica CEAR-04/A): đối chiếu danh bạ chính thức 142 người; 125 người đã có từ trước, thêm 17 người còn thiếu.
+
+## Đợt 11 ngày 19/12/2026
+- Thụy Điển (DiVA, cơ sở dữ liệu luận án và công bố của các trường Thụy Điển): người hướng dẫn luận án tiến sĩ có đề tài viễn thám, bảo vệ 2019–2026, có đơn vị ở Thụy Điển; bỏ người hướng dẫn luận án về lịch sử, kinh tế, sinh học, robot, vật liệu. Thêm 17 người.
+- Anh (UKRI Gateway to Research): mở rộng sang dự án đã kết thúc từ 2023 trở đi (trước chỉ lấy dự án còn chạy). Người giữ học bổng nghiên cứu (Fellowship) vẫn xếp là postdoc. Thêm 10 người.
+- Không vào được cơ sở dữ liệu luận án Tây Ban Nha (TESEO): trình duyệt từ chối mở trang.
