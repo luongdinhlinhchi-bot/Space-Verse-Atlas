@@ -1,4 +1,12 @@
 @city athina | Athína | 23.73, 37.98
+@city thessaloniki | Thessaloníki | 22.94, 40.64
+@city chania | Chaniá | 24.02, 35.51
+@city patra | Pátra | 21.73, 38.25
+@city mytilini | Mytilíni | 26.55, 39.11
+@city xanthi | Xánthi | 24.88, 41.14
+@city volos | Vólos | 22.94, 39.36
+@city ioannina | Ioánnina | 20.85, 39.66
+@city irakleio | Irákleio | 25.14, 35.34
 
 @inst National Observatory of Athens — IAASARS, BEYOND Centre for Earth Observation Research and Satellite Remote Sensing
 city: athina
@@ -42,3 +50,238 @@ p: Valsamis Ntouskos | Nghiên cứu viên sau tiến sĩ (Postdoctoral research
 p: Athena Psalta | Nghiên cứu sinh (PhD Student) | https://geoinformatics.ntua.gr/people
 p: Bill Psomas | Nghiên cứu sinh (PhD Student) | http://users.ntua.gr/psomasbill
 p: Vasileios Tsironis | Nghiên cứu sinh (PhD Student) | https://geoinformatics.ntua.gr/people
+
+@inst Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης (Aristotle University of Thessaloniki) — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: thessaloniki
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Πέτρος Πατιάς | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2021, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Remote sensing and environmental law enforcement” | https://www.didaktorika.gr/eadd/handle/10442/50968
+p: Δημήτριος Μπαλής | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 7 luận án viễn thám từ 2014; luận án: “Τηλεπισκόπηση θερμοκηπικών αερίων με φασματοσκοπία FTIR και εκτίμηση των εκπομπών τους” | https://www.didaktorika.gr/eadd/handle/10442/56045
+p: Μαρία Λαζαρίδου | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2022, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Remote sensing and GIS methods in the study of environmental issues: object-based analysis of satellite data i” | https://www.didaktorika.gr/eadd/handle/10442/51936
+p: Αλκιβιάδης Μπάης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 4 luận án viễn thám từ 2014; luận án: “Τηλεπισκόπηση της κατακόρυφης κατανομής αερίων ρύπων και αερολυμάτων στην τροπόσφαιρα με φασματοσκοπία διαφορι” | https://www.didaktorika.gr/eadd/handle/10442/54662
+p: Μαρία Τσακίρη-Στρατή | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2016, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Time series processing and analysis of satellite images for land use/ land cover classification and change det” | https://www.didaktorika.gr/eadd/handle/10442/37518
+p: Ιωάννης Γήτας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 4 luận án viễn thám từ 2014; luận án: “Development of forest biomass estimation methods using Radar and LiDAR data” | https://www.didaktorika.gr/eadd/handle/10442/54688
+p: Μαργαρίτης Βαφειάδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2017, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Comparison of hydrographic and satellite bathymetry methods for geomorphology study of reservoirs: case study ” | https://www.didaktorika.gr/eadd/handle/10442/41852
+p: Θεόδωρος Αστάρας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2020, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Χρήση της τηλεπισκόπησης και των γεωγραφικών συστημάτων πληροφοριών στην καταγραφή πλημμυρών και στην εκτίμηση” | https://www.didaktorika.gr/eadd/handle/10442/47354
+p: Αντώνιος Μουρατίδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Contribution of remote sensing and GIS in geological heritage management at various scales” | https://www.didaktorika.gr/eadd/handle/10442/56160
+p: Χαρίκλεια Μελέτη | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 3 luận án viễn thám từ 2014; luận án: “Ανάπτυξη συνεργιστικών μεθόδων μελέτης της ποιότητας αέρα με χρήση δορυφορικής τηλεπισκόπησης και φωτοχημικών ” | https://www.didaktorika.gr/eadd/handle/10442/58670
+p: Ιωάννης Θεοχάρης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2020, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Modeling of soil properties from hyperspectral signatures using computational intelligence techniques” | https://www.didaktorika.gr/eadd/handle/10442/49756
+p: Πρόδρομος Ζάνης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Μελέτη των πηγών, των εκπομπών και της μεταφοράς των αιωρούμενων σωματιδίων με τη χρήση ατμοσφαιρικών μοντέλων” | https://www.didaktorika.gr/eadd/handle/10442/58182
+p: Γεώργιος Ζαλίδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2022, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Εκτίμηση ενδεικτών ποιότητας εδάφους μέσω χρήσης σύγχρονων τεχνολογιών παρατήρησης Γης και μεθοδολογιών υπολογ” | https://www.didaktorika.gr/eadd/handle/10442/52114
+p: Αναστασία Κυρατζή | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2020, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Σεισμολογική και τηλεπισκοπική προσέγγιση γεωδυναμικών φαινομένων” | https://www.didaktorika.gr/eadd/handle/10442/47357
+p: Γεώργιος Βέργος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2020, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Study of sea level variations and geodetic estimation of dynamic ocean topography from satellite altimetry and” | https://www.didaktorika.gr/eadd/handle/10442/48067
+p: Βασίλειος Τσιούκας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Development of a simultaneous localization and mapping (SLAM) system using a LiDAR sensor for the 3D documenta” | https://www.didaktorika.gr/eadd/handle/10442/58069
+
+@inst National Technical University of Athens (NTUA) — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: athina
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Χρήστος Κυρανούδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2018, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Εφαρμογές υπολογιστικής επεξεργασίας θερμικών δορυφορικών εικόνων στο αστικό περιβάλλον” | https://www.didaktorika.gr/eadd/handle/10442/43916
+p: Αλέξανδρος Παπαγιάννης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 7 luận án viễn thám từ 2014; luận án: “Μελέτη αλληλεπίδρασης αιωρούμενων σωματιδίων και νεφών με χρήση τεχνικών τηλεπισκόπησης” | https://www.didaktorika.gr/eadd/handle/10442/57929
+p: Βασιλεία Καραθανάση | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 5 luận án viễn thám từ 2014; luận án: “Αξιοποίηση των δυνατοτήτων της τεχνητής νοημοσύνης στην επεξεργασία δορυφορικών εικόνων” | https://www.didaktorika.gr/eadd/handle/10442/57114
+p: Κωνσταντίνος Λουπασάκης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Managing landslide risk in regions affected by wildfire events or floods, using modern remote sensing techniqu” | https://www.didaktorika.gr/eadd/handle/10442/58729
+p: Δημήτριος Παραδείσης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2020, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 4 luận án viễn thám từ 2014; luận án: “Determination of a marine geoid in Greece with the use of data from satellite altimetry and operational oceano” | https://www.didaktorika.gr/eadd/handle/10442/48239
+p: Δημήτριος Ρόζος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2018, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Research methods for geoenvironmental hazards and water resources, in Sperchios river basin, utilizing geograp” | https://www.didaktorika.gr/eadd/handle/10442/46310
+p: Χαράλαμπος Ιωαννίδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2016, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Rigorous orientation model for high resolution satellite images” | https://www.didaktorika.gr/eadd/handle/10442/39182
+p: Παναγιώτης Φράγκος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Characterization of rough surfaces by analyzing backscattered EM waves: application in synthetic aperture rada” | https://www.didaktorika.gr/eadd/handle/10442/56897
+
+@inst Harokopio University — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: athina
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Ισαάκ Παρχαρίδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Ορυκτολογική χαρτογράφηση με την χρήση τεχνικών μηχανικής μάθησης σε δεδομένα από παθητικούς δέκτες και συμβολ” | https://www.didaktorika.gr/eadd/handle/10442/53579
+
+@inst Technical University of Crete — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: chania
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Στυλιανός Μερτίκας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Συνεισφορές στην βαθμονόμηση δορυφορικής αλτιμετρίας με αναμεταδότες μικροκυμάτων και γωνιακούς ανακλαστήρες σ” | https://www.didaktorika.gr/eadd/handle/10442/53799
+p: Νικόλαος Μιχαλόπουλος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2022, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Εφαρμογή μεθόδων τηλεπισκόπισης για τη μελέτη της χωροχρονικής κατανομής ατμοσφαιρικών ρύπων στο λεκανοπέδιο Α” | https://www.didaktorika.gr/eadd/handle/10442/51976
+
+@inst University of Patras — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: patra
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Ανδρέας Καζαντζίδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2018, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Διαστημική τηλεπισκόπηση για τη μελέτη της σύνδεσης των αιωρούμενων σωματιδίων με τον ατμοσφαιρικό ηλεκτρισμό:” | https://www.didaktorika.gr/eadd/handle/10442/43555
+p: Βασίλειος Αναστασόπουλος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Καινοτόμες μέθοδοι ανάλυσης δεδομενων τηλεπισκόπησης SAR” | https://www.didaktorika.gr/eadd/handle/10442/57002
+p: Κωνσταντίνος Νικολακόπουλος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 3 luận án viễn thám từ 2014; luận án: “Εφαρμογή τηλεπισκόπησης, τεχνικών ΓΣΠ και νέων τεχνολογιών για την παρακολούθηση και προστασία των παράκτιων π” | https://www.didaktorika.gr/eadd/handle/10442/54505
+
+@inst University of the Aegean — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: mytilini
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Κωνσταντίνος Τοπουζέλης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Διερεύνηση της δυνατότητας περιβαλλοντικής παρακολούθησης υδατοκαλλιεργειών με τη χρήση δορυφορικών δεδομένων ” | https://www.didaktorika.gr/eadd/handle/10442/54607
+p: Ιωάννης Χατζόπουλος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2019, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Creation of unmanned aerial remote sensing platform for the production of biomass indices maps, forest flammab” | https://www.didaktorika.gr/eadd/handle/10442/48129
+p: Χρήστος Ματσούκας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2022, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Effect of atmospheric aerosols on Earth’s radiation budget using satellite and reanalysis data” | https://www.didaktorika.gr/eadd/handle/10442/52275
+p: Νικόλαος Σουλακέλλης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Investigation of geovisualization methods for satellite data on ground displacement” | https://www.didaktorika.gr/eadd/handle/10442/59779
+
+@inst Democritus University of Thrace (DUTH) — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: xanthi
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Θωμάς Λάγκας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Techniques for vegetation analysis through aerial and satellite remote sensing using artificial intelligence a” | https://www.didaktorika.gr/eadd/handle/10442/59335
+p: Βασίλειος Δρόσος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2021, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Timeless monitoring of the land cover/use changes, rainfall and the erosion’s dangers of the Municipality of N” | https://www.didaktorika.gr/eadd/handle/10442/49380
+p: Αλεξάνδρα Γκεμιτζή | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Προσαρμογή και εναρμόνιση δορυφορικών δεδομένων πολλαπλών πηγών για αφομοίωσή αυτών στα υδρολογικά μοντέλα καθ” | https://www.didaktorika.gr/eadd/handle/10442/57908
+p: Γεώργιος Μαλλίνης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2021, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Εκτίμηση και απογραφή δασικών παραμέτρων με τη χρήση δορυφορικών δεδομένων μέσης-υψηλής κλίμακας” | https://www.didaktorika.gr/eadd/handle/10442/48769
+
+@inst University of Thessaly — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: volos
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Κωνσταντίνος Περάκης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Spatiotemporal analysis of urban heat islands in Greece using remote sensing and Google Earth Engine platform:” | https://www.didaktorika.gr/eadd/handle/10442/60050
+p: Δημήτριος Σταθάκης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2021, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Urban sprawl models and monitoring with remote sensing of night time lights” | https://www.didaktorika.gr/eadd/handle/10442/50223
+
+@inst University of Ioannina — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: ioannina
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Άρης Κυπαρίσσης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Utilization of advanced remote sensing techniques for the study of vegetation dynamics” | https://www.didaktorika.gr/eadd/handle/10442/55665
+p: Βασίλειος Χριστοφιλάκης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2024, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Development of a remote sensing system for precipitation using microwave links” | https://www.didaktorika.gr/eadd/handle/10442/57463
+p: Νικόλαος Χατζηαναστασίου | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Τρισδιάστατη ανάλυση της επίδρασης των επεισοδίων αερολυμάτων σκόνης στη Μεσόγειο στην ηλιακή ακτινοβολία και ” | https://www.didaktorika.gr/eadd/handle/10442/55592
+
+@inst National and Kapodistrian University of Athens — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: athina
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Κωνσταντίνος Καρτάλης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Mitigating climate change impacts through the spatiotemporal analysis of environmental and climatic parameters” | https://www.didaktorika.gr/eadd/handle/10442/59772
+p: Σεραφείμ Πούλος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2019, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); tổng cộng 2 luận án viễn thám từ 2014; luận án: “Investigation of the origin and dispersion of suspended material on the continental shelf of the north Aegean ” | https://www.didaktorika.gr/eadd/handle/10442/48783
+p: Ελένη Γιαννακάκη | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2025, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Δυναμική του Ατμοσφαιρικού Οριακού Στρώματος σε θαλάσσιο περιβάλλον με χρήση μεθόδων ενεργής τηλεπισκόπησης” | https://www.didaktorika.gr/eadd/handle/10442/59055
+p: Γεώργιος Κάλλος | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2018, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Εκτίμηση υετού σε περιοχές έντονου αναγλύφου, με συνδυαστική χρήση δορυφορικών μετρήσεων και αριθμητικών μοντέ” | https://www.didaktorika.gr/eadd/handle/10442/43162
+p: Σέργιος Θεοδωρίδης | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2017, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Προηγμένες τεχνικές ομαδοποίησης δεδομένων με βάση τα ενδεχόμενα με εφαρμογή στην επεξεργασία υπερφασματικών ε” | https://www.didaktorika.gr/eadd/handle/10442/40704
+
+@inst Agricultural University of Athens — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: athina
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
+
+#unit Người hướng dẫn luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://www.didaktorika.gr
+src: https://www.didaktorika.gr
+p: Διονύσιος Καλύβας | Người hướng dẫn luận án tiến sĩ (επιβλέπων) có đề tài viễn thám bảo vệ năm 2023, theo Kho luận án tiến sĩ quốc gia Hy Lạp (EKT); luận án: “Εκτίμηση της ποιότητας των υδάτων των Ελληνικών λιμνών μέσω τηλεπισκόπησης και στατιστικής μοντελοποίησης” | https://www.didaktorika.gr/eadd/handle/10442/53644
+
+@inst University of Crete — người hướng dẫn luận án tiến sĩ về viễn thám (EKT)
+city: irakleio
+type: university
+url: https://www.didaktorika.gr
+research: Người hướng dẫn các luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, aerosol và khí quyển, SAR, đo cao vệ tinh, LiDAR) bảo vệ tại trường.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ Kho luận án tiến sĩ quốc gia Hy Lạp (didaktorika.gr, EKT), trường người hướng dẫn (uketdterms.advisor); chỉ người có luận án viễn thám từ 2016; đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh và đề tài không liên quan. Tên giữ theo chữ Hy Lạp như trong nguồn.
