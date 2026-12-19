@@ -194,7 +194,7 @@ const countries = data.features.map(f0 => {
  const bounds = d3.geoBounds(detailFeature);
  const west = bounds[0][0], east = bounds[1][0];
  const center = (west + (east < west ? east + 360 : east)) / 2;
- const detailProjection = d3.geoNaturalEarth1().rotate([-center,0]).fitExtent([[32,28],[728,432]],detailFeature);
+ const detailProjection = f.properties.ADM0_A3==='USA' ? d3.geoAlbersUsa().fitExtent([[32,20],[728,440]],detailFeature) : d3.geoNaturalEarth1().rotate([-center,0]).fitExtent([[32,28],[728,432]],detailFeature);
  const detailPath = d3.geoPath(detailProjection)(detailFeature);
  if(isVietnam) vietnamLabels = vietnamIslands.groups.map(g => {
   const pts = g.islands.map(i => detailProjection(i.coordinates));

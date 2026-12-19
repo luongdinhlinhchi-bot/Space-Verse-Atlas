@@ -8,9 +8,9 @@ Tài liệu tổng hợp tiến độ mở rộng **Space-Verse Atlas** sang khu
 
 | Quốc gia | Mã ISO3 | Trạng thái | Quy mô hiện có | Tệp dữ liệu |
 |---|---|---|---|---|
-| **México** | `MEX` | **Hoàn thành Đợt 1** | 9 thành phố, 11 cơ quan, 114 người (5 `full`, 6 `partial`) | `countries/MEX/*.txt`, `countries/MEX.json` |
-| **Canada** | `CAN` | **Hoàn thành Đợt 1** | 16 thành phố, 22 cơ quan, 198 người (8 `full`, 14 `partial`) | `countries/CAN/*.txt`, `countries/CAN.json` |
-| **Hoa Kỳ** | `USA` | **Đã rà soát danh mục tổng thể** | ~75+ cơ quan trọng điểm chia thành 6 đợt (Đợt 3–8) | Sẽ tạo tại `countries/USA/*.txt` |
+| **México** | `MEX` | **Hoàn thành (mở rộng sâu)** | 9 thành phố, 11 cơ quan, **175 người không trùng** (5 `full`, 6 `partial`) | `countries/MEX/*.txt`, `countries/MEX.json` |
+| **Canada** | `CAN` | **Hoàn thành (mở rộng sâu)** | 19 thành phố, 28 cơ quan, **277 người không trùng** / 303 lượt (8 `full`, 20 `partial`) | `countries/CAN/*.txt`, `countries/CAN.json` |
+| **Hoa Kỳ** | `USA` | **Hoàn thành Đợt 2 (toàn quốc)** | 90 thành phố, 112 cơ quan, **2.002 người không trùng** / 2.103 lượt (28 `full`, 84 `partial`) | `countries/USA/*.txt`, `countries/USA.json` |
 
 ---
 
