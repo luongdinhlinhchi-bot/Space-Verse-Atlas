@@ -1,0 +1,925 @@
+// Hoa Kỳ — Đại học & Trung tâm Nghiên cứu Viễn thám (Remote Sensing) vùng Trung Tây & Miền Nam (Midwest & South)
+
+@inst University of Wisconsin–Madison — Space Science and Engineering Center (SSEC) / CIMSS
+city: madison
+type: university
+url: https://www.ssec.wisc.edu/
+research: Trung tâm tiên phong hàng đầu thế giới về vệ tinh khí tượng (GOES/GOES-R, JPSS, MODIS, VIIRS), đo sâu khí quyển siêu phổ hồng ngoại (HIS, AERI, CrIS), lidar khí quyển (HSRL), định lượng mây – sol khí – giáng thủy, bão nhiệt đới, tro bụi núi lửa, hiệu chuẩn vệ tinh và bản ghi khí hậu toàn cầu.
+coverage: partial
+structure: Gồm SSEC (cấp đại học), Viện Hợp tác Nghiên cứu Vệ tinh Khí tượng (CIMSS, liên kết NOAA) và nhánh Nghiên cứu Vệ tinh Tiên tiến (ASPB/NOAA đặt tại Madison).
+structureUrl: https://cimss.ssec.wisc.edu/
+scope: Bao phủ ban lãnh đạo SSEC/CIMSS, các nhà khoa học cao cấp, nghiên cứu viên chính và chuyên gia NOAA liên kết đã xác minh qua danh bạ chính thức SSEC/CIMSS; chưa liệt kê hết kỹ sư phần mềm, nghiên cứu sinh và trợ lý nghiên cứu.
+
+#unit SSEC & CIMSS Leadership
+kind: Ban lãnh đạo trung tâm
+parent: Space Science and Engineering Center (SSEC) / CIMSS
+topics: quản trị khoa học, vệ tinh khí tượng GOES, cân bằng bức xạ, mây và giáng thủy, chất lượng không khí
+url: https://www.ssec.wisc.edu/
+src: https://www.ssec.wisc.edu/ ; https://cimss.ssec.wisc.edu/
+p: R. Bradley Pierce | GD SSEC | https://www.ssec.wisc.edu/
+p: Tristan L'Ecuyer | GD CIMSS; GS | https://cimss.ssec.wisc.edu/
+p: Wayne Feltz | Phó giám đốc khoa học SSEC; Giám đốc điều hành CIMSS | https://www.ssec.wisc.edu/
+p: Steve Ackerman | EM; nguyên giám đốc CIMSS | https://cimss.ssec.wisc.edu/
+p: Hank Revercomb | EM; nguyên giám đốc SSEC | https://www.ssec.wisc.edu/
+
+#unit Geostationary Satellites, Sounding & Calibration (GOES / ABI / CrIS)
+kind: Nhóm nghiên cứu vệ tinh
+parent: SSEC / CIMSS / ASPB
+topics: hiệu chuẩn GOES-R/ABI, đo sâu hồng ngoại siêu phổ, truyền bức xạ, đồng hóa dữ liệu NWP, dữ liệu phát sóng trực tiếp
+url: https://cimss.ssec.wisc.edu/
+src: https://cimss.ssec.wisc.edu/ ; https://www.ssec.wisc.edu/
+p: Timothy Schmit | NCV cao cấp (NOAA NESDIS tại SSEC/CIMSS) | https://cimss.ssec.wisc.edu/
+p: W. Paul Menzel | NCV cao cấp | https://www.ssec.wisc.edu/
+p: Robert Knuteson | NCV cao cấp | https://www.ssec.wisc.edu/
+p: David Tobin | GS nghiên cứu; NCV cao cấp | https://www.ssec.wisc.edu/
+p: Jun Li | NCV cao cấp | https://cimss.ssec.wisc.edu/
+p: Allen Huang | NCV cao cấp | https://cimss.ssec.wisc.edu/
+p: Liam Gumley | NCV | https://www.ssec.wisc.edu/
+p: Mathew Gunshor | NCV | https://cimss.ssec.wisc.edu/
+p: Kathy Strabala | NCV | https://cimss.ssec.wisc.edu/
+p: Margaret Mooney | Giám đốc giáo dục & truyền thông CIMSS | https://cimss.ssec.wisc.edu/
+
+#unit Clouds, Lidar, Hazards & Polar Remote Sensing
+kind: Nhóm nghiên cứu viễn thám
+parent: SSEC / CIMSS / ASPB
+topics: thuộc tính mây (PATMOS-x), lidar HSRL, xoáy thuận nhiệt đới, tro bụi núi lửa, hạn hán chớp nhoáng, băng tuyết vùng cực
+url: https://www.ssec.wisc.edu/
+src: https://www.ssec.wisc.edu/ ; https://cimss.ssec.wisc.edu/
+p: Andrew Heidinger | NCV (NOAA tại CIMSS) | https://cimss.ssec.wisc.edu/
+p: Michael Pavolonis | NCV | https://cimss.ssec.wisc.edu/
+p: Chris Velden | NCV cao cấp | https://cimss.ssec.wisc.edu/
+p: Ed Eloranta | NCV cao cấp; trưởng nhóm Lidar | https://www.ssec.wisc.edu/
+p: Ralph Kuehn | NCV | https://www.ssec.wisc.edu/
+p: Mark Kulie | NCV (ASPB/CIMSS) | https://cimss.ssec.wisc.edu/
+p: Jeff Key | NCV (NOAA/SSEC) | https://www.ssec.wisc.edu/
+p: Yinghui Liu | NCV (CIMSS/ASPB) | https://cimss.ssec.wisc.edu/
+p: Jason Otkin | GS nghiên cứu | https://cimss.ssec.wisc.edu/
+p: William Straka III | NCV | https://cimss.ssec.wisc.edu/
+p: Justin Sieglaff | NCV | https://cimss.ssec.wisc.edu/
+p: Scott Lindstrom | NCV | https://cimss.ssec.wisc.edu/
+p: Scott Bachmeier | Chuyên viên nghiên cứu & truyền thông CIMSS | https://cimss.ssec.wisc.edu/
+x: Kristopher Bedka | LK (nghiên cứu đỉnh mây đối lưu tại CIMSS) | https://cimss.ssec.wisc.edu/
+x: Jordan Gerth | LK (NOAA NESDIS / nguyên NCV CIMSS) | https://cimss.ssec.wisc.edu/
+
+@inst Ohio State University (OSU) — Byrd Polar & Climate Research Center / CEGE / Geodetic Science
+city: columbus
+type: university
+url: https://byrd.osu.edu/
+research: Trung tâm nghiên cứu băng quyển, trắc địa vệ tinh và viễn thám hàng đầu Bắc Mỹ: bản đồ số độ cao vùng cực (ArcticDEM, REMA), trọng lực vệ tinh, mực nước biển dâng, SWOT thủy văn, GNSS-R và đo bức xạ vi sóng (ElectroScience Lab), quang trắc và LiDAR (CEGE).
+coverage: partial
+structure: Liên ngành giữa Byrd Polar and Climate Research Center (BPCRC), School of Earth Sciences (Division of Geodetic Science), Department of Civil, Environmental and Geodetic Engineering (CEGE), Department of Geography và ElectroScience Laboratory (ECE).
+structureUrl: https://earth.osu.edu/
+scope: Thu thập các giáo sư, nhà nghiên cứu trắc địa vệ tinh, băng quyển, quang trắc/LiDAR và viễn thám vi sóng đã xác minh qua danh bạ chính thức của OSU.
+
+#unit Byrd Polar and Climate Research Center (BPCRC)
+kind: Trung tâm nghiên cứu
+parent: The Ohio State University
+topics: băng quyển, ArcticDEM, REMA, băng hà nhiệt đới, khí tượng vùng cực, lõi băng, POLENET
+url: https://byrd.osu.edu/
+src: https://byrd.osu.edu/ ; https://earth.osu.edu/
+p: Ian Howat | GS; Giám đốc School of Earth Sciences (nguyên GD BPCRC) | https://byrd.osu.edu/
+p: Bryan G. Mark | GS Địa lý; trưởng nhóm Glacier Environmental Change | https://byrd.osu.edu/
+p: Lonnie G. Thompson | GS xuất sắc; NCV cao cấp | https://byrd.osu.edu/
+p: Ellen Mosley-Thompson | GS xuất sắc; NCV cao cấp | https://byrd.osu.edu/
+p: Terry Wilson | GS; chủ nhiệm POLENET | https://byrd.osu.edu/
+p: Michael Durand | GS (SWOT, thủy văn tuyết vệ tinh) | https://byrd.osu.edu/
+p: David Bromwich | GS nghiên cứu (khí tượng vùng cực) | https://byrd.osu.edu/
+
+#unit Geodetic Science, CEGE Photogrammetry & ElectroScience Microwave Lab
+kind: Khoa / Phòng thí nghiệm
+parent: School of Earth Sciences / CEGE / ECE
+topics: trắc địa vệ tinh, quang trắc 3D, LiDAR, thị giác máy tính địa không gian, viễn thám vi sóng SMAP/CYGNSS/GNSS-R
+url: https://cege.osu.edu/
+src: https://cege.osu.edu/ ; https://earth.osu.edu/ ; https://ece.osu.edu/
+p: Michael Bevis | GS; Ohio Eminent Scholar (trắc địa không gian GNSS) | https://earth.osu.edu/
+p: C. K. Shum | EM (trắc địa vệ tinh, trọng lực thời gian, mực nước biển) | https://earth.osu.edu/
+p: Burkhard Schaffrin | EM (toán trắc địa) | https://earth.osu.edu/
+p: Christopher Jekeli | EM (trắc địa vật lý, trường trọng lực) | https://earth.osu.edu/
+p: Rongjun Qin | GS (quang trắc vệ tinh, LiDAR, GeoAI) | https://cege.osu.edu/
+p: Charles K. Toth | GS nghiên cứu (quang trắc, lập bản đồ di động, LiDAR) | https://cege.osu.edu/
+p: Alper Yilmaz | GS; Giám đốc PCVLab | https://cege.osu.edu/
+p: Joel T. Johnson | GS (ElectroScience Lab; SMAP, CubeRRT, GNSS-R) | https://ece.osu.edu/
+
+#unit Department of Geography — GIScience, Remote Sensing & Climatology
+kind: Khoa
+parent: The Ohio State University
+topics: viễn thám môi trường, thống kê không gian, GIScience, radar thời tiết, thủy khí hậu học
+url: https://geography.osu.edu/
+src: https://geography.osu.edu/
+p: Harvey Miller | GS (GIScience) | https://geography.osu.edu/
+p: Desheng Liu | GS (viễn thám môi trường, thống kê không gian) | https://geography.osu.edu/
+p: Ningchuan Xiao | GS (thuật toán GIS, mô hình không gian) | https://geography.osu.edu/
+p: Ola Ahlqvist | GS (GIS&T) | https://geography.osu.edu/
+p: Tammy Parece | GV cao cấp (GIS & viễn thám) | https://geography.osu.edu/
+p: Steven Quiring | GS (thủy khí hậu học, hạn hán) | https://geography.osu.edu/
+p: Zhengyu Liu | GS; Giám đốc chương trình Khoa học Khí quyển | https://geography.osu.edu/
+p: Jana Houser | PGS (radar thời tiết, bão dữ dội) | https://geography.osu.edu/
+p: Jeffery Rogers | EM | https://geography.osu.edu/
+
+@inst Michigan State University (MSU) — Center for Global Change and Earth Observations (CGCEO)
+city: east_lansing
+type: university
+url: https://globalchange.msu.edu/
+research: Trung tâm nghiên cứu liên ngành về quan sát Trái Đất vệ tinh (đặc biệt Landsat), biến đổi lớp phủ – sử dụng đất toàn cầu, phenology bề mặt, hệ sinh thái nông nghiệp và đô thị, GeoAI và mô hình thủy văn – carbon.
+coverage: partial
+structure: Liên kết chặt chẽ giữa CGCEO và Department of Geography, Environment, and Spatial Sciences cùng các khoa Quy hoạch và Kỹ thuật Xây dựng/Môi trường.
+structureUrl: https://geo.msu.edu/
+scope: Bao gồm giám đốc, giáo sư nòng cốt, cộng tác viên nghiên cứu và cán bộ kỹ thuật đã xác minh từ danh bạ chính thức CGCEO/MSU.
+
+#unit Center for Global Change and Earth Observations (CGCEO)
+kind: Trung tâm nghiên cứu
+parent: Michigan State University
+topics: Landsat, biến đổi lớp phủ đất, phenology, quang phổ & LiDAR sinh thái, GeoAI, đô thị bền vững
+url: https://globalchange.msu.edu/
+src: https://globalchange.msu.edu/ ; https://geo.msu.edu/
+p: David P. Roy | GD CGCEO; GS xuất sắc | https://globalchange.msu.edu/
+p: Geoffrey M. Henebry | Phó giám đốc CGCEO; GS | https://globalchange.msu.edu/
+p: Jiaguo Qi | GS | https://globalchange.msu.edu/
+p: Jiquan Chen | GS xuất sắc | https://globalchange.msu.edu/
+p: Lin Yan | PGS | https://globalchange.msu.edu/
+p: Kyla Dahlin | PGS (quang phổ ảnh, LiDAR sinh thái) | https://geo.msu.edu/
+p: Erin Bunting | TrGS (viễn thám dữ liệu lớn, GeoAI, GIS) | https://geo.msu.edu/
+p: Emilio Moran | GS | https://globalchange.msu.edu/
+p: Nathan J. Moore | PGS | https://globalchange.msu.edu/
+p: Haiyan Huang | Thành viên giảng dạy CGCEO | https://globalchange.msu.edu/
+p: Peilei Fan | GS (CGCEO & Quy hoạch đô thị) | https://globalchange.msu.edu/
+p: Ashton Shortridge | GS (GIScience, chất lượng dữ liệu không gian) | https://geo.msu.edu/
+p: Sue Grady | GS (GIS & địa lý y tế) | https://geo.msu.edu/
+p: Yadu Pokhrel | GS (mô hình thủy văn & dữ liệu viễn thám) | https://globalchange.msu.edu/
+p: Cheyenne Lei | TL | https://globalchange.msu.edu/
+p: Kathleen Mills | Quản trị viên nghiên cứu / tài chính | https://globalchange.msu.edu/
+p: Cameron R. Williams | Chuyên viên CNTT / quản trị hệ thống | https://globalchange.msu.edu/
+
+@inst University of Michigan — CLaSP, Radiation Laboratory (EECS) & SEAS
+city: ann_arbor
+type: university
+url: https://clasp.engin.umich.edu/
+research: Thế mạnh hàng đầu thế giới về viễn thám vi sóng chủ động và bị động, phản xạ GNSS-R (sứ mệnh NASA CYGNSS), radar/lidar khí quyển vùng cực, bức xạ hồng ngoại khí hậu, lý thuyết tán xạ điện từ (Radiation Laboratory) và dữ liệu địa không gian sinh thái (SEAS).
+coverage: partial
+structure: Trải rộng trên Department of Climate and Space Sciences and Engineering (CLaSP), Radiation Laboratory (EECS/ECE) và School for Environment and Sustainability (SEAS).
+structureUrl: https://eecs.umich.edu/
+scope: Thu thập giảng viên và nhà khoa học nghiên cứu viễn thám, radar, lidar, bức xạ vệ tinh và GIS đã xác minh từ danh bạ U-M.
+
+#unit Department of Climate and Space Sciences and Engineering (CLaSP)
+kind: Khoa
+parent: University of Michigan
+topics: NASA CYGNSS, GNSS-R, bức xạ vi sóng & hồng ngoại, radar/lidar mây – giáng thủy, chu trình carbon, băng quyển
+url: https://clasp.engin.umich.edu/
+src: https://clasp.engin.umich.edu/
+p: Chris Ruf | GS (PI sứ mệnh NASA CYGNSS, viễn thám vi sóng) | https://clasp.engin.umich.edu/
+p: Xianglei Huang | GS (truyền bức xạ, quang phổ hồng ngoại vệ tinh) | https://clasp.engin.umich.edu/
+p: Mark Flanner | GS (băng quyển, tuyết, sol khí) | https://clasp.engin.umich.edu/
+p: Gretchen Keppel-Aleks | GS (viễn thám khí nhà kính, chu trình carbon) | https://clasp.engin.umich.edu/
+p: Claire Pettersen | TrGS (radar & lidar chủ động vùng cực) | https://clasp.engin.umich.edu/
+p: Adriana Raudzens Bailey | TrGS (chu trình nước khí quyển, đồng vị & viễn thám) | https://clasp.engin.umich.edu/
+p: Cheng Li | TrGS (viễn thám khí quyển hành tinh) | https://clasp.engin.umich.edu/
+p: Nilton O. Renno | GS (khí quyển hành tinh, thiết bị khí tượng) | https://clasp.engin.umich.edu/
+p: Roger D. De Roo | PGS nghiên cứu; GV (viễn thám vi sóng, radar) | https://clasp.engin.umich.edu/
+p: Aronne Merrelli | PGS nghiên cứu (thuật toán viễn thám vệ tinh) | https://clasp.engin.umich.edu/
+p: Hugo Carreno-Luengo | PGS nghiên cứu (GNSS-R, đo bức xạ vi sóng) | https://clasp.engin.umich.edu/
+p: Genevieve Plant | TrGS nghiên cứu (viễn thám khí vết hàng không) | https://clasp.engin.umich.edu/
+
+#unit Radiation Laboratory (RadLab) — EECS Microwave & Radar Remote Sensing
+kind: Phòng thí nghiệm
+parent: Department of Electrical Engineering and Computer Science (EECS)
+topics: radar vi sóng & mm-wave, tán xạ điện từ môi trường ngẫu nhiên, độ ẩm đất, thực vật, tuyết, điện từ tính toán
+url: https://eecs.umich.edu/
+src: https://eecs.umich.edu/
+p: Kamal Sarabandi | GD RadLab; GS xuất sắc Fawwaz T. Ulaby | https://eecs.umich.edu/
+p: Leung Tsang | GS (lý thuyết sóng điện từ & viễn thám tán xạ) | https://eecs.umich.edu/
+p: Eric Michielssen | GS (điện từ tính toán) | https://eecs.umich.edu/
+p: Amir Mortazawi | GS (mạch RF & vi sóng) | https://eecs.umich.edu/
+p: Adib Nashashibi | PGS nghiên cứu (radar thực nghiệm vi sóng/mm-wave) | https://eecs.umich.edu/
+p: Anthony England | EM (nguyên GS EECS, viễn thám radar) | https://eecs.umich.edu/
+
+#unit School for Environment and Sustainability (SEAS) — Geospatial Data Sciences
+kind: Trường / Nhóm nghiên cứu
+parent: University of Michigan
+topics: khoa học dữ liệu địa không gian, viễn thám thực địa, sinh thái cảnh quan, GIS tài nguyên thiên nhiên
+url: https://seas.umich.edu/
+src: https://seas.umich.edu/
+p: Neil Carter | PGS | https://seas.umich.edu/
+p: Bill Currie | GS | https://seas.umich.edu/
+p: Shannon Brines | GV (Field Remote Sensing & GIS) | https://seas.umich.edu/
+p: Silvia Cordero-Sancho | GV (GIS & ứng dụng địa không gian) | https://seas.umich.edu/
+
+@inst University of Minnesota — Remote Sensing and Geospatial Analysis Lab (RSGAL)
+city: minneapolis
+type: university
+url: https://rs.umn.edu/
+research: Phòng thí nghiệm trọng điểm về viễn thám rừng, đất ngập nước, chất lượng nước hồ, nông nghiệp chính xác, drone UAS, địa thống kê không gian, điện toán địa không gian hiệu năng cao và Spatial AI.
+coverage: partial
+structure: Trọng tâm tại RSGAL (Department of Forest Resources, CFANS) cùng các khoa liên quan: Soil, Water, and Climate; Geography, Environment, and Society; Computer Science & Engineering; Bioproducts and Biosystems Engineering.
+structureUrl: https://rs.umn.edu/
+scope: Bao gồm lãnh đạo, giảng viên hiện tại, giáo sư danh dự và các nhà nghiên cứu GIS/viễn thám liên khoa đã xác minh tại UMN.
+
+#unit Remote Sensing and Geospatial Analysis Lab (RSGAL) & Forest Resources
+kind: Phòng thí nghiệm
+parent: Department of Forest Resources (CFANS)
+topics: kiểm kê rừng & đất ngập nước, địa thống kê không gian, UAS/drone, chất lượng nước hồ, GIS
+url: https://rs.umn.edu/
+src: https://rs.umn.edu/
+p: Dan Heins | GD RSGAL & UAS Lab; NCV | https://rs.umn.edu/
+p: Chad Babcock | TrGS (viễn thám & địa thống kê không gian) | https://rs.umn.edu/
+p: Jennifer Corcoran | TrGS kiêm nhiệm (viễn thám rừng & đất ngập nước) | https://rs.umn.edu/
+p: Christopher Edgar | PGS nghiên cứu (kiểm kê rừng & nhiễu động) | https://rs.umn.edu/
+p: Joseph Knight | GS kiêm nhiệm (viễn thám & loài xâm lấn) | https://rs.umn.edu/
+p: Marvin Bauer | EM (viễn thám định lượng, nguyên TBT Remote Sensing of Environment) | https://rs.umn.edu/
+p: Paul Bolstad | EM (GIS, phân tích không gian) | https://rs.umn.edu/
+p: Alan Ek | EM | https://rs.umn.edu/
+p: Thomas Burk | EM | https://rs.umn.edu/
+
+#unit Geospatial Computing, Precision Agriculture & Spatial AI
+kind: Nhóm nghiên cứu liên khoa
+parent: University of Minnesota
+topics: nông nghiệp chính xác, viễn thám cây trồng KGML, GIScience, Spatial AI, điện toán hiệu năng cao
+url: https://rs.umn.edu/
+src: https://rs.umn.edu/
+p: David Mulla | GS (viễn thám nông nghiệp chính xác & đất) | https://rs.umn.edu/
+p: Bryan Runck | NCV cao cấp (GEMS Informatics, địa tính toán) | https://rs.umn.edu/
+p: Steven Manson | GS (Địa lý, GIScience) | https://rs.umn.edu/
+p: Eric Shook | PGS (Địa lý, điện toán địa không gian HPC) | https://rs.umn.edu/
+p: Yao-Yi Chiang | GS (KHMT, Spatial AI & khai phá bản đồ) | https://rs.umn.edu/
+p: Zhenong Jin | PGS (nông nghiệp số, viễn thám & học máy KGML) | https://rs.umn.edu/
+
+@inst Purdue University — Geomatics Engineering (LARS Heritage) & Digital Forestry
+city: west_lafayette
+type: university
+url: https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+research: Cái nôi lịch sử của LARS (Laboratory for Applications of Remote Sensing); hiện dẫn đầu về quang trắc, LiDAR, hệ thống UAS lập bản đồ di động, viễn thám siêu phổ nông nghiệp chính xác, lâm nghiệp số, lập bản đồ hành tinh và chu trình sinh địa hóa.
+coverage: partial
+structure: Đặt trọng tâm tại nhóm Geomatics Engineering thuộc Lyles School of Civil and Construction Engineering, phối hợp với College of Agriculture (Institute for Digital Forestry, Agronomy, ABE) và EAPS.
+structureUrl: https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+scope: Thu thập các giáo sư đầu ngành về viễn thám, quang trắc, LiDAR, UAS, siêu phổ và thủy văn/lâm nghiệp số đã xác minh tại Purdue.
+
+#unit Geomatics Engineering (Lyles School of Civil & Construction Engineering)
+kind: Nhóm học thuật / Phòng thí nghiệm
+parent: Lyles School of Civil and Construction Engineering
+topics: viễn thám siêu phổ, học máy hợp nhất cảm biến, quang trắc, LiDAR, UAS, lập bản đồ không gian & hành tinh
+url: https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+src: https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+p: Melba M. Crawford | GS xuất sắc (siêu phổ, hợp nhất dữ liệu, học máy) | https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+p: Ayman Habib | GS; Đồng GD CE-CAUSE (LiDAR, quang trắc, lập bản đồ di động UAS) | https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+p: Jinha Jung | PGS (UAS kiểu hình cây trồng, HPC viễn thám, Web GIS) | https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+p: Jie Shan | GS (GIS, trích xuất đặc trưng, lập bản đồ hành tinh) | https://engineering.purdue.edu/CCE/Academics/Groups/Geomatics
+
+#unit Digital Forestry, Agriculture & Planetary Spectroscopy (Ag / EAPS)
+kind: Nhóm nghiên cứu liên khoa
+parent: College of Agriculture / EAPS
+topics: lâm nghiệp số, cảm biến & UAV nông nghiệp, giáng thủy vệ tinh/radar, quang phổ siêu phổ hành tinh, sinh địa hóa
+url: https://ag.purdue.edu/
+src: https://ag.purdue.edu/ ; https://eaps.purdue.edu/
+p: Songlin Fei | GS; Giám đốc Institute for Digital Forestry | https://ag.purdue.edu/
+p: Keith Cherkauer | GS (ABE; thủy văn, mưa vệ tinh & radar) | https://ag.purdue.edu/
+p: Qianlai Zhuang | GS (Nông học & EAPS; sinh địa hóa, viễn thám & GIS) | https://ag.purdue.edu/
+p: Brady Hardiman | PGS (lâm nghiệp & phản ứng hệ sinh thái) | https://ag.purdue.edu/
+p: Christian Cruz | TrGS (cảm biến & UAV nông nghiệp) | https://ag.purdue.edu/
+p: Ignacio Ciampitti | GS; Đồng GD IDAAS | https://ag.purdue.edu/
+p: Bryan Pijanowski | GS (sinh thái cảnh quan & GIS) | https://ag.purdue.edu/
+p: Briony Horgan | GS (EAPS; quang phổ siêu phổ & viễn thám hành tinh) | https://eaps.purdue.edu/
+
+@inst University of Illinois Urbana-Champaign (UIUC) — GGIS & CliMAS
+city: urbana
+type: university
+url: https://ggis.illinois.edu/
+research: Thế mạnh nổi bật về CyberGIS, Spatial AI và hạ tầng tính toán địa không gian (I-GUIDE), viễn thám nông nghiệp và thủy văn lục địa (LARIC), UAV Bắc Cực, cùng viễn thám vệ tinh/radar mây, sol khí (MISR/MAIA), giáng thủy và bức xạ khí hậu.
+coverage: partial
+structure: Gồm hai khoa trụ cột: Department of Geography & Geographic Information Science (GGIS) và Department of Climate, Meteorology & Atmospheric Sciences (CliMAS).
+structureUrl: https://climas.illinois.edu/
+scope: Bao gồm các giảng viên và giáo sư nghiên cứu CyberGIS, viễn thám mặt đất, radar và vệ tinh khí quyển đã xác minh tại UIUC.
+
+#unit Department of Geography & Geographic Information Science (GGIS)
+kind: Khoa
+parent: University of Illinois Urbana-Champaign
+topics: CyberGIS, Spatial AI, I-GUIDE, viễn thám sinh địa lý & cây trồng, thủy văn vệ tinh LARIC, UAV Bắc Cực
+url: https://ggis.illinois.edu/
+src: https://ggis.illinois.edu/
+p: Shaowen Wang | GS; Giám đốc CyberGIS Center & I-GUIDE | https://ggis.illinois.edu/
+p: Chunyuan Diao | PGS (viễn thám tính toán, hệ sinh thái & cây trồng) | https://ggis.illinois.edu/
+p: Jida Wang | PGS; Giám đốc LARIC Lab (viễn thám nước mặt) | https://ggis.illinois.edu/
+p: Marynia Aniela Kolak | TrGS (địa lý y tế, phân tích không gian) | https://ggis.illinois.edu/
+p: Mark Jason Lara | PGS (UAV/drone, tầng đất đóng băng vĩnh cửu Bắc Cực) | https://ggis.illinois.edu/
+p: Anand Padmanabhan | PGS nghiên cứu (hạ tầng mạng & CyberGIS) | https://ggis.illinois.edu/
+
+#unit Department of Climate, Meteorology & Atmospheric Sciences (CliMAS)
+kind: Khoa
+parent: University of Illinois Urbana-Champaign
+topics: MISR/MAIA, truyền bức xạ 3D, mây và sol khí, radar giáng thủy, bão nhiệt đới, cân bằng bức xạ vệ tinh
+url: https://climas.illinois.edu/
+src: https://climas.illinois.edu/
+p: Larry Di Girolamo | GS (Co-I MISR/Terra & MAIA, truyền bức xạ 3D) | https://climas.illinois.edu/
+p: Steve Nesbitt | GS (viễn thám vệ tinh & radar giáng thủy) | https://climas.illinois.edu/
+p: Deanna A. Hence | TrGS (radar & vệ tinh bão nhiệt đới/đối lưu) | https://climas.illinois.edu/
+p: Robert Rauber | GS (khí tượng học radar & quy mô vừa) | https://climas.illinois.edu/
+p: David A. Kristovich | GS kiêm nhiệm (viễn thám vệ tinh/radar tuyết hiệu ứng hồ) | https://climas.illinois.edu/
+p: Shiv Priyam Raghuraman | TrGS (cân bằng bức xạ đỉnh khí quyển vệ tinh) | https://climas.illinois.edu/
+
+@inst Indiana University Bloomington — Department of Geography
+city: bloomington
+type: university
+url: https://geography.indiana.edu/
+research: Đào tạo và nghiên cứu về viễn thám môi trường, GeoAI, biến đổi lớp phủ đất, xử lý ảnh số, GIS, thủy khí hậu học và thống kê không gian.
+coverage: partial
+structure: Khoa Geography (chuyên ngành sau đại học Information Systems and Remote Sensing và chương trình thạc sĩ MGIS).
+structureUrl: https://geography.indiana.edu/
+scope: Thu thập các giảng viên viễn thám, GIS và khí hậu/thủy văn không gian đã xác minh từ danh bạ chính thức IU Bloomington.
+
+#unit Department of Geography — Remote Sensing, GIS & Climatology
+kind: Khoa
+parent: Indiana University Bloomington
+topics: viễn thám, GIS, GeoAI, biến đổi lớp phủ đất, xử lý ảnh số, thủy khí hậu học, thống kê không gian
+url: https://geography.indiana.edu/
+src: https://geography.indiana.edu/
+p: Darren Ficklin | Trưởng khoa; GS (thủy khí hậu học) | https://geography.indiana.edu/
+p: Yaqian He | TrGS (viễn thám, GIS, GeoAI, lớp phủ đất) | https://geography.indiana.edu/
+p: Yuri Kim | GV (GIS, viễn thám nâng cao, xử lý ảnh số) | https://geography.indiana.edu/
+p: Luoheng Han | GS (viễn thám & địa lý tự nhiên) | https://geography.indiana.edu/
+p: Justin Maxwell | GS (khí hậu học, hạn hán) | https://geography.indiana.edu/
+p: Scott Robeson | GS (thống kê không gian & khí hậu học) | https://geography.indiana.edu/
+
+@inst University of Iowa — IIHR—Hydroscience & Engineering / College of Engineering
+city: iowa_city
+type: university
+url: https://iihr.uiowa.edu/
+research: Trọng tâm về lidar khí quyển hàng không và không gian, viễn thám vệ tinh sol khí – cháy rừng – chất lượng không khí, radar/vệ tinh giáng thủy và dự báo lũ thời gian thực (Iowa Flood Center), cùng kỹ thuật cảm biến LiDAR/radar.
+coverage: partial
+structure: Liên ngành giữa IIHR—Hydroscience & Engineering / Iowa Flood Center, Iowa Technology Institute (CBE), ECE và Department of Geographical and Sustainable Sciences.
+structureUrl: https://iihr.uiowa.edu/
+scope: Bao gồm các giáo sư và nhà nghiên cứu lidar, vệ tinh khí quyển, radar giáng thủy và GIS lũ lụt đã xác minh tại University of Iowa.
+
+#unit Atmospheric Remote Sensing, Radar & Hydroscience
+kind: Viện / Nhóm nghiên cứu
+parent: College of Engineering / IIHR / Iowa Flood Center
+topics: lidar khí quyển, sol khí & chất lượng không khí vệ tinh, radar giáng thủy, dự báo lũ, bất định GIS
+url: https://iihr.uiowa.edu/
+src: https://iihr.uiowa.edu/
+p: Matthew McGill | GS (lidar khí quyển hàng không & không gian) | https://iihr.uiowa.edu/
+p: Jun Wang | GS (viễn thám vệ tinh sol khí, cháy rừng & truyền bức xạ) | https://iihr.uiowa.edu/
+p: Witold F. Krajewski | EM (radar & vệ tinh giáng thủy, Iowa Flood Center) | https://iihr.uiowa.edu/
+p: Yagmur Derin | NCV (thủy khí tượng, mưa vệ tinh & radar) | https://iihr.uiowa.edu/
+p: Anton Kruger | GS (ECE; thiết bị LiDAR & radar viễn thám) | https://iihr.uiowa.edu/
+p: Jing Zeng | NCV (sol khí, mây & truyền bức xạ vệ tinh) | https://iihr.uiowa.edu/
+p: Eric Tate | GS (GIS mô hình hóa nguy cơ lũ lụt) | https://iihr.uiowa.edu/
+p: Felipe Quintero Duque | NCV (khí tượng học radar & dự báo lũ) | https://iihr.uiowa.edu/
+
+@inst University of Kansas — Center for Remote Sensing and Integrated Systems (CReSIS)
+city: lawrence
+type: university
+url: https://cresis.ku.edu/
+research: Trung tâm tiên phong thế giới về radar đo sâu tảng băng Greenland và Nam Cực (ice-penetrating radar), radar hàng không/UAS khảo sát băng quyển, công nghệ tích hợp máy bay không người lái và kỹ thuật hệ thống viễn thám.
+coverage: partial
+structure: Gồm ban giám đốc, giảng viên EECS và Aerospace Engineering, các nhà khoa học nghiên cứu radar băng quyển và đội ngũ kỹ sư hệ thống.
+structureUrl: https://cresis.ku.edu/
+scope: Thu thập ban lãnh đạo, giảng viên, nhà khoa học và kỹ sư hệ thống chính thức từ danh bạ CReSIS (KU).
+
+#unit Center for Remote Sensing and Integrated Systems (CReSIS)
+kind: Trung tâm nghiên cứu
+parent: University of Kansas
+topics: radar đo sâu băng, tảng băng Greenland & Nam Cực, SAR băng quyển, UAS hàng không, hệ thống cảm biến radar
+url: https://cresis.ku.edu/
+src: https://cresis.ku.edu/
+p: Carl Leuschen | GD CReSIS; GS EECS | https://cresis.ku.edu/
+p: Richard Hale | Phó giám đốc CReSIS; GS & Trưởng khoa Kỹ thuật Hàng không Vũ trụ | https://cresis.ku.edu/
+p: Fernando Rodriguez-Morales | NCV cao cấp | https://cresis.ku.edu/
+p: John Paden | PGS nghiên cứu / NCV | https://cresis.ku.edu/
+p: Jilu Li | PGS nghiên cứu | https://cresis.ku.edu/
+p: Daniel Gomez Garcia Alvestegui | NCV cao cấp | https://cresis.ku.edu/
+p: Emily Arnold | PGS (Kỹ thuật Hàng không Vũ trụ) | https://cresis.ku.edu/
+p: Haiyang Chao | PGS (UAS & điều khiển) | https://cresis.ku.edu/
+p: Mark Ewing | PGS (Kỹ thuật Hàng không Vũ trụ) | https://cresis.ku.edu/
+p: Shawn Keshmiri | GS (UAS & hệ thống bay) | https://cresis.ku.edu/
+p: Shravan Kaundinya | Kỹ sư hệ thống | https://cresis.ku.edu/
+p: Conrad Ruppelius | Kỹ sư hệ thống | https://cresis.ku.edu/
+p: Reece Mathews | Kỹ sư CNTT | https://cresis.ku.edu/
+
+@inst South Dakota State University (SDSU) — GSCE & Image Processing Laboratory (IPLab)
+city: brookings
+type: university
+url: https://www.sdstate.edu/
+research: Trung tâm phối hợp chặt chẽ với USGS EROS (Sioux Falls) về hiệu chuẩn bức xạ vệ tinh Landsat/Sentinel-2 (IPLab), phenology bề mặt lục địa, theo dõi cháy rừng, lớp phủ đất toàn cầu và viễn thám khí quyển – nông nghiệp.
+coverage: partial
+structure: Gồm Geospatial Sciences Center of Excellence (GSCE, hợp tác cùng USGS/EROS) và Image Processing Laboratory (IPLab, chuyên hiệu chuẩn quang học vệ tinh).
+structureUrl: https://www.sdstate.edu/
+scope: Thu thập ban giám đốc, giảng viên nghiên cứu, nghiên cứu sinh sau tiến sĩ và kỹ sư hiệu chuẩn đã xác minh từ danh bạ SDSU.
+
+#unit Geospatial Sciences Center of Excellence (GSCE)
+kind: Trung tâm nghiên cứu
+parent: Department of Geography and Geospatial Sciences
+topics: phenology bề mặt đất, biến đổi lớp phủ đất, cháy rừng, Landsat, học máy địa không gian
+url: https://www.sdstate.edu/
+src: https://www.sdstate.edu/
+p: Xiaoyang Zhang | Đồng GD GSCE; GS xuất sắc; NCV cao cấp | https://www.sdstate.edu/
+p: Hankui Zhang | PGS; NCV | https://www.sdstate.edu/
+p: Fangjun Li | TrGS nghiên cứu | https://www.sdstate.edu/
+p: Izaya Numata | TrGS nghiên cứu | https://www.sdstate.edu/
+p: Christopher Crawford | GS kiêm nhiệm | https://www.sdstate.edu/
+p: Jean Bwangoy | PGS kiêm nhiệm | https://www.sdstate.edu/
+p: Junjie Li | PD | https://www.sdstate.edu/
+p: Shuai An | NCV | https://www.sdstate.edu/
+p: Yongchang Ye | NCV | https://www.sdstate.edu/
+p: Yuxia Liu | GV tình nguyện | https://www.sdstate.edu/
+
+#unit Image Processing Laboratory (IPLab) — Satellite Calibration
+kind: Phòng thí nghiệm
+parent: South Dakota State University
+topics: hiệu chuẩn bức xạ vệ tinh Landsat, hiệu chuẩn chéo Sentinel-2/MODIS, vị trí hiệu chuẩn thực địa (vicarious calibration)
+url: https://www.sdstate.edu/
+src: https://www.sdstate.edu/
+p: Larry Leigh | GD IPLab | https://www.sdstate.edu/
+p: Dennis Helder | EM; nhà sáng lập IPLab (nguyên GD USGS EROS Cal/Val CoE) | https://www.sdstate.edu/
+p: David Aaron | NCV / kỹ sư hiệu chuẩn | https://www.sdstate.edu/
+p: Morakot Kaewmanee | NCV hiệu chuẩn siêu phổ & vệ tinh | https://www.sdstate.edu/
+
+@inst University of Nebraska–Lincoln (UNL) — CALMIT & School of Natural Resources
+city: lincoln
+type: university
+url: https://calmit.unl.edu/
+research: Trung tâm dẫn đầu Hoa Kỳ về viễn thám hạn hán (phối hợp NDMC), quang phổ thảm thực vật và nông nghiệp, bốc thoát hơi nước (evapotranspiration / OpenET), cân bằng năng lượng bề mặt, địa vật lý thủy văn và GIS tài nguyên nước.
+coverage: partial
+structure: Đặt tại Center for Advanced Land Management Information Technologies (CALMIT) trong School of Natural Resources (SNR), liên kết National Drought Mitigation Center (NDMC) và Water for Food Global Institute (DWFI).
+structureUrl: https://snr.unl.edu/
+scope: Bao gồm giám đốc, giảng viên nòng cốt, giáo sư danh dự và cộng tác viên liên ngành đã xác minh từ danh bạ UNL.
+
+#unit CALMIT & School of Natural Resources (SNR)
+kind: Trung tâm nghiên cứu
+parent: University of Nebraska–Lincoln
+topics: viễn thám hạn hán, quang phổ nông nghiệp, bốc thoát hơi nước OpenET, địa vật lý thủy văn, GIS tài nguyên nước
+url: https://calmit.unl.edu/
+src: https://calmit.unl.edu/ ; https://snr.unl.edu/
+p: Brian Wardlow | GD CALMIT; GS | https://calmit.unl.edu/
+p: Ran Wang | TrGS (khoa học không gian môi trường) | https://calmit.unl.edu/
+p: Trenton Franz | GS liên kết (địa vật lý thủy văn) | https://calmit.unl.edu/
+p: Xiaomeng Li | TrGS nghiên cứu (GIS) | https://calmit.unl.edu/
+p: Anatoly Gitelson | EM (viễn thám quang phổ thực vật) | https://calmit.unl.edu/
+p: Donald Rundquist | EM (nguyên GD CALMIT; viễn thám thủy sinh & đất) | https://snr.unl.edu/
+p: Mark Svoboda | GS; Giám đốc NDMC | https://snr.unl.edu/
+p: Ayse Kilic | GS (OpenET, GIS tài nguyên nước) | https://snr.unl.edu/
+p: Christopher Neale | GS; Giám đốc nghiên cứu DWFI (ảnh nhiệt hồng ngoại tưới tiêu) | https://snr.unl.edu/
+p: Francisco Muñoz-Arriola | GS (thủy tin học & thủy khí hậu học) | https://snr.unl.edu/
+
+@inst University of Texas at Austin — Center for Space Research (CSR) & Jackson School
+city: austin
+type: university
+url: https://www.csr.utexas.edu/
+research: Trung tâm tiên phong thế giới về trọng lực vệ tinh (sứ mệnh NASA GRACE và GRACE-FO), trắc địa không gian, đo cao laser ICESat-2, InSAR, định vị quỹ đạo chính xác, thủy văn nước ngầm lục địa, LiDAR địa hình/đo sâu ven biển và quản lý giao thông vũ trụ.
+coverage: partial
+structure: Gồm Center for Space Research (CSR, thuộc Cockrell School of Engineering) phối hợp cùng Jackson School of Geosciences (EPS & Bureau of Economic Geology).
+structureUrl: https://www.jsg.utexas.edu/
+scope: Thu thập ban giám đốc CSR, giảng viên liên kết, nhà khoa học nghiên cứu chính thức và chuyên gia GRACE/InSAR/LiDAR tại Jackson School; không đưa người đã qua đời vào danh sách đương nhiệm (GS Byron Tapley, nhà sáng lập CSR & PI GRACE, đã qua đời năm 2026).
+
+#unit Center for Space Research (CSR)
+kind: Trung tâm nghiên cứu
+parent: The University of Texas at Austin
+topics: GRACE/GRACE-FO, trọng lực vệ tinh, ICESat-2, InSAR, định vị quỹ đạo chính xác, nhận thức tình huống không gian
+url: https://www.csr.utexas.edu/
+src: https://www.csr.utexas.edu/
+p: Lori Magruder | GD CSR; PGS (ICESat-2, đo cao laser băng quyển) | https://www.csr.utexas.edu/
+p: Shauna Pendleton | Trợ lý giám đốc quản trị nghiên cứu | https://www.csr.utexas.edu/
+p: Srinivas Bettadpur | GS; giảng viên liên kết (GRACE/GRACE-FO) | https://www.csr.utexas.edu/
+p: Jingyi (Ann) Chen | PGS; giảng viên liên kết (InSAR, trắc địa radar) | https://www.csr.utexas.edu/
+p: Maruthi R. Akella | GS; giảng viên liên kết | https://www.csr.utexas.edu/
+p: Moriba Jah | GS; giảng viên liên kết (động lực học quỹ đạo, rác vũ trụ) | https://www.csr.utexas.edu/
+p: Brandon Jones | PGS; giảng viên liên kết | https://www.csr.utexas.edu/
+p: John Ries | NCV cao cấp (trắc địa vệ tinh & định quỹ đạo) | https://www.csr.utexas.edu/
+p: Himanshu Save | NCV cao cấp (GRACE/GRACE-FO) | https://www.csr.utexas.edu/
+p: Mark Tamisiea | NCV (mực nước biển, băng quyển & trọng lực) | https://www.csr.utexas.edu/
+p: Peter Nagel | NCV cao cấp | https://www.csr.utexas.edu/
+p: Tim Urban | NCV (đo cao radar vệ tinh & định quỹ đạo) | https://www.csr.utexas.edu/
+p: Yilmaz Ozmen | Điều phối viên chương trình nghiên cứu | https://www.csr.utexas.edu/
+p: Celena Miller | Quản lý dự án giáo dục & truyền thông | https://www.csr.utexas.edu/
+x: Bryant Loomis | LK (trọng lực vệ tinh lượng tử / NASA) | https://www.csr.utexas.edu/
+
+#unit Jackson School of Geosciences — Geodesy, GRACE Hydrology & LiDAR
+kind: Trường / Viện
+parent: The University of Texas at Austin
+topics: trọng lực siêu dẫn & vệ tinh, thủy văn GRACE, LiDAR địa hình & đo sâu, viễn thám bề mặt Trái Đất – Sao Hỏa
+url: https://www.jsg.utexas.edu/
+src: https://www.jsg.utexas.edu/
+p: Clark Wilson | EM (trắc địa, trọng lực Trái Đất) | https://www.jsg.utexas.edu/
+p: Tim Goudge | PGS (viễn thám vệ tinh & drone địa mạo Trái Đất/Sao Hỏa) | https://www.jsg.utexas.edu/
+p: Kutalmis Saylam | Chuyên gia LiDAR & viễn thám (BEG) | https://www.jsg.utexas.edu/
+p: Bridget Scanlon | NCV cao cấp (BEG; thủy văn GRACE) | https://www.jsg.utexas.edu/
+p: Ashraf Rateb | NCV (BEG; trọng lực vệ tinh GRACE & nước ngầm) | https://www.jsg.utexas.edu/
+
+@inst Texas A&M University — Geography, Atmospheric Sciences & Oceanography
+city: college_station
+type: university
+url: https://tamu.edu/
+research: Nghiên cứu đa ngành về viễn thám băng tuyết, quang phổ siêu phổ sông và ven biển, tán xạ ánh sáng – mây/sol khí vệ tinh, radar và vệ tinh mưa nhiệt đới (Aggie Doppler Radar), cùng quan trắc vật lý – hóa học đại dương.
+coverage: partial
+structure: Trải rộng trên các khoa Geography, Atmospheric Sciences và Oceanography thuộc College of Arts and Sciences.
+structureUrl: https://tamu.edu/
+scope: Thu thập các giảng viên viễn thám, radar/vệ tinh khí quyển và hải dương học đã xác minh từ các trang khoa chính thức của Texas A&M.
+
+#unit Geography, Atmospheric Sciences & Oceanography Remote Sensing
+kind: Nhóm khoa học liên khoa
+parent: Texas A&M University
+topics: băng tuyết vệ tinh, siêu phổ sông/ven biển, mây & sol khí, radar nhiệt đới, hải dương học vật lý
+url: https://tamu.edu/
+src: https://tamu.edu/
+p: Andrew Klein | GS (Địa lý; viễn thám tuyết và băng) | https://tamu.edu/
+p: Anthony Filippi | GS (Địa lý; quang phổ siêu phổ ven biển & GIS) | https://tamu.edu/
+p: Oliver Frauenfeld | GS; Trưởng khoa Địa lý (khí hậu vĩ độ cao) | https://tamu.edu/
+p: Ping Yang | GS (Khí quyển; tán xạ ánh sáng, truyền bức xạ vệ tinh) | https://tamu.edu/
+p: Anita Rapp | GS (Khí quyển; vệ tinh mây & giáng thủy) | https://tamu.edu/
+p: Courtney Schumacher | GS (Khí quyển; radar nhiệt đới & đối lưu quy mô vừa) | https://tamu.edu/
+p: R. Saravanan | GS (Khí quyển; động lực học khí hậu) | https://tamu.edu/
+p: Kenneth Bowman | EM (Khí quyển) | https://tamu.edu/
+p: Don Conlee | EM (Khí quyển; radar ADRAD) | https://tamu.edu/
+p: Steven DiMarco | GS; Giám đốc GERG (Hải dương học) | https://tamu.edu/
+p: Robert Hetland | GS (Hải dương học vật lý & ven biển) | https://tamu.edu/
+p: Shari Yvon-Lewis | GS; Trưởng khoa Hải dương học | https://tamu.edu/
+
+@inst University of Houston — National Center for Airborne Laser Mapping (NCALM)
+city: houston
+type: university
+url: https://ncalm.cive.uh.edu/
+research: Trung tâm quốc gia do NSF tài trợ chuyên về quét laser hàng không (airborne LiDAR), địa mạo độ phân giải cao, trắc địa vệ tinh/GNSS, InSAR và đo cao radar trong địa chất, thủy văn và biến dạng bề mặt.
+coverage: partial
+structure: Vận hành bởi University of Houston (phối hợp với UC Berkeley); bao gồm ban giám đốc, giảng viên LiDAR/InSAR/trắc địa và nhóm kỹ sư thực địa.
+structureUrl: https://ncalm.cive.uh.edu/
+scope: Thu thập toàn bộ lãnh đạo, nhà sáng lập danh dự, giảng viên và nhân viên kỹ thuật đã xác minh trên trang chính thức NCALM.
+
+#unit National Center for Airborne Laser Mapping (NCALM)
+kind: Trung tâm nghiên cứu quốc gia
+parent: University of Houston
+topics: LiDAR hàng không, InSAR, GNSS/trắc địa không gian, lập bản đồ địa hình độ phân giải cao, thủy văn vệ tinh
+url: https://ncalm.cive.uh.edu/
+src: https://ncalm.cive.uh.edu/
+p: Craig Glennie | GD NCALM; GS | https://ncalm.cive.uh.edu/
+p: Brenda Harris | Phó giám đốc hành chính | https://ncalm.cive.uh.edu/
+p: Ramesh L. Shrestha | Đồng chủ nhiệm & nhà sáng lập (danh dự) | https://ncalm.cive.uh.edu/
+p: William E. Carter | Đồng chủ nhiệm (danh dự) | https://ncalm.cive.uh.edu/
+p: Nima Ekhtari | NCV / giảng viên | https://ncalm.cive.uh.edu/
+p: Hyongki Lee | GS (thủy văn vệ tinh & đo cao) | https://ncalm.cive.uh.edu/
+p: Pietro Milillo | TrGS (InSAR, radar khẩu độ tổng hợp) | https://ncalm.cive.uh.edu/
+p: Hady Salloum | NCV / giảng viên | https://ncalm.cive.uh.edu/
+p: Surui Xie | NCV / giảng viên (trắc địa & InSAR) | https://ncalm.cive.uh.edu/
+p: Yismaw Abera | PD | https://ncalm.cive.uh.edu/
+p: Abhinav Singhania | Kỹ thuật viên thực địa & xử lý dữ liệu LiDAR | https://ncalm.cive.uh.edu/
+x: William Dietrich | LK (Đồng GD tại UC Berkeley) | https://ncalm.cive.uh.edu/
+
+@inst University of Florida — School of Forest, Fisheries, and Geomatics Sciences (FFGS)
+city: gainesville
+type: university
+url: https://ffgs.ifas.ufl.edu/
+research: Thế mạnh hàng đầu vùng Đông Nam về trắc địa – địa tin học (Geomatics), quang trắc và LiDAR, hệ thống bay không người lái (GatorEye UAS), viễn thám lâm nghiệp và carbon (SilvaLab), trắc địa vệ tinh và sinh thái cảnh quan.
+coverage: partial
+structure: Thuộc UF/IFAS School of Forest, Fisheries, and Geomatics Sciences (FFGS), bao gồm Geomatics Program, SilvaLab và GatorEye Unmanned Flying Laboratory.
+structureUrl: https://ffgs.ifas.ufl.edu/
+scope: Bao phủ các giáo sư Geomatics, LiDAR, UAS, quang phổ rừng và trắc địa vệ tinh đã xác minh tại FFGS/UF.
+
+#unit Geomatics, LiDAR & Forest Remote Sensing (FFGS)
+kind: Trường / Nhóm học thuật
+parent: UF/IFAS School of Forest, Fisheries, and Geomatics Sciences
+topics: Geomatics, LiDAR, quang trắc, GatorEye UAS, sinh trắc học rừng, siêu phổ, trắc địa vệ tinh
+url: https://ffgs.ifas.ufl.edu/
+src: https://ffgs.ifas.ufl.edu/
+p: Benjamin Wilkinson | GS (quang trắc, LiDAR, UAS) | https://ffgs.ifas.ufl.edu/
+p: Carlos Alberto Silva | TrGS; Giám đốc SilvaLab (LiDAR & carbon rừng) | https://ffgs.ifas.ufl.edu/
+p: Eben Broadbent | PGS; Đồng GD GatorEye UAS Lab (siêu phổ & LiDAR) | https://ffgs.ifas.ufl.edu/
+p: Amr Abd-Elrahman | GS (xử lý ảnh viễn thám, GIS, UAS) | https://ffgs.ifas.ufl.edu/
+p: Chunli Dai | TrGS (trắc địa, địa vật lý & dữ liệu lớn vệ tinh) | https://ffgs.ifas.ufl.edu/
+p: Bon Dewitt | GS (quang trắc, lập bản đồ số & định vị trắc địa) | https://ffgs.ifas.ufl.edu/
+p: Stephanie Bohlman | GS (viễn thám siêu phổ rừng nhiệt đới) | https://ffgs.ifas.ufl.edu/
+p: Jiangxiao Qiu | PGS (sinh thái cảnh quan & viễn thám) | https://ffgs.ifas.ufl.edu/
+
+@inst University of Miami — Rosenstiel School & CSTARS
+city: miami
+type: university
+url: https://earth.miami.edu/
+research: Sở hữu trạm thu vệ tinh SAR/quang học thời gian thực CSTARS (Center for Southeastern Tropical Advanced Remote Sensing); dẫn đầu về radar SAR biển và dòng chảy bề mặt, đo nhiệt độ mặt biển (SST) hồng ngoại vệ tinh, InSAR biến dạng núi lửa – sụt lún, bão nhiệt đới và tương tác biển – khí quyển.
+coverage: partial
+structure: Gồm Center for Southeastern Tropical Advanced Remote Sensing (CSTARS), các khoa Ocean Sciences, Atmospheric Sciences, Marine Geosciences và viện hợp tác CIMAS.
+structureUrl: https://earth.miami.edu/
+scope: Thu thập các giáo sư và nhà khoa học nòng cốt về SAR, InSAR, SST, radar đo cao và vệ tinh khí hậu đã xác minh từ danh bạ University of Miami.
+
+#unit CSTARS, Ocean Remote Sensing & Marine Geodesy (InSAR)
+kind: Trung tâm & Khoa
+parent: Rosenstiel School of Marine, Atmospheric, and Earth Science
+topics: CSTARS, SAR đại dương, giao thoa SAR dòng chảy, SST hồng ngoại vệ tinh, InSAR núi lửa & sụt lún, radar đo cao
+url: https://earth.miami.edu/
+src: https://earth.miami.edu/
+p: Hans Graber | GS (nguyên GD điều hành CSTARS; viễn thám vi sóng sóng biển) | https://earth.miami.edu/
+p: Roland Romeiser | GS (radar SAR biển, Along-Track InSAR) | https://earth.miami.edu/
+p: Peter Minnett | GS (viễn thám hồng ngoại SST, tương tác biển – khí quyển) | https://earth.miami.edu/
+p: Falk Amelung | GS; Giám đốc UM Geodesy Lab (InSAR núi lửa & sụt lún) | https://earth.miami.edu/
+p: Shimon Wdowinski | PGS nghiên cứu (trắc địa không gian, InSAR đất ngập nước) | https://earth.miami.edu/
+p: Lynn Shay | GS; Giám đốc Upper Ocean Dynamics Lab (HF radar & đo cao) | https://earth.miami.edu/
+p: Arthur Mariano | GS (dòng hải lưu & động lực học ven biển) | https://earth.miami.edu/
+p: Otis Brown | EM (nguyên hiệu trưởng Rosenstiel; MODIS/SST) | https://earth.miami.edu/
+p: Robert Evans | NCV (bản ghi khí hậu SST/MODIS) | https://earth.miami.edu/
+
+#unit Atmospheric Sciences, Satellites & Climate (CIMAS)
+kind: Khoa & Viện hợp tác
+parent: Rosenstiel School of Marine, Atmospheric, and Earth Science
+topics: bão nhiệt đới, mây tầng thấp & bức xạ, vệ tinh khí hậu, dự báo khí hậu CIMAS
+url: https://earth.miami.edu/
+src: https://earth.miami.edu/
+p: Ben Kirtman | GS; Giám đốc CIMAS | https://earth.miami.edu/
+p: Brian Soden | GS (vệ tinh khí hậu & mô hình khí hậu nhiệt đới) | https://earth.miami.edu/
+p: Paquita Zuidema | GS; Trưởng khoa Khoa học Khí quyển | https://earth.miami.edu/
+p: David Nolan | GS (động lực học bão nhiệt đới & radar/vệ tinh) | https://earth.miami.edu/
+p: Guillermo Podestá | GS nghiên cứu (biến thiên khí hậu) | https://earth.miami.edu/
+
+@inst Georgia Institute of Technology (Georgia Tech) — EAS & Civil Engineering
+city: atlanta
+type: university
+url: https://eas.gatech.edu/
+research: Nghiên cứu mạnh về radar xuyên băng (radioglaciology), viễn thám hành tinh, bản ghi vệ tinh thành phần khí quyển và khí nhà kính, hóa học khí quyển, cùng thủy văn vệ tinh (SMAP độ ẩm đất, cháy rừng, nước ngầm) và đánh giá thiên tai không gian.
+coverage: partial
+structure: Liên ngành giữa School of Earth and Atmospheric Sciences (EAS) và School of Civil and Environmental Engineering (CE).
+structureUrl: https://ce.gatech.edu/
+scope: Thu thập các giáo sư và nhà khoa học viễn thám vệ tinh, radar băng quyển và thủy văn đã xác minh tại Georgia Tech.
+
+#unit School of Earth and Atmospheric Sciences (EAS)
+kind: Trường / Khoa
+parent: Georgia Institute of Technology
+topics: radar xuyên băng, viễn thám hành tinh, ozone & sol khí vệ tinh, khí nhà kính, hóa học khí quyển
+url: https://eas.gatech.edu/
+src: https://eas.gatech.edu/
+p: Winnie Chu | TrGS (băng học, radar xuyên băng) | https://eas.gatech.edu/
+p: James Wray | GS (viễn thám tàu vũ trụ hành tinh) | https://eas.gatech.edu/
+p: Hsiang-Jui (Ray) Wang | NCV chính (bản ghi vệ tinh thành phần khí quyển) | https://eas.gatech.edu/
+p: Yuhang Wang | GS (hóa học khí quyển & dữ liệu vệ tinh) | https://eas.gatech.edu/
+
+#unit School of Civil and Environmental Engineering (CE) — Satellite Hydrology
+kind: Trường / Khoa
+parent: Georgia Institute of Technology
+topics: thủy khí tượng học SMAP, độ ẩm nhiên liệu cháy rừng, nước ngầm vệ tinh, quản lý tài nguyên nước, hình ảnh thiên tai
+url: https://ce.gatech.edu/
+src: https://ce.gatech.edu/
+p: Jingfeng Wang | GS (SMAP, cháy rừng, chu trình nước – năng lượng – carbon) | https://ce.gatech.edu/
+p: Rafael L. Bras | GS (thủy văn vệ tinh & vi sóng bề mặt) | https://ce.gatech.edu/
+p: Aris P. Georgakakos | GS (viễn thám & đồng hóa tài nguyên nước) | https://ce.gatech.edu/
+p: Mehmet Evren Soylu | NCV (độ ẩm đất vệ tinh & nước ngầm) | https://ce.gatech.edu/
+p: J. David Frost | GS (nhận diện thiên tai & hình ảnh không gian) | https://ce.gatech.edu/
+
+@inst Duke University — Nicholas School of the Environment & Marine Lab
+city: durham_nc
+type: university
+url: https://nicholas.duke.edu/
+research: Dẫn đầu về robotics biển và drone (UAS) trong bảo tồn đại dương (MaRRS Lab), sinh thái học địa không gian biển, viễn thám vệ tinh đa dạng sinh học và cấu trúc rừng, băng quyển Greenland bằng UAS/vệ tinh và giám sát bờ biển/đất ngập nước.
+coverage: partial
+structure: Gồm Nicholas School of the Environment (Durham) và Duke University Marine Lab (Beaufort, NC).
+structureUrl: https://marinelab.nicholas.duke.edu/
+scope: Thu thập các giáo sư, giảng viên và trưởng phòng thí nghiệm viễn thám, drone UAS và GIS đã xác minh từ danh bạ Duke.
+
+#unit Geospatial Analysis, MaRRS Lab & Remote Sensing
+kind: Chương trình & Phòng thí nghiệm
+parent: Nicholas School of the Environment / Duke Marine Lab
+topics: robotics biển & UAS/drone, sinh thái địa không gian biển, viễn thám rừng & đa dạng sinh học, băng quyển Greenland, đất ngập nước
+url: https://nicholas.duke.edu/
+src: https://nicholas.duke.edu/ ; https://marinelab.nicholas.duke.edu/
+p: David W. Johnston | GS thực hành; Giám đốc MaRRS Lab (Marine Lab) | https://marinelab.nicholas.duke.edu/
+p: Patrick Halpin | GS; Giám đốc chương trình Geospatial Analysis | https://nicholas.duke.edu/
+p: Jennifer Swenson | GS (viễn thám vệ tinh & phân tích địa không gian) | https://nicholas.duke.edu/
+p: Jonathan Ryan | TrGS (UAS & vệ tinh bề mặt băng Greenland) | https://nicholas.duke.edu/
+p: Tong Qiu | TrGS (viễn thám đa nguồn & tái sinh rừng toàn cầu) | https://nicholas.duke.edu/
+p: Justin Ridge | GV (Marine Lab; UAS giám sát đường bờ & đất ngập nước) | https://marinelab.nicholas.duke.edu/
+p: Peter Cada | GV nghiên cứu (phân tích địa không gian & GIS) | https://nicholas.duke.edu/
+
+@inst University of North Carolina at Chapel Hill (UNC) — EMES & Geography
+city: chapel_hill
+type: university
+url: https://emes.unc.edu/
+research: Trung tâm đầu mối khoa học thủy văn cho sứ mệnh vệ tinh NASA SWOT (lưu lượng sông và nước mặt toàn cầu), cùng nghiên cứu GeoAI, chuỗi thời gian ảnh vệ tinh nông nghiệp và sinh thái cảnh quan.
+coverage: partial
+structure: Gồm Department of Earth, Marine and Environmental Sciences (EMES) và Department of Geography and Environment.
+structureUrl: https://geography.unc.edu/
+scope: Bao gồm các giáo sư đầu mối SWOT, GeoAI và viễn thám cảnh quan đã xác minh tại UNC Chapel Hill.
+
+#unit Earth, Marine and Environmental Sciences & Geography
+kind: Nhóm nghiên cứu liên khoa
+parent: UNC Chapel Hill
+topics: NASA SWOT, thủy văn nước mặt toàn cầu, GeoAI, chuỗi thời gian ảnh vệ tinh, sinh thái cảnh quan
+url: https://emes.unc.edu/
+src: https://emes.unc.edu/ ; https://geography.unc.edu/
+p: Tamlin M. Pavelsky | GS xuất sắc Kenan; Trưởng nhóm Khoa học Thủy văn NASA SWOT | https://emes.unc.edu/
+p: Qi Zhang | TrGS nghiên cứu (Địa lý; GeoAI & ảnh vệ tinh) | https://geography.unc.edu/
+p: Julia Cardwell | TrGS giảng dạy (khoa học dữ liệu không gian, GIS & viễn thám) | https://geography.unc.edu/
+p: Stephen J. Walsh | EM (viễn thám, GIS & biến đổi lớp phủ đất) | https://geography.unc.edu/
+
+@inst North Carolina State University (NC State) — Center for Geospatial Analytics (CGA)
+city: raleigh
+type: university
+url: https://cnr.ncsu.edu/geospatial/people/
+research: Một trong những trung tâm phân tích địa không gian lớn nhất Hoa Kỳ: GRASS GIS mã nguồn mở, mô hình hóa địa mạo/đô thị hóa 3D, viễn thám hệ sinh thái & phenology, thủy văn – thiên tai ven biển và GeoAI ứng dụng.
+coverage: partial
+structure: Đặt trong College of Natural Resources (NC State); quy tụ ban giám đốc, giáo sư nòng cốt, giảng viên và cộng tác viên liên ngành toàn trường.
+structureUrl: https://cnr.ncsu.edu/geospatial/people/
+scope: Thu thập ban giám đốc và các giáo sư/cộng tác viên đã xác minh từ danh bạ chính thức của Center for Geospatial Analytics.
+
+#unit CGA Leadership & Operations
+kind: Ban lãnh đạo trung tâm
+parent: Center for Geospatial Analytics (NC State)
+topics: quản trị khoa học, mô hình không gian, công nghệ địa không gian mã nguồn mở, đào tạo
+url: https://cnr.ncsu.edu/geospatial/people/
+src: https://cnr.ncsu.edu/geospatial/people/
+p: Ross Meentemeyer | Giám đốc điều hành CGA | https://cnr.ncsu.edu/geospatial/people/
+p: Zachary Arcaro | Giám đốc vận hành | https://cnr.ncsu.edu/geospatial/people/
+p: Eric Money | Giám đốc đào tạo | https://cnr.ncsu.edu/geospatial/people/
+p: Vaclav Petras | Giám đốc công nghệ (GRASS GIS) | https://cnr.ncsu.edu/geospatial/people/
+p: Aaron Hipp | GS; Phó giám đốc mảng Khoa học xã hội & hành vi | https://cnr.ncsu.edu/geospatial/people/
+p: Georgina Sanchez | Giám đốc hợp tác nghiên cứu | https://cnr.ncsu.edu/geospatial/people/
+
+#unit CGA Faculty Fellows & Core Instructors
+kind: Giảng viên & nghiên cứu viên
+parent: Center for Geospatial Analytics (NC State)
+topics: GIS mã nguồn mở, phenology & viễn thám mặt đất, địa mạo biển, thủy văn, hạ tầng & đô thị
+url: https://cnr.ncsu.edu/geospatial/people/
+src: https://cnr.ncsu.edu/geospatial/people/
+p: Helena Mitasova | GS; CGA Distinguished Fellow (GRASS GIS, địa hình 3D) | https://cnr.ncsu.edu/geospatial/people/
+p: Mirela Tulbure | GS (viễn thám nước mặt & đất ngập nước) | https://cnr.ncsu.edu/geospatial/people/
+p: Joshua Gray | PGS (viễn thám phenology & nông nghiệp) | https://cnr.ncsu.edu/geospatial/people/
+p: Stacy Nelson | GS (GIS tài nguyên thiên nhiên) | https://cnr.ncsu.edu/geospatial/people/
+p: Stacy Supak | PGS giảng dạy | https://cnr.ncsu.edu/geospatial/people/
+p: Laura Tateosian | PGS giảng dạy | https://cnr.ncsu.edu/geospatial/people/
+p: DelWayne Bohnenstiehl | GS (địa mạo & đo sâu biển) | https://cnr.ncsu.edu/geospatial/people/
+p: Marcelo Ardon | GS | https://cnr.ncsu.edu/geospatial/people/
+p: Sankar Arumugam | GS (thủy văn & khí hậu) | https://cnr.ncsu.edu/geospatial/people/
+p: Emily Berglund | GS | https://cnr.ncsu.edu/geospatial/people/
+p: Justin Baker | PGS | https://cnr.ncsu.edu/geospatial/people/
+p: Bethany Cutts | PGS | https://cnr.ncsu.edu/geospatial/people/
+p: Tania Allen | PGS | https://cnr.ncsu.edu/geospatial/people/
+p: Eleni Bardaka | TrGS | https://cnr.ncsu.edu/geospatial/people/
+p: Ashly Cabas | TrGS | https://cnr.ncsu.edu/geospatial/people/
+p: Perver Baran | EM (GS giảng dạy danh dự) | https://cnr.ncsu.edu/geospatial/people/
+
+@inst Clemson University — Geospatial Technologies & Remote Sensing
+city: clemson
+type: university
+url: https://www.clemson.edu/
+research: Ứng dụng công nghệ địa không gian, Google Earth Engine, UAV, mạng cảm biến môi trường (Intelligent River), thủy tin học AI, bản đồ hóa dịch vụ hệ sinh thái đất và phân tích nhiễu động rừng ven biển bằng ảnh vệ tinh.
+coverage: partial
+structure: Liên ngành giữa Clemson Research Computing and Data (GIS Center), Department of Forestry and Environmental Conservation và Hydroinformatics Research Group.
+structureUrl: https://www.clemson.edu/
+scope: Bao gồm lãnh đạo GIS toàn trường và các giáo sư viễn thám, thủy tin học và sinh thái cảnh quan đã xác minh tại Clemson University.
+
+#unit Geospatial Technologies, Forestry & Hydroinformatics
+kind: Nhóm nghiên cứu liên khoa
+parent: Clemson University
+topics: GIS đám mây, Google Earth Engine, UAV, mạng cảm biến môi trường, thủy tin học AI, viễn thám nhiễu động rừng
+url: https://www.clemson.edu/
+src: https://www.clemson.edu/
+p: Patricia Carbajales-Dale | Giám đốc điều hành GIS / Geospatial Technologies | https://www.clemson.edu/
+p: Christopher J. Post | GS (GIS, viễn thám, UAV, Intelligent River) | https://www.clemson.edu/
+p: Elena A. Mikhailova | GS (địa lý đất & GIS hệ sinh thái) | https://www.clemson.edu/
+p: Vidya Samadi | PGS; Giám đốc Hydroinformatics Research Group | https://www.clemson.edu/
+p: Bo Song | PGS (Baruch Institute; viễn thám nhiễu động rừng ven biển) | https://www.clemson.edu/
+
+@inst University of Georgia (UGA) — Center for Geospatial Research (CGR) & SSRL
+city: athens
+type: university
+url: https://geography.uga.edu/
+research: Trung tâm xuất sắc kết hợp viễn thám siêu phổ mặt nước nội địa/ven biển (tảo nở hoa độc hại CyanoTracker), vệ tinh nhỏ CubeSat do sinh viên chế tạo (SSRL: SPOC, MOCI), quang trắc số, UAS/LiDAR 3D và AI độ ẩm đất.
+coverage: partial
+structure: Gồm Department of Geography, Center for Geospatial Research (CGR) và Small Satellite Research Laboratory (SSRL).
+structureUrl: https://geography.uga.edu/
+scope: Thu thập ban lãnh đạo và các giảng viên/nhà khoa học đã xác minh từ danh bạ Department of Geography, CGR và SSRL (UGA).
+
+#unit Center for Geospatial Research (CGR) & Small Satellite Research Lab (SSRL)
+kind: Trung tâm nghiên cứu & Khoa
+parent: Department of Geography (UGA)
+topics: viễn thám nước siêu phổ, CubeSat (SPOC/MOCI), CyanoTracker, quang trắc số, UAS/LiDAR 3D, GeoAI độ ẩm đất
+url: https://geography.uga.edu/
+src: https://geography.uga.edu/
+p: Deepak R. Mishra | GS & Trưởng khoa; GD CGR & GD SSRL | https://geography.uga.edu/
+p: Marguerite Madden | GS; Phó giám đốc CGR (nguyên GD; GIS & quang trắc số) | https://geography.uga.edu/
+p: Sergio Bernardes | PGS lâm sàng; Phó giám đốc CGR (viễn thám, UAS, LiDAR 3D) | https://geography.uga.edu/
+p: David Cotten | NCV; lãnh đạo/PI tại SSRL & CGR | https://geography.uga.edu/
+p: Tommy Jordan | Phó giám đốc / chuyên viên CGR (quang trắc & UAS) | https://geography.uga.edu/
+p: Lan Mu | GS; Giám đốc chương trình GIScience | https://geography.uga.edu/
+p: Yaping Xu | TrGS (viễn thám, AI/ML & độ ẩm đất) | https://geography.uga.edu/
+p: Angela Yao | GS (GIScience & phân tích không – thời gian) | https://geography.uga.edu/
+
+@inst University of Alabama in Huntsville (UAH) — Earth System Science Center (ESSC)
+city: huntsville
+type: university
+url: https://www.uah.edu/essc
+research: Hợp tác mật thiết với NASA MSFC tại khuôn viên NSSTC: bản ghi nhiệt độ toàn cầu từ vệ tinh vi sóng, viễn thám sét và bão dữ dội (SWIRLL), sol khí và chất lượng không khí, mô hình khí quyển – mặt đất và khoa học dữ liệu Trái Đất mở.
+coverage: partial
+structure: Gồm ESSC (Cramer Research Hall & NSSTC), liên kết chặt chẽ với Department of Atmospheric and Earth Science và SWIRLL.
+structureUrl: https://www.uah.edu/essc
+scope: Thu thập ban lãnh đạo, giáo sư, nhà khoa học chính thức và cộng tác viên liên kết NASA MSFC đã xác minh tại UAH ESSC.
+
+#unit Earth System Science Center (ESSC)
+kind: Trung tâm nghiên cứu
+parent: The University of Alabama in Huntsville
+topics: nhiệt độ toàn cầu vệ tinh, sol khí & chất lượng không khí, bão dữ dội & radar di động SWIRLL, sét, dữ liệu Trái Đất mở
+url: https://www.uah.edu/essc
+src: https://www.uah.edu/essc
+p: Rahul Ramachandran | GD ESSC | https://www.uah.edu/essc
+p: Lawrence D. Carey | Trưởng khoa & GS (radar thời tiết, sét) | https://www.uah.edu/essc
+p: John R. Christy | EM; nguyên GD ESSC (nhiệt độ vệ tinh toàn cầu) | https://www.uah.edu/essc
+p: Roy W. Spencer | NCV chính (viễn thám vi sóng nhiệt độ toàn cầu) | https://www.uah.edu/essc
+p: Sundar Christopher | GS; King-McDonald Eminent Scholar (nguyên GD ESSC; sol khí vệ tinh) | https://www.uah.edu/essc
+p: Udaysankar Nair | GS (mô hình số & tương tác đất – khí quyển) | https://www.uah.edu/essc
+p: Robert Griffin | PGS (ứng dụng viễn thám & không gian) | https://www.uah.edu/essc
+p: John Mecikalski | GS (vệ tinh khí tượng & dự báo đối lưu) | https://www.uah.edu/essc
+p: Kevin Knupp | EM (radar di động & bão dữ dội SWIRLL) | https://www.uah.edu/essc
+p: Tom Sever | GS nghiên cứu (viễn thám khảo cổ & sinh thái) | https://www.uah.edu/essc
+p: Monte Bateman | NCV chính | https://www.uah.edu/essc
+p: Arastoo Biazar | NCV chính | https://www.uah.edu/essc
+p: Jonathan Case | NCV chính | https://www.uah.edu/essc
+p: Corey Amiot | NCV | https://www.uah.edu/essc
+p: Dennis Buechler | NCV | https://www.uah.edu/essc
+p: Josh Aikins | NCV | https://www.uah.edu/essc
+p: Casie Steen | Quản trị chương trình nghiên cứu | https://www.uah.edu/essc
+p: Lara Araos | Quản lý nguồn lực | https://www.uah.edu/essc
+x: Timothy Lang | LK (NASA MSFC / NSSTC, sét & giáng thủy) | https://www.uah.edu/essc
+
+@inst Louisiana State University (LSU) — Geography & Anthropology / Coastal Studies
+city: baton_rouge
+type: university
+url: https://www.lsu.edu/ga/
+research: Trọng tâm về viễn thám ven biển và đất ngập nước đồng bằng Mississippi, hệ thống drone/LiDAR (TIGeRS Lab), GeoAI lũ lụt, GIS y tế – chống chịu thiên tai ven biển, địa mạo sông – bờ và khí hậu bão nhiệt đới.
+coverage: partial
+structure: Đặt tại Department of Geography & Anthropology (TIGeRS Lab), phối hợp cùng Department of Environmental Sciences và Oceanography & Coastal Sciences.
+structureUrl: https://www.lsu.edu/ga/
+scope: Thu thập các giảng viên viễn thám, GIS, địa mạo ven biển và khí hậu bão đã xác minh từ danh bạ chính thức LSU.
+
+#unit Geography, Remote Sensing & Coastal Studies
+kind: Khoa & Phòng thí nghiệm
+parent: Louisiana State University
+topics: TIGeRS Lab, UAS/LiDAR ven biển, GeoAI lũ lụt, GIS chống chịu thiên tai, địa mạo sông – bờ, khí hậu bão
+url: https://www.lsu.edu/ga/
+src: https://www.lsu.edu/ga/
+p: Jill C. Trepanier | Trưởng khoa; GS (khí hậu thời tiết cực đoan & bão) | https://www.lsu.edu/ga/
+p: Xuelian (Shelley) Meng | PGS; Giám đốc TIGeRS Lab (LiDAR, UAS, ven biển) | https://www.lsu.edu/ga/
+p: Lei Wang | GS (GIS, viễn thám & GeoAI thủy văn/lũ lụt) | https://www.lsu.edu/ga/
+p: Michael Leitner | GS (GIScience) | https://www.lsu.edu/ga/
+p: Fahui Wang | GS (GIS & phân tích định lượng đô thị/y tế) | https://www.lsu.edu/ga/
+p: Nina S.-N. Lam | GS (Khoa học Môi trường; GIS, viễn thám & thiên tai ven biển) | https://www.lsu.edu/ga/
+p: Robert V. Rohli | GS (Hải dương & Ven biển; thủy khí hậu học) | https://www.lsu.edu/ga/
+p: Kory Konsoer | PGS (địa mạo sông & bờ) | https://www.lsu.edu/ga/
+p: Kristine L. DeLong | GS (cổ khí hậu học ven biển) | https://www.lsu.edu/ga/
+p: Steven L. Namikas | PGS (địa mạo ven biển & gió) | https://www.lsu.edu/ga/
+p: Craig E. Colten | EM (địa lý lịch sử & môi trường) | https://www.lsu.edu/ga/
+
+@inst Mississippi State University (MSU) — Geosystems Research Institute (GRI)
+city: starkville
+type: university
+url: https://www.gri.msstate.edu/
+research: Viện nghiên cứu hệ thống địa không gian vùng Vịnh Mexico và thung lũng sông Mississippi: nông nghiệp số, viễn thám chất lượng nước và tảo nở hoa độc hại, hệ thống không người lái hàng không/biển, GIS đào tạo – chuyển giao (GEO Project) và xử lý ảnh siêu phổ.
+coverage: partial
+structure: Gồm ban giám đốc GRI, các cộng tác viên nghiên cứu từ các khoa Geosciences, Agricultural & Biological Engineering và Electrical & Computer Engineering.
+structureUrl: https://www.gri.msstate.edu/
+scope: Bao gồm ban giám đốc GRI hiện tại, nguyên giám đốc và các cộng tác viên nghiên cứu viễn thám đã xác minh tại Mississippi State.
+
+#unit Geosystems Research Institute (GRI)
+kind: Viện nghiên cứu
+parent: Mississippi State University
+topics: viễn thám nước & tảo nở hoa, nông nghiệp số, UAS hàng không/biển, GIS đào tạo, ảnh siêu phổ
+url: https://www.gri.msstate.edu/
+src: https://www.gri.msstate.edu/
+p: Kristine O. Evans | GD tạm quyền GRI | https://www.gri.msstate.edu/
+p: John H. Cartwright | Phó giám đốc tạm quyền GRI; GD GEO Project | https://www.gri.msstate.edu/
+p: Paul Fraser Mickle | Đồng giám đốc GRI | https://www.gri.msstate.edu/
+p: Robert Moorhead | EM / nguyên GD GRI (hệ thống không người lái & Vịnh Mexico) | https://www.gri.msstate.edu/
+p: Padmanava Dash | GS (Khoa học Trái Đất; cộng tác viên GRI; viễn thám chất lượng nước) | https://www.gri.msstate.edu/
+p: Vitor Martins | Giảng viên ABE; cộng tác viên GRI | https://www.gri.msstate.edu/
+p: Qian Du | GS (ECE; xử lý ảnh viễn thám siêu phổ) | https://www.gri.msstate.edu/
+p: Shrinidhi Ambinakudige | GS (Khoa học Trái Đất; GIS & viễn thám) | https://www.gri.msstate.edu/
+
+@inst University of Oklahoma (OU) — Advanced Radar Research Center (ARRC)
+city: norman
+type: university
+url: https://arrc.ou.edu/
+research: Trung tâm nghiên cứu radar thời tiết và mảng pha (phased array radar, điển hình hệ thống Horus) lớn nhất khối đại học Hoa Kỳ; nghiên cứu radar phân cực kép, xử lý tín hiệu số, thiết kế anten/RF, giáng thủy cực đoan, lốc xoáy và kết hợp dữ liệu NOAA NSSL/CIWRO.
+coverage: partial
+structure: Đặt tại Radar Innovations Laboratory (OU); liên kết chặt chẽ giữa School of Electrical and Computer Engineering (ECE), School of Meteorology (SoM), CEES và NOAA NSSL.
+structureUrl: https://arrc.ou.edu/
+scope: Thu thập ban lãnh đạo, giảng viên nòng cốt, nhà khoa học nghiên cứu và đội ngũ quản trị kỹ thuật đã xác minh từ danh bạ chính thức ARRC.
+
+#unit ARRC Leadership & Operations
+kind: Ban lãnh đạo trung tâm
+parent: Advanced Radar Research Center (OU)
+topics: quản trị khoa học, radar mảng pha Horus, hệ thống RF/vi sóng, kỹ thuật vận hành radar
+url: https://arrc.ou.edu/
+src: https://arrc.ou.edu/
+p: Nathan Goodman | GD điều hành ARRC; GS ECE | https://arrc.ou.edu/
+p: Hjalti Sigmarsson | GD nghiên cứu ARRC; GS ECE | https://arrc.ou.edu/
+p: Tian-You Yu | GD vận hành ARRC; GS ECE & SoM | https://arrc.ou.edu/
+p: Robert Palmer | Hiệu trưởng khối Khí quyển & Địa lý; nguyên GD sáng lập ARRC | https://arrc.ou.edu/
+p: Morgan Gammons | Quản lý vận hành kỹ thuật | https://arrc.ou.edu/
+p: Ralph McKenzie | Quản lý chương trình ARRC | https://arrc.ou.edu/
+p: Jason Robinson | Quản lý dự án kỹ thuật | https://arrc.ou.edu/
+p: Kerri Raper | Quản trị viên cao cấp | https://arrc.ou.edu/
+
+#unit Radar Engineering, Signal Processing & Atmospheric Remote Sensing
+kind: Nhóm nghiên cứu liên khoa
+parent: Advanced Radar Research Center (OU)
+topics: radar mảng pha số, anten & hiệu chuẩn, radar phân cực kép, lốc xoáy, bão dữ dội, giáng thủy
+url: https://arrc.ou.edu/
+src: https://arrc.ou.edu/
+p: Mark Yeary | GS ECE (xử lý tín hiệu số & phần cứng radar mảng pha) | https://arrc.ou.edu/
+p: Caleb Fulton | PGS ECE (RF/vi sóng & mảng pha số) | https://arrc.ou.edu/
+p: Jorge L. Salazar-Cerreño | PGS ECE (anten & hiệu chuẩn radar) | https://arrc.ou.edu/
+p: Boonleng Cheong | NCV; PGS kiêm nhiệm (mô phỏng & học máy radar) | https://arrc.ou.edu/
+p: Jay McDaniel | Giảng viên / NCV (hệ thống radar & RCS) | https://arrc.ou.edu/
+p: Guifu Zhang | GS SoM & ECE (radar phân cực kép & vật lý vi mô) | https://arrc.ou.edu/
+p: David Bodine | PGS SoM (radar lốc xoáy & bão dữ dội) | https://arrc.ou.edu/
+p: Michael Biggerstaff | GS SoM (radar thời tiết di động & bão) | https://arrc.ou.edu/
+p: Pierre-Emmanuel Kirstetter | GS CEES & SoM (giáng thủy vệ tinh & radar) | https://arrc.ou.edu/
+p: Alexander Ryzhkov | NCV cao cấp (NSSL/CIWRO); GS kiêm nhiệm SoM | https://arrc.ou.edu/

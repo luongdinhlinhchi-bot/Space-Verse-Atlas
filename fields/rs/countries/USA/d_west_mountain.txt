@@ -1,0 +1,943 @@
+// Hoa Kỳ — Các trường đại học & viện nghiên cứu Viễn thám (Remote Sensing) miền Tây, vùng Núi Rocky, Hawaii & Alaska
+
+@inst University of Colorado Boulder — CIRES, NSIDC & Earth Lab
+city: boulder
+type: university
+url: https://cires.colorado.edu/
+research: Trung tâm hàng đầu thế giới về khoa học môi trường, quan sát Trái Đất và băng quyển: giám sát băng biển Bắc Cực/Nam Cực bằng vi sóng thụ động và đo cao vệ tinh (NSIDC), trắc địa và radar giao thoa (ESOC), sinh thái cháy rừng và khoa học dữ liệu môi trường (Earth Lab/ESIIL).
+coverage: partial
+structure: Viện Hợp tác CIRES (hợp tác CU Boulder–NOAA) bao gồm NSIDC, Earth Science and Observation Center (ESOC) và Earth Lab.
+structureUrl: https://cires.colorado.edu/research/center/earth-science-and-observation-center
+scope: Tập hợp ban lãnh đạo, nhà khoa học chủ chốt và giảng viên đã xác minh từ danh bạ NSIDC, CIRES ESOC và Earth Lab; chưa bao phủ toàn bộ kỹ sư dữ liệu và nghiên cứu sinh.
+
+#unit National Snow and Ice Data Center (NSIDC)
+kind: Trung tâm dữ liệu & nghiên cứu băng quyển
+parent: CIRES, CU Boulder
+topics: băng biển Bắc Cực, tảng băng Greenland & Nam Cực, viễn thám vi sóng thụ động, băng hà, băng vĩnh cửu, khí hậu vùng cực
+url: https://nsidc.org/about/our-people
+src: https://nsidc.org/about/our-people
+p: Mark C. Serreze | GS; giám đốc NSIDC | https://nsidc.org/about/our-people
+p: Twila Moon | NCV cao cấp; phó nhà khoa học trưởng NSIDC | https://nsidc.org/about/our-people
+p: Walter (Walt) Meier | NCV cao cấp; nhà khoa học DAAC | https://nsidc.org/about/our-people
+p: Julienne Stroeve | NCV cao cấp | https://nsidc.org/about/our-people
+p: Ted Scambos | NCV cao cấp | https://nsidc.org/about/our-people
+p: Florence Fetterer | NCV cao cấp; quản lý chương trình NOAA@NSIDC | https://nsidc.org/about/our-people
+p: Andrew (Andy) Barrett | NCV cao cấp | https://nsidc.org/about/our-people
+p: David Kingsmill | NCV | https://nsidc.org/about/our-people
+p: Noor Jehan Johnson | NCV | https://nsidc.org/about/our-people
+p: Mark Seefeldt | NCV | https://nsidc.org/about/our-people
+p: Bruce Raup | NCV | https://nsidc.org/about/our-people
+p: Kevin Schaefer | NCV | https://nsidc.org/about/our-people
+p: Hajo Eicken | LK | https://nsidc.org/about/our-people
+
+#unit Earth Science and Observation Center (ESOC) & CIRES Leadership
+kind: Trung tâm nghiên cứu
+parent: CIRES, CU Boulder
+topics: quan sát Trái Đất từ không gian, đo cao vệ tinh, mực nước biển toàn cầu, InSAR, địa vật lý và biến dạng bề mặt
+url: https://cires.colorado.edu/research/center/earth-science-and-observation-center
+src: https://cires.colorado.edu/research/center/earth-science-and-observation-center ; https://cires.colorado.edu/
+p: Waleed Abdalati | GD CIRES; giáo sư Địa lý | https://cires.colorado.edu/
+p: Kristy Tiampo | GD ESOC; giáo sư Khoa học Địa chất | https://cires.colorado.edu/research/center/earth-science-and-observation-center
+p: R. Steven Nerem | GS Kỹ thuật Hàng không Vũ trụ; thành viên CIRES | https://cires.colorado.edu/research/center/earth-science-and-observation-center
+p: Alex Goetz | EM | https://cires.colorado.edu/research/center/earth-science-and-observation-center
+
+#unit Earth Lab & ESIIL
+kind: Phòng thí nghiệm nghiên cứu & dữ liệu
+parent: CIRES, CU Boulder
+topics: cháy rừng, sinh thái biến đổi toàn cầu, phân tích dữ liệu lớn không gian, học máy ứng dụng dữ liệu vệ tinh
+url: https://earthlab.colorado.edu/
+src: https://earthlab.colorado.edu/
+p: Virginia Iglesias | GD Earth Lab | https://earthlab.colorado.edu/
+p: Jennifer Balch | GD ESIIL; nguyên giám đốc Earth Lab; giáo sư Địa lý | https://earthlab.colorado.edu/
+p: Chelsea Nagy | NCV; quản lý chương trình; phó giám đốc ESIIL | https://earthlab.colorado.edu/
+p: Cibele Amaral | GD phân tích dữ liệu | https://earthlab.colorado.edu/
+p: Nate Quarderer | GD đào tạo dữ liệu Trái Đất | https://earthlab.colorado.edu/
+p: Jeffery Thompson | NCV | https://earthlab.colorado.edu/
+p: Maxwell Joseph | NCV | https://earthlab.colorado.edu/
+p: Nathan Mietkiewicz | NCV | https://earthlab.colorado.edu/
+p: Kris Karnauskas | PGS; thành viên liên kết | https://earthlab.colorado.edu/
+
+@inst Colorado State University — CIRA & Department of Atmospheric Science
+city: fort_collins
+type: university
+url: https://www.cira.colostate.edu/
+research: Trung tâm nghiên cứu khí quyển vệ tinh hàng đầu Hoa Kỳ (hợp tác CSU–NOAA): thuật toán ảnh mây, bụi, tuyết, bão nhiệt đới và màu đại dương trên GOES-R/JPSS/Himawari, radar khí tượng CSU-CHILL, truyền bức xạ vi sóng và ứng dụng trí tuệ nhân tạo cho dữ liệu vệ tinh.
+coverage: partial
+structure: Viện Hợp tác CIRA phối hợp chặt chẽ với nhánh NOAA/NESDIS RAMMB, nhóm kỹ thuật phần mềm CSEG và Khoa Khoa học Khí quyển của CSU.
+structureUrl: https://www.cira.colostate.edu/collab/rammb/
+scope: Bao gồm ban lãnh đạo, nhà nghiên cứu vệ tinh/vi sóng/học máy tại CIRA/RAMMB và giảng viên chuyên ngành bức xạ–radar–viễn thám của CSU.
+
+#unit CIRA Leadership, RAMMB & Satellite Applications
+kind: Viện hợp tác & nhóm nghiên cứu
+parent: CIRA, Colorado State University
+topics: GOES-R, JPSS, VIIRS, thuật toán mây và bụi, bão nhiệt đới, GeoColor, viễn thám vi sóng, học máy ảnh vệ tinh, màu đại dương
+url: https://www.cira.colostate.edu/
+src: https://www.cira.colostate.edu/ ; https://www.cira.colostate.edu/collab/rammb/
+p: Steven Miller | GD CIRA; giáo sư Khoa học Khí quyển | https://www.cira.colostate.edu/
+p: Dana Uden | Phó giám đốc CIRA | https://www.cira.colostate.edu/
+p: Renate Brummer | Quyền phó giám đốc; NCV cao cấp (RAMMB) | https://www.cira.colostate.edu/collab/rammb/
+p: Dan Lindsey | Nhà khoa học chương trình GOES-R (NOAA/RAMMB) | https://www.cira.colostate.edu/collab/rammb/
+p: John A. Knaff | NCV (NOAA/STAR, RAMMB) | https://www.cira.colostate.edu/collab/rammb/
+p: Chris Slocum | NCV (NOAA/RAMMB) | https://www.cira.colostate.edu/collab/rammb/
+p: Bill Line | NCV (NOAA/RAMMB) | https://www.cira.colostate.edu/collab/rammb/
+p: Yoo-Jeong Noh | NCV cao cấp; trưởng nhóm Mây | https://www.cira.colostate.edu/
+p: Curtis Seaman | NCV; trưởng nhóm MetSat | https://www.cira.colostate.edu/
+p: Kate Musgrave | NCV; trưởng nhóm Bão nhiệt đới | https://www.cira.colostate.edu/
+p: Mark DeMaria | NCV cao cấp | https://www.cira.colostate.edu/
+p: Glen E. Liston | NCV cao cấp | https://www.cira.colostate.edu/
+p: Stanley Q. Kidder | NCV cao cấp | https://www.cira.colostate.edu/
+p: John Haynes | NCV | https://www.cira.colostate.edu/
+p: Galina Chirokova | NCV | https://www.cira.colostate.edu/
+p: Katherine Gura | NCV | https://www.cira.colostate.edu/
+p: Jeremy Solbrig | NCV; trưởng nhóm GeoIPS | https://www.cira.colostate.edu/
+p: Xiaoming Liu | NCV | https://www.cira.colostate.edu/
+p: Wei Shi | NCV | https://www.cira.colostate.edu/
+p: Kyle Hilburn | NCV | https://www.cira.colostate.edu/
+p: Katherine Haynes | NCV | https://www.cira.colostate.edu/
+p: John Forsythe | NCV | https://www.cira.colostate.edu/
+p: Fuzhong Weng | NCV | https://www.cira.colostate.edu/
+p: Andrea Schumacher | NCV | https://www.cira.colostate.edu/collab/rammb/
+p: Amy Burzynski | Trưởng tích hợp thuật toán CloudSat/INCUS (CSEG) | https://www.cira.colostate.edu/
+p: Kumar Gampa | Kỹ sư phần mềm nghiên cứu vệ tinh (JPSS) | https://www.cira.colostate.edu/
+p: Natalie Tourville | Quản lý CNTT CIRA; NCV | https://www.cira.colostate.edu/
+pp: NCV | Sheldon Kusselson; Deb Molenar; Dan Bikos; Jack Dostalek; Hiro Gosden; Erin Sanders; Robert DeMaria; Alex Libardoni; Jorel Torres; Kevin Micke; James Fluke; Allison Layne
+p: Barbra Lashbrook | Chuyên viên phát triển web (RAMMB) | https://www.cira.colostate.edu/collab/rammb/
+
+#unit Department of Atmospheric Science — Radiation, Radar & Remote Sensing
+kind: Bộ môn / nhóm nghiên cứu
+parent: Colorado State University
+topics: truyền bức xạ, viễn thám giáng thủy vệ tinh (TRMM/GPM), radar thời tiết CSU-CHILL, sol khí và bụi, bão nhiệt đới
+url: https://www.cira.colostate.edu/
+src: https://www.cira.colostate.edu/
+p: Christian D. Kummerow | GS; thành viên CIRA | https://www.cira.colostate.edu/
+p: Steven A. Rutledge | GS | https://www.cira.colostate.edu/
+p: Michael M. Bell | GS | https://www.cira.colostate.edu/
+p: Christine Chiu | GS | https://www.cira.colostate.edu/
+p: Sonia M. Kreidenweis | GS | https://www.cira.colostate.edu/
+p: Kristen L. Rasmussen | PGS | https://www.cira.colostate.edu/
+p: Philip Klotzbach | NCV cao cấp | https://www.cira.colostate.edu/
+
+@inst University of Arizona — Wyant College of Optical Sciences, SNRE & HAS
+city: tucson
+type: university
+url: https://optics.arizona.edu/people/faculty
+research: Trung tâm tiên phong về hiệu chuẩn bức xạ gián tiếp trên quỹ đạo (vicarious calibration) cho Landsat/MODIS/VIIRS, thiết kế quang học siêu phổ, viễn thám sinh thái vùng khô hạn, cháy rừng, tuyết và thủy văn khí quyển toàn cầu.
+coverage: partial
+structure: Gồm nhóm Remote Sensing Group (Wyant College of Optical Sciences), Trung tâm Viễn thám Arizona (ARSC/SNRE) và Khoa Thủy văn & Khoa học Khí quyển (HAS).
+structureUrl: https://snre.arizona.edu/people/faculty
+scope: Thu thập giảng viên, kỹ sư hiệu chuẩn quang học và nhà nghiên cứu chính trong lĩnh vực viễn thám quang học, sinh thái và thủy văn.
+
+#unit Remote Sensing Group (RSG) — Wyant College of Optical Sciences
+kind: Nhóm nghiên cứu
+parent: Wyant College of Optical Sciences, University of Arizona
+topics: hiệu chuẩn bức xạ vệ tinh (Landsat, MODIS, VIIRS), truyền bức xạ khí quyển, đặc trưng hóa cảm biến siêu phổ
+url: https://optics.arizona.edu/people/faculty
+src: https://optics.arizona.edu/people/faculty
+p: Jeffrey Czapla-Myers | GD RSG; giáo sư nghiên cứu | https://optics.arizona.edu/people/faculty
+p: Nikolaus Anderson | Kỹ sư quang học hiệu chuẩn cao cấp | https://optics.arizona.edu/people/faculty
+p: Matthew Mavko | Kỹ sư / nhà khoa học R&D | https://optics.arizona.edu/people/faculty
+p: Charles Burkhart | Chuyên gia kỹ thuật | https://optics.arizona.edu/people/faculty
+p: Rob Kingston | Chuyên gia kỹ thuật | https://optics.arizona.edu/people/faculty
+p: Philip N. Slater | EM | https://optics.arizona.edu/people/faculty
+
+#unit Arizona Remote Sensing Center (ARSC) & SNRE
+kind: Trung tâm nghiên cứu & trường học thuật
+parent: School of Natural Resources and the Environment, University of Arizona
+topics: giám sát thảm thực vật và hạn hán, phục hồi sau cháy rừng, chu trình carbon, thủy văn tuyết, GIS ứng dụng
+url: https://snre.arizona.edu/people/faculty
+src: https://snre.arizona.edu/people/faculty
+p: Willem J.D. van Leeuwen | GS; giám đốc ARSC | https://snre.arizona.edu/people/faculty
+p: David Moore | GS | https://snre.arizona.edu/people/faculty
+p: William Smith | PGS | https://snre.arizona.edu/people/faculty
+p: Flurin Babst | TrGS | https://snre.arizona.edu/people/faculty
+p: Shang Gao | TrGS | https://snre.arizona.edu/people/faculty
+p: Patrick Broxton | Trợ lý giáo sư nghiên cứu | https://snre.arizona.edu/people/faculty
+p: Cassie Zhang | Trợ lý giáo sư nghiên cứu | https://snre.arizona.edu/people/faculty
+p: Kyle Hartfield | PGS thực hành; chủ nhiệm RSSA GIDP | https://snre.arizona.edu/people/faculty
+p: Scott Jones | Trợ lý giáo sư thực hành GIS và viễn thám | https://snre.arizona.edu/people/faculty
+p: Charles Hutchinson | EM | https://snre.arizona.edu/people/faculty
+
+#unit Hydrology and Atmospheric Sciences (HAS) — Remote Sensing
+kind: Khoa học thuật
+parent: University of Arizona
+topics: viễn thám giáng thủy và chu trình nước (RSWatCH), băng tuyết (Snow4Flow), mây và bức xạ vệ tinh, đồng hóa dữ liệu
+url: https://snre.arizona.edu/people/faculty
+src: https://snre.arizona.edu/people/faculty
+p: Ali Behrangi | GS; trưởng nhóm RSWatCH | https://snre.arizona.edu/people/faculty
+p: Xiquan Dong | GS | https://snre.arizona.edu/people/faculty
+p: Avelino F. Arellano | GS | https://snre.arizona.edu/people/faculty
+p: Xubin Zeng | GS | https://snre.arizona.edu/people/faculty
+p: Laura Condon | GS | https://snre.arizona.edu/people/faculty
+
+@inst Arizona State University (ASU) — GDCS & SGSUP
+city: tempe
+type: university
+url: https://globalfutures.asu.edu/gdcs/team/
+research: Trung tâm tiên phong về quang phổ ảnh hàng không (Global Airborne Observatory), lập bản đồ đa dạng sinh học rừng nhiệt đới và rạn san hô (Allen Coral Atlas), viễn thám đô thị, đảo nhiệt và GeoAI.
+coverage: partial
+structure: Gồm Trung tâm GDCS (thuộc Global Futures Laboratory) và Trường Khoa học Địa lý & Quy hoạch Đô thị (SGSUP, SPARC, GRS).
+structureUrl: https://sgsup.asu.edu/
+scope: Thu thập ban lãnh đạo, giảng viên và chuyên gia viễn thám/GIS cốt lõi của GDCS và SGSUP.
+
+#unit Center for Global Discovery and Conservation Science (GDCS)
+kind: Trung tâm nghiên cứu
+parent: Julie Ann Wrigley Global Futures Laboratory, ASU
+topics: quang phổ ảnh siêu phổ, LiDAR hàng không (GAO), rạn san hô (Allen Coral Atlas), rừng nhiệt đới, bảo tồn hệ sinh thái
+url: https://globalfutures.asu.edu/gdcs/team/
+src: https://globalfutures.asu.edu/gdcs/team/
+p: Greg Asner | GD GDCS; giáo sư | https://globalfutures.asu.edu/gdcs/team/
+p: Roberta E. Martin | PGS; nhà nghiên cứu cốt lõi | https://globalfutures.asu.edu/gdcs/team/
+p: David E. Knapp | NCV cao cấp | https://globalfutures.asu.edu/gdcs/team/
+p: Nicholas R. Vaughn | NCV / kỹ sư phần mềm khoa học trưởng | https://globalfutures.asu.edu/gdcs/team/
+
+#unit School of Geographical Sciences and Urban Planning (SGSUP) & SPARC/GRS
+kind: Trường học thuật & trung tâm không gian
+parent: Arizona State University
+topics: viễn thám đô thị, xử lý ảnh số, đảo nhiệt đô thị, GeoAI, thủy văn sinh thái, GIS và phân tích không gian
+url: https://sgsup.asu.edu/
+src: https://sgsup.asu.edu/
+p: Soe Myint | GS | https://sgsup.asu.edu/
+p: Elizabeth Wentz | GS | https://sgsup.asu.edu/
+p: Enrique Vivoni | GS; thành viên liên kết | https://sgsup.asu.edu/
+p: Ariane Middel | PGS | https://sgsup.asu.edu/
+p: Daoqin Tong | PGS | https://sgsup.asu.edu/
+p: Heather Baier | TrGS | https://sgsup.asu.edu/
+p: Wen-Ching Chuang | Trợ lý giáo sư giảng dạy | https://sgsup.asu.edu/
+p: Drew Trgovac | TrGS giảng dạy; phó giám đốc GRS | https://sgsup.asu.edu/
+p: Amy Frazier | Phó giám đốc GRS | https://sgsup.asu.edu/
+p: Lance Watkins | NCV | https://sgsup.asu.edu/
+p: Shiloh Johnson | Quản lý dự án cao cấp (GRS) | https://sgsup.asu.edu/
+p: Yueling Li | NCV / chuyên gia ứng dụng web không gian | https://sgsup.asu.edu/
+p: Ian Vandeventer | Lập trình viên hệ thống GIS (GRS) | https://sgsup.asu.edu/
+
+@inst Northern Arizona University (NAU) — GEODE Lab, SICCS & SES
+city: flagstaff
+type: university
+url: https://goetzlab.rc.nau.edu/people/
+research: Viễn thám sinh thái Bắc Cực–phương Bắc (NASA ABoVE), cấu trúc tán rừng 3D bằng LiDAR không gian (NASA GEDI), mạng lưới quan sát hiện tượng học PhenoCam, UAV siêu phổ và nhiệt cho hệ sinh thái khô hạn.
+coverage: partial
+structure: Liên ngành giữa Trường Tin học, Tính toán & Hệ thống Mạng (SICCS), Trung tâm ECOSS và Trường Trái Đất & Bền vững (SES).
+structureUrl: https://goetzlab.rc.nau.edu/people/
+scope: Tập hợp các giáo sư đầu ngành đã xác minh trực tiếp dẫn dắt các sứ mệnh và phòng thí nghiệm viễn thám trọng điểm tại NAU.
+
+#unit GEODE Lab, PhenoCam & Remote Sensing Faculty
+kind: Nhóm nghiên cứu & giảng viên liên ngành
+parent: SICCS, ECOSS & SES, Northern Arizona University
+topics: NASA ABoVE, NASA GEDI, LiDAR, PhenoCam, UAV siêu phổ, chu trình carbon rừng, động lực tuyết vùng khô hạn
+url: https://goetzlab.rc.nau.edu/people/
+src: https://goetzlab.rc.nau.edu/people/
+p: Scott Goetz | GS; trưởng phòng thí nghiệm GEODE; phó PI GEDI | https://goetzlab.rc.nau.edu/people/
+p: Andrew Richardson | GS; sáng lập mạng lưới PhenoCam | https://goetzlab.rc.nau.edu/people/
+p: Temuulen Sankey | GS; trưởng phòng thí nghiệm Viễn thám & Địa tin học | https://goetzlab.rc.nau.edu/people/
+
+@inst University of Utah — Geography (SESS) & Atmospheric Sciences
+city: salt_lake_city
+type: university
+url: https://atmos.utah.edu/people/faculty
+research: Nghiên cứu viễn thám cháy rừng, phát hiện khí nhà kính từ vệ tinh, thủy văn tuyết và bụi hấp thụ ánh sáng (URSA Lab & Snow HydRO Lab), kết hợp viễn thám mây và bức xạ khí quyển bằng radar/lidar chủ động.
+coverage: partial
+structure: Gồm Trường Môi trường, Xã hội & Bền vững (SESS — ngành Địa lý) và Khoa Khoa học Khí quyển.
+structureUrl: https://atmos.utah.edu
+scope: Thu thập các giáo sư chuyên về viễn thám địa lý và toàn bộ giảng viên nòng cốt/nghiên cứu của Khoa Khoa học Khí quyển.
+
+#unit Geography Remote Sensing Labs (SESS)
+kind: Phòng thí nghiệm nghiên cứu
+parent: School of Environment, Society & Sustainability, University of Utah
+topics: viễn thám cháy rừng, Landsat Science Team, NASA FireSense, chùm khí nhà kính, quang học tuyết, bụi trên tuyết
+url: https://atmos.utah.edu
+src: https://atmos.utah.edu
+p: Philip Dennison | GS; giám đốc URSA Lab | https://atmos.utah.edu
+p: McKenzie Skiles | PGS; giám đốc Snow HydRO Lab | https://atmos.utah.edu
+
+#unit Department of Atmospheric Sciences
+kind: Khoa học thuật
+parent: University of Utah
+topics: viễn thám mây chủ động (radar/lidar), vật lý mây và sol khí, khí tượng vùng núi, hóa học khí quyển, mô hình khí hậu
+url: https://atmos.utah.edu/people/faculty
+src: https://atmos.utah.edu/people/faculty
+p: A. Gannet Hallar | GS; trưởng khoa | https://atmos.utah.edu/people/faculty
+p: Gerald Mace | GS | https://atmos.utah.edu/people/faculty
+p: Timothy Garrett | GS | https://atmos.utah.edu/people/faculty
+p: John Horel | GS | https://atmos.utah.edu/people/faculty
+p: Steven Krueger | GS | https://atmos.utah.edu/people/faculty
+p: Jim Steenburgh | GS | https://atmos.utah.edu/people/faculty
+p: Thomas Reichler | PGS | https://atmos.utah.edu/people/faculty
+p: Margaret Duffy | TrGS | https://atmos.utah.edu/people/faculty
+p: Jessica Haskins | TrGS | https://atmos.utah.edu/people/faculty
+p: Makoto Kelp | TrGS | https://atmos.utah.edu/people/faculty
+p: C. David Whiteman | GS nghiên cứu | https://atmos.utah.edu/people/faculty
+p: Sebastian Hoch | PGS nghiên cứu | https://atmos.utah.edu/people/faculty
+p: Mary Ann Jenkins | PGS nghiên cứu | https://atmos.utah.edu/people/faculty
+p: Steven Cooper | Trợ lý giáo sư nghiên cứu | https://atmos.utah.edu/people/faculty
+p: Haiyan Jiang | Trợ lý giáo sư nghiên cứu | https://atmos.utah.edu/people/faculty
+pp: LK | Jeffrey Anderson; David Bowling; Belay Demoz; Hermann Gerber; Alan Keirstein; Eric Pardyjak
+
+@inst University of Wyoming — Department of Atmospheric Science
+city: laramie
+type: university
+url: https://www.uwyo.edu/atsc/directory/faculty.html
+research: Vận hành máy bay nghiên cứu NSF UW King Air, radar mây Wyoming Cloud Radar, lidar mây Wyoming Cloud Lidar và hệ thống di động MARS; nghiên cứu vi vật lý mây, sol khí, truyền bức xạ vệ tinh và động lực giáng thủy vùng núi.
+coverage: full
+structure: Gồm khối giảng viên cơ hữu và khối nhà khoa học nghiên cứu/thiết bị radar–lidar của Khoa Khoa học Khí quyển.
+structureUrl: https://www.uwyo.edu/atsc/directory/research-scientists.html
+scope: Đầy đủ danh sách giảng viên và nhà khoa học nghiên cứu công bố trên danh bạ chính thức của Khoa Khoa học Khí quyển UW.
+
+#unit Atmospheric Science Faculty
+kind: Khoa học thuật
+parent: University of Wyoming
+topics: viễn thám hàng không, radar mây, lidar mây, truyền bức xạ, vi vật lý mây và sol khí, khí tượng vùng núi
+url: https://www.uwyo.edu/atsc/directory/faculty.html
+src: https://www.uwyo.edu/atsc/directory/faculty.html
+p: Jeff French | GS; trưởng khoa | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Bart Geerts | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Shane Murphy | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Stefan Rahimi | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Dana Caulton | PGS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Daniel McCoy | TrGS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Masanori Saito | TrGS | https://www.uwyo.edu/atsc/directory/faculty.html
+
+#unit Atmospheric Science Research Scientists
+kind: Nhóm nhà khoa học nghiên cứu & thiết bị
+parent: University of Wyoming
+topics: phát triển lidar, radar khí quyển, xử lý dữ liệu đo đạc máy bay King Air, quan trắc mây và sol khí
+url: https://www.uwyo.edu/atsc/directory/research-scientists.html
+src: https://www.uwyo.edu/atsc/directory/research-scientists.html
+pp: NCV | Pramod Adhikari; Travis Aerenson; Eric Beamesderfer; Hunter Brown; Matthew Burkhart; Owen Cruikshank; Coltin Grasmick; Natalie Kille; Weichen Liu; Adam Majewski; Tim Myers; Jeff Nivitanont; Jacqueline Nugent; Anna Robertson; Jiale Lou; Fanghe Zhao
+
+@inst University of Montana — Numerical Terradynamic Simulation Group (NTSG)
+city: missoula
+type: university
+url: https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+research: Nhóm nghiên cứu nổi tiếng toàn cầu về mô hình hóa hệ sinh thái và viễn thám vệ tinh: sản phẩm năng suất sơ cấp và bốc thoát hơi toàn cầu MODIS (MOD17/MOD16), độ ẩm đất và chu trình carbon vùng phương Bắc/Bắc Cực (NASA SMAP), nền tảng phân tích đồng cỏ Rangeland Analysis Platform (RAP).
+coverage: partial
+structure: Trực thuộc Trường Lâm nghiệp & Bảo tồn W.A. Franke, Đại học Montana; hợp tác chặt với Khoa Khoa học Địa chất.
+structureUrl: https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+scope: Tập hợp ban lãnh đạo, nhà khoa học nghiên cứu, giảng viên cộng tác và nghiên cứu sinh niêm yết trên trang chính thức NTSG.
+
+#unit Numerical Terradynamic Simulation Group (NTSG)
+kind: Phòng thí nghiệm nghiên cứu
+parent: W.A. Franke College of Forestry and Conservation, University of Montana
+topics: MODIS, SMAP, bốc thoát hơi, năng suất sinh khối toàn cầu, chu trình carbon phương Bắc, Rangeland Analysis Platform (RAP)
+url: https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+src: https://www.umt.edu/numerical-terradynamic-simulation-group/about.php ; https://www.umt.edu/directory/
+p: John S. Kimball | GD NTSG; giáo sư sinh thái hệ thống | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Steven W. Running | EM; nguyên giám đốc NTSG | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Dave Naugle | EM | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Brady W. Allred | GS sinh thái đồng cỏ | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Jinyang Du | NCV cao cấp về viễn thám | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Scott Morford | Phó giám đốc bảo tồn đồng cỏ & động vật hoang dã | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Chrissy Fink | Phó giám đốc tài chính & vận hành | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Joseph Smith | NCV | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Nazli Uludere Aragon | NCV | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Shea Coons | Nhà khoa học phổ biến ứng dụng | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Kris Mueller | Chuyên gia ứng dụng không gian địa lý | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Derek Tilley | Chuyên gia chuyển giao công nghệ | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+p: Marco Maneta | GS (Khoa Địa chất; cộng tác viên) | https://www.umt.edu/directory/
+p: Sophie Baur | NCS | https://www.umt.edu/numerical-terradynamic-simulation-group/about.php
+
+@inst Boise State University — Department of Geosciences
+city: boise
+type: university
+url: https://www.boisestate.edu/earth/faculty-staff-directory/
+research: Trung tâm mạnh về viễn thám tuyết, băng hà và thủy văn vùng núi: radar xuyên đất và SAR đo độ dày/lượng nước tương đương trong tuyết (SWE), LiDAR hàng không lập bản đồ thực vật và địa mạo, mô hình thủy văn sinh thái và đồng hóa dữ liệu vệ tinh.
+coverage: partial
+structure: Khoa Khoa học Địa chất (Department of Geosciences) tích hợp nhóm nghiên cứu Cryosphere/Snow Remote Sensing và Hydrologic Sciences.
+structureUrl: https://www.boisestate.edu/earth/faculty-staff-directory/
+scope: Tập hợp giảng viên nòng cốt đã xác minh trong Khoa Khoa học Địa chất tại Boise State.
+
+#unit Geosciences — Snow, Cryosphere, LiDAR & Hydrology
+kind: Khoa học thuật
+parent: Boise State University
+topics: viễn thám tuyết (SAR, GPR, LiDAR), SWE, động lực băng hà và tảng băng, thủy văn sinh thái, đồng hóa dữ liệu, địa vật lý
+url: https://www.boisestate.edu/earth/faculty-staff-directory/
+src: https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Dorsey Wanless | GS; trưởng khoa | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Hans-Peter Marshall | GS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Nancy Glenn | GS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Alejandro Flores | GS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: James McNamara | GS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Brittany Brand | GS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Ellyn Enderlin | PGS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Anna Bergstrom | TrGS | https://www.boisestate.edu/earth/faculty-staff-directory/
+p: Jake Anderson | Trợ lý giáo sư nghiên cứu | https://www.boisestate.edu/earth/faculty-staff-directory/
+pp: GV | Shawn Benner; Jim Crowley; Ginna Gillerman; Jeff Johnson; Matt Kohn; Lee Liberty; Dylan Mikesell; Qifei Niu; CJ Northrup; Jack Pelton; Jen Pierce; Mark Schmitz; Karen Viskupic; David Wilkins
+
+@inst University of Idaho — Department of Earth and Spatial Sciences
+city: moscow
+type: university
+url: https://www.uidaho.edu/sci/ess/directory
+research: Viễn thám sinh thái cháy rừng, mức độ cháy (burn severity), LiDAR và đa phổ đánh giá trữ lượng carbon rừng, băng hà, thủy văn và GIS/khoa học không gian địa lý.
+coverage: full
+structure: Khoa Khoa học Trái Đất và Không gian (Department of Earth and Spatial Sciences) phối hợp với Trường Tài nguyên Thiên nhiên (College of Natural Resources).
+structureUrl: https://www.uidaho.edu/sci/ess/directory
+scope: Bao phủ toàn bộ giảng viên cơ hữu và lãnh đạo đã xác minh của Khoa Earth and Spatial Sciences cùng giáo sư viễn thám chủ chốt từ CNR.
+
+#unit Department of Earth and Spatial Sciences & CNR Remote Sensing
+kind: Khoa học thuật
+parent: College of Science & College of Natural Resources, University of Idaho
+topics: viễn thám cháy rừng, mức độ cháy, LiDAR rừng, carbon sinh thái, băng hà học, địa chất và GIS
+url: https://www.uidaho.edu/sci/ess/directory
+src: https://www.uidaho.edu/sci/ess/directory
+p: Alistair M.S. Smith | GS; trưởng khoa | https://www.uidaho.edu/sci/ess/directory
+p: Thomas Williams | GV lâm sàng; quyền trưởng khoa | https://www.uidaho.edu/sci/ess/directory
+p: Lee A. Vierling | GS xuất sắc; phó trưởng viện nghiên cứu (CNR) | https://www.uidaho.edu/sci/ess/directory
+pp: GV | Timothy Bartholomaus; Elizabeth Cassel; Raymond Dezzani; Jerry Fairley Jr.; Grant Harley; Jeffrey Hicke; Karen Humes; Jeff Langman; Felix Liao; Eric Mittelstaedt; Erika Rader; Jessica Stanley; Meng Zhao
+
+@inst University of Nevada, Reno (UNR) — NRES & Geography
+city: reno
+type: university
+url: https://www.unr.edu/geography/people
+research: Viễn thám siêu phổ, nhiệt và LiDAR cho cấu trúc rừng và nhiên liệu cháy (GEARS Lab), thủy văn tuyết miền núi bằng InSAR và LiDAR, khí hậu học ứng dụng và sinh thái học không gian vùng Great Basin/Sierra Nevada.
+coverage: partial
+structure: Gồm Khoa Tài nguyên Thiên nhiên & Khoa học Môi trường (NRES) và Khoa Địa lý (Geography).
+structureUrl: https://www.unr.edu/geography/people
+scope: Thu thập các giáo sư viễn thám chủ chốt và giảng viên liên quan đã xác minh từ danh bạ NRES và Geography.
+
+#unit Department of Natural Resources & Environmental Science (NRES)
+kind: Khoa học thuật
+parent: University of Nevada, Reno
+topics: viễn thám siêu phổ, LiDAR, UAV, cháy rừng, nhiên liệu cháy, thủy văn sinh thái (GEARS Lab)
+url: https://www.unr.edu/geography/people
+src: https://www.unr.edu/geography/people
+p: Jonathan Greenberg | GS viễn thám; trưởng phòng thí nghiệm GEARS | https://www.unr.edu/geography/people
+p: Franco Biondi | GS | https://www.unr.edu/geography/people
+p: Scott Allen | PGS | https://www.unr.edu/geography/people
+p: Sarah Bisbing | PGS | https://www.unr.edu/geography/people
+p: Joanna Blaszczak | PGS | https://www.unr.edu/geography/people
+p: Erica Bigio | PGS giảng dạy | https://www.unr.edu/geography/people
+
+#unit Department of Geography — Snow Hydrology & Climate
+kind: Khoa học thuật
+parent: University of Nevada, Reno
+topics: thủy văn tuyết miền núi, InSAR, LiDAR tuyết, khí hậu học ứng dụng, sinh địa lý
+url: https://www.unr.edu/geography/people
+src: https://www.unr.edu/geography/people
+p: Adam Csank | GS; trưởng khoa | https://www.unr.edu/geography/people
+p: Anne Nolin | GS | https://www.unr.edu/geography/people
+p: Thomas Albright | PGS | https://www.unr.edu/geography/people
+p: Scott Bassett | PGS | https://www.unr.edu/geography/people
+p: Scott Mensing | EM | https://www.unr.edu/geography/people
+p: Steph McAfee | EM | https://www.unr.edu/geography/people
+p: Paul Starrs | EM | https://www.unr.edu/geography/people
+
+@inst UC Santa Barbara (UCSB) — Department of Geography & Earth Research Institute
+city: santa_barbara
+type: university
+url: https://www.geog.ucsb.edu/people
+research: Trung tâm lịch sử hàng đầu Bắc Mỹ về viễn thám quang phổ hình ảnh (hyperspectral), cháy rừng và thảm thực vật, băng tan Greenland, thủy văn tuyết (Jeff Dozier), địa mạo và viễn thám ven biển.
+coverage: partial
+structure: Khoa Địa lý (UCSB Geography) liên kết chặt với Viện Nghiên cứu Trái Đất (ERI) và Trường Bren.
+structureUrl: https://www.geog.ucsb.edu/people
+scope: Tập trung vào các giảng viên nòng cốt chuyên về viễn thám, băng tuyết, khí hậu, đại dương và khoa học thông tin địa lý.
+
+#unit Department of Geography — Remote Sensing, Cryosphere & GIScience
+kind: Khoa học thuật
+parent: UC Santa Barbara
+topics: quang phổ hình ảnh siêu phổ, cháy rừng, thảm thực vật, nước tan Greenland, tuyết miền núi, GIScience, hải dương học vệ tinh
+url: https://www.geog.ucsb.edu/people
+src: https://www.geog.ucsb.edu/people
+p: Stuart Sweeney | GS; trưởng khoa | https://www.geog.ucsb.edu/people
+p: Dar Roberts | GS | https://www.geog.ucsb.edu/people
+p: Kelly Caylor | GS; phó hiệu trưởng phụ trách nghiên cứu | https://www.geog.ucsb.edu/people
+p: Amy Frazier | GS | https://www.geog.ucsb.edu/people
+p: Keith Clarke | GS | https://www.geog.ucsb.edu/people
+p: Somayeh Dodge | GS | https://www.geog.ucsb.edu/people
+p: Song Gao | GS | https://www.geog.ucsb.edu/people
+p: Leila Carvalho | GS | https://www.geog.ucsb.edu/people
+p: Qinghua Ding | GS | https://www.geog.ucsb.edu/people
+p: Tim DeVries | GS | https://www.geog.ucsb.edu/people
+p: Vena Chu | TrGS | https://www.geog.ucsb.edu/people
+p: Anna Trugman | TrGS | https://www.geog.ucsb.edu/people
+p: Vamsi Ganti | PGS | https://www.geog.ucsb.edu/people
+p: Daniel Dauhajre | TrGS | https://www.geog.ucsb.edu/people
+p: Libe Washburn | EM; giáo sư nghiên cứu | https://www.geog.ucsb.edu/people
+p: Jeff Dozier | EM; giáo sư nghiên cứu | https://www.geog.ucsb.edu/people
+p: Tommy Dickey | EM | https://www.geog.ucsb.edu/people
+p: Oliver Chadwick | EM | https://www.geog.ucsb.edu/people
+
+@inst UCLA — Geography & Atmospheric and Oceanic Sciences (AOS)
+city: los_angeles
+type: university
+url: https://geog.ucla.edu/people/faculty/
+research: Viễn thám thủy văn, băng biển Nam Cực, bụi khí quyển và quang phổ hình ảnh (NASA EMIT), tương tác đất–khí quyển, bức xạ khí quyển và mô hình hóa biến đổi khí hậu (liên kết JIFRESSE/JPL và IoES).
+coverage: partial
+structure: Gồm Khoa Địa lý (Geography), Khoa Khoa học Khí quyển & Đại dương (AOS) và Viện Môi trường & Bền vững (IoES).
+structureUrl: https://atmos.ucla.edu/directory/
+scope: Bao phủ các giảng viên vật lý–môi trường–viễn thám của Geography và giảng viên cơ hữu AOS đã xác minh trên danh bạ UCLA.
+
+#unit Department of Geography — Physical, Hydrology & Remote Sensing
+kind: Khoa học thuật
+parent: UCLA
+topics: viễn thám thủy văn, NASA EMIT, bụi và địa mạo vùng khô hạn, băng biển vùng cực, biến đổi thảm thực vật và cháy rừng
+url: https://geog.ucla.edu/people/faculty/
+src: https://geog.ucla.edu/people/faculty/
+p: Adam Moore | Trưởng khoa | https://geog.ucla.edu/people/faculty/
+p: Dennis Lettenmaier | GS xuất sắc | https://geog.ucla.edu/people/faculty/
+p: Gregory Okin | GS | https://geog.ucla.edu/people/faculty/
+p: Yongkang Xue | GS | https://geog.ucla.edu/people/faculty/
+p: Yongwei Sheng | GS | https://geog.ucla.edu/people/faculty/
+p: Marilyn Raphael | GS xuất sắc | https://geog.ucla.edu/people/faculty/
+p: A. Park Williams | GS | https://geog.ucla.edu/people/faculty/
+p: Kyle C. Cavanaugh | GS | https://geog.ucla.edu/people/faculty/
+p: Thomas W. Gillespie | GS | https://geog.ucla.edu/people/faculty/
+p: Glen M. MacDonald | GS xuất sắc | https://geog.ucla.edu/people/faculty/
+p: Yanlan Liu | PGS | https://geog.ucla.edu/people/faculty/
+p: Yue Li | TrGS | https://geog.ucla.edu/people/faculty/
+
+#unit Department of Atmospheric and Oceanic Sciences (AOS)
+kind: Khoa học thuật
+parent: UCLA
+topics: bức xạ khí quyển, viễn thám sol khí và hóa học khí quyển, khí hậu học vệ tinh, động lực đại dương và khí quyển
+url: https://atmos.ucla.edu/directory/
+src: https://atmos.ucla.edu/directory/
+p: Jacob Bortnik | GS; trưởng khoa | https://atmos.ucla.edu/directory/
+p: Kuo-Nan Liou | GS xuất sắc (đã mất) | https://atmos.ucla.edu/directory/
+p: Roger Wakimoto | GS; phó hiệu trưởng nghiên cứu | https://atmos.ucla.edu/directory/
+p: Rong Fu | GS | https://atmos.ucla.edu/directory/
+p: Alex Hall | GS | https://atmos.ucla.edu/directory/
+p: Jasper Kok | GS | https://atmos.ucla.edu/directory/
+p: Qinbin Li | GS | https://atmos.ucla.edu/directory/
+p: Jochen Stutz | GS | https://atmos.ucla.edu/directory/
+p: Ulli Seibt | GS | https://atmos.ucla.edu/directory/
+p: Suzanne Paulson | GS | https://atmos.ucla.edu/directory/
+p: David Neelin | GS | https://atmos.ucla.edu/directory/
+p: Gang Chen | GS | https://atmos.ucla.edu/directory/
+p: Marcelo Chamecki | GS | https://atmos.ucla.edu/directory/
+p: Jim McWilliams | GS | https://atmos.ucla.edu/directory/
+p: Andrew Stewart | GS | https://atmos.ucla.edu/directory/
+p: Jonathan Mitchell | GS | https://atmos.ucla.edu/directory/
+p: Daniele Bianchi | PGS | https://atmos.ucla.edu/directory/
+p: Karen McKinnon | PGS | https://atmos.ucla.edu/directory/
+p: Pablo Saide | PGS | https://atmos.ucla.edu/directory/
+p: Yue Dong | TrGS | https://atmos.ucla.edu/directory/
+p: Victoria P. Barber | TrGS | https://atmos.ucla.edu/directory/
+p: Roger Varney | TrGS | https://atmos.ucla.edu/directory/
+p: Janine Ann Baijnath-Rodino | TrGS liên kết; giám đốc Khí tượng học | https://atmos.ucla.edu/directory/
+
+@inst UC Berkeley — ESPM & Geography
+city: berkeley
+type: university
+url: https://ourenvironment.berkeley.edu/people
+research: Viễn thám LiDAR, UAV và GIS cho rừng và vùng đất ngập nước California (Kelly Lab), trao đổi khí quyển–sinh quyển (FLUXNET/eddy covariance), chu trình carbon và động lực rừng dưới biến đổi khí hậu.
+coverage: partial
+structure: Trọng tâm nằm tại Khoa Khoa học Môi trường, Chính sách & Quản lý (ESPM) và Khoa Địa lý (Geography).
+structureUrl: https://ourenvironment.berkeley.edu/people
+scope: Tập hợp giảng viên cốt lõi chuyên về viễn thám, sinh thái hệ thống, khí tượng sinh học, carbon và địa lý tự nhiên.
+
+#unit Department of Environmental Science, Policy, and Management (ESPM)
+kind: Khoa học thuật
+parent: UC Berkeley
+topics: viễn thám GIS/UAV/LiDAR, chu trình carbon và nước, FLUXNET, sinh thái rừng và vùng đất ngập nước, học máy sinh thái
+url: https://ourenvironment.berkeley.edu/people
+src: https://ourenvironment.berkeley.edu/people
+p: David Ackerly | Hiệu trưởng; giáo sư | https://ourenvironment.berkeley.edu/people
+p: Maggi Kelly | GS; chuyên gia khuyến nông | https://ourenvironment.berkeley.edu/people
+p: Dennis Baldocchi | GS khí tượng sinh học | https://ourenvironment.berkeley.edu/people
+p: Trevor Keenan | GS | https://ourenvironment.berkeley.edu/people
+p: John Battles | GS | https://ourenvironment.berkeley.edu/people
+p: Allen Goldstein | GS | https://ourenvironment.berkeley.edu/people
+p: Paolo D'Odorico | GS | https://ourenvironment.berkeley.edu/people
+p: Todd Dawson | GS | https://ourenvironment.berkeley.edu/people
+p: Benjamin Blonder | PGS | https://ourenvironment.berkeley.edu/people
+p: Iryna Dronova | PGS | https://ourenvironment.berkeley.edu/people
+p: Van Butsic | PGS liên kết | https://ourenvironment.berkeley.edu/people
+p: Rachel Carlson | TrGS | https://ourenvironment.berkeley.edu/people
+p: Peter Nelson | TrGS | https://ourenvironment.berkeley.edu/people
+
+#unit Department of Geography — Biogeography & Cryosphere
+kind: Khoa học thuật
+parent: UC Berkeley
+topics: địa sinh học rừng, viễn thám thực vật, động lực sông băng và khí hậu
+url: https://ourenvironment.berkeley.edu/people
+src: https://ourenvironment.berkeley.edu/people
+p: Jeffrey Q. Chambers | GS | https://ourenvironment.berkeley.edu/people
+p: Kurt Cuffey | GS | https://ourenvironment.berkeley.edu/people
+p: Stephanie Pau | PGS | https://ourenvironment.berkeley.edu/people
+
+@inst Stanford University — Doerr School of Sustainability (ESS & Geophysics)
+city: stanford
+type: university
+url: https://earthsystemscience.stanford.edu/people/faculty/
+research: Tiên phong toàn cầu về radar giao thoa khẩu độ tổng hợp (InSAR), radar xuyên băng (Radio Glaciology), viễn thám thủy văn sinh thái và độ ẩm thực vật bằng vi sóng, cũng như ứng dụng ảnh vệ tinh cho an ninh lương thực và khí hậu toàn cầu.
+coverage: partial
+structure: Gồm Khoa Địa vật lý (Geophysics) và Khoa Khoa học Hệ thống Trái Đất (Earth System Science) thuộc Trường Bền vững Stanford Doerr.
+structureUrl: https://earthsystemscience.stanford.edu/people/faculty/
+scope: Thu thập các giáo sư chuyên ngành viễn thám radar/InSAR/vệ tinh và giảng viên nòng cốt của Khoa Earth System Science.
+
+#unit Department of Geophysics — InSAR, Radar & Radio Glaciology
+kind: Khoa học thuật & nhóm nghiên cứu
+parent: Stanford Doerr School of Sustainability
+topics: InSAR, cực hóa radar, NASA NISAR, radar xuyên băng, bảng băng lục địa, địa vật lý tầng nông
+url: https://earthsystemscience.stanford.edu/people/faculty/
+src: https://earthsystemscience.stanford.edu/people/faculty/
+p: Howard A. Zebker | EM; giáo sư Địa vật lý & Kỹ thuật Điện | https://earthsystemscience.stanford.edu/people/faculty/
+p: Dustin Schroeder | GS Địa vật lý & Kỹ thuật Điện | https://earthsystemscience.stanford.edu/people/faculty/
+p: Rosemary Knight | GS Địa vật lý | https://earthsystemscience.stanford.edu/people/faculty/
+
+#unit Department of Earth System Science (ESS)
+kind: Khoa học thuật
+parent: Stanford Doerr School of Sustainability
+topics: viễn thám nông nghiệp và an ninh lương thực, độ ẩm thực vật vi sóng, màu đại dương, chu trình carbon và biến đổi khí hậu
+url: https://earthsystemscience.stanford.edu/people/faculty/
+src: https://earthsystemscience.stanford.edu/people/faculty/
+p: David Lobell | GS; trưởng khoa ESS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Alexandra Konings | PGS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Kevin Arrigo | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Noah Diffenbaugh | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Chris Field | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Steven J. Davis | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Jen Burney | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Steven Gorelick | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Katharine Maher | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Scott Fendorf | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Rodolfo Dirzo | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Giulio De Leo | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Karen Casciotti | GS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Alison Hoyt | TrGS | https://earthsystemscience.stanford.edu/people/faculty/
+p: Sebastian Heilpern | TrGS | https://earthsystemscience.stanford.edu/people/faculty/
+
+@inst UC Davis — CSTARS & Land, Air and Water Resources (LAWR)
+city: davis
+type: university
+url: https://cstars.ucdavis.edu/people
+research: Trung tâm tiên phong về quang phổ hình ảnh siêu phổ, giám sát hạn hán và cháy rừng sớm qua vệ tinh GOES (CSTARS D3Science), huỳnh quang diệp lục cảm ứng bởi mặt trời (SIF), nông nghiệp chính xác và tài nguyên nước.
+coverage: partial
+structure: Gồm Trung tâm Công nghệ Không gian & Viễn thám (CSTARS) liên kết với Khoa LAWR và Khoa Khoa học Cây trồng (Plant Sciences).
+structureUrl: https://www.lawr.ucdavis.edu/people
+scope: Thu thập lãnh đạo, nhà nghiên cứu CSTARS và các giảng viên chuyên về viễn thám/khí tượng/thủy văn tại LAWR & Plant Sciences.
+
+#unit Center for Spatial Technologies and Remote Sensing (CSTARS)
+kind: Trung tâm nghiên cứu
+parent: UC Davis
+topics: viễn thám siêu phổ, phát hiện cháy sớm vệ tinh GOES, eDaRT, sinh thái thảm thực vật, giám sát vùng đất ngập nước
+url: https://cstars.ucdavis.edu/people
+src: https://cstars.ucdavis.edu/people
+p: Susan L. Ustin | Giám đốc CSTARS; giáo sư danh dự | https://cstars.ucdavis.edu/people
+p: Alexander Koltunov | NCV / nhà phát triển chính (D3Science) | https://cstars.ucdavis.edu/people
+
+#unit LAWR & Plant Sciences — Remote Sensing, Climate & Hydrology
+kind: Khoa học thuật
+parent: UC Davis
+topics: học máy ảnh vệ tinh, cháy rừng, huỳnh quang diệp lục (SIF), mô hình khí hậu khu vực, thủy văn nông nghiệp
+url: https://www.lawr.ucdavis.edu/people
+src: https://www.lawr.ucdavis.edu/people
+p: Yufang Jin | GS | https://www.lawr.ucdavis.edu/people
+p: Troy Magney | Trợ lý giáo sư (Plant Sciences) | https://www.lawr.ucdavis.edu/people
+p: Paul Ullrich | GS | https://www.lawr.ucdavis.edu/people
+p: Gregory Pasternack | GS | https://www.lawr.ucdavis.edu/people
+p: Thomas Harter | GS | https://www.lawr.ucdavis.edu/people
+p: Majdi Abou Najm | GS | https://www.lawr.ucdavis.edu/people
+p: Samuel Sandoval Solis | GS | https://www.lawr.ucdavis.edu/people
+p: Daniele Zaccaria | GS | https://www.lawr.ucdavis.edu/people
+p: Anthony Wexler | GS xuất sắc | https://www.lawr.ucdavis.edu/people
+p: Kosana Suvocarev | Trợ lý giáo sư khuyến nông | https://www.lawr.ucdavis.edu/people
+
+@inst UC Irvine — Department of Earth System Science (ESS)
+city: irvine
+type: university
+url: https://www.ess.uci.edu/people/faculty
+research: Nghiên cứu hàng đầu thế giới về động lực tảng băng và băng hà bằng giao thoa radar SAR (InSAR), cân bằng khối lượng băng và nước ngầm bằng vệ tinh trọng trường GRACE/GRACE-FO, viễn thám giáng thủy (CHRS/PERSIANN), cháy rừng và chu trình carbon toàn cầu.
+coverage: partial
+structure: Khoa Khoa học Hệ thống Trái Đất (ESS) phối hợp với các giảng viên liên kết từ Khoa Kỹ thuật Xây dựng & Môi trường (CEE).
+structureUrl: https://www.ess.uci.edu/people/faculty
+scope: Thu thập các giảng viên nòng cốt đã xác minh trong danh bạ chính thức ESS của UC Irvine.
+
+#unit Department of Earth System Science (ESS)
+kind: Khoa học thuật
+parent: UC Irvine
+topics: InSAR băng quyển, GRACE/GRACE-FO, thủy văn vệ tinh, cháy rừng và chu trình carbon, hóa học khí quyển, động lực khí hậu
+url: https://www.ess.uci.edu/people/faculty
+src: https://www.ess.uci.edu/people/faculty
+p: Eric Rignot | GS | https://www.ess.uci.edu/people/faculty
+p: Isabella Velicogna | GS | https://www.ess.uci.edu/people/faculty
+p: James T. Randerson | GS | https://www.ess.uci.edu/people/faculty
+p: Jin-Yi Yu | GS | https://www.ess.uci.edu/people/faculty
+p: Soroosh Sorooshian | GS (liên kết CEE) | https://www.ess.uci.edu/people/faculty
+p: Efi Foufoula | GS (liên kết CEE) | https://www.ess.uci.edu/people/faculty
+p: Tirtha Banerjee | GS (liên kết CEE) | https://www.ess.uci.edu/people/faculty
+p: Michael L. Goulden | GS xuất sắc | https://www.ess.uci.edu/people/faculty
+p: Gudrun Magnusdottir | GS | https://www.ess.uci.edu/people/faculty
+p: Michael J. Prather | GS | https://www.ess.uci.edu/people/faculty
+p: Eric S. Saltzman | GS | https://www.ess.uci.edu/people/faculty
+p: Susan E. Trumbore | GS | https://www.ess.uci.edu/people/faculty
+p: Alex B. Guenther | GS | https://www.ess.uci.edu/people/faculty
+p: Claudia I. Czimczik | GS | https://www.ess.uci.edu/people/faculty
+p: Saewung Kim | PGS | https://www.ess.uci.edu/people/faculty
+p: Katherine Mackey | PGS | https://www.ess.uci.edu/people/faculty
+p: Jane Wilson Baldwin | TrGS | https://www.ess.uci.edu/people/faculty
+p: Mark England | TrGS | https://www.ess.uci.edu/people/faculty
+p: Lyssa Freese | TrGS | https://www.ess.uci.edu/people/faculty
+p: Leonard Ohenhen | TrGS | https://www.ess.uci.edu/people/faculty
+p: Angela Jean Rigden | TrGS | https://www.ess.uci.edu/people/faculty
+p: Henri François Drake | TrGS | https://www.ess.uci.edu/people/faculty
+
+@inst Caltech — Division of Geological and Planetary Sciences (GPS)
+city: pasadena
+type: university
+url: https://www.gps.caltech.edu/people
+research: Phối hợp chặt chẽ với NASA JPL trong nghiên cứu radar giao thoa InSAR và kiến tạo mảng, viễn thám quang phổ khí nhà kính (CO2, CH4, OCO-2/3) và huỳnh quang diệp lục (SIF), quang phổ hành tinh và mô hình khí hậu–đại dương.
+coverage: partial
+structure: Khối GPS bao gồm nhóm Địa vật lý/Địa chất và chương trình Khoa học & Kỹ thuật Môi trường (ESE) cùng Khoa học Hành tinh.
+structureUrl: https://www.gps.caltech.edu/people
+scope: Thu thập các giáo sư liên quan trực tiếp đến viễn thám Trái Đất, InSAR, khí quyển và quang phổ vệ tinh tại GPS/ESE.
+
+#unit Geophysics & Active Tectonics (InSAR & Geodesy)
+kind: Nhóm nghiên cứu
+parent: Division of Geological and Planetary Sciences, Caltech
+topics: InSAR, địa vật lý kiến tạo, biến dạng bề mặt, động đất, tầng chứa nước ngầm, địa mạo vệ tinh
+url: https://www.gps.caltech.edu/people
+src: https://www.gps.caltech.edu/people
+p: Mark Simons | GS Địa vật lý; giám đốc Brinson Exploration Hub | https://www.gps.caltech.edu/people
+p: Jean-Philippe Avouac | GS Địa chất & Kỹ thuật Cơ–Xây dựng | https://www.gps.caltech.edu/people
+p: Joann Stock | GS Địa chất & Địa vật lý | https://www.gps.caltech.edu/people
+p: Michael Gurnis | GS Địa vật lý | https://www.gps.caltech.edu/people
+p: Victor C. Tsai | GS Địa vật lý | https://www.gps.caltech.edu/people
+p: Zhongwen Zhan | GS Địa vật lý | https://www.gps.caltech.edu/people
+p: Michael P. Lamb | GS Địa chất | https://www.gps.caltech.edu/people
+p: John P. Grotzinger | GS Địa chất | https://www.gps.caltech.edu/people
+
+#unit Environmental Science and Engineering (ESE) & Planetary Spectroscopy
+kind: Nhóm nghiên cứu liên ngành
+parent: Division of Geological and Planetary Sciences, Caltech
+topics: OCO-2/3, CO2 và CH4 vệ tinh, huỳnh quang diệp lục (SIF), truyền bức xạ, quang phổ hành tinh, hải dương học
+url: https://www.gps.caltech.edu/people
+src: https://www.gps.caltech.edu/people
+p: Christian Frankenberg | GS ESE; NCV cao cấp JPL | https://www.gps.caltech.edu/people
+p: Paul A. Wennberg | GS Hóa học Khí quyển & ESE | https://www.gps.caltech.edu/people
+p: Tapio Schneider | GS ESE | https://www.gps.caltech.edu/people
+p: Andrew F. Thompson | GS ESE | https://www.gps.caltech.edu/people
+p: Jörn Callies | GS Hải dương học & Khoa học Môi trường | https://www.gps.caltech.edu/people
+p: Bethany L. Ehlmann | GS Khoa học Hành tinh | https://www.gps.caltech.edu/people
+p: Katherine de Kleer | Trợ lý giáo sư Khoa học Hành tinh & Thiên văn | https://www.gps.caltech.edu/people
+p: Yuk L. Yung | Danh dự (emeritus); đã mất | https://www.gps.caltech.edu/people
+p: Andrew P. Ingersoll | EM | https://www.gps.caltech.edu/people
+
+@inst San Diego State University (SDSU) — Department of Geography
+city: san_diego
+type: university
+url: https://geography.sdsu.edu/people/faculty
+research: Nghiên cứu mạnh về phân tích ảnh vệ tinh đa thời gian, phát hiện biến động lớp phủ đất, viễn thám cháy rừng và nhiên liệu cháy, vùng đất ngập nước ven biển, hệ sinh thái lãnh nguyên Bắc Cực và khoa học thông tin địa lý (CESAR & HDMA).
+coverage: partial
+structure: Khoa Địa lý (SDSU Geography) gắn với Trung tâm CESAR (Center for Earth Systems Analysis Research) và HDMA.
+structureUrl: https://geography.sdsu.edu/people/faculty
+scope: Tập hợp ban lãnh đạo, giảng viên cơ hữu và giáo sư danh dự chủ chốt chuyên về viễn thám, GIS và địa lý tự nhiên.
+
+#unit Department of Geography — CESAR & GIScience Faculty
+kind: Khoa học thuật
+parent: San Diego State University
+topics: viễn thám đa thời gian, biến động lớp phủ đất, cháy rừng, lãnh nguyên Bắc Cực, Web GIS, phân tích không gian–thời gian
+url: https://geography.sdsu.edu/people/faculty
+src: https://geography.sdsu.edu/people/faculty
+p: Fernando Bosco | GS; trưởng khoa | https://geography.sdsu.edu/people/faculty
+p: Daniel Sousa | GV | https://geography.sdsu.edu/people/faculty
+p: Trent Biggs | GV | https://geography.sdsu.edu/people/faculty
+p: Fernando De Sales | GV | https://geography.sdsu.edu/people/faculty
+p: Janet Franklin | GV | https://geography.sdsu.edu/people/faculty
+p: Hilary McMillan | GV | https://geography.sdsu.edu/people/faculty
+p: Piotr Jankowski | GV | https://geography.sdsu.edu/people/faculty
+p: Sergio Rey | GV | https://geography.sdsu.edu/people/faculty
+p: Atsushi Nara | GS; phó giám đốc HDMA | https://geography.sdsu.edu/people/faculty
+p: Ming-Hsiang Tsou | GS; giám đốc sáng lập HDMA | https://geography.sdsu.edu/people/faculty
+p: André Skupin | GV | https://geography.sdsu.edu/people/faculty
+p: Douglas A. Stow | EM | https://geography.sdsu.edu/people/faculty
+p: Allen S. Hope | EM | https://geography.sdsu.edu/people/faculty
+p: John R. Weeks | EM | https://geography.sdsu.edu/people/faculty
+p: Edward Aguado | EM | https://geography.sdsu.edu/people/faculty
+p: Li An | EM | https://geography.sdsu.edu/people/faculty
+p: George Christakos | EM | https://geography.sdsu.edu/people/faculty
+p: Phillip J. Riggan | LK | https://geography.sdsu.edu/people/faculty
+p: A. Stewart Walker | LK | https://geography.sdsu.edu/people/faculty
+
+@inst Oregon State University — College of Earth, Ocean, and Atmospheric Sciences (CEOAS)
+city: corvallis
+type: university
+url: https://ceoas.oregonstate.edu/directory
+research: Trung tâm tiên phong về phân tích chuỗi thời gian Landsat (LandTrendr), màu đại dương và lidar không gian đo thực vật phù du (CALIOP), đo cao vệ tinh và radar tán xạ gió biển, radar cao tần ven biển và viễn thám tuyết.
+coverage: partial
+structure: Viện CEOAS kết hợp nhóm Địa lý & Khoa học Không gian Địa lý với nhóm Hải dương học vệ tinh.
+structureUrl: https://ceoas.oregonstate.edu/directory
+scope: Thu thập giảng viên và nhà nghiên cứu chính chuyên về viễn thám đất liền, băng tuyết và đại dương của CEOAS.
+
+#unit Geography and Geospatial Science
+kind: Nhóm học thuật
+parent: CEOAS, Oregon State University
+topics: Landsat LandTrendr, biến động rừng, an ninh môi trường, viễn thám tuyết, GIS và khoa học công dân (GLOBE)
+url: https://ceoas.oregonstate.edu/directory
+src: https://ceoas.oregonstate.edu/directory
+p: Robert Kennedy | GS | https://ceoas.oregonstate.edu/directory
+p: Jamon Van Den Hoek | GS | https://ceoas.oregonstate.edu/directory
+p: Mark Raleigh | TrGS | https://ceoas.oregonstate.edu/directory
+p: Peder Nelson | Giảng viên; NCV cao cấp | https://ceoas.oregonstate.edu/directory
+p: Dawn Wright | Danh dự (emeritus); thành viên liên kết | https://ceoas.oregonstate.edu/directory
+
+#unit Oceanography & Satellite Ocean Remote Sensing
+kind: Nhóm học thuật
+parent: CEOAS, Oregon State University
+topics: màu đại dương, lidar không gian CALIOP, đo cao vệ tinh, radar gió biển, radar HF ven biển, quang học biển
+url: https://ceoas.oregonstate.edu/directory
+src: https://ceoas.oregonstate.edu/directory
+p: Michael Behrenfeld | GS | https://ceoas.oregonstate.edu/directory
+p: Larry O'Neill | GS | https://ceoas.oregonstate.edu/directory
+p: Merrick Haller | GS | https://ceoas.oregonstate.edu/directory
+p: P. Michael Kosro | GS | https://ceoas.oregonstate.edu/directory
+p: Ricardo Letelier | GS | https://ceoas.oregonstate.edu/directory
+p: Maria Kavanaugh | PGS | https://ceoas.oregonstate.edu/directory
+p: James Watson | PGS | https://ceoas.oregonstate.edu/directory
+p: Dudley Chelton | EM | https://ceoas.oregonstate.edu/directory
+p: Mark Abbott | EM | https://ceoas.oregonstate.edu/directory
+
+@inst University of Washington (UW) — Polar Science Center (APL), SEFS & Civil Engineering
+city: seattle
+type: university
+url: https://psc.apl.uw.edu/people/
+research: Trung tâm nghiên cứu băng quyển và vùng cực hàng đầu tại APL-UW (đo cao laser ICESat-2, InSAR tốc độ băng Greenland/Nam Cực, băng biển Bắc Cực), kết hợp phòng thí nghiệm LiDAR rừng (RSGAL/SEFS), thủy văn vệ tinh và băng tuyết vùng núi (CEE/TACO Lab).
+coverage: partial
+structure: Gồm Polar Science Center (APL-UW), Trường Khoa học Môi trường & Lâm nghiệp (SEFS) và Khoa Kỹ thuật Xây dựng & Môi trường (CEE).
+structureUrl: https://sefs.uw.edu/faculty/
+scope: Bao phủ đầy đủ danh sách các nhà điều tra/khoa học chính tại PSC và các giáo sư viễn thám nòng cốt tại SEFS & CEE.
+
+#unit Polar Science Center (PSC) — Applied Physics Laboratory (APL-UW)
+kind: Trung tâm nghiên cứu
+parent: Applied Physics Laboratory, University of Washington
+topics: băng biển Bắc Cực, tảng băng Greenland & Nam Cực, ICESat-2, InSAR, hải dương học vùng cực, mô hình băng–khí quyển
+url: https://psc.apl.uw.edu/people/
+src: https://psc.apl.uw.edu/people/
+p: Aaron Donohoe | NCV chính cao cấp; chủ tịch PSC | https://psc.apl.uw.edu/people/
+p: Ian Joughin | Kỹ sư chính cao cấp; giáo sư liên kết ESS | https://psc.apl.uw.edu/people/
+p: Ron Kwok | NCV chính / kỹ sư | https://psc.apl.uw.edu/people/
+p: Benjamin Smith | Nhà vật lý chính cao cấp; phó giáo sư liên kết ESS | https://psc.apl.uw.edu/people/
+p: Axel Schweiger | NCV chính cao cấp | https://psc.apl.uw.edu/people/
+p: Ignatius Rigor | NCV chính cao cấp; phó giáo sư liên kết Hải dương học | https://psc.apl.uw.edu/people/
+p: Harry Stern | NCV / nhà toán học chính | https://psc.apl.uw.edu/people/
+p: Dale Winebrenner | Nhà vật lý chính cao cấp; giáo sư nghiên cứu ESS | https://psc.apl.uw.edu/people/
+p: Bonnie Light | Nhà vật lý chính cao cấp; trợ lý giáo sư liên kết | https://psc.apl.uw.edu/people/
+p: Jamie Morison | NCV / nhà hải dương học chính cao cấp; giáo sư liên kết | https://psc.apl.uw.edu/people/
+p: Mike Steele | NCV / nhà hải dương học chính cao cấp | https://psc.apl.uw.edu/people/
+p: Jinlun Zhang | NCV / nhà hải dương học chính cao cấp | https://psc.apl.uw.edu/people/
+p: Rebecca Woodgate | Phó giáo sư; nhà hải dương học chính cao cấp | https://psc.apl.uw.edu/people/
+p: Kristin Laidre | Giáo sư; nhà hải dương học chính cao cấp | https://psc.apl.uw.edu/people/
+p: Tim Elam | Nhà vật lý chính cao cấp | https://psc.apl.uw.edu/people/
+p: Tyler Sutterley | NCV cao cấp | https://psc.apl.uw.edu/people/
+p: Melinda Webster | NCV chính / kỹ sư | https://psc.apl.uw.edu/people/
+p: Jessica Badgeley | NCV cao cấp | https://psc.apl.uw.edu/people/
+p: Shiri Graff | NCV cao cấp | https://psc.apl.uw.edu/people/
+p: John Guthrie | NCV cao cấp | https://psc.apl.uw.edu/people/
+p: Karen Junge | NCV / nhà hải dương học cao cấp | https://psc.apl.uw.edu/people/
+p: Aditya Khuller | NCV cao cấp | https://psc.apl.uw.edu/people/
+p: Michalea King | NCV cao cấp | https://psc.apl.uw.edu/people/
+p: Zheng Liu | NCV chính | https://psc.apl.uw.edu/people/
+p: Monica Orellana | NCV / nhà hải dương học chính | https://psc.apl.uw.edu/people/
+p: A. Cecilia Peralta Ferriz | NCV / nhà hải dương học chính | https://psc.apl.uw.edu/people/
+p: Eric Regehr | NCV / nhà sinh thái định lượng chính | https://psc.apl.uw.edu/people/
+p: Daniel Shapero | NCV | https://psc.apl.uw.edu/people/
+
+#unit SEFS (RSGAL) & Civil and Environmental Engineering (TACO Lab)
+kind: Nhóm nghiên cứu & phòng thí nghiệm
+parent: University of Washington
+topics: LiDAR lâm nghiệp, UAV, viễn thám thủy văn, tuyết miền núi, trắc địa băng quyển (TACO Lab), cháy rừng
+url: https://www.ce.washington.edu/people/faculty
+src: https://www.ce.washington.edu/people/faculty ; https://sefs.uw.edu/faculty/
+p: L. Monika Moskal | GS; giám đốc RSGAL (SEFS) | https://sefs.uw.edu/faculty/
+p: Ernesto Alvarado | PGS nghiên cứu (SEFS) | https://sefs.uw.edu/faculty/
+p: Brian J. Harvey | GS (SEFS) | https://sefs.uw.edu/faculty/
+p: Faisal Hossain | GS (CEE) | https://www.ce.washington.edu/people/faculty
+p: Jessica Lundquist | GS (CEE) | https://www.ce.washington.edu/people/faculty
+p: David Shean | PGS; trưởng phòng thí nghiệm TACO Lab (CEE) | https://www.ce.washington.edu/people/faculty
+
+@inst University of Alaska Fairbanks (UAF) — Geophysical Institute & Alaska Satellite Facility (ASF)
+city: fairbanks
+type: university
+url: https://www.gi.alaska.edu/
+research: Trung tâm lưu trữ và xử lý dữ liệu radar khẩu độ tổng hợp (SAR/InSAR) hàng đầu của NASA (ASF DAAC, NISAR, HyP3), nghiên cứu băng quyển Bắc Cực, băng hà, băng biển, băng vĩnh cửu và tai biến núi lửa vùng vĩ độ cao.
+coverage: partial
+structure: Gồm Trung tâm ASF DAAC, Nhóm Viễn thám/Radar và Nhóm Băng hà–Tuyết–Băng–Băng vĩnh cửu thuộc Viện Địa vật lý (GI).
+structureUrl: https://asf.alaska.edu/about/
+scope: Thu thập lãnh đạo ASF, nhà khoa học radar/SAR/InSAR và các nhà băng hà học chủ chốt đã xác minh tại GI/ASF.
+
+#unit Alaska Satellite Facility (ASF) & Radar/SAR Remote Sensing Group
+kind: Trung tâm dữ liệu & nhóm nghiên cứu
+parent: Geophysical Institute, University of Alaska Fairbanks
+topics: SAR, InSAR, cực hóa radar, NASA ASF DAAC, NISAR, HyP3, siêu phổ Bắc Cực, UAV
+url: https://asf.alaska.edu/about/
+src: https://asf.alaska.edu/about/ ; https://www.gi.alaska.edu/
+p: Wade Albright | GD ASF; quản lý DAAC | https://asf.alaska.edu/about/
+p: Kirk Hogenson | Phó quản lý DAAC | https://asf.alaska.edu/about/
+p: Franz J. Meyer | Nhà khoa học trưởng ASF; giáo sư Radar viễn thám | https://asf.alaska.edu/about/
+p: Nettie La Belle-Hamer | Nguyên giám đốc ASF; phó hiệu trưởng nghiên cứu UAF | https://asf.alaska.edu/about/
+p: Anupma Prakash | GS Địa vật lý | https://www.gi.alaska.edu/
+p: Ruediger Gens | NCV viễn thám (ASF) | https://asf.alaska.edu/about/
+p: Simon Zwieback | TrGS | https://www.gi.alaska.edu/
+p: Chris Maio | PGS | https://www.gi.alaska.edu/
+p: Peter Webley | Trợ lý giáo sư nghiên cứu | https://www.gi.alaska.edu/
+p: Matthew Balazs | NCV | https://www.gi.alaska.edu/
+p: Michael Hatfield | NCV viễn thám UAV | https://www.gi.alaska.edu/
+p: Wenyu Gong | PD | https://www.gi.alaska.edu/
+p: David B. McAlpin | PD | https://www.gi.alaska.edu/
+p: Niyi Ajadi | NCS | https://www.gi.alaska.edu/
+p: Heming Liao | NCS | https://www.gi.alaska.edu/
+
+#unit Glaciers, Snow, Ice & Permafrost Group
+kind: Nhóm nghiên cứu
+parent: Geophysical Institute, University of Alaska Fairbanks
+topics: động lực băng hà và tảng băng, băng biển Bắc Cực, băng vĩnh cửu, mực nước biển, viễn thám ảnh băng
+url: https://www.gi.alaska.edu/
+src: https://www.gi.alaska.edu/
+p: Regine Hock | NCV / giáo sư băng hà học | https://www.gi.alaska.edu/
+p: Martin Truffer | NCV / giáo sư băng hà học | https://www.gi.alaska.edu/
+p: Mark Fahnestock | NCV / giáo sư băng hà học | https://www.gi.alaska.edu/
+p: Andrew Mahoney | PGS | https://www.gi.alaska.edu/
+p: Andy Aschwanden | NCV | https://www.gi.alaska.edu/
+p: Joanna Young | NCV | https://www.gi.alaska.edu/
+p: Gabriel Wolken | NCV | https://www.gi.alaska.edu/
+p: Louise Farquharson | NCV | https://www.gi.alaska.edu/
+p: Robert McNabb | NCV | https://www.gi.alaska.edu/
+p: Pascal Buri | NCV | https://www.gi.alaska.edu/
+p: Achille Capelli | NCV | https://www.gi.alaska.edu/
+
+@inst University of Hawaiʻi at Mānoa — HIGP & SOEST
+city: honolulu
+type: university
+url: https://www.higp.hawaii.edu/people/
+research: Giám sát núi lửa toàn cầu bằng hồng ngoại nhiệt (MODVOLC), phát triển cảm biến siêu phổ nhiệt không gian (HyTI), quang phổ bề mặt Trăng/hành tinh (HIGP) và hải dương học vệ tinh/mô hình đồng hóa Thái Bình Dương (SOEST).
+coverage: partial
+structure: Gồm Viện Địa vật lý & Hành tinh học Hawaiʻi (HIGP) và Khoa Hải dương học thuộc Trường SOEST.
+structureUrl: https://www.soest.hawaii.edu/oceanography/faculty/
+scope: Thu thập các nhà nghiên cứu viễn thám/quang phổ/hành tinh tại HIGP và giảng viên hải dương học vệ tinh tại SOEST.
+
+#unit Hawaiʻi Institute of Geophysics and Planetology (HIGP)
+kind: Viện nghiên cứu
+parent: SOEST, University of Hawaiʻi at Mānoa
+topics: MODVOLC, cảm biến siêu phổ nhiệt (HyTI), núi lửa hoạt động, quang phổ hồng ngoại, viễn thám hành tinh
+url: https://www.higp.hawaii.edu/people/
+src: https://www.higp.hawaii.edu/people/
+p: Robert Wright | NCV / giám đốc HIGP; PI sứ mệnh HyTI | https://www.higp.hawaii.edu/people/
+p: Paul G. Lucey | NCV cao cấp | https://www.higp.hawaii.edu/people/
+p: Luke P. Flynn | Thành viên liên kết (HIGP) | https://www.higp.hawaii.edu/people/
+p: Sarah A. Fagents | Thành viên liên kết (HIGP) | https://www.higp.hawaii.edu/people/
+p: James H. Foster | Thành viên liên kết (HIGP) | https://www.higp.hawaii.edu/people/
+p: Shuai Li | Thành viên liên kết (HIGP) | https://www.higp.hawaii.edu/people/
+p: David Trang | Thành viên liên kết (HIGP) | https://www.higp.hawaii.edu/people/
+p: Tayro Acosta-Maeda | Trợ lý giáo sư nghiên cứu | https://www.higp.hawaii.edu/people/
+p: Shiv K. Sharma | NCV | https://www.higp.hawaii.edu/people/
+p: Matthew Siegler | NCV | https://www.higp.hawaii.edu/people/
+p: Donald M. Thomas | NCV | https://www.higp.hawaii.edu/people/
+p: Frances Zhu | NCV | https://www.higp.hawaii.edu/people/
+p: Anupam Misra | Thành viên liên kết (HIGP) | https://www.higp.hawaii.edu/people/
+p: James T. Potemra | NCV / điều phối dữ liệu đại dương (HIGP/SOEST) | https://www.higp.hawaii.edu/people/
+
+#unit Department of Oceanography (SOEST) — Ocean Observations & Satellite RS
+kind: Khoa học thuật
+parent: SOEST, University of Hawaiʻi at Mānoa
+topics: quan sát vệ tinh đại dương, động lực tầng mặt và xoáy quy mô vừa, đồng hóa dữ liệu, quang học biển, chuỗi HOT
+url: https://www.soest.hawaii.edu/oceanography/faculty/
+src: https://www.soest.hawaii.edu/oceanography/faculty/
+p: Margaret McManus | GS; trưởng khoa | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Hyodae Seo | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Pierre J. Flament | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Brian S. Powell | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Niklas Schneider | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Angelicque E. White | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Seth M. Bushinsky | TrGS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: David M. Karl | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: Eric De Carlo | GS | https://www.soest.hawaii.edu/oceanography/faculty/
+p: B.B. Cael | NCV | https://www.soest.hawaii.edu/oceanography/faculty/

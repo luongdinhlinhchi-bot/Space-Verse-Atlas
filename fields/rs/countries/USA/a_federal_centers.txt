@@ -1,0 +1,653 @@
+// Hoa Kỳ — Trung tâm Liên bang về Quan sát Trái Đất, Vệ tinh & Viễn thám (Remote Sensing)
+
+@inst NASA Goddard Space Flight Center (GSFC) — Earth Sciences Division (Code 610)
+city: greenbelt
+type: institute
+url: https://earth.gsfc.nasa.gov/
+research: Ban Khoa học Trái Đất hàng đầu của NASA: quan sát Trái Đất từ không gian, băng quyển (ICESat-2), màu đại dương và sinh thái biển (PACE, MODIS), khí quyển và sol khí, thủy văn (SMAP, GPM), sinh quyển và chu trình carbon (Landsat, GEDI), trắc địa và mô hình đồng hóa toàn cầu (GMAO/MERRA-2).
+coverage: partial
+structure: Khối Code 610 gồm văn phòng lãnh đạo, GMAO (Code 610.1), GISS (Code 611, tách riêng mục ở New York), các phòng thí nghiệm Code 612–619 và Code 61A.
+structureUrl: https://science.gsfc.nasa.gov/
+scope: Thu thập các nhà lãnh đạo, trưởng phòng thí nghiệm và nhà khoa học viễn thám/quan sát Trái Đất nòng cốt đã xác minh qua danh bạ chính thức và nhóm khoa học sứ mệnh của NASA GSFC; chưa bao phủ toàn bộ nhà thầu và kỹ sư.
+
+#unit Division Leadership & Management (Code 610)
+kind: Ban lãnh đạo khối
+parent: Earth Sciences Division (Code 610)
+topics: quản trị khoa học, ICESat-2, khí quyển, thủy quyển, sinh quyển, trắc địa
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Thomas Allen Neumann | GD | https://earth.gsfc.nasa.gov/
+p: Karen I. Mohr | Phó giám đốc khối | https://earth.gsfc.nasa.gov/
+p: Janelle N. Heslop | Phó giám đốc phụ trách kế hoạch & vận hành | https://earth.gsfc.nasa.gov/
+p: Ian S. Adams | Phó giám đốc phụ trách chiến lược & đổi mới | https://earth.gsfc.nasa.gov/
+p: Miguel O. Román | Phó giám đốc mảng Khí quyển (Code 610AT); quyền trưởng phòng 614 | https://earth.gsfc.nasa.gov/
+p: Matthew Rodell | Phó giám đốc mảng Thủy quyển, Sinh quyển & Địa vật lý; trưởng phòng 617; quyền trưởng phòng 616 | https://earth.gsfc.nasa.gov/
+p: Brooke Medley | Trợ lý phó giám đốc mảng Thủy quyển, Sinh quyển & Địa vật lý | https://earth.gsfc.nasa.gov/
+p: Erin Kroeker | Chuyên gia công nghệ khối | https://earth.gsfc.nasa.gov/
+p: Rebecca M. Peters | Chiến lược gia nhân sự & vận hành | https://earth.gsfc.nasa.gov/
+p: Stephanie Schollaert Uz | Phụ trách Earth Action | https://earth.gsfc.nasa.gov/
+p: Trena Ferrell | Quản lý khoa học ứng dụng | https://earth.gsfc.nasa.gov/
+p: Christina L. Beeg | Phụ trách truyền thông & cộng đồng | https://earth.gsfc.nasa.gov/
+p: Christa Peters-Lidard | NCV cao cấp (lãnh đạo khối Khoa học & Khám phá) | https://science.gsfc.nasa.gov/
+
+#unit Global Modeling and Assimilation Office (Code 610.1)
+kind: Văn phòng mô hình & đồng hóa
+parent: Earth Sciences Division (Code 610)
+topics: đồng hóa dữ liệu vệ tinh, mô hình GEOS, tái phân tích MERRA-2, độ ẩm đất SMAP, động lực học tầng bình lưu
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Steven Pawson | TBP | https://earth.gsfc.nasa.gov/
+p: William M. Putman | Phó trưởng phòng | https://earth.gsfc.nasa.gov/
+pp: NCV | Ronald Gelaro; Randal Koster; Rolf Reichle; Andrea Molod; Michele Rienecker
+
+#unit Mesoscale Atmospheric Processes Laboratory (Code 612)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: giáng thủy toàn cầu GPM, radar thời tiết hàng không, bão nhiệt đới, lidar khí quyển, sạt lở đất do mưa
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: George J. Huffman | TBP | https://earth.gsfc.nasa.gov/
+pp: NCV | Scott A. Braun; Joseph Munchak; Dalia Kirschbaum; Gerald Heymsfield; Matthew McGill
+
+#unit Climate and Radiation Laboratory (Code 613)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: cân bằng bức xạ Trái Đất, mây và sol khí, thuật toán MODIS/VIIRS AOD, mô hình GOCART
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Lazaros Oreopoulos | TBP | https://earth.gsfc.nasa.gov/
+pp: NCV | Robert C. Levy; Steven Platnick; Mian Chin; N. Christina Hsu
+x: Lorraine A. Remer | LK | https://science.gsfc.nasa.gov/
+
+#unit Atmospheric Chemistry and Dynamics Laboratory (Code 614)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: tầng ozone, chất lượng không khí, quang phổ UV/OMI/OMPS/TROPOMI, sol khí hấp thụ, khí SO2 và NO2
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+pp: NCV | Bryan N. Duncan; Nickolay A. Krotkov; Pawan K. Bhartia; Omar Torres; Paul A. Newman
+x: Lok N. Lamsal | LK | https://science.gsfc.nasa.gov/
+
+#unit Cryospheric Sciences Laboratory (Code 615)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: băng quyển, đo cao laser ICESat-2/ATLAS, tảng băng Greenland & Nam Cực, băng biển Bắc Cực
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Nathan T. Kurtz | TBP | https://earth.gsfc.nasa.gov/
+p: Faith Ihnat | Chuyên viên hỗ trợ dự án | https://earth.gsfc.nasa.gov/
+pp: NCV | Thorsten Markus; Aleksey Petty
+x: Kelly M. Brunt | LK | https://science.gsfc.nasa.gov/
+p: H. Jay Zwally | EM | https://science.gsfc.nasa.gov/
+p: Robert A. Bindschadler | EM | https://science.gsfc.nasa.gov/
+
+#unit Ocean Ecology Laboratory (Code 616)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: màu đại dương siêu phổ PACE/OCI, MODIS/SeaWiFS, thực vật phù du, sinh địa hóa biển, OBPG
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Kitty I. Sanchez | Chuyên viên hỗ trợ dự án | https://earth.gsfc.nasa.gov/
+pp: NCV | P. Jeremy Werdell; Ivona Cetinić; Bryan A. Franz; Gerhard Meister; Amir Ibrahim; Watson W. Gregg; Antonio Mannino; Cécile S. Rousseaux
+x: Susanne E. Craig | LK | https://science.gsfc.nasa.gov/
+x: Nima Pahlevan | LK | https://science.gsfc.nasa.gov/
+p: Charles R. McClain | EM | https://science.gsfc.nasa.gov/
+
+#unit Hydrological Sciences Laboratory (Code 617)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: chu trình nước toàn cầu, viễn thám vi sóng độ ẩm đất SMAP, GPM, trọng lực GRACE, hệ thống LIS
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: John D. Bolten | TBP | https://earth.gsfc.nasa.gov/
+p: Kathleen J. Regul | Chuyên viên hỗ trợ dự án | https://earth.gsfc.nasa.gov/
+pp: NCV | Sujay V. Kumar; Rajat Bindlish; Michael F. Jasinski; Justin Pflug; Makhan Lal Virdi; Chanud Nisakya Yasanayake; Kehan Yang; Prakrut Haresh Kansara; Sakshi Labhane; Jessica Sutton
+p: Karin Eva Lehnigk | PD | https://science.gsfc.nasa.gov/
+xx: LK | Ronnie Abolafia-Rosenzweig; Edward Bair; Eunsaem Cho; Benjamin F. Zaitchik
+
+#unit Biospheric Sciences Laboratory (Code 618)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: hệ sinh thái lục địa, chu trình carbon, Landsat, lidar không gian GEDI, sinh khối rừng, biến đổi độ che phủ đất
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Shawn Paul Serbin | TBP | https://earth.gsfc.nasa.gov/
+p: Regina L. Oglesby | Trợ lý hành chính | https://earth.gsfc.nasa.gov/
+p: Johnathan Brendle | Chuyên viên hỗ trợ dự án | https://earth.gsfc.nasa.gov/
+pp: NCV | Douglas Morton; Jon Ranson; Christopher Neigh; Bruce Cook; Mark Carroll; Jeffrey G. Masek; Temilola Fatoyinbo; Benjamin Poulter; Compton J. Tucker; Amanda H. Armstrong; Lahouari Bounoua; Shashank Bhushan; Min-Jeong Jo; Rodrigo Vieira Leite
+
+#unit Terrestrial Information Systems Laboratory (Code 619)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: thuật toán xử lý ảnh vệ tinh mặt đất, LAND SIPS, Landsat 8/9, hiệu chỉnh khí quyển MODIS/VIIRS
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Sadashiva Devadiga | TBP | https://earth.gsfc.nasa.gov/
+pp: NCV | Eric F. Vermote
+xx: LK | David P. Roy; Christopher O. Justice
+
+#unit Geodesy and Geophysics Laboratory (Code 61A)
+kind: Phòng thí nghiệm
+parent: Earth Sciences Division (Code 610)
+topics: trắc địa vệ tinh, trường trọng lực GRACE/GRACE-FO, từ trường Trái Đất, xác định quỹ đạo chính xác GEODYN
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/ ; https://science.gsfc.nasa.gov/
+p: Bryant D. Loomis | TBP | https://earth.gsfc.nasa.gov/
+pp: NCV | Scott B. Luthcke; David D. Rowlands; Timothy J. Sabaka
+
+@inst NASA Goddard Institute for Space Studies (GISS) — Code 611
+city: new_york
+type: institute
+url: https://giss.nasa.gov/
+research: Viện nghiên cứu khí hậu và quan sát Trái Đất của NASA GSFC tại New York: phân tích nhiệt độ toàn cầu GISTEMP, viễn thám phân cực sol khí và mây, truyền bức xạ điện từ và mô hình khí hậu ModelE.
+coverage: partial
+structure: Trực thuộc Earth Sciences Division (Code 610) của NASA GSFC, hợp tác chặt chẽ với Đại học Columbia.
+structureUrl: https://giss.nasa.gov/
+scope: Các nhà lãnh đạo và nhà khoa học nghiên cứu khí hậu, bức xạ, sol khí và viễn thám đã xác minh trên giss.nasa.gov.
+
+#unit Climate Modeling, Radiation & Remote Sensing (Code 611)
+kind: Viện nghiên cứu
+parent: NASA GSFC Earth Sciences Division (Code 610)
+topics: khí hậu toàn cầu, phân cực sol khí, mây và bức xạ, tương tác đại dương-khí quyển, GISTEMP
+url: https://giss.nasa.gov/
+src: https://giss.nasa.gov/ ; https://earth.gsfc.nasa.gov/
+p: Gavin A. Schmidt | GD | https://giss.nasa.gov/
+p: Ronald Lindsay Miller | Phó giám đốc | https://giss.nasa.gov/
+p: George Tselioudis | TN | https://giss.nasa.gov/
+pp: NCV | Susanne E. Bauer; Brian Cairns; Maxwell Kelley; Andrew S. Ackerman; Andrew A. Lacis; Anastasia Romanou; Michael I. Mishchenko; Alexander C. Ruane; Patrick M. Alexander
+x: Michael J. Puma | LK | https://giss.nasa.gov/
+
+@inst NASA Jet Propulsion Laboratory (JPL) — Earth Science & Technology Directorate
+city: pasadena
+type: institute
+url: https://science.jpl.nasa.gov/
+research: Trung tâm mũi nhọn về viễn thám radar, đo cao đại dương, quang phổ hình ảnh và khí nhà kính: NISAR, SWOT, GRACE-FO, OCO-2/3, AIRS, ECOSTRESS, EMIT, AVIRIS, MISR và InSAR.
+coverage: partial
+structure: Khối Earth Science Section quản lý các nhóm Nước & Hệ sinh thái, Mực nước biển & Băng, Trái Đất đặc & Băng, Khí quyển, Chu trình carbon & Radar.
+structureUrl: https://science.jpl.nasa.gov/
+scope: Thu thập ban lãnh đạo mục Earth Science và các nhà khoa học dự án/nghiên cứu viên nòng cốt của các sứ mệnh NISAR, SWOT, GRACE-FO, OCO-2/3, AIRS, ECOSTRESS, EMIT, MISR.
+
+#unit Earth Science Section Management
+kind: Ban lãnh đạo khối
+parent: Earth Science & Technology Directorate
+topics: quản trị khoa học Trái Đất, mô hình mực nước biển, quang phổ khí quyển, viễn thám vệ tinh
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: Eric Larour | Trưởng bộ phận Earth Science | https://science.jpl.nasa.gov/
+p: Brian J. Drouin | Phó trưởng bộ phận | https://science.jpl.nasa.gov/
+pp: NCV | Brian Knosp; Christine Lee
+
+#unit Radar Science, NISAR & Solid Earth
+kind: Nhóm nhiệm vụ & nghiên cứu
+parent: Earth Science & Technology Directorate
+topics: radar khẩu độ tổng hợp NISAR, InSAR, biến dạng vỏ Trái Đất, UAVSAR, đánh giá thiên tai ARIA
+url: https://nisar.jpl.nasa.gov/
+src: https://nisar.jpl.nasa.gov/ ; https://science.jpl.nasa.gov/
+p: Paul A. Rosen | Nhà khoa học dự án NISAR | https://nisar.jpl.nasa.gov/
+p: Alex Gardner | TN | https://science.jpl.nasa.gov/
+pp: NCV | Cathleen Jones; Eric J. Fielding; Scott Hensley; Sang-Ho Yun; Paul Lundgren; Zhen Liu; Benjamin Holt; Chad Greene; Denis Demchev; Erin Hightower
+
+#unit Water, Ecosystems, Sea Level & SWOT/GRACE-FO
+kind: Nhóm nhiệm vụ & nghiên cứu
+parent: Earth Science & Technology Directorate
+topics: SWOT, GRACE-FO, thủy văn lục địa, mực nước biển, chu trình nước và độ mặn đại dương, ECOSTRESS
+url: https://swot.jpl.nasa.gov/
+src: https://swot.jpl.nasa.gov/ ; https://science.jpl.nasa.gov/
+p: Lee-Lueng Fu | Nhà khoa học dự án SWOT | https://swot.jpl.nasa.gov/
+p: Felix W. Landerer | Nhà khoa học dự án GRACE-FO | https://science.jpl.nasa.gov/
+p: J.T. Reager | TN | https://science.jpl.nasa.gov/
+p: Michelle Gierach | TN | https://science.jpl.nasa.gov/
+pp: NCV | Cedric David; Erik Ivins; Yuhe Song; Tong Lee; Joshua B. Fisher; Glynn C. Hulley
+p: Akiko Hayashi | Kỹ sư phần mềm khoa học đại dương | https://science.jpl.nasa.gov/
+x: James S. Famiglietti | LK | https://science.jpl.nasa.gov/
+
+#unit Carbon Cycle, Imaging Spectroscopy & Atmospheric Observations
+kind: Nhóm nhiệm vụ & nghiên cứu
+parent: Earth Science & Technology Directorate
+topics: OCO-2/3, AIRS, EMIT, AVIRIS, MISR, CloudSat, sinh khối rừng nhiệt đới, quang phổ hình ảnh, sol khí
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: David Crisp | Trưởng nhóm khoa học OCO-2/3 | https://science.jpl.nasa.gov/
+p: Robert O. Green | Chủ nhiệm dự án EMIT/AVIRIS | https://science.jpl.nasa.gov/
+p: David J. Diner | Chủ nhiệm dự án MISR | https://science.jpl.nasa.gov/
+p: Graeme L. Stephens | Chủ nhiệm dự án CloudSat | https://science.jpl.nasa.gov/
+p: Bjorn Lambrigtsen | TN | https://science.jpl.nasa.gov/
+p: Thierry Leblanc | Trưởng nhóm lidar khí quyển Table Mountain | https://science.jpl.nasa.gov/
+pp: NCV | Sassan Saatchi; Erika Podest; Michael Keller; Annmarie Eldering; Michael R. Gunson; Eric Fetzer; Thomas Pagano; David R. Thompson; Michael Eastwood; Seungwon Lee
+
+@inst NASA Langley Research Center (LaRC) — Science Directorate
+city: hampton
+type: institute
+url: https://science.larc.nasa.gov/
+research: Trung tâm nghiên cứu khoa học khí quyển và bức xạ Trái Đất của NASA: CERES (cân bằng năng lượng Trái Đất), CALIPSO và HSRL (lidar mây & sol khí), SAGE III, chất lượng không khí TEMPO và trung tâm dữ liệu ASDC.
+coverage: partial
+structure: Khối Science Directorate gồm Climate Science Branch, Atmospheric Composition Branch, Chemistry & Dynamics Branch và Atmospheric Science Data Center (ASDC).
+structureUrl: https://science.larc.nasa.gov/
+scope: Thu thập lãnh đạo nhánh và các chủ nhiệm/nhà khoa học sứ mệnh CERES, CALIPSO, HSRL, SAGE và chất lượng không khí tại NASA Langley.
+
+#unit Climate Science Branch & CERES
+kind: Nhánh nghiên cứu
+parent: Science Directorate
+topics: cân bằng bức xạ Trái Đất CERES, mây-khí hậu, CLARREO Pathfinder, mô hình phân bố góc ADM
+url: https://science.larc.nasa.gov/
+src: https://science.larc.nasa.gov/
+p: Wenying Su | TBP | https://science.larc.nasa.gov/
+p: Norman Loeb | Chủ nhiệm khoa học CERES | https://science.larc.nasa.gov/
+p: Kory Priestley | Nhà khoa học dự án CERES | https://science.larc.nasa.gov/
+p: Mohan Shankar | Phó nhà khoa học dự án CERES | https://science.larc.nasa.gov/
+pp: NCV | David Doelling; Patrick Taylor; Martin Mlynczak; Rajendra Bhatt; Paul Stackhouse; Seiji Kato; William Smith; Lusheng Liang; Takmeng Wong
+p: Kathleen Dejwakh | Kỹ sư máy tính; trưởng nhóm quản lý dữ liệu CERES | https://science.larc.nasa.gov/
+
+#unit Atmospheric Composition, CALIPSO, SAGE & HSRL
+kind: Nhánh nghiên cứu
+parent: Science Directorate
+topics: lidar không gian CALIPSO, lidar HSRL, SAGE III-ISS, tầng bình lưu, sol khí và chất lượng không khí
+url: https://science.larc.nasa.gov/
+src: https://science.larc.nasa.gov/
+p: Jamie Nehrir | Quyền trưởng nhánh Atmospheric Composition | https://science.larc.nasa.gov/
+p: David Winker | Chủ nhiệm khoa học CALIPSO | https://science.larc.nasa.gov/
+p: Johnathan Hair | Chủ nhiệm khoa học HSRL | https://science.larc.nasa.gov/
+pp: NCV | Charles Trepte; R. Bradley Pierce; Richard Ferrare; Chris A. Hostetler; Taylor J. Shingler
+
+@inst NASA Ames Research Center (ARC) — Earth Science Division
+city: mountain_view
+type: institute
+url: https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+research: Ban Khoa học Trái Đất tại NASA Ames: chiến dịch đo đạc hàng không (ER-2, ASIA-AQ, S-MODE), viễn thám sinh quyển và rạn san hô, dự báo sinh thái, cháy rừng, OpenET và nền tảng điện toán NASA Earth Exchange (NEX).
+coverage: partial
+structure: Tổ chức theo các nhóm trưởng chuyên đề: Geosphere/Cryosphere, Biosphere/Atmosphere/NEX, Hydrosphere, Earth Action và Cross-divisional Programs.
+structureUrl: https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+scope: Thu thập lãnh đạo ban, trưởng nhóm và nhà khoa học nghiên cứu khí quyển-sinh quyển đã xác minh tại NASA Ames.
+
+#unit Earth Science Division Leadership & Research Teams
+kind: Ban nghiên cứu
+parent: NASA Ames Research Center
+topics: khoa học hàng không, NEX, OpenET, cháy rừng, sinh quyển, rạn san hô, thành phần khí quyển
+url: https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+src: https://www.nasa.gov/general/who-we-are-earth-science-at-ames/ ; https://www.nasa.gov/
+p: Jessica L. McCarty | TBP | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+p: Andrew Molthan | Phó trưởng ban | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+p: Kevin Reath | TN Geosphere/Cryosphere | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+p: Matthew Johnson | TN Biosphere, Atmosphere & NEX | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+p: Dan Whitt | TN Hydrosphere | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+p: Forrest Melton | TN Earth Action Programs (OpenET) | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+p: Diana Gentry | TN Cross-divisional Programs | https://www.nasa.gov/general/who-we-are-earth-science-at-ames/
+pp: NCV | Morgan Gilmour; Rei Ueyama; Jim Podolske; Laura Iraci; Ryan Spackman; Ian Brosnan; J.W. Skiles; Liane Guild; Eric J. Jensen; T. Paul Bui; Christopher Potter; Bradley Lobitz
+
+@inst NASA Marshall Space Flight Center (MSFC) — Earth Science Branch (ST11) / SPoRT
+city: huntsville
+type: institute
+url: https://www.nasa.gov/marshall/
+research: Nghiên cứu sét và khí quyển đối lưu (LIS/GLM), giáng thủy, ứng dụng thiên tai và chuyển giao dự báo ngắn hạn SPoRT, hợp tác quốc tế SERVIR và khoa học dữ liệu Trái Đất mở.
+coverage: partial
+structure: Thuộc Science Research and Projects Division (ST10), gồm Earth Science Branch (ST11), nhóm SPoRT, nhóm SERVIR và nhóm Data Science.
+structureUrl: https://www.nasa.gov/marshall/
+scope: Thu thập danh sách cán bộ nghiên cứu, quản lý và nhóm SPoRT/Data Science trong nhánh ST11. (Lưu ý: Andrew Molthan đang giữ vai trò phó trưởng ban tại NASA Ames nên chỉ ghi ở mục Ames để tránh trùng lặp.)
+
+#unit Earth Science Branch (ST11), SPoRT & Data Science
+kind: Nhánh nghiên cứu & trung tâm ứng dụng
+parent: Science Research and Projects Division (ST10)
+topics: viễn thám sét LIS/GLM, SPoRT, SERVIR, ứng phó thiên tai, khoa học dữ liệu Trái Đất
+url: https://www.nasa.gov/marshall/
+src: https://www.nasa.gov/marshall/
+p: Lori Schultz | Trợ lý quản lý nhánh ST11 | https://www.nasa.gov/marshall/
+p: Diane Samuelson | Hỗ trợ quản lý nhánh | https://www.nasa.gov/marshall/
+p: Kaylin Bugbee | TN khoa học dữ liệu | https://www.nasa.gov/marshall/
+p: Brian Freitag | TN khoa học dữ liệu | https://www.nasa.gov/marshall/
+pp: NCV | Eric Anderson; Sarah Bang; Jordan Bell; Emily Berndt; Daniel Cecil; Patrick Duran; Africa Flores-Anderson; Patrick Gatlin; Christopher Hain; Kevin Horn; Dan Irwin; Aaron Kaulfus; William Koshak; Timothy Lang; Ashutosh Limaye; Aaron Naeger; Pontus Olofsson; Helen Parache; Mason Quick; Brent Roberts; Christopher Schultz; Kaylee Sharp; Krishna Vadrevu; Roger Allen; Kevin Full; Kelley Murphy
+
+@inst NOAA NESDIS — Center for Satellite Applications and Research (STAR)
+city: college_park
+type: institute
+url: https://www.star.nesdis.noaa.gov/
+research: Trung tâm nghiên cứu và ứng dụng vệ tinh tác nghiệp của NOAA: GOES-R, JPSS/VIIRS, đo đạc bức xạ và hiệu chuẩn cảm biến, nhiệt độ mặt biển (SST/ACSPO), màu đại dương, thám sát khí quyển NUCAPS, sol khí và băng quyển.
+coverage: partial
+structure: Gồm văn phòng giám đốc STAR, Satellite Meteorology & Climatology Division (SMCD), Satellite Oceanography & Climatology Division (SOCD) và các nhóm thuật toán/hiệu chuẩn.
+structureUrl: https://www.star.nesdis.noaa.gov/
+scope: Thu thập lãnh đạo STAR, trưởng phân ban/nhánh và các trưởng nhóm khoa học SST, sol khí, sounding NUCAPS, màu đại dương, hiệu chuẩn GOES-R/JPSS.
+
+#unit STAR Executive Leadership
+kind: Ban lãnh đạo trung tâm
+parent: NOAA NESDIS
+topics: quản trị viễn thám vệ tinh tác nghiệp, GOES-R, JPSS, khí tượng và hải dương học vệ tinh
+url: https://www.star.nesdis.noaa.gov/
+src: https://www.star.nesdis.noaa.gov/
+p: Kristen Tronvig | Quyền giám đốc STAR | https://www.star.nesdis.noaa.gov/
+p: Paul DiGiacomo | Quyền phó giám đốc STAR | https://www.star.nesdis.noaa.gov/
+p: Scott Broo | Quyền chánh văn phòng | https://www.star.nesdis.noaa.gov/
+
+#unit Satellite Meteorology & Climatology Division (SMCD)
+kind: Phân ban
+parent: NOAA NESDIS STAR
+topics: hiệu chuẩn cảm biến, đất và thảm thực vật, vật lý khí quyển, sol khí VIIRS/GOES-R, thám sát NUCAPS
+url: https://www.star.nesdis.noaa.gov/
+src: https://www.star.nesdis.noaa.gov/
+p: Sudhir Shrestha | Trưởng phân ban SMCD | https://www.star.nesdis.noaa.gov/
+p: Changyong Cao | Trưởng nhánh Sensor & Calibration | https://www.star.nesdis.noaa.gov/
+p: Ivan Csiszar | Trưởng nhánh Land & Vegetation; quyền trưởng nhánh Atmospheric Physics | https://www.star.nesdis.noaa.gov/
+p: Istvan Laszlo | TN sol khí | https://www.star.nesdis.noaa.gov/
+p: Ken Pryor | TN NUCAPS | https://www.star.nesdis.noaa.gov/
+p: Murty Divakarla | Đồng trưởng nhóm NUCAPS; NCV cao cấp | https://www.star.nesdis.noaa.gov/
+pp: NCV | Shobha Kondragunta; Hongqing Liu; Pubu Ciren; Antonia Reale; Algis Gambacorta; Nicholas R. Nalli; Xiangqian Wu; Tim Schmit; Jeff Key
+
+#unit Satellite Oceanography & Climatology Division (SOCD)
+kind: Phân ban
+parent: NOAA NESDIS STAR
+topics: địa hình đại dương, băng quyển, màu đại dương, hệ sinh thái biển và ven bờ, nhiệt độ mặt biển ACSPO/SST
+url: https://www.star.nesdis.noaa.gov/
+src: https://www.star.nesdis.noaa.gov/
+p: Eric Leuliette | Quyền trưởng phân ban SOCD | https://www.star.nesdis.noaa.gov/
+p: Deirdre Byrne | Quyền trưởng nhánh Ocean Topography & Cryosphere | https://www.star.nesdis.noaa.gov/
+p: Menghua Wang | Trưởng nhánh Marine Ecosystems & Coastal; trưởng nhóm màu đại dương | https://www.star.nesdis.noaa.gov/
+p: Ludovic Brucker | Quyền trưởng nhánh Ocean Sensors | https://www.star.nesdis.noaa.gov/
+p: Veronica Lance | TN JPSS SST | https://www.star.nesdis.noaa.gov/
+pp: NCV | Yury Kihai; Frank Johnson; Prasanjit Dash; Boris Petrenko; Xinjia Zhou
+x: Sinead L. Farrell | LK | https://www.star.nesdis.noaa.gov/
+
+@inst NOAA Physical Sciences Laboratory (PSL) & Chemical Sciences Laboratory (CSL)
+city: boulder
+type: institute
+url: https://psl.noaa.gov/
+research: Hai phòng thí nghiệm trọng điểm của NOAA tại Boulder: radar đo gió, radar mức tuyết, lidar viễn thám ozone và sol khí (TOPAZ, HRDL), dòng sông khí quyển và kiểm chứng dữ liệu vệ tinh.
+coverage: partial
+structure: Hai đơn vị nghiên cứu độc lập thuộc NOAA Research (OAR) đặt tại cơ sở David Skaggs Research Center, Boulder, Colorado.
+structureUrl: https://csl.noaa.gov/
+scope: Thu thập lãnh đạo và các nhà khoa học chủ chốt trong mảng quan sát viễn thám radar, lidar và vệ tinh.
+
+#unit Physical Sciences Laboratory (PSL) — Remote Sensing & Leadership
+kind: Phòng thí nghiệm
+parent: NOAA Research (OAR)
+topics: quan sát lớp biên, viễn thám vệ tinh, radar đo gió, dòng sông khí quyển, radar mức tuyết
+url: https://psl.noaa.gov/
+src: https://psl.noaa.gov/
+p: Roger Pulwarty | Quyền giám đốc; NCV cao cấp | https://psl.noaa.gov/
+p: Gary Wick | Phó giám đốc; trưởng nhóm quan sát lớp biên & vệ tinh | https://psl.noaa.gov/
+p: Darren Jackson | NCV viễn thám vệ tinh | https://psl.noaa.gov/
+
+#unit Chemical Sciences Laboratory (CSL) — Remote Sensing & Airborne Campaigns
+kind: Phòng thí nghiệm
+parent: NOAA Research (OAR)
+topics: lidar TOPAZ ozone & sol khí, hóa học khí quyển, chiến dịch bay AiRMAPS, kiểm chứng vệ tinh
+url: https://csl.noaa.gov/
+src: https://csl.noaa.gov/
+p: David Fahey | GD | https://csl.noaa.gov/
+p: Steve Brown | Quyền phó giám đốc | https://csl.noaa.gov/
+pp: NCV | Brian Carroll; Carsten Warneke; Sunil Baidar
+
+@inst NOAA National Centers for Environmental Information (NCEI)
+city: asheville
+type: institute
+url: https://www.ncei.noaa.gov/
+research: Trung tâm lưu trữ và xây dựng bản ghi dữ liệu khí hậu vệ tinh (Climate Data Records) và thông tin môi trường quốc gia của Hoa Kỳ, phối hợp cùng NESDIS và STAR.
+coverage: partial
+structure: Thuộc NOAA NESDIS, trụ sở chính tại Asheville, Bắc Carolina.
+structureUrl: https://www.ncei.noaa.gov/
+scope: Thu thập lãnh đạo trung tâm và các chuyên gia dẫn dắt chương trình khoa học dữ liệu vệ tinh/viễn thám.
+
+#unit NCEI Leadership & Satellite Climate Science
+kind: Trung tâm dữ liệu & nghiên cứu
+parent: NOAA NESDIS
+topics: bản ghi dữ liệu khí hậu vệ tinh, viễn thám hàng không, khí hậu thủy văn vùng cực
+url: https://www.ncei.noaa.gov/
+src: https://www.ncei.noaa.gov/
+p: Derek Arndt | GD | https://www.ncei.noaa.gov/
+p: Joseph Pica | Phó giám đốc | https://www.ncei.noaa.gov/
+p: Jeff Privette | Trưởng chương trình khoa học vệ tinh & dịch vụ khí hậu | https://www.ncei.noaa.gov/
+p: Jessica Cherry | Giám đốc dịch vụ khí hậu vùng Alaska (viễn thám hàng không) | https://www.ncei.noaa.gov/
+
+@inst USGS Earth Resources Observation and Science (EROS) Center
+city: sioux_falls
+type: institute
+url: https://www.usgs.gov/centers/eros
+research: Trung tâm quốc gia quản lý kho lưu trữ Landsat hơn 50 năm, trung tâm hiệu chuẩn ECCOE, giám sát biến đổi sử dụng đất LCMAP, cơ sở dữ liệu độ che phủ đất quốc gia NLCD/Annual NLCD, cháy rừng LANDFIRE và vật hậu học viễn thám.
+coverage: partial
+structure: Trực thuộc National Geospatial Directorate (USGS), gồm nhánh Integrated Science and Applications, ECCOE và bộ phận vận hành vệ tinh.
+structureUrl: https://www.usgs.gov/centers/eros
+scope: Thu thập lãnh đạo trung tâm, các nhà khoa học LCMAP, NLCD, cháy rừng, hiệu chuẩn ECCOE và vật hậu học đã xác minh trên usgs.gov.
+
+#unit Center Leadership & ECCOE Calibration
+kind: Ban lãnh đạo & trung tâm hiệu chuẩn
+parent: USGS National Geospatial Directorate
+topics: kho lưu trữ Landsat, hiệu chuẩn/kiểm chứng vệ tinh ECCOE, kỹ thuật vệ tinh, quản trị dữ liệu
+url: https://www.usgs.gov/centers/eros
+src: https://www.usgs.gov/centers/eros
+p: Pete Doucette | GD | https://www.usgs.gov/centers/eros
+p: Tom Sohre | Quyền giám đốc trung tâm | https://www.usgs.gov/centers/eros
+p: David Brostuen | Giám đốc National Geospatial Directorate | https://www.usgs.gov/centers/eros
+p: Cody Anderson | Quản lý dự án ECCOE | https://www.usgs.gov/centers/eros
+p: Jeffrey Clauson | Phụ trách chất lượng dữ liệu ECCOE | https://www.usgs.gov/centers/eros
+p: Joe Blahovec | Kỹ sư vệ tinh giám sát | https://www.usgs.gov/centers/eros
+p: Thomas Loveland | EM | https://www.usgs.gov/centers/eros
+
+#unit Integrated Science & Applications (LCMAP, NLCD, Fire & Phenology)
+kind: Nhánh nghiên cứu ứng dụng
+parent: USGS EROS Center
+topics: LCMAP, Annual NLCD, cháy rừng LANDFIRE, đồng cỏ sau cháy, vật hậu học viễn thám
+url: https://www.usgs.gov/centers/eros
+src: https://www.usgs.gov/centers/eros
+p: Terry Sohl | TBP Integrated Science & Applications | https://www.usgs.gov/centers/eros
+pp: NCV | George Xian; Roger Auch; Christopher Barber; Heather Tollerud; Jon Dewitz; Jo Horton; Michael Budde; Michelle Buffalo Knuppe; Inga La Puma; Kurtis Nelson; Matthew Rigge; G.A. Meier
+p: Cole Krehbiel | Nhà khoa học dữ liệu LCMAP | https://www.usgs.gov/centers/eros
+p: Brenda Lundberg | Quản trị dữ liệu LANDFIRE | https://www.usgs.gov/centers/eros
+p: Jesslyn Brown | EM | https://www.usgs.gov/centers/eros
+xx: LK | Charley Martin; Tobin Smail
+
+@inst USGS Woods Hole Coastal and Marine Science Center (WHCMSC)
+city: woods_hole
+type: institute
+url: https://www.usgs.gov/centers/whcmsc
+research: Nghiên cứu xói lở bờ biển, mực nước biển dâng, tác động bão và hệ sinh thái đầm lầy bằng viễn thám hàng không, drone sUAS, lidar địa hình và lập bản đồ đáy biển.
+coverage: partial
+structure: Thuộc chương trình Coastal and Marine Hazards and Resources Program (CMHRP) của USGS, với các nhóm Aerial Imaging & Mapping và Seafloor Mapping.
+structureUrl: https://www.usgs.gov/centers/whcmsc
+scope: Thu thập lãnh đạo trung tâm và các thành viên đã xác minh trong nhóm lập ảnh hàng không, lidar ven biển và bản đồ đáy biển.
+
+#unit Leadership, Aerial Imaging & Seafloor Mapping
+kind: Nhóm nghiên cứu & bản đồ
+parent: USGS CMHRP
+topics: lidar ven biển, sUAS/drone quang ảnh, lập bản đồ đáy biển, biến động đường bờ
+url: https://www.usgs.gov/centers/whcmsc
+src: https://www.usgs.gov/centers/whcmsc
+p: Brita J. Jessen | GD | https://www.usgs.gov/centers/whcmsc
+p: Jane F. Denny | Phó giám đốc trung tâm | https://www.usgs.gov/centers/whcmsc
+p: Joanne Sedlock | Cán bộ hành chính | https://www.usgs.gov/centers/whcmsc
+pp: NCV | Seth Ackerman; Sandy Brosnahan; Jen Cramer; Jin-Si Over; Xandra Evans; Alex Nichols; Pat Berube
+
+@inst USGS Western Geographic Science Center (WGSC)
+city: mountain_view
+type: institute
+url: https://www.usgs.gov/centers/western-geographic-science-center
+research: Viễn thám đa phổ/siêu phổ giám sát đất nông nghiệp toàn cầu (GFSAD), biến động sử dụng đất và khí hậu, sinh thái cảnh quan, đất ngập nước ven biển và phục hồi lưu vực.
+coverage: partial
+structure: Trung tâm nghiên cứu địa lý miền Tây của USGS (trụ sở tại Moffett Field / khu nghiên cứu NASA Ames).
+structureUrl: https://www.usgs.gov/centers/western-geographic-science-center
+scope: Thu thập lãnh đạo và các nhà nghiên cứu viễn thám trọng điểm đã xác minh trên usgs.gov.
+
+#unit Leadership & Remote Sensing Scientists
+kind: Trung tâm nghiên cứu
+parent: U.S. Geological Survey
+topics: siêu phổ, bản đồ nông nghiệp toàn cầu GFSAD, biến động sử dụng đất, đất ngập nước, học máy viễn thám
+url: https://www.usgs.gov/centers/western-geographic-science-center
+src: https://www.usgs.gov/centers/western-geographic-science-center
+p: Christopher Soulard | Quyền giám đốc trung tâm | https://www.usgs.gov/centers/western-geographic-science-center
+p: Benjamin Sleeter | Trưởng nhóm Land Use & Climate Change | https://www.usgs.gov/centers/western-geographic-science-center
+p: Laura M. Norman | NCV vật lý giám sát | https://www.usgs.gov/centers/western-geographic-science-center
+pp: NCV | Prasad S. Thenkabail; Itiya Aneece; Kristin Byrd; Miguel Villarreal; Jason Kreitler
+
+@inst USGS Astrogeology Science Center
+city: flagstaff
+type: institute
+url: https://www.usgs.gov/centers/astrogeology-science-center
+research: Trung tâm quốc gia về bản đồ học và viễn thám hành tinh, đồng thời ứng dụng phương pháp quang trắc lập thể, mô hình số độ cao DTM, hồng ngoại nhiệt và lidar cho cả Trái Đất và các thiên thể.
+coverage: partial
+structure: Trụ sở tại Flagstaff Science Campus, Flagstaff, Arizona; lưu trữ Planetary Data System Cartography & Imaging Sciences Node.
+structureUrl: https://www.usgs.gov/centers/astrogeology-science-center
+scope: Danh sách tùy chọn bổ sung các nhà khoa học viễn thám, bản đồ học và hồng ngoại nhiệt đã xác minh tại USGS Astrogeology.
+
+#unit Planetary & Terrestrial Remote Sensing
+kind: Trung tâm khoa học
+parent: U.S. Geological Survey
+topics: viễn thám hồng ngoại nhiệt, quang trắc lập thể, DTM/DEM, radar, bản đồ học hành tinh
+url: https://www.usgs.gov/centers/astrogeology-science-center
+src: https://www.usgs.gov/centers/astrogeology-science-center
+p: Chris H. Okubo | Phó giám đốc trung tâm | https://www.usgs.gov/centers/astrogeology-science-center
+p: Richard Gregory Vaughan | Phụ trách viễn thám | https://www.usgs.gov/centers/astrogeology-science-center
+p: Jim Skinner | Nhà địa chất giám sát | https://www.usgs.gov/centers/astrogeology-science-center
+pp: NCV | Trent Hare; Michael Bland; Colin Dundas; Corey Fortezzo; Travis S.J. Gabriel; Tenielle Gaither; Amber Gullikson; Kenneth Edward Herkenhoff; Laszlo Kestész; Lillian Rose Ostrach; Lori Pigue; Mary Elise Rumpf; Timothy Neal Titus; Kaj Williams
+p: Randolph L. Kirk | EM | https://www.usgs.gov/centers/astrogeology-science-center
+
+@inst NSF NCAR / UCAR — Earth Observing Laboratory (EOL) & Atmospheric Chemistry (ACOM)
+city: boulder
+type: institute
+url: https://www.eol.ucar.edu/
+research: Hai phòng thí nghiệm hàng đầu của Trung tâm Nghiên cứu Khí quyển Quốc gia Hoa Kỳ (NSF NCAR): cơ sở viễn thám radar phân cực và lidar quang học hàng không/mặt đất (EOL/RSF) cùng hóa học khí quyển, truy xuất vệ tinh MOPITT/TROPOMI và đồng hóa dữ liệu (ACOM/ACRESP).
+coverage: partial
+structure: Gồm Earth Observing Laboratory (EOL) với Remote Sensing Facility (RSF) và Atmospheric Chemistry Observations & Modeling Laboratory (ACOM) với khối ACRESP.
+structureUrl: https://www.eol.ucar.edu/scientists-engineering-scientists
+scope: Thu thập các nhà khoa học viễn thám radar/lidar tại EOL/RSF và các nhà khoa học viễn thám vệ tinh thành phần khí quyển tại ACOM.
+
+#unit EOL — Remote Sensing Facility (RSF)
+kind: Cơ sở nghiên cứu viễn thám
+parent: NSF NCAR Earth Observing Laboratory
+topics: radar phân cực, lidar DIAL, cảm biến quang học hàng không, đối lưu sâu, vi vật lý mây và giáng thủy
+url: https://www.eol.ucar.edu/scientists-engineering-scientists
+src: https://www.eol.ucar.edu/scientists-engineering-scientists
+pp: NCV | Michael Dixon; Matt Hayman; John Hubbert; Brad Klotz; Wen-Chau Lee; Anna del Moral Mendez; Scott Spuler; Robert Stillwell; Jothiram Vivekanandan; Tammy Weckwerth
+xx: LK | Bryce Garby; Gwo-Jong Huang; Ting-Yu Cha
+
+#unit ACOM — Atmospheric Composition Remote Sensing & Prediction (ACRESP)
+kind: Phòng thí nghiệm
+parent: NSF NCAR ACOM
+topics: MOPITT, TROPOMI, OMI, đồng hóa dữ liệu hóa học khí quyển, mô hình CAM-chem/MOZART, cháy sinh khối
+url: https://www.acom.ucar.edu/staff
+src: https://www.acom.ucar.edu/staff ; https://www.acom.ucar.edu/acresp
+p: David Edwards | TN cao cấp | https://www.acom.ucar.edu/staff
+pp: NCV | Louisa Emmons; Gabriele Pfister; Benjamin Gaubert; Helen Worden
+
+@inst Woods Hole Oceanographic Institution (WHOI) — Satellite Oceanography & Remote Sensing
+city: woods_hole
+type: institute
+url: https://www.whoi.edu/
+research: Viện nghiên cứu hải dương học hàng đầu Hoa Kỳ: đo cao vệ tinh SWOT, độ mặn và thông lượng không khí-biển từ vệ tinh, viễn thám màu đại dương, cơ học băng biển Bắc Cực và động lực học thềm lục địa.
+coverage: partial
+structure: Các nghiên cứu viễn thám hải dương phân bố tại khoa Physical Oceanography (PO), Applied Ocean Physics & Engineering (AOPE) và khoa Biology.
+structureUrl: https://www.whoi.edu/
+scope: Thu thập các nhà khoa học cao cấp WHOI hoạt động trực tiếp trong lĩnh vực hải dương học vệ tinh, SWOT, SAR, băng biển và quang học đại dương.
+
+#unit Physical Oceanography, AOPE & Bio-Optics Remote Sensing
+kind: Nhóm liên khoa
+parent: Woods Hole Oceanographic Institution
+topics: altimetry SWOT, thông lượng không khí-biển, độ mặn bề mặt, màu đại dương, SAR băng biển Bắc Cực
+url: https://www.whoi.edu/
+src: https://www.whoi.edu/
+pp: NCV | J. Thomas Farrar; Lisan Yu; Carol Anne Clayson; Anthony Kirincich; John M. Toole; Sylvia Cole; Ted Maksym; Albert Plueddemann; Heidi M. Sosik; Dennis J. McGillicuddy Jr.; Glen G. Gawarkiewicz; Steven J. Lentz
+
+@inst Scripps Institution of Oceanography (UC San Diego) — Satellite Oceanography, Cryosphere & Geodesy
+city: la_jolla
+type: university
+url: https://scripps.ucsd.edu/
+research: Viện hải dương học và địa vật lý hàng đầu trực thuộc UC San Diego: đo cao radar/laser băng quyển (ICESat-2), đo giao thoa radar InSAR và trắc địa vệ tinh (IGPP/SOPAC), trọng lực và địa hình đáy biển, mạng lưới Argo và màu đại dương.
+coverage: partial
+structure: Tập trung tại Green Institute of Geophysics and Planetary Physics (IGPP), Scripps Polar Center, Climate/Atmospheric Science & Physical Oceanography (CASPO) và Integrative Oceanography Division.
+structureUrl: https://scripps.ucsd.edu/
+scope: Thu thập giảng viên và nhà nghiên cứu đã xác minh chuyên về viễn thám vệ tinh, InSAR, altimetry, băng quyển, trắc địa và hải dương học vệ tinh.
+
+#unit Satellite Geodesy, Cryosphere & InSAR (IGPP & Polar Center)
+kind: Viện & trung tâm nghiên cứu
+parent: Scripps Institution of Oceanography (UCSD)
+topics: ICESat-2, tảng băng Nam Cực & Greenland, InSAR, địa hình đáy biển, trắc địa GNSS/SOPAC, thủy văn mặt đất
+url: https://scripps.ucsd.edu/
+src: https://scripps.ucsd.edu/
+pp: GS | Helen Amanda Fricker; Adrian Borsa; Yuri Fialko; Fiamma Straneo
+p: Yehuda Bock | NCV cao cấp (SOPAC) | https://scripps.ucsd.edu/
+p: David T. Sandwell | EM | https://scripps.ucsd.edu/
+
+#unit Satellite Oceanography, Argo & Climate Sciences (CASPO & IOD)
+kind: Phân ban nghiên cứu
+parent: Scripps Institution of Oceanography (UCSD)
+topics: hải dương học vệ tinh, sol khí khí quyển, Argo, Nam Đại Dương, màu đại dương và thực vật phù du
+url: https://scripps.ucsd.edu/
+src: https://scripps.ucsd.edu/
+p: Matthew Mazloff | TBP CASPO | https://scripps.ucsd.edu/
+pp: GS | Sarah Gille; Amato Evan; Julien Bonnel; Dean Roemmich; Lynne Talley
+p: Morgan Levy | TrGS | https://scripps.ucsd.edu/
+pp: NCV | Janet Sprintall; B. Greg Mitchell
+p: Mati Kahru | EM | https://scripps.ucsd.edu/
+
+@inst U.S. Naval Research Laboratory (NRL) — Remote Sensing Division (Code 7200)
+city: washington_dc
+type: institute
+url: https://www.nrl.navy.mil/Our-Work/Area-Overview/Remote-Sensing
+research: Phân ban Viễn thám thuộc Hải quân Hoa Kỳ: cảm biến vô tuyến/hồng ngoại/quang học, vật lý viễn thám, viễn thám đại dương và ven bờ, quang phổ siêu phổ (ORASIS, hiệu chỉnh khí quyển), radar SAR và xử lý ảnh.
+coverage: partial
+structure: Thuộc Ocean and Atmospheric Science and Technology Directorate (Code 7000), gồm các nhánh Code 7210, 7220, 7230 và 7260.
+structureUrl: https://www.nrl.navy.mil/Our-Work/Area-Overview/Remote-Sensing
+scope: Thu thập các nhà khoa học đã xác minh trong các nhánh Remote Sensing Division (Code 7200) tại Washington, D.C.
+
+#unit Remote Sensing Division Branches (Code 7210, 7220, 7230, 7260)
+kind: Phân ban nghiên cứu liên bang
+parent: NRL Code 7000 Directorate
+topics: siêu phổ, hiệu chỉnh khí quyển, viễn thám ven bờ và đại dương, sóng mặt biển, hơi nước tầng bình lưu, SAR
+url: https://www.nrl.navy.mil/Our-Work/Area-Overview/Remote-Sensing
+src: https://www.nrl.navy.mil/Our-Work/Area-Overview/Remote-Sensing
+pp: NCV | Bo-Cai Gao; Paul A. Hwang; Gerald E. Nedoluha; Robert L. Lucke; William A. Snyder; Jeffrey H. Bowles; Charles M. Bachmann; Marcos J. Montes; Robert A. Fusina; Andrei Abelev
+
+@inst U.S. Naval Research Laboratory (NRL) — Marine Meteorology Division
+city: monterey
+type: institute
+url: https://www.nrl.navy.mil/Our-Work/Area-Overview/Marine-Meteorology
+research: Phân ban Khí tượng biển tại Monterey (Code 7500): viễn thám vệ tinh gần thời gian thực phục vụ dự báo bão nhiệt đới, bức xạ vi sóng thụ động, dải ngày/đêm VIIRS và mô hình ghép nối COAMPS-TC.
+coverage: partial
+structure: Phân ban trực thuộc NRL đặt tại Monterey, California.
+structureUrl: https://www.nrl.navy.mil/Our-Work/Area-Overview/Marine-Meteorology
+scope: Thu thập các nhà nghiên cứu khí tượng vệ tinh đã xác minh tại NRL Monterey.
+
+#unit Satellite Meteorology & Tropical Cyclone Remote Sensing
+kind: Phân ban nghiên cứu liên bang
+parent: U.S. Naval Research Laboratory
+topics: bão nhiệt đới, vi sóng thụ động, VIIRS Day/Night Band, ước lượng giáng thủy, đồng hóa dữ liệu COAMPS-TC
+url: https://www.nrl.navy.mil/Our-Work/Area-Overview/Marine-Meteorology
+src: https://www.nrl.navy.mil/Our-Work/Area-Overview/Marine-Meteorology
+pp: NCV | Jeff D. Hawkins; F. Joseph Turk; Jonathan R. Moskaitis
+x: Steven D. Miller | LK | https://www.nrl.navy.mil/Our-Work/Area-Overview/Marine-Meteorology
+
+@inst USDA Agricultural Research Service (ARS) — Hydrology and Remote Sensing Laboratory (HRSL)
+city: beltsville
+type: institute
+url: https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/hydrology-and-remote-sensing-laboratory/
+research: Phòng thí nghiệm trọng điểm quốc gia về viễn thám nông nghiệp và thủy văn: độ ẩm đất vệ tinh (SMAP), bốc thoát hơi nước (evapotranspiration/GRAPEX), giám sát hạn hán, mùa màng và ảnh nhiệt/vi sóng/đa phổ.
+coverage: full
+structure: Thuộc Beltsville Agricultural Research Center (BARC), Northeast Area, USDA-ARS.
+structureUrl: https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/hydrology-and-remote-sensing-laboratory/
+scope: Theo danh sách nhân sự chính thức trên trang USDA-ARS HRSL (gồm nhà khoa học, nhân sự hỗ trợ khoa học và cộng tác viên/nghiên cứu sinh sau tiến sĩ).
+
+#unit Research Scientists & Technical Staff
+kind: Phòng thí nghiệm liên bang
+parent: USDA-ARS Beltsville Agricultural Research Center
+topics: độ ẩm đất SMAP, bốc thoát hơi nước nhiệt hồng ngoại, giám sát nông nghiệp, thủy văn lưu vực
+url: https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/hydrology-and-remote-sensing-laboratory/
+src: https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/hydrology-and-remote-sensing-laboratory/
+pp: NCV | Martha Anderson; Michael Cosh; Octavia Crompton; Wade Crow; Feng Gao; Cathleen Hapeman; Simon Kraatz; William Kustas; Xuesong Zhang
+p: Lynn McKee | Nhà khoa học đất | https://www.ars.usda.gov/northeast-area/beltsville-md-barc/beltsville-agricultural-research-center/hydrology-and-remote-sensing-laboratory/
+pp: TL | Sanam Izadidehkordi; Andrew Russ; Zacharias Smith; William Alex White
+xx: LK | Alexia Bertholon; Ruby Dessiatoun; Maryam Foroughi; Audra Hinson; Wells Dean Hively; George Ogilvie-Russell; Yun Yang
+
+@inst U.S. Army ERDC — Cold Regions Research and Engineering Laboratory (CRREL)
+city: hanover
+type: institute
+url: https://www.erdc.usace.army.mil/Locations/Cold-Regions-Research-and-Engineering-Laboratory/
+research: Phòng thí nghiệm quốc gia về vùng lạnh của Công binh Lục quân Hoa Kỳ: Trung tâm chuyên môn RS/GIS, lidar 3D mặt đất và di động, hệ thống quét Pivox, radar giao thoa InSAR/SAR gắn trên UAS và phương tiện mặt đất cho tuyết, băng và tầng đất đóng băng vĩnh cửu.
+coverage: partial
+structure: Đặt tại Hanover, New Hampshire; bao gồm Remote Sensing / GIS Center of Expertise (RS/GIS CX) và các nhóm vật lý chữ ký/băng tuyết.
+structureUrl: https://www.erdc.usace.army.mil/Locations/Cold-Regions-Research-and-Engineering-Laboratory/
+scope: Thu thập lãnh đạo CRREL và các nhà khoa học/kỹ sư đã xác minh qua công bố chính thức về lidar, SAR/InSAR và viễn thám vùng lạnh.
+
+#unit Remote Sensing / GIS Center of Expertise & Cryosphere Sensing
+kind: Phòng thí nghiệm & trung tâm chuyên môn
+parent: U.S. Army Engineer Research and Development Center (ERDC)
+topics: lidar 3D mặt đất, InSAR/SAR trên UAS, băng vĩnh cửu, địa hình tuyết, quản lý dữ liệu không gian GRiD
+url: https://www.erdc.usace.army.mil/Locations/Cold-Regions-Research-and-Engineering-Laboratory/
+src: https://www.erdc.usace.army.mil/Locations/Cold-Regions-Research-and-Engineering-Laboratory/
+p: David Finnegan | Quyền giám đốc CRREL | https://www.erdc.usace.army.mil/Locations/Cold-Regions-Research-and-Engineering-Laboratory/
+p: Adam LeWinter | TN lidar | https://www.erdc.usace.army.mil/Locations/Cold-Regions-Research-and-Engineering-Laboratory/
+pp: NCV | Eli Deeb; Cameron Wagner; Wyatt Reis; Tate Meehan; Siobhan Ciafone; Zachary Hoppinen; Dominic Filiano; Chandler Engel; Aaron Kehl; Shad O'Neel; Levi Cass; Shaun Stanton

@@ -1,0 +1,2745 @@
+{
+ "cities": [
+  {
+   "id": "aguascalientes",
+   "city": "Aguascalientes",
+   "coordinates": [
+    -102.29,
+    21.88
+   ],
+   "institutions": [
+    {
+     "name": "CentroGeo — Subsede Aguascalientes",
+     "type": "institute",
+     "research": "Phân viện khu vực của CentroGeo tại Aguascalientes (Tecnopolo Pocitos II): học máy, thị giác máy tính, viễn thám bằng UAV đa phổ và giám sát môi trường rừng/đô thị.",
+     "url": "https://www.centrogeo.org.mx/personal-academico",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.centrogeo.org.mx/personal-academico",
+     "scopeNote": "Nhân sự học thuật phân viện Aguascalientes theo hồ sơ công khai CentroGeo.",
+     "units": [
+      {
+       "name": "Phân viện Aguascalientes",
+       "kind": "Phân viện nghiên cứu",
+       "parent": "CentroGeo (SECIHTI)",
+       "topics": "Viễn thám môi trường, UAV đa phổ, trí tuệ nhân tạo và phát triển vùng.",
+       "url": "https://www.centrogeo.org.mx/personal-academico",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniela Alejandra Moctezuma Ochoa",
+          "role": "Điều phối học thuật phân viện Aguascalientes; Nghiên cứu viên",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Ma. Loecelia Guadalupe Ruvalcaba Sánchez",
+          "role": "Nghiên cứu viên (SNI II)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "León Felipe Dozal García",
+          "role": "Nghiên cứu viên (học máy, thị giác máy tính và viễn thám)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.centrogeo.org.mx/personal-academico"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "INEGI (Instituto Nacional de Estadística y Geografía)",
+     "type": "agency",
+     "research": "Cơ quan thống kê và địa lý quốc gia Mexico dẫn đầu hạ tầng Quan sát Trái Đất cấp nhà nước: vận hành Khối dữ liệu Địa không gian Mexico (CDGM) với hơn 118.000 ảnh Landsat từ 1984, sản phẩm Geomediana Landsat hàng năm, chuỗi NDVI và phân loại mặt nước ICASE.",
+     "url": "https://www.inegi.org.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.inegi.org.mx",
+     "scopeNote": "Lãnh đạo cấp cao và thủ trưởng Unidad de Geografía y Medio Ambiente (UGMA) phụ trách dữ liệu địa lý và khối dữ liệu vệ tinh CDGM.",
+     "units": [
+      {
+       "name": "Lãnh đạo & Unidad de Geografía y Medio Ambiente (UGMA)",
+       "kind": "Cơ quan quốc gia",
+       "parent": "INEGI",
+       "topics": "Khối dữ liệu Địa không gian Mexico (CDGM), Geomediana Landsat, NDVI, bản đồ địa hình và tài nguyên thiên nhiên quốc gia.",
+       "url": "https://www.inegi.org.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Graciela Márquez Colín",
+          "role": "Chủ tịch INEGI",
+          "url": "https://www.inegi.org.mx"
+         },
+         {
+          "name": "Paloma Merodio Gómez",
+          "role": "Phó Chủ tịch Hội đồng Quản trị (phụ trách địa lý & môi trường)",
+          "url": "https://www.inegi.org.mx"
+         },
+         {
+          "name": "Luis Gerardo Esparza Ríos",
+          "role": "Thủ trưởng Unidad de Geografía y Medio Ambiente (UGMA)",
+          "url": "https://www.inegi.org.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inegi.org.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cdmx",
+   "city": "Ciudad de México",
+   "coordinates": [
+    -99.13,
+    19.43
+   ],
+   "institutions": [
+    {
+     "name": "UNAM — LANOT (Laboratorio Nacional de Observación de la Tierra) & Instituto de Geografía (IGg)",
+     "type": "institute",
+     "research": "Phòng thí nghiệm Quốc gia về Quan sát Trái Đất (LANOT) trực thuộc Viện Địa lý (IGg), UNAM: thu nhận, lưu trữ, xử lý và phân phối ảnh vệ tinh thời gian thực phục vụ nghiên cứu khí quyển, đại dương, cháy rừng, bão, tro núi lửa và phòng chống thiên tai; kèm Phòng thí nghiệm Phân tích Địa không gian (LAGE) và trạm thu ERISA (lưu trữ từ 1991).",
+     "url": "https://www.lanot.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.geografia.unam.mx",
+     "scopeNote": "Tổng hợp từ danh mục nhân sự chính thức của LANOT, phòng thí nghiệm LAGE và bộ phận Geografía Física thuộc Instituto de Geografía (UNAM).",
+     "units": [
+      {
+       "name": "LANOT — Nghiên cứu viên và kỹ thuật viên học thuật",
+       "kind": "Phòng thí nghiệm quốc gia",
+       "parent": "UNAM — Instituto de Geografía (IGg)",
+       "topics": "Quan sát Trái Đất thời gian thực, viễn thám đại dương và khí quyển, cháy rừng, bão, tro núi lửa, xử lý ảnh vệ tinh.",
+       "url": "https://www.lanot.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Raúl Aguirre Gómez",
+          "role": "Nghiên cứu viên (viễn thám biển, hải dương học vệ tinh)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Stéphane André Pierre Couturier",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Víctor Orlando Magaña Rueda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Jean-Francois Yves Pierre Parrot Faure",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Ángel Emmanuel Zuñiga Tovar",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Gabriela Gómez Rodríguez",
+          "role": "Kỹ thuật viên học thuật (M. en C.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Victor Manuel Jiménez Escudero",
+          "role": "Kỹ thuật viên học thuật (M. en C.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Alejandro Aguilar Sierra",
+          "role": "Kỹ thuật viên học thuật (M. en C.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Uriel de Jesús Mendoza Castillo",
+          "role": "Kỹ thuật viên học thuật (M. en C.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Lilia de Lourdes Manzo Delgado",
+          "role": "Kỹ thuật viên học thuật (Tiến sĩ, giám sát cháy rừng và sinh quyển)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Olivia Salmerón García",
+          "role": "Kỹ thuật viên học thuật (Tiến sĩ)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "José Antonio Quintero Pérez",
+          "role": "Kỹ thuật viên học thuật (M. en C.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Armando Peralta Higuera",
+          "role": "Kỹ thuật viên học thuật (Biól.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Francisco Javier Osorno Covarrubias",
+          "role": "Kỹ thuật viên học thuật (M. en C.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Miguel Ángel Ramírez Beltrán",
+          "role": "Kỹ thuật viên học thuật (Geóg.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Guadalupe Tapia Varela",
+          "role": "Kỹ thuật viên học thuật (Lic.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Paula Karina Díaz Hernández",
+          "role": "Kỹ thuật viên học thuật (Lic.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Lucía González Martínez",
+          "role": "Kỹ thuật viên học thuật (Lic.)",
+          "url": "https://www.lanot.unam.mx"
+         },
+         {
+          "name": "Irma Angélica Morelos Rodríguez",
+          "role": "Cán bộ quản lý và hỗ trợ LANOT",
+          "url": "https://www.lanot.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lanot.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "IGg — Laboratorio de Análisis GeoEspacial (LAGE) & Geografía Física",
+       "kind": "Phòng thí nghiệm / Bộ phận",
+       "parent": "UNAM — Instituto de Geografía (IGg)",
+       "topics": "Hệ thống thông tin địa lý (GIS), viễn thám quang học và LiDAR, trạm thu vệ tinh ERISA, địa mạo, thiên tai và khí hậu.",
+       "url": "https://www.geografia.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ana Rosa Rosales Tapia",
+          "role": "Kỹ thuật viên học thuật LAGE",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "María Teresa Sánchez Salazar",
+          "role": "Giám đốc Viện Địa lý (IGg)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "Irasema Alcántara Ayala",
+          "role": "Nghiên cứu viên (phòng ngừa và quản lý rủi ro thiên tai)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "José Luis Palacio Prieto",
+          "role": "Nghiên cứu viên (Địa lý tự nhiên / địa mạo)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "María Teresa Ramírez Herrera",
+          "role": "Nghiên cứu viên (Địa lý tự nhiên)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "Lorenzo Vázquez Selem",
+          "role": "Nghiên cứu viên (Địa lý tự nhiên)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "Ernesto dos Santos Caetano Neto",
+          "role": "Nghiên cứu viên (khí hậu học / Địa lý tự nhiên)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "Gabriel Legorreta Paulín",
+          "role": "Nghiên cứu viên (Địa lý tự nhiên)",
+          "url": "https://www.geografia.unam.mx"
+         },
+         {
+          "name": "Silke Cram Heydrich",
+          "role": "Nghiên cứu viên (Địa lý tự nhiên)",
+          "url": "https://www.geografia.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geografia.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Instituto de Geofísica (IGEF)",
+     "type": "institute",
+     "research": "Nghiên cứu vật lý Trái Đất bằng công nghệ không gian và cảm biến từ xa: mạng trạm GNSS/TLALOCNet và InSAR theo dõi sụt lún/biến dạng vỏ Trái Đất (SGS), viễn thám tài nguyên thiên nhiên, bức xạ Mặt Trời và núi lửa học.",
+     "url": "https://www.geofisica.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.geofisica.unam.mx",
+     "scopeNote": "Theo danh mục công khai của Servicio de Geodesia Satelital (SGS), Sección de Radiación Solar, Departamento de Vulcanología và Departamento de Recursos Naturales.",
+     "units": [
+      {
+       "name": "Servicio de Geodesia Satelital (SGS) — InSAR & GNSS",
+       "kind": "Dịch vụ / Nhóm nghiên cứu",
+       "parent": "UNAM — Instituto de Geofísica (IGEF)",
+       "topics": "Trắc địa vệ tinh GPS/GNSS, InSAR, sụt lún Thành phố Mexico, biến dạng vỏ Trái Đất và núi lửa, mạng TLALOCNet.",
+       "url": "https://www.geofisica.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Enrique Cabral Cano",
+          "role": "Nghiên cứu viên; Trưởng Dịch vụ Trắc địa Vệ tinh (SGS), chuyên gia InSAR & GNSS",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Luis Salazar Tlaczani",
+          "role": "Kỹ thuật viên học thuật phụ trách hạ tầng trắc địa GNSS",
+          "url": "https://www.geofisica.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geofisica.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Sección de Radiación Solar & Recursos Naturales",
+       "kind": "Nhóm nghiên cứu / Bộ phận",
+       "parent": "UNAM — Instituto de Geofísica (IGEF)",
+       "topics": "Bức xạ Mặt Trời, đo quang học khí quyển, địa nhiệt, thủy địa chất và viễn thám tài nguyên thiên nhiên.",
+       "url": "https://www.geofisica.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Víctor Manuel Velasco Herrera",
+          "role": "Nghiên cứu viên; Trưởng ban Bức xạ Mặt Trời",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Giovanni Alberto Carabalí S.",
+          "role": "Nghiên cứu viên (Bức xạ Mặt Trời)",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "David Riveros Rosas",
+          "role": "Nghiên cứu viên (Bức xạ Mặt Trời)",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Mauro Germán Valdés Barrón",
+          "role": "Kỹ thuật viên học thuật; Trưởng Dịch vụ Đo bức xạ Mặt Trời",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Faustino Juárez S.",
+          "role": "Kỹ thuật viên học thuật (Bức xạ Mặt Trời)",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Rosa María Prol Ledesma",
+          "role": "Nghiên cứu viên; Trưởng bộ phận Tài nguyên Thiên nhiên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "María Aurora Armienta Hernández",
+          "role": "Nghiên cứu viên (Tài nguyên Thiên nhiên)",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "José Iván Morales Arredondo",
+          "role": "Nghiên cứu viên (Tài nguyên Thiên nhiên)",
+          "url": "https://www.geofisica.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geofisica.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Departamento de Vulcanología",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "UNAM — Instituto de Geofísica (IGEF)",
+       "topics": "Giám sát núi lửa hoạt động, khí núi lửa, biến dạng và hiểm họa địa chất liên quan đến quan sát Trái Đất.",
+       "url": "https://www.geofisica.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Calò",
+          "role": "Nghiên cứu viên; Trưởng bộ phận Núi lửa học",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Ma. Alejandra Arciniega Ceballos",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Robin Campion",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Hugo Delgado Granados",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Mario Díaz C.",
+          "role": "Kỹ thuật viên học thuật",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Juan Manuel Espíndola Castro",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Marie Noëlle Guilbaud",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Denis Legrand",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Carlos Linares López",
+          "role": "Kỹ thuật viên học thuật",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Ana Lillian Martin del Pozzo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Benedetto Schiavo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Claus Siebe Grabach",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         },
+         {
+          "name": "Sébastien Valade",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.geofisica.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geofisica.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Instituto de Ciencias de la Atmósfera y Cambio Climático (ICAyCC)",
+     "type": "institute",
+     "research": "Nghiên cứu thành phần khí quyển và biến đổi khí hậu bằng viễn thám khí quyển: quang phổ FTIR (trạm Ciudad Universitaria và đài Altzomoni), DOAS, LiDAR, aerosol khí quyển, tương tác aerosol–mây và hiệu chỉnh dữ liệu vệ tinh.",
+     "url": "https://www.atmosfera.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.atmosfera.unam.mx",
+     "scopeNote": "Theo danh sách thành viên công khai của Grupo de Espectroscopía y Percepción Remota (EPR), Grupo de Aerosoles Atmosféricos, Cambio Climático y Radiación Solar, và Interacción Micro y Mesoescala.",
+     "units": [
+      {
+       "name": "Grupo de Espectroscopía y Percepción Remota (EPR)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM — ICAyCC",
+       "topics": "Quang phổ FTIR/DOAS, LiDAR, khí nhà kính, khí vết, kiểm định dữ liệu vệ tinh khí quyển.",
+       "url": "https://www.atmosfera.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michel Grutter de la Mora",
+          "role": "Nghiên cứu viên chính (Investigador Titular); Trưởng nhóm EPR",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Andrea Burgos",
+          "role": "Nghiên cứu viên phó (Investigadora Asociada)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Alejandro Bezanilla",
+          "role": "Kỹ thuật viên học thuật",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Sandra Porras Reza",
+          "role": "Nghiên cứu sinh (Doctorado)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Cristian Jesús Borrego Macías",
+          "role": "Nghiên cứu sinh (Doctorado)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Luis A. Hernández Gutiérrez",
+          "role": "Học viên thạc sĩ (Maestría)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "E. Yael Hernández Pérez",
+          "role": "Học viên thạc sĩ (Maestría)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Mariajesús Bucio Villaseñor",
+          "role": "Học viên thạc sĩ (Maestría)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Jonathan Malagón Nabor",
+          "role": "Sinh viên (Licenciatura)",
+          "url": "https://www.atmosfera.unam.mx"
+         }
+        ],
+        "external": [
+         {
+          "name": "Adolfo Magaldi",
+          "role": "Thành viên cộng tác (ENES Juriquilla)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Andrea Juletsy Cadena Caicedo",
+          "role": "Thành viên cộng tác (Instituto de Ciencias Físicas, UNAM)",
+          "url": "https://www.atmosfera.unam.mx"
+         }
+        ],
+        "sources": [
+         "https://www.atmosfera.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Grupo de Aerosoles Atmosféricos & Interacción Aerosol–Nubes",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM — ICAyCC",
+       "topics": "Aerosol khí quyển, tính chất quang học của hạt lơ lửng, tương tác aerosol–mây, vật lý mây đối lưu và khí hậu.",
+       "url": "https://www.atmosfera.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oscar Augusto Peralta Rosales",
+          "role": "Nghiên cứu viên; Trưởng nhóm Aerosoles Atmosféricos",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Telma Gloria Castro Romero",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Ma. Amparo Martínez Arroyo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Rocío García Martínez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Ma. Isabel Saavedra Rosado",
+          "role": "Kỹ thuật viên / Nhà hóa học (Quím.)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "María de la Luz Espinosa Fuentes",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Luis Antonio Ladino Moreno",
+          "role": "Nghiên cứu viên; Trưởng nhóm Interacción Micro y Mesoescala",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Graciela Binimelis de Raga",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.atmosfera.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Cambio Climático y Radiación Solar",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UNAM — ICAyCC",
+       "topics": "Hệ thống khí hậu, bức xạ Mặt Trời, biến đổi khí hậu và đánh giá tính dễ bị tổn thương.",
+       "url": "https://www.atmosfera.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Gay García",
+          "role": "Nghiên cứu viên; Trưởng nhóm",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Cecilia Conde",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Xóchitl Cruz Núñez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Elda Luyando López",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Oscar C. Sánchez Meneses",
+          "role": "Nghiên cứu viên (M. en C.)",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Benjamín Martínez López",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         },
+         {
+          "name": "Carolina Ureta Sánchez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.atmosfera.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.atmosfera.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Instituto de Ciencias del Mar y Limnología (ICMyL)",
+     "type": "institute",
+     "research": "Hải dương học vệ tinh, viễn thám màu nước biển và vùng ven bờ, ảnh đa phổ/siêu phổ (Sentinel-2, MODIS), nhiệt độ bề mặt biển (SST), theo dõi tảo bẹ sargassum và mô hình hóa hoàn lưu vịnh Mexico.",
+     "url": "https://www.icmyl.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.icmyl.unam.mx",
+     "scopeNote": "Theo hồ sơ công khai của Laboratorio de Oceanografía Física y Cartografía Satelital.",
+     "units": [
+      {
+       "name": "Laboratorio de Oceanografía Física y Cartografía Satelital",
+       "kind": "Phòng thí nghiệm",
+       "parent": "UNAM — ICMyL",
+       "topics": "Viễn thám hệ sinh thái ven bờ, màu nước biển, SST, UAV/RPAS và động lực học biển.",
+       "url": "https://www.icmyl.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francisco Javier Flores de Santiago",
+          "role": "Nghiên cứu viên (viễn thám ven bờ, màu nước biển, ảnh đa phổ/siêu phổ và UAV)",
+          "url": "https://www.icmyl.unam.mx"
+         },
+         {
+          "name": "Luis Efraín Moreles Vázquez",
+          "role": "Nghiên cứu viên (mô hình hóa hải dương tích hợp dữ liệu vệ tinh)",
+          "url": "https://www.icmyl.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icmyl.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CentroGeo (Centro de Investigación en Ciencias de Información Geoespacial) — CDMX",
+     "type": "institute",
+     "research": "Trung tâm nghiên cứu công lập hàng đầu của Mexico về khoa học thông tin địa không gian: viễn thám đa phổ/siêu phổ, LiDAR, hợp nhất dữ liệu quang học–SAR, địa tin học, học máy và khoa học dữ liệu không gian.",
+     "url": "https://www.centrogeo.org.mx/personal-academico",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.centrogeo.org.mx/personal-academico",
+     "scopeNote": "Nhân sự học thuật và nghiên cứu viên trụ sở chính Thành phố Mexico (Tlalpan) theo danh mục chính thức và hạt nhân đào tạo sau đại học.",
+     "units": [
+      {
+       "name": "Trụ sở chính CDMX — Viễn thám, Địa tin học & Khoa học Dữ liệu Không gian",
+       "kind": "Trung tâm nghiên cứu quốc gia",
+       "parent": "CentroGeo (SECIHTI)",
+       "topics": "Viễn thám quang học, siêu phổ, SAR, LiDAR, mô hình hóa địa không gian và học máy.",
+       "url": "https://www.centrogeo.org.mx/personal-academico",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pablo López Ramírez",
+          "role": "Giám đốc chung (Director General) và Nghiên cứu viên",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "José Luis Silván Cárdenas",
+          "role": "Nghiên cứu viên chính C (viễn thám đa phổ, siêu phổ và LiDAR)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Alejandra Aurelia López Caloca",
+          "role": "Nghiên cứu viên (viễn thám quang học và SAR, chuỗi thời gian ảnh vệ tinh)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Alejandro Molina Villegas",
+          "role": "Nghiên cứu viên (Investigadores por México)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Carlos Javier Vilalta Perdomo",
+          "role": "Nghiên cứu viên (SNI III)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "María del Pilar Fuerte Celis",
+          "role": "Nghiên cứu viên (SNI I)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Néstor Miguel Cid García",
+          "role": "Nghiên cứu viên (SNI I)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Tania Aglaé Ramírez del Real",
+          "role": "Nghiên cứu viên (SNI I)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Camilo Alberto Caudillo Cos",
+          "role": "Nghiên cứu viên (SNI I)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "José Mauricio Galeana Pizaña",
+          "role": "Nghiên cứu viên (hệ sinh thái xã hội và phân tích địa không gian)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Amilcar Morales Gamas",
+          "role": "Giảng viên, nghiên cứu viên và chuyên gia công nghệ viễn thám/geoweb",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Alberto Porras Velázquez",
+          "role": "Giảng viên (thống kê không gian và geoweb)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Gabriela Quiroz Cázares",
+          "role": "Giảng viên (Especialidad en Geomática)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Cristian Silva Arias",
+          "role": "Chuyên viên kỹ thuật GIS và dữ liệu LiDAR",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.centrogeo.org.mx/personal-academico"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CONABIO (Comisión Nacional para el Conocimiento y Uso de la Biodiversidad)",
+     "type": "agency",
+     "research": "Cơ quan quốc gia về đa dạng sinh học Mexico vận hành hệ thống giám sát vệ tinh tự động MAD-Mex (Monitoring Activity Data for REDD+), bản đồ rừng ngập mặn quốc gia, giám sát rừng/đất ngập nước bằng cảm biến quang học và radar chủ động.",
+     "url": "https://www.conabio.gob.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.conabio.gob.mx",
+     "scopeNote": "Bao gồm nhân sự hiện tại thuộc Coordinación de Geomática & Coordinación de Sistemas, Monitoreo e Información Geoespacial, cùng các tác giả/đồng phát triển chủ chốt của hệ thống MAD-Mex.",
+     "units": [
+      {
+       "name": "Coordinación de Geomática & Monitoreo Geoespacial",
+       "kind": "Cơ quan nhà nước / Ban chuyên môn",
+       "parent": "CONABIO",
+       "topics": "Giám sát vệ tinh hệ sinh thái rừng và đất ngập nước, cảm biến chủ động (SAR), viễn thám hàng không, rừng ngập mặn.",
+       "url": "https://www.conabio.gob.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Humberto Troche Souza",
+          "role": "Điều phối Địa tin học (Coordinación de Geomática)",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "María Isabel Cruz López",
+          "role": "Điều phối Hệ thống, Giám sát và Thông tin Địa không gian",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "María Teresa Rodríguez Zúñiga",
+          "role": "Chuyên viên chính về Viễn thám (Especialista C)",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "Luis Humberto Valderrama Landeros",
+          "role": "Trưởng phòng Giám sát Hệ sinh thái Rừng",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "Berenice Vázquez Balderas",
+          "role": "Trưởng phòng Giám sát Hệ sinh thái Đất ngập nước",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "Edgar Villeda Chávez",
+          "role": "Trưởng phòng Viễn thám với Cảm biến Chủ động",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "José Alberto Alcántara Maya",
+          "role": "Trưởng phòng Viễn thám Hàng không",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "Samuel Velázquez Salazar",
+          "role": "Chuyên viên Giám sát Tác động Hệ sinh thái",
+          "url": "https://www.conabio.gob.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.conabio.gob.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Hệ thống MAD-Mex — Nhóm phát triển cốt lõi",
+       "kind": "Nhóm dự án quốc gia",
+       "parent": "CONABIO",
+       "topics": "Phân loại lớp phủ đất tự động toàn quốc (Landsat/Sentinel), REDD+, giám sát mất rừng.",
+       "url": "https://www.conabio.gob.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rainer Ressl",
+          "role": "Nguyên Giám đốc Địa tin học; lãnh đạo sáng kiến MAD-Mex và giám sát rừng ngập mặn",
+          "url": "https://www.conabio.gob.mx"
+         }
+        ],
+        "external": [
+         {
+          "name": "Steffen Gebhardt",
+          "role": "Tác giả chính và nhà thiết kế chính hệ thống MAD-Mex (cộng tác/lịch sử CONABIO)",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "Thilo Wehrmann",
+          "role": "Đồng thiết kế hệ thống MAD-Mex (cộng tác/lịch sử CONABIO–CONANP)",
+          "url": "https://www.conabio.gob.mx"
+         },
+         {
+          "name": "Michael Schmidt",
+          "role": "Chuyên gia phương pháp luận địa không gian MAD-Mex",
+          "url": "https://www.conabio.gob.mx"
+         }
+        ],
+        "sources": [
+         "https://www.conabio.gob.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "IPN — CIIEMAD, CIC (PIIG Lab) & ESIA Ticomán",
+     "type": "university",
+     "research": "Viện Bách khoa Quốc gia Mexico (IPN) triển khai viễn thám và địa tin học qua 3 đơn vị chính: Phòng thí nghiệm Địa tin học tại CIIEMAD (ảnh vệ tinh GOES/SPOT theo dõi khí tượng và môi trường), PIIG Lab tại CIC (xử lý thông minh ảnh địa không gian), và ESIA Ticomán (đo đạc, quang trắc, khí tượng và tai biến địa chất).",
+     "url": "https://www.ipn.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ipn.mx",
+     "scopeNote": "Theo thông tin chính thức của CIIEMAD, PIIG Lab (CIC) và ESIA Ticomán.",
+     "units": [
+      {
+       "name": "CIIEMAD — Laboratorio de Geomática",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "IPN — CIIEMAD",
+       "topics": "Giám sát môi trường và khí tượng bằng ảnh GOES-16/SPOT, chất lượng không khí, cháy rừng và quản lý lãnh thổ.",
+       "url": "https://www.ciiemad.ipn.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ángel Refugio Terán Cuevas",
+          "role": "Nghiên cứu viên (giám sát môi trường và khí tượng bằng viễn thám)",
+          "url": "https://www.ciiemad.ipn.mx"
+         },
+         {
+          "name": "María Eugenia Gutiérrez Castillo",
+          "role": "Giáo sư, nghiên cứu viên (giảng dạy Percepción Remota)",
+          "url": "https://www.ciiemad.ipn.mx"
+         },
+         {
+          "name": "Georgina Vera Ávila",
+          "role": "Nghiên cứu viên (viễn thám phục vụ quản lý môi trường)",
+          "url": "https://www.ciiemad.ipn.mx"
+         },
+         {
+          "name": "Aurelio Amado Bernal Campos",
+          "role": "Nghiên cứu viên; nguyên phụ trách Phòng thí nghiệm Địa tin học",
+          "url": "https://www.ciiemad.ipn.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ciiemad.ipn.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CIC — PIIG Lab (Procesamiento Inteligente de Información Geoespacial)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "IPN — CIC",
+       "topics": "Xử lý thông minh ảnh vệ tinh, bản thể học địa lý, thị giác máy tính, mạng lưới viễn thám SELPER.",
+       "url": "https://www.piiglab.org",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Giovanni Guzmán Lugo",
+          "role": "Nghiên cứu viên; Trưởng phòng thí nghiệm PIIG Lab",
+          "url": "https://www.piiglab.org"
+         },
+         {
+          "name": "Miguel Jesús Torres Ruiz",
+          "role": "Nghiên cứu viên (xử lý và khái quát hóa ảnh địa không gian)",
+          "url": "https://www.piiglab.org"
+         },
+         {
+          "name": "Rolando Quintero Téllez",
+          "role": "Nghiên cứu viên (hệ thống truy hồi dữ liệu không gian, SELPER)",
+          "url": "https://www.piiglab.org"
+         },
+         {
+          "name": "Marco Antonio Moreno Ibarra",
+          "role": "Nghiên cứu viên (PIIG Lab)",
+          "url": "https://www.piiglab.org"
+         },
+         {
+          "name": "Juan Humberto Sossa Azuela",
+          "role": "Nghiên cứu viên danh dự SNII; Trưởng phòng Robot & nhận dạng mẫu (ảnh vệ tinh)",
+          "url": "https://www.cic.ipn.mx"
+         }
+        ],
+        "external": [
+         {
+          "name": "Juan Luis Díaz de León Santiago",
+          "role": "Thành viên cộng tác PIIG Lab",
+          "url": "https://www.piiglab.org"
+         }
+        ],
+        "sources": [
+         "https://www.piiglab.org"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "ESIA Unidad Ticomán — Topografía, Fotogrametría & Geociencias",
+       "kind": "Khoa / Trường thành viên",
+       "parent": "IPN — ESIA Ticomán",
+       "topics": "Trắc địa, quang trắc, viễn thám, khí tượng và công nghệ không gian.",
+       "url": "https://www.esiatic.ipn.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Antonio Acevedo Mosqueda",
+          "role": "Nghiên cứu viên (viễn thông, ăng-ten và hỗ trợ công nghệ không gian)",
+          "url": "https://www.esiatic.ipn.mx"
+         },
+         {
+          "name": "José Oziel Guzmán Hernández",
+          "role": "Giảng viên, cán bộ liên kết về khoa học Trái Đất, trắc địa và viễn thám",
+          "url": "https://www.esiatic.ipn.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esiatic.ipn.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UAM (Universidad Autónoma Metropolitana)",
+     "type": "university",
+     "research": "Nghiên cứu địa tin học ứng dụng cho tài nguyên nước và môi trường (UAM Iztapalapa), xử lý ảnh vệ tinh trên Google Earth Engine, radar, theo dõi thảm cỏ biển/sargassum và trích xuất thảm xanh đô thị bằng viễn thám (UAM Cuajimalpa).",
+     "url": "https://www.uam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uam.mx",
+     "scopeNote": "Theo hồ sơ công khai cơ sở Iztapalapa và Cuajimalpa của UAM.",
+     "units": [
+      {
+       "name": "Geomática Aplicada & Percepción Remota (Iztapalapa & Cuajimalpa)",
+       "kind": "Phòng thí nghiệm / Nhóm nghiên cứu",
+       "parent": "UAM",
+       "topics": "Viễn thám radar và quang học, Google Earth Engine, tài nguyên nước, thực vật đô thị và vùng ven bờ.",
+       "url": "https://www.uam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Felipe Omar Tapia Silva",
+          "role": "Nghiên cứu viên; Điều phối Phòng thí nghiệm Địa tin học Tài nguyên Thiên nhiên (UAM-I)",
+          "url": "https://www.uam.mx"
+         },
+         {
+          "name": "David Alejandro González Rivas",
+          "role": "Nghiên cứu viên (Google Earth Engine, tương tác biển–lục địa, UAM-I)",
+          "url": "https://www.uam.mx"
+         },
+         {
+          "name": "Rocío Abascal-Mena",
+          "role": "Nghiên cứu viên (GIS, viễn thám và trích xuất thực vật đô thị, UAM-C)",
+          "url": "https://www.uam.mx"
+         },
+         {
+          "name": "Víctor Hugo Aquino Illescas",
+          "role": "Nghiên cứu viên (địa tin học và biến động sử dụng đất đô thị, UAM-I)",
+          "url": "https://www.uam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -3,
+    -2
+   ]
+  },
+  {
+   "id": "chetumal",
+   "city": "Chetumal",
+   "coordinates": [
+    -88.3,
+    18.5
+   ],
+   "institutions": [
+    {
+     "name": "ECOSUR (El Colegio de la Frontera Sur) — Unidad Chetumal",
+     "type": "institute",
+     "research": "Nhóm nghiên cứu Analítica Espacial y Ciencia de Datos tại Chetumal (Departamento de Observación y Estudio de la Tierra, la Atmósfera y el Océano): học sâu giám sát tảo bẹ sargassum, viễn thám màu nước biển và hệ sinh thái ven bờ vịnh Caribbean.",
+     "url": "https://www.ecosur.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ecosur.mx",
+     "scopeNote": "Các nhà nghiên cứu thuộc nhóm Analítica Espacial y Ciencia de Datos cơ sở Chetumal.",
+     "units": [
+      {
+       "name": "Analítica Espacial y Ciencia de Datos — Unidad Chetumal",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ECOSUR",
+       "topics": "Trí tuệ nhân tạo và học sâu trong viễn thám, màu nước biển, giám sát sargassum, đất ngập nước và rừng nhiệt đới.",
+       "url": "https://www.ecosur.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Javier Arellano Verdejo",
+          "role": "Nghiên cứu viên chính (học sâu, thị giác máy tính và viễn thám sargassum)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Erika Betzabeth Palafox Juárez",
+          "role": "Nghiên cứu viên (viễn thám, GIS và sinh thái cảnh quan ven bờ)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Mariana Elvira Callejas Jiménez",
+          "role": "Kỹ thuật viên/Nghiên cứu viên (viễn thám màu nước biển)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "María Angélica Navarro Martínez",
+          "role": "Nghiên cứu viên (sinh thái rừng nhiệt đới)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Mayra Vázquez Luna",
+          "role": "Nghiên cứu viên (khoa học nông nghiệp)",
+          "url": "https://www.ecosur.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ecosur.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "ensenada",
+   "city": "Ensenada",
+   "coordinates": [
+    -116.6,
+    31.87
+   ],
+   "institutions": [
+    {
+     "name": "CICESE (Centro de Investigación Científica y de Educación Superior de Ensenada)",
+     "type": "institute",
+     "research": "Trung tâm nghiên cứu khoa học biển, khoa học Trái Đất và điện tử hàng đầu của Mexico tại Ensenada: viễn thám SAR cho sóng/gió đại dương và sạt lở MT-InSAR, màu nước biển (SeaWiFS/MODIS), phát triển nanosatellite (Painani-I), phòng thí nghiệm Percepción Remota y SIG.",
+     "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cicese.edu.mx/cicese2/sitio/directorio",
+     "scopeNote": "Bao gồm các nhà nghiên cứu từ phòng thí nghiệm Viễn thám & GIS, Khoa học Trái Đất, Điện tử/CNTT, Oceanografía Física và Oceanografía Biológica.",
+     "units": [
+      {
+       "name": "Viễn thám, GIS, InSAR/SAR & Phát triển vệ tinh",
+       "kind": "Phòng thí nghiệm / Nhóm nghiên cứu",
+       "parent": "CICESE",
+       "topics": "Viễn thám quang học và radar (MT-InSAR), nanosatellite quan sát Trái Đất, thị giác máy tính và sạt lở đất.",
+       "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alejandro Hinojosa Corona",
+          "role": "Nghiên cứu viên; Phụ trách Phòng thí nghiệm Viễn thám và GIS",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Octavio Meillón Menchaca",
+          "role": "Thành viên Phòng thí nghiệm Viễn thám và GIS",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Salvador Villarreal Reyes",
+          "role": "Nghiên cứu viên (Điện tử và Viễn thông; trưởng dự án nanosatellite Painani-I)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Gustavo Olague Caballero",
+          "role": "Nghiên cứu viên; Trưởng nhóm Evovisión (nhận dạng mẫu và viễn thám)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Olga Sarychikhina",
+          "role": "Nghiên cứu viên (MT-InSAR theo dõi biến dạng bề mặt và trượt lở)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Luis Alberto Delgado Argote",
+          "role": "Nghiên cứu viên (Khoa học Trái Đất; MT-InSAR)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Carlos Eduardo Reinoza Gómez",
+          "role": "Nghiên cứu viên (Địa chấn học; quan sát không gian quang học và SAR)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Departamento de Oceanografía Física",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "CICESE — División de Oceanología",
+       "topics": "Hải dương học vệ tinh, ảnh SAR đo gió và sóng biển, đo cao vệ tinh, hoàn lưu vịnh Mexico (CIGoM) và tương tác biển–khí quyển.",
+       "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francisco Javier Ocampo Torres",
+          "role": "Nghiên cứu viên chính (ảnh SAR đo gió, sóng biển và bão)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Alejandro Francisco Parés Sierra",
+          "role": "Nghiên cứu viên chính / Danh dự SNII",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "María Tereza Cavazos Pérez",
+          "role": "Nghiên cứu viên chính / Danh dự SNII (biến đổi khí hậu)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Julio Sheinbaum Pardo",
+          "role": "Nghiên cứu viên chính (CIGoM, hoàn lưu vịnh Mexico)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Paula Pérez Brunius",
+          "role": "Nghiên cứu viên chính (CIGoM, hoàn lưu biển sâu)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Enric Pallàs Sanz",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Miguel José Costa de Almeida Tenreiro",
+          "role": "Nghiên cứu viên chính A",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Karina Ramos Musalem",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Oscar Uriel Velasco Fuentes",
+          "role": "Nghiên cứu viên chính",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Luis Zavala Sansón",
+          "role": "Nghiên cứu viên chính",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Vanesa Magar Brunner",
+          "role": "Nghiên cứu viên chính",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Paulina Cetina Heredia",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Sheila Natalí Estrada Allis",
+          "role": "Nghiên cứu viên (mô hình hóa gắn kết viễn thám sinh khối)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Marisol García Reyes",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Felipe Gómez Valdivia",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Juan Manuel López Mariscal",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Rafael Ramírez Mendoza",
+          "role": "Nghiên cứu viên; Điều phối chương trình sau đại học",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Departamento de Oceanografía Biológica",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "CICESE — División de Oceanología",
+       "topics": "Quang học biển, viễn thám màu nước biển (SeaWiFS/MODIS), nhiệt độ bề mặt biển và năng suất sơ cấp sinh vật phù du.",
+       "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Rubén Lara Lara",
+          "role": "Nghiên cứu viên chính (màu nước biển, năng suất sơ cấp)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Gilberto Gaxiola Castro",
+          "role": "Nghiên cứu viên (chuỗi thời gian vệ tinh SST và màu nước biển)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Helmut Maske Rubach",
+          "role": "Nghiên cứu viên chính (quang học biển và ảnh SeaWiFS)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Ernesto García Mendoza",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Bertha Eugenia Lavaniegos Espejo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Juan Carlos Herguera",
+          "role": "Nghiên cứu viên (CIGoM)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Sharon Z. Herzka",
+          "role": "Nghiên cứu viên (CIGoM)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         },
+         {
+          "name": "Saúl Alvarez Borrego",
+          "role": "Nghiên cứu viên (viễn thám màu nước biển vịnh California)",
+          "url": "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cicese.edu.mx/cicese2/sitio/directorio"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UABC (Universidad Autónoma de Baja California) — Instituto de Investigaciones Oceanológicas (IIO)",
+     "type": "university",
+     "research": "Hải dương học vệ tinh, quang học biển, viễn thám màu nước biển (chlorophyll-a), radar SAR đo gió/sóng và mạng quan trắc biển tích hợp truyền dữ liệu vệ tinh (phối hợp với Khoa Khoa học Biển, Ensenada).",
+     "url": "https://www.uabc.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uabc.mx",
+     "scopeNote": "Nhân sự IIO-UABC và cộng tác viên nghiên cứu viễn thám biển/hải dương học vệ tinh.",
+     "units": [
+      {
+       "name": "Hải dương học vệ tinh & Viễn thám ven bờ (IIO)",
+       "kind": "Viện nghiên cứu",
+       "parent": "UABC — Ensenada",
+       "topics": "Quang học biển, màu nước biển, radar SAR, phao quan trắc vệ tinh và quản lý dữ liệu hải dương.",
+       "url": "https://www.uabc.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abigail Uribe",
+          "role": "Nghiên cứu viên (mạng quan trắc và dữ liệu hải dương IODE)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Eduardo Cuevas",
+          "role": "Nghiên cứu viên (quan trắc và dự báo không gian biển)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Xavier Flores Vidal",
+          "role": "Nghiên cứu viên (hải dương học vật lý, thiết bị truyền dữ liệu vệ tinh DORIS)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Napoleón Gudiño",
+          "role": "Nghiên cứu viên (quan trắc đa nền tảng và GIS ven bờ)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Adriana Gisel González Silvera",
+          "role": "Nghiên cứu viên (Facultad de Ciencias Marinas; quang học biển và màu nước biển)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Guillermo M. Díaz Méndez",
+          "role": "Nghiên cứu viên (hải dương học vật lý và ảnh SAR)",
+          "url": "https://www.uabc.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uabc.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guadalajara",
+   "city": "Guadalajara",
+   "coordinates": [
+    -103.35,
+    20.66
+   ],
+   "institutions": [
+    {
+     "name": "CINVESTAV — Unidad Guadalajara",
+     "type": "institute",
+     "research": "Xử lý tín hiệu và ảnh tiên tiến cho quan sát Trái Đất: ảnh radar khẩu độ tổng hợp (SAR/TomoSAR), khử nhiễu, phân loại ảnh đa phổ/siêu phổ bằng tensor và học sâu phục vụ nông nghiệp và giám sát hàng hải.",
+     "url": "https://www.cinvestav.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cinvestav.mx",
+     "scopeNote": "Hồ sơ nhóm xử lý ảnh SAR và siêu phổ tại Phòng thí nghiệm Viễn thông, Cinvestav Guadalajara.",
+     "units": [
+      {
+       "name": "Laboratorio de Telecomunicaciones — Xử lý ảnh SAR & Siêu phổ",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "CINVESTAV — Unidad Guadalajara",
+       "topics": "Ảnh SAR/TomoSAR, phân đoạn ảnh siêu phổ, chuỗi thời gian đa phổ và hệ thống radar.",
+       "url": "https://www.cinvestav.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Deni Librado Torres Román",
+          "role": "Nghiên cứu viên chính (Cinvestav 3C; SAR, TomoSAR và viễn thám đa/siêu phổ)",
+          "url": "https://www.cinvestav.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cinvestav.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidad de Guadalajara (UdeG)",
+     "type": "university",
+     "research": "Giảng dạy và nghiên cứu về địa tin học, viễn thám vệ tinh, lập bản đồ chuyên đề và phân tích đa thời gian lớp phủ đất tại CUCSH, CUCBA và CUCEI (chương trình Ingeniería en Topografía Geomática).",
+     "url": "https://www.udg.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.udg.mx",
+     "scopeNote": "Theo thông tin công khai Cuerpo Académico UDG-CA-485 (CUCSH) và UDG-CA-23 (CUCBA).",
+     "units": [
+      {
+       "name": "CUCSH & CUCBA — Geotecnologías, Teledetección y Geomática",
+       "kind": "Nhóm nghiên cứu học thuật",
+       "parent": "Universidad de Guadalajara (UdeG)",
+       "topics": "Viễn thám, GIS, bản đồ chuyên đề, địa thực vật, sinh khí hậu và địa tin học tài nguyên thiên nhiên.",
+       "url": "https://www.udg.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Heriberto Cruz Solís",
+          "role": "Giáo sư, nghiên cứu viên (CUCSH; SIG, viễn thám và bản đồ chuyên đề)",
+          "url": "https://www.udg.mx"
+         },
+         {
+          "name": "Juan Pablo Corona Medina",
+          "role": "Giảng viên, nghiên cứu viên (CUCSH; viễn thám và địa tin học)",
+          "url": "https://www.udg.mx"
+         },
+         {
+          "name": "Margarita Anaya Corona",
+          "role": "Giáo sư, nghiên cứu viên (CUCSH; địa công nghệ và quy hoạch lãnh thổ)",
+          "url": "https://www.udg.mx"
+         },
+         {
+          "name": "José Antonio Amaro López",
+          "role": "Giảng viên (CUCSH; GIS và bản đồ học)",
+          "url": "https://www.udg.mx"
+         },
+         {
+          "name": "Raymundo Federico Villavicencio García",
+          "role": "Điều phối viên UDG-CA-23 (CUCBA; địa tin học và sinh thái tài nguyên)",
+          "url": "https://www.udg.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.udg.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "la-paz",
+   "city": "La Paz",
+   "coordinates": [
+    -110.31,
+    24.14
+   ],
+   "institutions": [
+    {
+     "name": "CIBNOR (Centro de Investigaciones Biológicas del Noroeste)",
+     "type": "institute",
+     "research": "Giám sát môi trường biển và vùng ven bờ Tây Bắc Mexico bằng viễn thám vệ tinh (Landsat 8, nhiệt độ bề mặt biển, chlorophyll-a, độ đục, độ mặn và mực nước biển) gắn với sinh thái nghề cá.",
+     "url": "https://www.cibnor.gob.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cibnor.gob.mx",
+     "scopeNote": "Theo hồ sơ nghiên cứu viên CIBNOR (trụ sở La Paz và đơn vị Tepic/Nayarit).",
+     "units": [
+      {
+       "name": "Percepción Remota Marina y Costera",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CIBNOR",
+       "topics": "Hải dương học sinh học, SST, chlorophyll-a, Landsat 8, sinh thái nghề cá.",
+       "url": "https://www.cibnor.gob.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Raúl Octavio Martínez Rincón",
+          "role": "Nghiên cứu viên chính A (Landsat 8, chất lượng nước ven bờ)",
+          "url": "https://www.cibnor.gob.mx"
+         },
+         {
+          "name": "Eugenio Alberto Aragón Noriega",
+          "role": "Nghiên cứu viên chính D (viễn thám ứng dụng trong sinh thái nghề cá)",
+          "url": "https://www.cibnor.gob.mx"
+         },
+         {
+          "name": "Eduardo González Rodríguez",
+          "role": "Nghiên cứu viên (viễn thám biển và hải dương học sinh học; đơn vị Tepic/Nayarit)",
+          "url": "https://www.cibnor.gob.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cibnor.gob.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "merida",
+   "city": "Mérida",
+   "coordinates": [
+    -89.62,
+    20.97
+   ],
+   "institutions": [
+    {
+     "name": "CentroGeo — Subsede Yucatán & Laboratorio Nacional de Geointeligencia (GeoInt)",
+     "type": "institute",
+     "research": "Phân viện CentroGeo tại Mérida (Công viên Khoa học Công nghệ Yucatán), nơi đặt Phòng thí nghiệm Quốc gia về Địa trí tuệ (GeoInt): xử lý ảnh 2D/3D, đám mây điểm LiDAR, AI và khoa học dữ liệu địa không gian.",
+     "url": "https://www.centrogeo.org.mx/personal-academico",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.centrogeo.org.mx/personal-academico",
+     "scopeNote": "Nhân sự học thuật phân viện Yucatán theo hồ sơ CentroGeo và GeoInt.",
+     "units": [
+      {
+       "name": "GeoInt — Phân viện Mérida",
+       "kind": "Phòng thí nghiệm quốc gia / Phân viện",
+       "parent": "CentroGeo (SECIHTI)",
+       "topics": "Địa trí tuệ tính toán, xử lý ảnh và đám mây điểm LiDAR 3D, học máy địa không gian.",
+       "url": "https://www.centrogeo.org.mx/personal-academico",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oscar Gerardo Sánchez Siordia",
+          "role": "Điều phối phân viện Yucatán; Giám đốc điều hành GeoInt",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Jesús Arturo Monroy Anieva",
+          "role": "Nghiên cứu viên (Investigador por México; LiDAR 3D và địa trí tuệ)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         },
+         {
+          "name": "Gandhi Samuel Hernández Chan",
+          "role": "Nghiên cứu viên (Investigador por México; khoa học dữ liệu địa không gian)",
+          "url": "https://www.centrogeo.org.mx/personal-academico"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.centrogeo.org.mx/personal-academico"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CINVESTAV — Unidad Mérida",
+     "type": "institute",
+     "research": "Khoa Tài nguyên Biển (Departamento de Recursos del Mar) nghiên cứu viễn thám ven biển, phát hiện và định lượng tảo sargassum bằng vệ tinh, biến động đường bờ, rừng ngập mặn, carbon xanh và động lực học biển bán đảo Yucatán.",
+     "url": "https://www.cinvestav.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cinvestav.mx",
+     "scopeNote": "Theo danh mục công khai Departamento de Recursos del Mar, Cinvestav Unidad Mérida.",
+     "units": [
+      {
+       "name": "Departamento de Recursos del Mar",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "CINVESTAV — Unidad Mérida",
+       "topics": "Viễn thám vệ tinh ven biển, phát hiện sargassum, rừng ngập mặn, carbon xanh và sinh thái rạn san hô.",
+       "url": "https://www.cinvestav.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jorge Iván Euán Ávila",
+          "role": "Nghiên cứu viên (viễn thám vệ tinh, phân tích địa không gian ven biển và sargassum)",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Jorge Alfredo Herrera Silveira",
+          "role": "Nghiên cứu viên (rừng ngập mặn, thảm cỏ biển và carbon xanh)",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Alejandro José Gerardo Souza Gómez",
+          "role": "Nghiên cứu viên (động lực học biển ven bờ)",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Jesús Ernesto Arias González",
+          "role": "Nghiên cứu viên (rạn san hô)",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Ma. Leopoldina Aguirre Macedo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Luz María Dalila Aldana Aranda",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Pedro Luis Ardisson Herrera",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Thierry Pierre Maurice Brulé",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Yolanda Freile Pelegrín",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "José Quinatzin García Maldonado",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Daniel Robledo Ramírez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Rossana del Pilar Rodríguez Canul",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "Daniel Torruco Gómez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "José Iván Velázquez Abunader",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         },
+         {
+          "name": "María Eugenia Vega Cendejas",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.cinvestav.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cinvestav.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mexicali",
+   "city": "Mexicali",
+   "coordinates": [
+    -115.45,
+    32.62
+   ],
+   "institutions": [
+    {
+     "name": "UABC (Universidad Autónoma de Baja California) — Laboratorio de Geomática (IIS)",
+     "type": "university",
+     "research": "Địa lý định lượng, GIS và viễn thám ứng dụng cho phân tích đô thị–khu vực, bền vững và mô hình hóa không gian tại biên giới phía Bắc Mexico.",
+     "url": "https://www.uabc.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uabc.mx",
+     "scopeNote": "Theo thông tin công khai Instituto de Investigaciones Sociales, Campus Mexicali.",
+     "units": [
+      {
+       "name": "Laboratorio de Geomática (IIS)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "UABC — Instituto de Investigaciones Sociales",
+       "topics": "Viễn thám, GIS, địa lý định lượng và phân tích đô thị–lãnh thổ.",
+       "url": "https://www.uabc.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Judith Ley García",
+          "role": "Nghiên cứu viên; Phụ trách Phòng thí nghiệm Địa tin học",
+          "url": "https://www.uabc.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uabc.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "monterrey",
+   "city": "Monterrey",
+   "coordinates": [
+    -100.31,
+    25.67
+   ],
+   "institutions": [
+    {
+     "name": "UANL (Universidad Autónoma de Nuevo León)",
+     "type": "university",
+     "research": "Nghiên cứu địa tin học, viễn thám và GIS tại Viện Kỹ thuật Xây dựng (quản lý rủi ro, tài nguyên nước và hạ tầng) và Khoa Khoa học Lâm nghiệp (cơ sở Linares: giám sát rừng, chuỗi ảnh MODIS/Sentinel-2 và thay đổi sử dụng đất).",
+     "url": "https://www.uanl.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uanl.mx",
+     "scopeNote": "Theo hồ sơ công khai Instituto de Ingeniería Civil (Departamento de Geomática) và Facultad de Ciencias Forestales.",
+     "units": [
+      {
+       "name": "Instituto de Ingeniería Civil — Departamento de Geomática",
+       "kind": "Bộ phận nghiên cứu",
+       "parent": "UANL — Facultad de Ingeniería Civil",
+       "topics": "Địa tin học, viễn thám, GIS ứng dụng trong rủi ro thiên tai, tài nguyên nước và hạ tầng.",
+       "url": "https://www.uanl.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fabiola Doracely Yépez Rincón",
+          "role": "Giáo sư, nghiên cứu viên; Trưởng bộ phận Địa tin học",
+          "url": "https://www.uanl.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uanl.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Facultad de Ciencias Forestales — Laboratorio de Geomática",
+       "kind": "Khoa / Phòng thí nghiệm",
+       "parent": "UANL",
+       "topics": "Viễn thám lâm nghiệp, chuỗi ảnh NDVI/MODIS/Sentinel-2, sinh thái cảnh quan và cháy rừng.",
+       "url": "https://www.uanl.mx",
+       "location": "Linares, Nuevo León",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eduardo Javier Treviño Garza",
+          "role": "Giáo sư chính; sáng lập Phòng thí nghiệm Địa tin học",
+          "url": "https://www.uanl.mx"
+         },
+         {
+          "name": "José Israel Yerena-Yamallel",
+          "role": "Giáo sư, nghiên cứu viên (cảm biến từ xa và giám sát môi trường)",
+          "url": "https://www.uanl.mx"
+         },
+         {
+          "name": "Fabien Charbonnier",
+          "role": "Nghiên cứu viên (kiểm định ảnh vệ tinh Sentinel-2 và chu trình sinh địa hóa)",
+          "url": "https://www.uanl.mx"
+         },
+         {
+          "name": "Oscar Alberto Aguirre Calderón",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.uanl.mx"
+         },
+         {
+          "name": "Javier Jiménez Pérez",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.uanl.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uanl.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "morelia",
+   "city": "Morelia",
+   "coordinates": [
+    -101.19,
+    19.7
+   ],
+   "institutions": [
+    {
+     "name": "UNAM — Centro de Investigaciones en Geografía Ambiental (CIGA)",
+     "type": "institute",
+     "research": "Trung tâm nghiên cứu hàng đầu của UNAM tại Morelia về địa lý môi trường, viễn thám thay đổi lớp phủ/sử dụng đất, sinh thái cảnh quan, GIS mã nguồn mở, chuỗi thời gian ảnh Sentinel-2/Landsat và thông tin không gian lãnh thổ (LAE, LIET).",
+     "url": "https://www.ciga.unam.mx",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ciga.unam.mx",
+     "scopeNote": "Theo danh mục nhân sự học thuật chính thức của CIGA (22 nghiên cứu viên, 1 Investigadora por México, 6 kỹ thuật viên học thuật) và Y. Gao (LAE).",
+     "units": [
+      {
+       "name": "Investigadores del CIGA",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "UNAM — Campus Morelia",
+       "topics": "Viễn thám, GIS, giám sát lớp phủ và sử dụng đất, chuỗi ảnh Landsat/Sentinel-2, địa lý môi trường và cảnh quan.",
+       "url": "https://www.ciga.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jean Francois Mas",
+          "role": "Nghiên cứu viên chính C (viễn thám lớp phủ đất, GIS mã nguồn mở)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Jonathan Vidal Solórzano Villegas",
+          "role": "Nghiên cứu viên phó C (viễn thám sinh thái và thông số sinh lý thực vật)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Y. Gao",
+          "role": "Nghiên cứu viên chính (Laboratorio de Análisis Espacial, chuỗi ảnh Sentinel-2/Landsat)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Isabel Ramírez",
+          "role": "Nghiên cứu viên chính (địa lý cảnh quan, viễn thám rừng)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Marta Astier",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Francisco Bautista",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Armonia Borrego",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Ana Burgos",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Claudio Garibay",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Adrián Ghilardi",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Karine Lefebvre",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Michael McCall",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Yadira Méndez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Brian Napoletano",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Jaime Paneque-Gálvez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Ángel Priego",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Cinthia Ruiz López",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "José Alberto Solis",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Jovanka Spiric",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Pedro Urquijo",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Alejandro Velázquez",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Antonio Vieyra",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Cecilia Villaseñor",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Esperanza Arnés Prieto",
+          "role": "Nghiên cứu viên (Investigadora por México / SECIHTI)",
+          "url": "https://www.ciga.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ciga.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Técnicos Académicos del CIGA",
+       "kind": "Hỗ trợ kỹ thuật / Phòng thí nghiệm",
+       "parent": "UNAM — CIGA",
+       "topics": "Địa tin học, viễn thám, quản lý dữ liệu không gian, LAE và LIET.",
+       "url": "https://www.ciga.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Manuel Bollo",
+          "role": "Kỹ thuật viên học thuật (Tiến sĩ)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Estela Carmona",
+          "role": "Kỹ thuật viên học thuật (M.C.)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Paz del Carmen Coba Pérez",
+          "role": "Kỹ thuật viên học thuật (M. en G.)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Gabriela Cuevas",
+          "role": "Kỹ thuật viên học thuật (M. en G.)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Raquel González",
+          "role": "Kỹ thuật viên học thuật (M.T.I.)",
+          "url": "https://www.ciga.unam.mx"
+         },
+         {
+          "name": "Alejandra Larrazábal",
+          "role": "Kỹ thuật viên học thuật (M.C.)",
+          "url": "https://www.ciga.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ciga.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "san-cristobal",
+   "city": "San Cristóbal de las Casas",
+   "coordinates": [
+    -92.64,
+    16.74
+   ],
+   "institutions": [
+    {
+     "name": "ECOSUR (El Colegio de la Frontera Sur) — Unidad San Cristóbal de las Casas",
+     "type": "institute",
+     "research": "Viện nghiên cứu vùng biên phía Nam Mexico: viễn thám rừng nhiệt đới, thay đổi sử dụng đất, sinh thái cảnh quan và vận hành Phòng thí nghiệm Phân tích Thông tin Địa lý và Thống kê (LAIGE).",
+     "url": "https://www.ecosur.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ecosur.mx",
+     "scopeNote": "Thành viên nhóm Analítica Espacial y Ciencia de Datos và LAIGE trực thuộc cơ sở San Cristóbal (kèm nhân sự kỹ thuật hỗ trợ).",
+     "units": [
+      {
+       "name": "Analítica Espacial & LAIGE — Unidad San Cristóbal",
+       "kind": "Nhóm nghiên cứu / Phòng thí nghiệm",
+       "parent": "ECOSUR",
+       "topics": "Viễn thám rừng nhiệt đới, thay đổi sử dụng đất, sinh thái cảnh quan, GIS.",
+       "url": "https://www.ecosur.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miguel Ángel Castillo Santiago",
+          "role": "Nghiên cứu viên; Phụ trách LAIGE cơ sở San Cristóbal (viễn thám rừng)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "María Consuelo Escobar Ocampo",
+          "role": "Nghiên cứu viên (sinh thái cảnh quan và rừng nhiệt đới)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Darío Alejandro Navarrete Gutiérrez",
+          "role": "Nghiên cứu viên (LAIGE / sinh thái cảnh quan và mô hình hóa không gian)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Emmanuel Valencia Barrera",
+          "role": "Kỹ thuật viên hỗ trợ xử lý ảnh vệ tinh và GIS (LAIGE)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Delfino Méndez Ton",
+          "role": "Kỹ thuật viên hỗ trợ xử lý ảnh vệ tinh và GIS (LAIGE)",
+          "url": "https://www.ecosur.mx"
+         },
+         {
+          "name": "Julio Llanes Monsreal",
+          "role": "Kỹ thuật viên hỗ trợ xử lý ảnh vệ tinh và GIS (LAIGE)",
+          "url": "https://www.ecosur.mx"
+         }
+        ],
+        "external": [
+         {
+          "name": "Rodimiro Ramos Reyes",
+          "role": "Cán bộ LAIGE (M. en C., phân viện Villahermosa)",
+          "url": "https://www.ecosur.mx"
+         }
+        ],
+        "sources": [
+         "https://www.ecosur.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "san-luis-potosi",
+   "city": "San Luis Potosí",
+   "coordinates": [
+    -100.98,
+    22.15
+   ],
+   "institutions": [
+    {
+     "name": "UASLP (Universidad Autónoma de San Luis Potosí) — VARICLIM & Geología/Geomática",
+     "type": "university",
+     "research": "Đặt Phòng thí nghiệm Quốc gia VARICLIM (biến đổi khí hậu, viễn thám và đánh giá rủi ro thuộc CIACyT) cùng các nhóm nghiên cứu địa tin học tại Khoa Kỹ thuật, PMPCA và Khoa Nông học về theo dõi sụt lún đất, tài nguyên nước, địa mạo núi lửa và nông nghiệp chính xác.",
+     "url": "https://ciacyt.uaslp.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://investigadores.uaslp.mx",
+     "scopeNote": "Theo thông tin công khai VARICLIM (CIACyT) và danh bạ nghiên cứu viên UASLP.",
+     "units": [
+      {
+       "name": "VARICLIM (Laboratorio Nacional de Variabilidad Climática, Teledetección y Evaluación de Riesgos)",
+       "kind": "Phòng thí nghiệm quốc gia",
+       "parent": "UASLP — CIACyT",
+       "topics": "Biến đổi khí hậu, viễn thám, địa tin học, khí tượng và bản đồ rủi ro.",
+       "url": "https://ciacyt.uaslp.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Antonio Ávalos Lozano",
+          "role": "Điều phối viên chung / Phụ trách VARICLIM",
+          "url": "https://ciacyt.uaslp.mx"
+         },
+         {
+          "name": "Luis Galván",
+          "role": "Trưởng bộ phận Địa tin học (VARICLIM)",
+          "url": "https://ciacyt.uaslp.mx"
+         },
+         {
+          "name": "Saúl Jiménez",
+          "role": "Nhà khí tượng học (VARICLIM)",
+          "url": "https://ciacyt.uaslp.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ciacyt.uaslp.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Địa tin học, Quan sát Trái Đất & Địa chất ứng dụng",
+       "kind": "Nhóm nghiên cứu liên khoa",
+       "parent": "UASLP — PMPCA / Facultad de Ingeniería",
+       "topics": "Viễn thám, UAV, biến dạng/sụt lún đất, địa mạo núi lửa, tài nguyên nước và nông nghiệp chính xác.",
+       "url": "https://investigadores.uaslp.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abraham Cárdenas Tristán",
+          "role": "Nghiên cứu viên (PMPCA; địa tin học rủi ro đô thị và biến dạng đất)",
+          "url": "https://investigadores.uaslp.mx"
+         },
+         {
+          "name": "María Guadalupe Galindo Mendoza",
+          "role": "Nghiên cứu viên (địa lý, sức khỏe môi trường và quan sát Trái Đất)",
+          "url": "https://investigadores.uaslp.mx"
+         },
+         {
+          "name": "Óscar Reyes Cárdenas",
+          "role": "Nghiên cứu viên (ảnh vệ tinh và UAV cho nước, rừng và sụt lún đất)",
+          "url": "https://investigadores.uaslp.mx"
+         },
+         {
+          "name": "María Cristina Noyola Medrano",
+          "role": "Giáo sư, nghiên cứu viên (viễn thám và địa tin học trong địa mạo núi lửa)",
+          "url": "https://investigadores.uaslp.mx"
+         },
+         {
+          "name": "Carlos Arturo Aguirre Salado",
+          "role": "Giáo sư, nghiên cứu viên (địa tin học và nông nghiệp chính xác)",
+          "url": "https://investigadores.uaslp.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://investigadores.uaslp.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tapachula",
+   "city": "Tapachula",
+   "coordinates": [
+    -92.26,
+    14.91
+   ],
+   "institutions": [
+    {
+     "name": "ECOSUR (El Colegio de la Frontera Sur) — Unidad Tapachula",
+     "type": "institute",
+     "research": "Hỗ trợ kỹ thuật phân tích thông tin địa lý và viễn thám tại phân viện Tapachula (Chiapas).",
+     "url": "https://www.ecosur.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ecosur.mx",
+     "scopeNote": "Nhân sự LAIGE cơ sở Tapachula.",
+     "units": [
+      {
+       "name": "LAIGE — Unidad Tapachula",
+       "kind": "Phòng thí nghiệm hỗ trợ",
+       "parent": "ECOSUR",
+       "topics": "Xử lý thông tin địa lý, GIS và hỗ trợ viễn thám.",
+       "url": "https://www.ecosur.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Higinio López Urbina",
+          "role": "Chuyên viên LAIGE (Lic.)",
+          "url": "https://www.ecosur.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ecosur.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "texcoco",
+   "city": "Texcoco (Montecillo)",
+   "coordinates": [
+    -98.9,
+    19.46
+   ],
+   "institutions": [
+    {
+     "name": "COLPOS (Colegio de Postgraduados) — Campus Montecillo",
+     "type": "university",
+     "research": "Trường sau đại học hàng đầu về nông lâm nghiệp và thủy lợi Mexico: sử dụng ảnh Landsat/Sentinel và AI để ước tính bốc thoát hơi nước, tối ưu hóa tưới tiêu, giám sát hạn hán, ước tính sinh khối rừng và phân tích chuỗi ảnh vệ tinh (tạp chí Agrociencia).",
+     "url": "https://www.colpos.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.colpos.mx",
+     "scopeNote": "Hạt nhân giảng viên chương trình sau đại học Hidrociencias và Ciencias Forestales (Campus Montecillo) và cộng tác viên trực tiếp trong viễn thám/GIS.",
+     "units": [
+      {
+       "name": "Posgrado en Hidrociencias (Viễn thám nông nghiệp & Thủy văn không gian)",
+       "kind": "Chương trình sau đại học",
+       "parent": "COLPOS — Campus Montecillo",
+       "topics": "Viễn thám cân bằng nước và năng lượng, bốc thoát hơi nước cây trồng, hạn hán, GIS và AI.",
+       "url": "https://www.colpos.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adolfo Atenor Exebio García",
+          "role": "Giáo sư, nghiên cứu viên; Điều phối học thuật Hidrociencias",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Felipe José A. Pedraza Oropeza",
+          "role": "Giảng viên, nghiên cứu viên (Percepción Remota & SIG tích hợp AI)",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Martín Alejandro Bolaños González",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Antonia Macedo Cruz",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Abel Quevedo Nolasco",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Demetrio Salvador Fernández Reynoso",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Héctor Flores Magdaleno",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Jorge Flores Velázquez",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Carlos Ramírez Ayala",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Héctor Manuel Ortega Escobar",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Jesús Chávez Morales",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Juan Enrique Rubiños Panta",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Abdul Khalil Gardezi Gardezi",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Oscar Palacios Vélez",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Enrique Palacios Vélez",
+          "role": "Giáo sư danh dự (Profesor Emérito)",
+          "url": "https://www.colpos.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.colpos.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Posgrado en Ciencias Forestales (Viễn thám lâm nghiệp)",
+       "kind": "Chương trình sau đại học",
+       "parent": "COLPOS — Campus Montecillo",
+       "topics": "Ước tính biến số rừng và sinh khối bằng ảnh độ phân giải cao, thay đổi lớp phủ thực vật.",
+       "url": "https://www.colpos.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "José René Valdez Lazalde",
+          "role": "Giáo sư, nghiên cứu viên (viễn thám lâm nghiệp)",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Manuel de Jesús González Guillén",
+          "role": "Giáo sư, nghiên cứu viên (viễn thám lâm nghiệp)",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Héctor Manuel de los Santos Posadas",
+          "role": "Giáo sư, nghiên cứu viên (viễn thám lâm nghiệp)",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Arnulfo Aldrete",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Gregorio Ángeles Pérez",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Patricia Hernández de la Rosa",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Alejandro Velázquez Martínez",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Tomas Martínez Trinidad",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Miguel Ángel López López",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Armando Gómez Guerrero",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         },
+         {
+          "name": "Juan Ignacio Valdez Hernández",
+          "role": "Giáo sư, nghiên cứu viên",
+          "url": "https://www.colpos.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.colpos.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    4,
+    1
+   ]
+  },
+  {
+   "id": "toluca",
+   "city": "Toluca",
+   "coordinates": [
+    -99.66,
+    19.29
+   ],
+   "institutions": [
+    {
+     "name": "UAEMéx — Facultad de Geografía (LANOT Unidad Facultad de Geografía)",
+     "type": "university",
+     "research": "Đặt đơn vị vệ tinh LANOT tại Khoa Địa lý cùng các chương trình chuyên sâu về bản đồ học tự động, viễn thám, GIS, thạc sĩ phân tích không gian & địa tin học và tiến sĩ địa lý & phát triển địa công nghệ.",
+     "url": "https://geografia.uaemex.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://geografia.uaemex.mx",
+     "scopeNote": "Theo thông tin công khai của Khoa Địa lý và LANOT Unidad Facultad de Geografía (UAEMéx).",
+     "units": [
+      {
+       "name": "LANOT Unidad Facultad de Geografía & Posgrados",
+       "kind": "Phòng thí nghiệm / Khoa",
+       "parent": "UAEMéx — Facultad de Geografía",
+       "topics": "Viễn thám, bản đồ học tự động, địa tin học, phân tích không gian và giám sát môi trường.",
+       "url": "https://geografia.uaemex.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Carlos Garatachia Ramírez",
+          "role": "Điều phối LANOT — Unidad Facultad de Geografía",
+          "url": "https://geografia.uaemex.mx"
+         },
+         {
+          "name": "Francisco Zepeda Mondragón",
+          "role": "Giáo sư, nghiên cứu viên (địa tin học, viễn thám và GIS)",
+          "url": "https://geografia.uaemex.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geografia.uaemex.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -2,
+    1
+   ]
+  },
+  {
+   "id": "tonantzintla",
+   "city": "Tonantzintla (Puebla)",
+   "coordinates": [
+    -98.31,
+    19.03
+   ],
+   "institutions": [
+    {
+     "name": "INAOE (Instituto Nacional de Astrofísica, Óptica y Electrónica) & CRECTEALC",
+     "type": "institute",
+     "research": "Đào tạo sau đại học về Khoa học và Công nghệ Vũ trụ (tuyến Observación de la Tierra) và đặt cơ sở Mexico của trung tâm khu vực Liên Hợp Quốc CRECTEALC về viễn thám và GIS; nghiên cứu ảnh quang học, xử lý ảnh từ UAV thông minh và rủi ro khí tượng thủy văn bằng ảnh vệ tinh.",
+     "url": "https://posgrados.inaoep.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://posgrados.inaoep.mx",
+     "scopeNote": "Hạt nhân giảng viên và nghiên cứu viên chương trình Ciencia y Tecnología del Espacio và CRECTEALC tại Tonantzintla.",
+     "units": [
+      {
+       "name": "Posgrado en Ciencia y Tecnología del Espacio & CRECTEALC",
+       "kind": "Chương trình sau đại học / Trung tâm khu vực",
+       "parent": "INAOE",
+       "topics": "Quan sát Trái Đất, viễn thám quang học, GIS, UAV thông minh, quá trình bức xạ khí quyển.",
+       "url": "https://posgrados.inaoep.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergio Camacho Lara",
+          "role": "Điều phối viên hội đồng học thuật; Tổng thư ký CRECTEALC",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "José S. Guichard Romero",
+          "role": "Nghiên cứu viên chính; Giám đốc CRECTEALC Campus México",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "José Martínez Carranza",
+          "role": "Nghiên cứu viên; Trưởng nhóm Hệ thống UAV Thông minh",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Rogerio Enriquez Caldera",
+          "role": "Đại diện giảng viên (Điện tử)",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Leopoldo Altamirano Robles",
+          "role": "Nghiên cứu viên (Khoa học máy tính)",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Alberto Carramiñana Alonso",
+          "role": "Nghiên cứu viên (Vật lý thiên văn)",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Miguel Chávez Dagostino",
+          "role": "Nghiên cứu viên (Vật lý thiên văn)",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Eduardo Mendoza Torres",
+          "role": "Nghiên cứu viên / Giảng viên",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Saúl Zapotecas Martínez",
+          "role": "Nghiên cứu viên / Giảng viên",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Bertha Esperanza Carrasco Licea",
+          "role": "Nghiên cứu viên / Giảng viên",
+          "url": "https://posgrados.inaoep.mx"
+         },
+         {
+          "name": "Kelsey Alejandra Ramírez Gutiérrez",
+          "role": "Nghiên cứu viên / Giảng viên",
+          "url": "https://posgrados.inaoep.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://posgrados.inaoep.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "xalapa",
+   "city": "Xalapa",
+   "coordinates": [
+    -96.91,
+    19.54
+   ],
+   "institutions": [
+    {
+     "name": "INECOL (Instituto de Ecología, A.C.)",
+     "type": "institute",
+     "research": "Sinh thái học chức năng, kiểm định sản phẩm viễn thám vệ tinh kết hợp mạng tháp thông lượng MexFlux, mô hình hóa ổ sinh thái bằng GIS/viễn thám, phân tích đa thời gian lớp phủ rừng và LiDAR lâm nghiệp (tạp chí Madera y Bosques).",
+     "url": "https://www.inecol.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.inecol.mx",
+     "scopeNote": "Theo hồ sơ công khai Red de Ecología Funcional, Red de Ambiente y Sustentabilidad và khu vực SIG (USPAE).",
+     "units": [
+      {
+       "name": "Viễn thám, SIG (USPAE) & Ecología Funcional",
+       "kind": "Nhóm nghiên cứu / Đơn vị kỹ thuật",
+       "parent": "INECOL",
+       "topics": "Kiểm định sản phẩm viễn thám, tương tác bề mặt–khí quyển, GIS/ERDAS/ENVI, mô hình hóa ổ sinh thái và sinh khối rừng.",
+       "url": "https://www.inecol.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ma. Susana Alvarado Barrientos",
+          "role": "Nghiên cứu viên chính (kiểm định sản phẩm viễn thám vệ tinh và khí nhà kính)",
+          "url": "https://www.inecol.mx"
+         },
+         {
+          "name": "Carlo Alberto Domínguez Eusebio",
+          "role": "Nghiên cứu sau tiến sĩ (viễn thám và MexFlux)",
+          "url": "https://www.inecol.mx"
+         },
+         {
+          "name": "Andrés Lira Noriega",
+          "role": "Nghiên cứu viên (Investigador por México; GIS và viễn thám phân bố loài)",
+          "url": "https://www.inecol.mx"
+         },
+         {
+          "name": "César Augusto Gallo Gómez",
+          "role": "Điều phối khu vực GIS (USPAE; viễn thám và địa tin học)",
+          "url": "https://www.inecol.mx"
+         },
+         {
+          "name": "Citlalli Alhelí González Hernández",
+          "role": "Kỹ thuật viên học thuật (thạc sĩ Địa tin học, sinh thái cảnh quan ven bờ)",
+          "url": "https://www.inecol.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.inecol.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "MEX",
+ "checked": "2026-12-19",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

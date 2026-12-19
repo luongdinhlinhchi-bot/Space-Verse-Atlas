@@ -1,0 +1,820 @@
+// Hoa Kỳ — Các trường Đại học Viễn thám & Quan sát Trái Đất vùng Đông Bắc & Trung Đại Tây Dương (Northeast & Mid-Atlantic)
+
+@inst University of Maryland (UMD) — Geographical Sciences & ESSIC/CISESS
+city: college_park
+type: university
+url: https://geog.umd.edu/
+research: Trung tâm đại học số 1 thế giới về viễn thám mặt đất và quan sát Trái Đất: dẫn đầu sứ mệnh lidar không gian NASA GEDI, phòng thí nghiệm GLAD lập bản đồ mất rừng và biến đổi độ che phủ toàn cầu từ Landsat/MODIS, chương trình NASA Harvest & NASA Acres giám sát nông nghiệp và an ninh lương thực, cháy rừng GFED, bức xạ bề mặt, GeoAI, và nghiên cứu khí quyển/băng quyển/đại dương vệ tinh qua ESSIC và hợp tác NOAA CISESS.
+coverage: partial
+structure: Gồm Khoa Khoa học Địa lý (GEOG — chứa GLAD, GEDI, NASA Harvest, CGIS) và Trung tâm Liên ngành Khoa học Hệ thống Trái Đất (ESSIC) cùng Viện Hợp tác CISESS với NOAA.
+structureUrl: https://geog.umd.edu/people/faculty
+scope: Tổng hợp giảng viên biên chế, giáo sư nghiên cứu, giáo sư danh dự và nhà khoa học liên kết NASA/NOAA đã xác minh qua danh bạ chính thức GEOG, ESSIC và CISESS; chưa bao phủ toàn bộ nghiên cứu sinh và nhân sự hợp đồng.
+
+#unit Department of Geographical Sciences — Remote Sensing, GLAD & GEDI
+kind: Khoa
+parent: College of Behavioral and Social Sciences
+topics: lidar không gian GEDI, sinh khối rừng, GLAD Global Forest Change, biến đổi độ che phủ đất Landsat/MODIS, cháy rừng GFED, bức xạ bề mặt
+url: https://geog.umd.edu/people/faculty
+src: https://geog.umd.edu/people/faculty ; https://geog.umd.edu/
+p: Matthew C. Hansen | GS (đồng giám đốc GLAD) | https://geog.umd.edu/people/faculty
+p: Christopher Justice | GS xuất sắc đại học (lãnh đạo quan sát nông nghiệp & cháy rừng) | https://geog.umd.edu/people/faculty
+p: Ralph Dubayah | GS xuất sắc (PI sứ mệnh NASA GEDI) | https://geog.umd.edu/people/faculty
+p: Laura Duncanson | PGS (lidar GEDI/ICESat-2, sinh khối rừng) | https://geog.umd.edu/people/faculty
+p: Tatiana Loboda | GS (cháy rừng, biến đổi khí hậu vĩ độ cao) | https://geog.umd.edu/people/faculty
+p: Peter Potapov | GS nghiên cứu (đồng lãnh đạo GLAD, bản đồ rừng toàn cầu) | https://geog.umd.edu/people/faculty
+p: Alexandra Tyukavina | GS nghiên cứu (mất rừng nhiệt đới & chu trình carbon) | https://geog.umd.edu/people/faculty
+p: Xiao-Peng Song | PGS (biến đổi sử dụng đất & nông nghiệp toàn cầu) | https://geog.umd.edu/people/faculty
+p: Svetlana Turubanova | NCV (nhóm GLAD, lập bản đồ biến đổi rừng) | https://geog.umd.edu/people/faculty
+p: George Hurtt | GS (chu trình carbon, mô hình hệ sinh thái ED/LUH) | https://geog.umd.edu/people/faculty
+p: Louis Giglio | GS (viễn thám cháy rừng MODIS/VIIRS, GFED) | https://geog.umd.edu/people/faculty
+p: Dongdong Wang | GS (viễn thám định lượng, cân bằng bức xạ bề mặt) | https://geog.umd.edu/people/faculty
+p: John Armston | GS nghiên cứu (lidar dạng sóng GEDI, sinh khối rừng) | https://geog.umd.edu/people/faculty
+p: Chengquan Huang | GS nghiên cứu (động lực học rừng & xáo trộn sinh thái) | https://geog.umd.edu/people/faculty
+p: Varada Shevade | NCV (biến đổi độ che phủ và sử dụng đất LCLUC) | https://geog.umd.edu/people/faculty
+p: John Townshend | EM | https://geog.umd.edu/people/faculty
+p: Samuel Goward | EM | https://geog.umd.edu/people/faculty
+p: Shunlin Liang | EM | https://geog.umd.edu/people/faculty
+x: Eric Vermote | LK | https://geog.umd.edu/
+
+#unit Department of Geographical Sciences — NASA Harvest, CGIS & Human-Environment
+kind: Trung tâm & phòng thí nghiệm
+parent: Department of Geographical Sciences
+topics: an ninh lương thực NASA Harvest, NASA Acres, hài hòa Landsat/Sentinel-2, GeoAI, phân tích không gian-thời gian, kinh tế sinh thái
+url: https://geog.umd.edu/people/faculty
+src: https://geog.umd.edu/people/faculty ; https://geog.umd.edu/
+p: Inbal Becker-Reshef | GD chương trình NASA Harvest | https://geog.umd.edu/
+p: Sergii Skakun | PGS nghiên cứu (ảnh vệ tinh nông nghiệp, HLS) | https://geog.umd.edu/people/faculty
+p: Catherine Nakalembe | TrGS (giám sát nông nghiệp & hạn hán châu Phi) | https://geog.umd.edu/people/faculty
+p: Michael Humber | NCV (GEOGLAM Crop Monitor, NASA Harvest) | https://geog.umd.edu/people/faculty
+p: Alyssa Whitcraft | GS nghiên cứu (giám sát nông nghiệp toàn cầu NASA Harvest) | https://geog.umd.edu/
+p: Ritvik Sahajpal | PGS nghiên cứu (dự báo năng suất cây trồng) | https://geog.umd.edu/people/faculty
+p: Estefania Puricelli | NCV (kinh tế nông nghiệp & thị trường lương thực toàn cầu) | https://geog.umd.edu/people/faculty
+p: Brian Barker | NCV (NASA Harvest, giám sát cây trồng) | https://geog.umd.edu/
+p: Christina Justice | NCV (an ninh lương thực & khí hậu nông nghiệp) | https://geog.umd.edu/
+p: Kathleen Stewart | GS (GD Center for Geospatial Information Science — CGIS) | https://geog.umd.edu/people/faculty
+p: Yiqun Xie | TrGS (GeoAI, khai phá dữ liệu không gian-thời gian) | https://geog.umd.edu/people/faculty
+p: Naijun Zhou | GV cao cấp (GIS, cơ sở dữ liệu không gian) | https://geog.umd.edu/people/faculty
+p: Ruibo Han | GV cao cấp (giám đốc chương trình CGIS, GeoAI) | https://geog.umd.edu/people/faculty
+p: Laixiang Sun | GS (mô hình hóa hệ người–môi trường & khí hậu) | https://geog.umd.edu/people/faculty
+p: Klaus Hubacek | GS (kinh tế sinh thái, dấu chân carbon) | https://geog.umd.edu/people/faculty
+p: Kuishuang Feng | GS (kinh tế sinh thái & biến đổi toàn cầu) | https://geog.umd.edu/people/faculty
+p: Giovanni Baiocchi | GS (bền vững & biến đổi khí hậu) | https://geog.umd.edu/people/faculty
+p: Christina Prell | PGS (mạng lưới xã hội–môi trường) | https://geog.umd.edu/people/faculty
+x: Hannah Kerner | LK | https://geog.umd.edu/
+
+#unit Earth System Science Interdisciplinary Center (ESSIC) & CISESS
+kind: Trung tâm nghiên cứu liên ngành
+parent: University of Maryland
+topics: vệ tinh khí quyển & sol khí, băng biển cực, tầng ozone, hiệu chuẩn cảm biến NOAA/JPSS/GOES, lượng mưa vi sóng, PM2.5 toàn cầu
+url: https://essic.umd.edu/
+src: https://essic.umd.edu/ ; https://www.atmos.umd.edu/
+p: Ellen Williams | GD điều hành CISESS | https://essic.umd.edu/
+p: E. Hugo Berbery | GS nghiên cứu (Phó giám đốc CISESS, khí hậu khu vực & thủy văn) | https://essic.umd.edu/
+p: Zhanqing Li | GS xuất sắc đại học (sol khí, mây, bức xạ & viễn thám khí quyển) | https://essic.umd.edu/
+p: Ross Salawitch | GS (tầng ozone, thành phần khí quyển & chất lượng không khí) | https://essic.umd.edu/
+p: Raghu Murtugudde | GS (mô hình khí hậu, tương tác đại dương–khí quyển) | https://essic.umd.edu/
+p: Sinead Farrell | NCV (viễn thám băng biển & đo cao vệ tinh cực) | https://essic.umd.edu/
+p: Jing Wei | NCV (dữ liệu PM2.5 và ô nhiễm không khí độ phân giải cao) | https://essic.umd.edu/
+p: Hui Xu | NCV (hiệu chuẩn dữ liệu vệ tinh GOES ABI/Suomi NPP, FCDR) | https://essic.umd.edu/
+p: Xianjun Hao | NCV (chuỗi dữ liệu khí hậu vi sóng NOAA/CISESS) | https://essic.umd.edu/
+p: Nai-Yu Wang | NCV (viễn thám vi sóng lượng mưa vệ tinh) | https://essic.umd.edu/
+p: C. Max Stevens | NCV (khoa học băng quyển) | https://essic.umd.edu/
+p: Woubet Gashaw Alemu | NCV (động lực học thực vật & viễn thám đất) | https://essic.umd.edu/
+x: Ralph Ferraro | LK | https://essic.umd.edu/
+x: Cheng-Zhi Zou | LK | https://essic.umd.edu/
+x: Fuzhong Weng | LK | https://essic.umd.edu/
+x: Mitchell D. Goldberg | LK | https://essic.umd.edu/
+
+@inst Boston University — Department of Earth & Environment & Center for Remote Sensing
+city: boston
+type: university
+url: https://www.bu.edu/earth/
+research: Thế mạnh hàng đầu thế giới về viễn thám quang học mặt đất, chuỗi thời gian Landsat (CCDC/biến đổi rừng), hiện tượng học thực vật MODIS, truyền bức xạ tán rừng, độ xanh hóa toàn cầu, màu đại dương ven bờ và GIS/phân tích không gian.
+coverage: partial
+structure: Gồm Khoa Trái Đất & Môi trường (Earth & Environment) và Trung tâm Viễn thám (Center for Remote Sensing — CRS).
+structureUrl: https://www.bu.edu/earth/people/faculty/
+scope: Tổng hợp các giảng viên biên chế, giáo sư nghiên cứu và nhà khoa học chính tại Earth & Environment và CRS đã xác minh qua danh bạ chính thức bu.edu.
+
+#unit Center for Remote Sensing & Earth Observation Faculty
+kind: Trung tâm & nhóm viễn thám
+parent: Department of Earth & Environment
+topics: chuỗi thời gian Landsat, phenology MODIS, truyền bức xạ tán rừng, độ xanh hóa toàn cầu, màu đại dương & quang học biển, kiểm định độ chính xác
+url: https://www.bu.edu/earth/people/faculty/
+src: https://www.bu.edu/earth/people/faculty/ ; https://www.bu.edu/earth/
+p: Cédric G. Fichot | PGS (GD Center for Remote Sensing; quang học biển & viễn thám nước) | https://www.bu.edu/earth/people/faculty/
+p: Mark Friedl | GS (hiện tượng học thực vật, độ che phủ đất MODIS) | https://www.bu.edu/earth/people/faculty/
+p: Curtis E. Woodcock | GS (chuỗi thời gian Landsat, động lực học rừng & carbon) | https://www.bu.edu/earth/people/faculty/
+p: Ranga Myneni | GS (viễn thám thực vật, xu hướng xanh hóa toàn cầu) | https://www.bu.edu/earth/people/faculty/
+p: Yuri Knyazikhin | GS nghiên cứu (truyền bức xạ tán cây, khí quyển & mây) | https://www.bu.edu/earth/people/faculty/
+p: Pontus Olofsson | PGS nghiên cứu (giám sát mất rừng, đánh giá độ chính xác bản đồ) | https://www.bu.edu/earth/people/faculty/
+p: Magaly Koch | PGS nghiên cứu (viễn thám địa chất & thủy văn khô hạn) | https://www.bu.edu/earth/people/faculty/
+p: Sucharita Gopal | GS (GIS, phân tích không gian & mạng nơ-ron) | https://www.bu.edu/earth/people/faculty/
+p: Farouk El-Baz | EM | https://www.bu.edu/earth/people/faculty/
+
+#unit Department of Earth & Environment — Ecosystem, Climate & Spatial Sciences
+kind: Khoa
+parent: College of Arts & Sciences
+topics: chu trình carbon, thủy văn bề mặt, khí hậu đô thị, hóa học khí quyển, địa mạo ven bờ, sinh thái rừng
+url: https://www.bu.edu/earth/people/faculty/
+src: https://www.bu.edu/earth/people/faculty/
+p: Lucy Hutyra | GS xuất sắc (Trưởng khoa; sinh địa hóa & carbon đô thị) | https://www.bu.edu/earth/people/faculty/
+p: Michael Dietze | GS (dự báo sinh thái & đồng hóa dữ liệu hệ sinh thái) | https://www.bu.edu/earth/people/faculty/
+p: Bruce Anderson | GS (động lực học khí hậu & biến đổi khí hậu khu vực) | https://www.bu.edu/earth/people/faculty/
+p: Guido Salvucci | GS (thủy văn bề mặt & tương tác đất–khí quyển) | https://www.bu.edu/earth/people/faculty/
+p: Sergio Fagherazzi | GS (địa mạo ven biển, đầm lầy & mực nước biển) | https://www.bu.edu/earth/people/faculty/
+p: Jeffrey Geddes | PGS (hóa học khí quyển, chất lượng không khí & NO2 vệ tinh) | https://www.bu.edu/earth/people/faculty/
+p: Dan Li | PGS (khí tượng đô thị & lớp biên khí quyển) | https://www.bu.edu/earth/people/faculty/
+p: Christoph Nolte | PGS (khoa học dữ liệu không gian & bảo tồn đất) | https://www.bu.edu/earth/people/faculty/
+p: Nathan Phillips | GS (sinh lý học cây trồng & môi trường đô thị) | https://www.bu.edu/earth/people/faculty/
+p: Ian Sue Wing | GS (Phó trưởng khoa; kinh tế khí hậu & môi trường) | https://www.bu.edu/earth/people/faculty/
+p: Benjamin K. Sovacool | GS (chính sách năng lượng & bền vững) | https://www.bu.edu/earth/people/faculty/
+p: James G. Baldwin | GV cao cấp (giám đốc chương trình thạc sĩ) | https://www.bu.edu/earth/people/faculty/
+x: Jonathan Thompson | LK | https://www.bu.edu/earth/people/faculty/
+x: Pamela Templer | LK | https://www.bu.edu/earth/people/faculty/
+
+@inst University of Massachusetts Amherst — Microwave Remote Sensing Laboratory (MIRSL)
+city: amherst
+type: university
+url: https://mirsl.ecs.umass.edu/
+research: Phòng thí nghiệm hàng đầu về thiết kế radar vi sóng và sóng milimet, đo cao và giao thoa SAR (NISAR, SNOWWI), radar thời tiết phân cực kép & mạng lưới CASA, máy đo bức xạ hàng không (IWRAP trên máy bay săn bão NOAA) và quang phổ siêu phổ (RHO).
+coverage: partial
+structure: Trực thuộc Khoa Kỹ thuật Điện & Máy tính (ECE), Trường Kỹ thuật UMass Amherst; liên kết với Paros Center và nhóm Remote Hyperspectral Observers (RHO).
+structureUrl: https://mirsl.ecs.umass.edu/
+scope: Bao gồm đồng giám đốc, giảng viên ECE, giáo sư danh dự và kỹ sư/nhà khoa học cấp cao nòng cốt của MIRSL.
+
+#unit Microwave Remote Sensing Laboratory (MIRSL)
+kind: Phòng thí nghiệm
+parent: Department of Electrical and Computer Engineering
+topics: radar vi sóng, InSAR/PolSAR, NISAR, SNOWWI, radar thời tiết CASA, IWRAP, quang phổ siêu phổ
+url: https://mirsl.ecs.umass.edu/
+src: https://mirsl.ecs.umass.edu/ ; https://www.umass.edu/
+p: Stephen J. Frasier | GS (đồng GD MIRSL; radar khí tượng/hải dương & IWRAP) | https://mirsl.ecs.umass.edu/
+p: Paul Siqueira | GS (đồng GD MIRSL; InSAR, PolSAR, NISAR & SNOWWI) | https://mirsl.ecs.umass.edu/
+p: Mario Parente | PGS (trưởng nhóm Remote Hyperspectral Observers) | https://www.umass.edu/
+p: Ramakrishna Janaswamy | GS (điện từ học, ăng-ten & truyền sóng) | https://www.umass.edu/
+p: Brenda Philips | GS nghiên cứu (đồng GD Paros Center, hệ thống cảnh báo thời tiết) | https://www.umass.edu/
+p: James Carswell | NCV cao cấp (thiết bị đo vi sóng hàng không IWRAP) | https://mirsl.ecs.umass.edu/
+p: Eric Knapp | NCV cao cấp (phần cứng radar vi sóng & mạng lưới CASA) | https://mirsl.ecs.umass.edu/
+p: David McLaughlin | EM | https://www.umass.edu/
+p: Robert E. McIntosh | EM | https://mirsl.ecs.umass.edu/
+p: Calvin T. Swift | EM | https://mirsl.ecs.umass.edu/
+
+@inst Massachusetts Institute of Technology (MIT) — CEE & EAPS
+city: cambridge
+type: university
+url: https://cee.mit.edu/
+research: Nghiên cứu tiên phong về thủy văn vệ tinh và độ ẩm đất (dẫn đầu đội khoa học NASA SMAP), giao thoa InSAR băng quyển và động lực tảng băng, hóa học khí quyển & sol khí, hải dương học vật lý, thủy khí hậu và mô hình khí hậu toàn cầu tích hợp học máy.
+coverage: partial
+structure: Gồm Khoa Kỹ thuật Dân dụng & Môi trường (CEE) và Khoa Khoa học Trái Đất, Khí quyển & Hành tinh (EAPS).
+structureUrl: https://eapsweb.mit.edu/
+scope: Tập trung vào các giáo sư có nghiên cứu gắn trực tiếp với viễn thám, đồng hóa dữ liệu vệ tinh, thủy văn, băng quyển và quan sát khí quyển/đại dương.
+
+#unit Civil & Environmental Engineering and EAPS — Remote Sensing, Hydrology & Cryosphere
+kind: Khoa liên ngành
+parent: MIT School of Engineering & School of Science
+topics: viễn thám độ ẩm đất NASA SMAP, InSAR băng quyển, thủy khí hậu, hóa học khí quyển, tầng ozone, hải dương học vật lý
+url: https://cee.mit.edu/
+src: https://cee.mit.edu/ ; https://eapsweb.mit.edu/
+p: Dara Entekhabi | GS (PI khoa học sứ mệnh NASA SMAP, thủy văn viễn thám) | https://cee.mit.edu/
+p: Brent Minchew | PGS (băng học & địa vật lý viễn thám InSAR) | https://eapsweb.mit.edu/
+p: Colette Heald | GS (hóa học khí quyển, sol khí & chất lượng không khí) | https://cee.mit.edu/
+p: Jesse Kroll | GS (hóa học khí quyển & sol khí hữu cơ) | https://cee.mit.edu/
+p: Elfatih Eltahir | GS (thủy khí hậu & tương tác đất–khí quyển) | https://cee.mit.edu/
+p: Susan Solomon | GS (hóa học khí quyển, tầng ozone & biến đổi khí hậu) | https://eapsweb.mit.edu/
+p: Raffaele Ferrari | GS (hải dương học vật lý & tuần hoàn đại dương) | https://eapsweb.mit.edu/
+p: Andrew Babbin | PGS (hải dương học hóa học & chu trình khí nhà kính biển) | https://eapsweb.mit.edu/
+p: Paul O'Gorman | GS (động lực học khí quyển, chu trình nước & học máy khí hậu) | https://eapsweb.mit.edu/
+p: Tim Cronin | PGS (đối lưu, bức xạ & mây khí hậu) | https://eapsweb.mit.edu/
+p: Noelle Selin | GS (GD CS3; mô hình hóa ô nhiễm không khí & chính sách khí hậu) | https://eapsweb.mit.edu/
+p: Kerry Emanuel | EM | https://eapsweb.mit.edu/
+p: Dennis McLaughlin | EM | https://cee.mit.edu/
+p: Ronald Prinn | EM | https://eapsweb.mit.edu/
+
+@inst Harvard University — SEAS, EPS & Center for Astrophysics (TEMPO)
+city: cambridge
+type: university
+url: https://seas.harvard.edu/
+research: Đầu tàu toàn cầu về viễn thám khí quyển và khí nhà kính: sứ mệnh địa tĩnh giám sát ô nhiễm không khí NASA TEMPO tại CfA/SAO, giám sát methane/CO2 (MethaneSAT/MethaneAIR), mô hình hóa thành phần khí quyển GEOS-Chem, động lực khí hậu, mực nước biển và thủy khí hậu.
+coverage: partial
+structure: Gồm Trường Kỹ thuật & Khoa học Ứng dụng (SEAS), Khoa Khoa học Trái Đất & Hành tinh (EPS) và Trung tâm Vật lý Thiên văn Harvard & Smithsonian (CfA/SAO — nơi đặt nhóm khoa học TEMPO).
+structureUrl: https://www.cfa.harvard.edu/
+scope: Tổng hợp giảng viên và nhà khoa học nòng cốt về quan sát khí quyển từ vệ tinh, chu trình carbon và vật lý khí hậu tại Harvard SEAS/EPS và CfA/SAO.
+
+#unit Harvard SEAS & EPS — Atmospheric Chemistry, Carbon & Climate Dynamics
+kind: Trường & Khoa
+parent: Harvard University
+topics: thành phần khí quyển, MethaneSAT/MethaneAIR, sol khí, mực nước biển, thủy khí hậu, khí hậu hành tinh
+url: https://seas.harvard.edu/
+src: https://seas.harvard.edu/ ; https://eps.harvard.edu/
+p: Daniel Jacob | GS (hóa học khí quyển, GEOS-Chem & viễn thám khí vết) | https://seas.harvard.edu/
+p: Steven Wofsy | GS (khí nhà kính toàn cầu, CO2 & MethaneSAT/MethaneAIR) | https://seas.harvard.edu/
+p: Frank Keutsch | GS (thiết bị đo khí quyển & sol khí) | https://seas.harvard.edu/
+p: Scot Martin | GS (hóa học môi trường & tương tác sol khí–mây–sinh quyển) | https://seas.harvard.edu/
+p: Elsie Sunderland | GS (hóa học môi trường & chu trình sinh địa hóa chất ô nhiễm) | https://seas.harvard.edu/
+p: Zhiming Kuang | GS (đối lưu nhiệt đới & động lực học khí quyển) | https://seas.harvard.edu/
+p: Peter Huybers | GS (động lực học khí hậu & thủy khí hậu) | https://eps.harvard.edu/
+p: Kaighin McColl | PGS (thủy khí hậu & tương tác đất–khí quyển) | https://eps.harvard.edu/
+p: Jerry Mitrovica | GS (biến đổi mực nước biển & điều chỉnh đẳng tĩnh băng) | https://eps.harvard.edu/
+p: Eli Tziperman | GS (động lực học khí hậu & tuần hoàn đại dương) | https://eps.harvard.edu/
+p: Brian Farrell | GS (khí tượng động lực học) | https://seas.harvard.edu/
+p: Robin Wordsworth | GS (khí hậu hành tinh & vật lý khí quyển) | https://seas.harvard.edu/
+p: Paul Moorcroft | GS liên kết (mô hình hóa hệ sinh thái mặt đất) | https://seas.harvard.edu/
+p: Loretta Mickley | NCV cao cấp (chất lượng không khí, cháy rừng & khí hậu) | https://seas.harvard.edu/
+p: John Dykema | NCV (thiết bị quan trắc khí quyển) | https://seas.harvard.edu/
+
+#unit Center for Astrophysics | Harvard & Smithsonian — TEMPO Science Team
+kind: Nhóm khoa học sứ mệnh vệ tinh
+parent: Smithsonian Astrophysical Observatory / Harvard University
+topics: NASA TEMPO, quang phổ UV/Vis địa tĩnh, NO2, HCHO, O3, chất lượng không khí Bắc Mỹ
+url: https://www.cfa.harvard.edu/
+src: https://www.cfa.harvard.edu/ ; https://tempo.si.edu/
+p: Xiong Liu | NCV (PI sứ mệnh NASA TEMPO; truy xuất khí vết) | https://tempo.si.edu/
+p: Kelly Chance | EM (PI sáng lập sứ mệnh NASA TEMPO) | https://tempo.si.edu/
+p: Gonzalo González Abad | NCV (thuật toán quang phổ HCHO/NO2 cho TEMPO, OMI, TROPOMI) | https://tempo.si.edu/
+p: Caroline R. Nowlan | NCV (thuật toán khí vết & mây cho TEMPO) | https://tempo.si.edu/
+p: Christopher Nowlan | NCV (nhóm thuật toán & khoa học TEMPO) | https://tempo.si.edu/
+p: Huiqun Wang | NCV (truy xuất dữ liệu khí quyển TEMPO) | https://tempo.si.edu/
+p: Ewan O'Sullivan | NCV (nhóm khoa học TEMPO) | https://tempo.si.edu/
+
+@inst Columbia University — Lamont-Doherty Earth Observatory (LDEO)
+city: palisades
+type: university
+url: https://lamont.columbia.edu/
+research: Đài quan sát Khoa học Trái Đất hàng đầu thế giới: radar xuyên băng và trọng lực hàng không cực (Greenland/Nam Cực, ROSETTA-Ice), viễn thám quang phổ bề mặt đất và đô thị, biến dạng vỏ Trái Đất & trắc địa vệ tinh, núi lửa học vật lý, thủy khí hậu và động lực học khí quyển–đại dương.
+coverage: partial
+structure: Thuộc Columbia Climate School, đặt tại Palisades (NY), gồm các ban Địa chất & Địa vật lý biển, Địa chấn–Địa động lực, Địa hóa học và Vật lý Đại dương & Khí hậu.
+structureUrl: https://lamont.columbia.edu/people
+scope: Tổng hợp các giáo sư nghiên cứu và giảng viên nòng cốt về băng quyển, viễn thám, địa vật lý và khí hậu tại LDEO.
+
+#unit Cryosphere, Remote Sensing & Geophysics
+kind: Khối nghiên cứu
+parent: Lamont-Doherty Earth Observatory
+topics: băng quyển Nam Cực & Greenland, radar/trọng lực hàng không, viễn thám đô thị, băng chấn học, núi lửa học, trắc địa & đồng bằng
+url: https://lamont.columbia.edu/people
+src: https://lamont.columbia.edu/people ; https://lamont.columbia.edu/
+p: Robin E. Bell | GS nghiên cứu (băng quyển cực, radar xuyên băng & địa vật lý) | https://lamont.columbia.edu/people
+p: Marco Tedesco | GS nghiên cứu (quá trình băng tan Greenland, tuyết & viễn thám vi sóng) | https://lamont.columbia.edu/people
+p: Jonathan Kingslake | PGS (động lực học băng & thủy văn dưới băng) | https://lamont.columbia.edu/people
+p: Kirsty J. Tinto | PGS nghiên cứu (địa vật lý cực, trọng lực & radar ROSETTA-Ice) | https://lamont.columbia.edu/people
+p: Christopher Small | GS nghiên cứu (viễn thám quang phổ & phân tích đô thị toàn cầu) | https://lamont.columbia.edu/people
+p: Meredith Nettles | GS (băng chấn học, giám sát băng tan Greenland/Nam Cực) | https://lamont.columbia.edu/people
+p: Einat Lev | PGS nghiên cứu (núi lửa học vật lý & dòng dung nham) | https://lamont.columbia.edu/people
+p: Michael Steckler | GS nghiên cứu (kiến tạo, đồng bằng sông & sụt lún) | https://lamont.columbia.edu/people
+p: Heather Savage | PGS nghiên cứu (cơ học đứt gãy & biến dạng đá) | https://lamont.columbia.edu/people
+x: A. Park Williams | LK | https://lamont.columbia.edu/people
+
+#unit Ocean, Climate Physics & Geochemistry
+kind: Khối nghiên cứu
+parent: Lamont-Doherty Earth Observatory
+topics: động lực khí hậu, bão nhiệt đới, hạn hán Bắc Mỹ, cổ khí hậu, sol khí & lõi băng
+url: https://lamont.columbia.edu/people
+src: https://lamont.columbia.edu/people
+p: Adam Sobel | GS (động lực thời tiết, bão nhiệt đới & rủi ro khí hậu) | https://lamont.columbia.edu/people
+p: Lorenzo Polvani | GS (động lực học khí quyển & tương tác tầng bình lưu–đối lưu) | https://lamont.columbia.edu/people
+p: Richard Seager | GS nghiên cứu (thủy khí hậu & hạn hán toàn cầu) | https://lamont.columbia.edu/people
+p: Jason Smerdon | GS (cổ khí hậu & biến đổi thủy khí hậu) | https://lamont.columbia.edu/people
+p: Gisela Winckler | GS nghiên cứu (đồng vị địa hóa, lõi băng & sol khí) | https://lamont.columbia.edu/people
+
+@inst Cornell University — Earth & Atmospheric Sciences, SIPS & CEE
+city: ithaca
+type: university
+url: https://www.eas.cornell.edu/
+research: Nổi bật về trắc địa vệ tinh InSAR nghiên cứu động đất, núi lửa và băng hà (sứ mệnh NASA-ISRO NISAR), viễn thám huỳnh quang diệp lục và sinh thái nông nghiệp, mô hình hóa sol khí–khí hậu, quang học nước và khoa học khí hậu khu vực Đông Bắc Mỹ.
+coverage: partial
+structure: Gồm Khoa Khoa học Trái Đất & Khí quyển (EAS), Trường Khoa học Thực vật Tích hợp (SIPS), Khoa Kỹ thuật Dân dụng & Môi trường (CEE) và Kỹ thuật Sinh học & Môi trường (BEE).
+structureUrl: https://www.eas.cornell.edu/eas/faculty
+scope: Bao gồm các giáo sư và giảng viên chính sử dụng InSAR, viễn thám quang học và quan sát khí hậu/nông nghiệp tại Cornell.
+
+#unit Earth & Atmospheric Sciences, CEE & Agricultural Remote Sensing
+kind: Khoa liên ngành
+parent: Cornell University
+topics: InSAR, NASA-ISRO NISAR, núi lửa & động đất, viễn thám nông nghiệp & sinh thái, sol khí–bụi, quang học nước
+url: https://www.eas.cornell.edu/eas/faculty
+src: https://www.eas.cornell.edu/eas/faculty ; https://www.cornell.edu/
+p: Matthew Pritchard | GS (InSAR, động đất, núi lửa, băng hà & NISAR) | https://www.eas.cornell.edu/eas/faculty
+p: Rowena Lohman | GS (chuỗi thời gian InSAR & biến dạng vỏ Trái Đất) | https://www.eas.cornell.edu/eas/faculty
+p: Natalie Mahowald | GS (hóa học khí quyển, bụi khoáng & sol khí) | https://www.eas.cornell.edu/eas/faculty
+p: Toby Ault | PGS (động lực học khí hậu & rủi ro siêu hạn hán) | https://www.eas.cornell.edu/eas/faculty
+p: Flavio Lehner | PGS (biến thiên khí hậu & mô hình hóa khí quyển) | https://www.eas.cornell.edu/eas/faculty
+p: Arthur DeGaetano | GS (GD Northeast Regional Climate Center) | https://www.eas.cornell.edu/eas/faculty
+p: Geoffrey Abers | GS (địa chấn học & đới hút chìm) | https://www.eas.cornell.edu/eas/faculty
+p: Patrick Fulton | PGS (địa vật lý & đứt gãy động đất) | https://www.eas.cornell.edu/eas/faculty
+p: Ying Sun | PGS (viễn thám cây trồng, hệ sinh thái & chu trình carbon/nước) | https://www.cornell.edu/
+p: William Philpot | PGS (CEE; quang học nước & viễn thám thủy vực) | https://www.cornell.edu/
+p: Peter Hess | GS (BEE/EAS; hóa học khí quyển & chất lượng không khí) | https://www.cornell.edu/
+p: Stephen DeGloria | EM | https://www.cornell.edu/
+
+@inst Rochester Institute of Technology (RIT) — Chester F. Carlson Center for Imaging Science
+city: rochester
+type: university
+url: https://www.rit.edu/science/chester-f-carlson-center-imaging-science
+research: Trung tâm khoa học hình ảnh hàng đầu nước Mỹ: Phòng thí nghiệm Digital Imaging and Remote Sensing (DIRS) nổi tiếng toàn cầu về mô phỏng ảnh vệ tinh DIRSIG, viễn thám siêu phổ (hyperspectral), hiệu chuẩn nhiệt hồng ngoại Landsat/TIRS, lidar sinh thái, viễn thám ven biển và chất lượng nước.
+coverage: partial
+structure: Trực thuộc College of Science của RIT; bao gồm Phòng thí nghiệm DIRS và các nhóm thị giác máy tính, cảm biến quang học–hồng ngoại.
+structureUrl: https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+scope: Tổng hợp lãnh đạo, giáo sư, giảng viên nghiên cứu và kỹ sư cao cấp nòng cốt tại Center for Imaging Science và DIRS.
+
+#unit Digital Imaging and Remote Sensing Laboratory (DIRS) & CIS Faculty
+kind: Trung tâm & phòng thí nghiệm
+parent: College of Science
+topics: siêu phổ (hyperspectral), hiệu chuẩn Landsat/TIRS, DIRSIG, nhiệt hồng ngoại, lidar tài nguyên thiên nhiên, viễn thám ven biển & nước
+url: https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+src: https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory ; https://www.rit.edu/
+p: Jan van Aardt | GS (GD Center for Imaging Science; quang phổ hình ảnh & lidar rừng) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: David Messinger | GS (xử lý ảnh phổ & di sản văn hóa, DIRS) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Carl Salvaggio | GS (thị giác máy tính, nhiệt hồng ngoại & mô phỏng ảnh) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Charles Bachmann | GS (viễn thám môi trường & ven biển) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Anthony Vodacek | GS (viễn thám môi trường, chất lượng nước & nhiệt) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Emmett Ientilucci | PGS (hiệu chuẩn bức xạ, bù trừ khí quyển & DIRS) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Aaron Gerace | NCV (nhiệt hồng ngoại, hiệu chuẩn/xác thực Landsat) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Michael Gartley | NCV (viễn thám quang học & hiệu chuẩn bức xạ) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Matthew Montanaro | NCV cao cấp (hiệu chuẩn cảm biến nhiệt hồng ngoại Landsat) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Scott Brown | NCV cao cấp (DIRS; mô hình hóa hiện tượng ảnh viễn thám) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Nina Raqueno | NCV cao cấp (giám sát môi trường & nhiệt hồng ngoại DIRS) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Zoran Ninkov | GS (đầu dò quang học/hồng ngoại & thiết bị phổ không gian) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Roger Easton Jr. | GS (xử lý ảnh số & hình ảnh phổ) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Christopher Kanan | PGS nghiên cứu (học máy & thị giác máy tính) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Gabriel Diaz | PGS (thị giác người–máy & cảm nhận thị giác) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Stefi Baum | GS nghiên cứu (vật lý thiên văn & thiết bị quang học vũ trụ) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: Maria Helguera | GS nghiên cứu (xử lý ảnh số) | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+p: John Kerekes | EM | https://www.rit.edu/science/chester-f-carlson-center-imaging-science/directory
+x: Nathan Cahill | LK | https://www.rit.edu/
+
+@inst SUNY College of Environmental Science and Forestry (ESF) — ERE & SRM
+city: syracuse
+type: university
+url: https://www.esf.edu/ere/
+research: Thế mạnh chuyên sâu về viễn thám tài nguyên môi trường và lâm nghiệp: SAR phân cực/giao thoa, học sâu & lidar (Intelligent Geocomputing Lab), ảnh UAV mô hình rừng 3D, New YorkView (AmericaView), carbon rừng, thủy văn lưu vực và sinh thái cảnh quan.
+coverage: partial
+structure: Tập trung tại Khoa Kỹ thuật Tài nguyên Môi trường (ERE) và Khoa Quản lý Tài nguyên Bền vững (SRM).
+structureUrl: https://www.esf.edu/ere/faculty/
+scope: Tổng hợp giảng viên biên chế chính của ERE và các giáo sư hợp tác trực tiếp về viễn thám, GIS và tài nguyên rừng tại SRM.
+
+#unit Department of Environmental Resources Engineering & Sustainable Resources Management
+kind: Khoa
+parent: SUNY ESF
+topics: PolSAR/InSAR, học sâu & lidar, UAV lập bản đồ rừng 3D, New YorkView, thủy văn & carbon rừng
+url: https://www.esf.edu/ere/faculty/
+src: https://www.esf.edu/ere/faculty/ ; https://www.esf.edu/
+p: Lindi Quackenbush | GS (Hiệu phó/Phó chủ tịch nghiên cứu ESF; xử lý ảnh viễn thám & PI New YorkView) | https://www.esf.edu/ere/faculty/
+p: Giorgos Mountrakis | GS (trưởng Intelligent Geocomputing Lab; học máy, lidar & viễn thám) | https://www.esf.edu/ere/faculty/
+p: Bahram Salehi | PGS (trưởng Salehi-Geolab; PolSAR/InSAR, UAV & thị giác máy tính) | https://www.esf.edu/ere/faculty/
+p: Stephen Shaw | GS (Trưởng khoa ERE; tài nguyên nước & thủy văn sinh thái) | https://www.esf.edu/ere/faculty/
+p: Charles Kroll | GS (GD chương trình GPES; thủy văn & thủy khí hậu) | https://www.esf.edu/ere/faculty/
+p: Theodore Endreny | GS (kỹ thuật sinh thái, phát triển i-Tree & phục hồi lưu vực) | https://www.esf.edu/ere/faculty/
+p: Douglas Daley | PGS (tài nguyên nước & phục hồi môi trường) | https://www.esf.edu/ere/faculty/
+p: Timothy Morin | PGS (đầm lầy & phát thải khí nhà kính) | https://www.esf.edu/ere/faculty/
+p: Colin Beier | GS (SRM; sinh thái hệ thống & bản đồ carbon rừng NY) | https://www.esf.edu/
+p: Eddie Bevilacqua | GS (SRM; sinh trắc học rừng, GIS & UAV) | https://www.esf.edu/
+p: John Stella | GS (SRM; Phó chủ tịch nghiên cứu ESF; sinh thái rừng ven sông) | https://www.esf.edu/
+
+@inst University at Buffalo (UB) — Geography & Earth Sciences (Glaciology)
+city: buffalo
+type: university
+url: https://arts-sciences.buffalo.edu/geography.html
+research: Nổi bật về viễn thám băng quyển và mô hình hóa tảng băng (cân bằng khối lượng băng bằng đo cao laser ICESat/ICESat-2, thủy văn băng Greenland, ISMIP6), viễn thám rừng & GIScience, GeoAI, phân tích không gian–thời gian và tai biến môi trường.
+coverage: partial
+structure: Gồm Khoa Khoa học Trái Đất (nhóm băng học & Computational Geosciences) và Khoa Địa lý (Geography).
+structureUrl: https://arts-sciences.buffalo.edu/earth-sciences.html
+scope: Tổng hợp giảng viên biên chế về viễn thám, băng học và GIScience/môi trường tại UB.
+
+#unit Department of Earth Sciences — Glaciology & Cryospheric Remote Sensing
+kind: Khoa
+parent: College of Arts and Sciences
+topics: đo cao laser ICESat/ICESat-2, cân bằng khối lượng băng, thủy văn băng Greenland, ISMIP6
+url: https://arts-sciences.buffalo.edu/earth-sciences.html
+src: https://arts-sciences.buffalo.edu/earth-sciences.html ; https://www.buffalo.edu/
+p: Beata Csatho | GS (viễn thám băng quyển, lidar & hợp nhất dữ liệu băng) | https://arts-sciences.buffalo.edu/earth-sciences.html
+p: Kristin Poinar | PGS (băng học, thủy văn băng tan Greenland) | https://arts-sciences.buffalo.edu/earth-sciences.html
+p: Sophie Nowicki | GS (mô hình hóa tảng băng, ISMIP6 & mực nước biển) | https://arts-sciences.buffalo.edu/earth-sciences.html
+p: Jason Briner | GS (địa chất băng hà & biến đổi khí hậu Bắc Cực) | https://arts-sciences.buffalo.edu/earth-sciences.html
+
+#unit Department of Geography — Remote Sensing & GIScience
+kind: Khoa
+parent: College of Arts and Sciences
+topics: viễn thám rừng, GIScience, GeoAI, phân tích không gian–thời gian, tai biến môi trường
+url: https://arts-sciences.buffalo.edu/geography.html
+src: https://arts-sciences.buffalo.edu/geography.html
+p: Le Wang | GS (Trưởng khoa; viễn thám, GIScience & đặc trưng hóa rừng) | https://arts-sciences.buffalo.edu/geography.html
+p: Ling Bian | GS (GIScience, dữ liệu không gian–thời gian & mô hình môi trường) | https://arts-sciences.buffalo.edu/geography.html
+p: Yingjie Hu | PGS (GeoAI, GIScience & quản lý thiên tai) | https://arts-sciences.buffalo.edu/geography.html
+p: Chris Renschler | PGS (địa mạo thủy văn, cảnh quan & rủi ro thiên tai) | https://arts-sciences.buffalo.edu/geography.html
+p: Eun-Hye Yoo | GS (thống kê không gian & mô hình môi trường) | https://arts-sciences.buffalo.edu/geography.html
+p: Jared Aldstadt | PGS (GIScience & địa lý y tế không gian) | https://arts-sciences.buffalo.edu/geography.html
+p: Monica Stephens | PGS (GIScience & dữ liệu lớn không gian) | https://arts-sciences.buffalo.edu/geography.html
+p: Abigail Cooke | PGS (địa lý kinh tế & khu vực) | https://arts-sciences.buffalo.edu/geography.html
+
+@inst Clark University — Clark Center for Geospatial Analytics (Clark Labs) & Graduate School of Geography
+city: worcester
+type: university
+url: https://clarku.edu/cga
+research: Nổi tiếng toàn cầu với bộ phần mềm viễn thám và GIS TerrSet (trước là IDRISI), phương pháp kiểm định mô hình biến đổi độ che phủ đất của Pontius, giám sát rừng cháy và nông nghiệp bằng quan sát Trái Đất, và viễn thám vùng cực Bắc Cực/Siberia.
+coverage: partial
+structure: Gồm Trường Sau đại học Địa lý (Graduate School of Geography) và Trung tâm Phân tích Không gian Địa lý Clark (Clark Labs / CGA).
+structureUrl: https://www.clarku.edu/departments/geography/faculty/
+scope: Tổng hợp giảng viên chính và giáo sư danh dự về viễn thám, GIScience, sinh thái cảnh quan và khoa học biến đổi đất tại Clark University.
+
+#unit Graduate School of Geography & Clark Labs (CGA)
+kind: Trường & trung tâm nghiên cứu
+parent: Clark University
+topics: TerrSet/IDRISI, kiểm định mô hình biến đổi đất, viễn thám cháy rừng & bảo tồn, quan sát nông nghiệp, viễn thám Bắc Cực
+url: https://www.clarku.edu/departments/geography/faculty/
+src: https://www.clarku.edu/departments/geography/faculty/ ; https://clarku.edu/cga
+p: Robert Gilmore Pontius Jr. | GS (GIScience, biến đổi độ che phủ đất & phương pháp kiểm định) | https://www.clarku.edu/departments/geography/faculty/
+p: John Rogan | GS (viễn thám quang học, sinh thái cháy rừng & GIScience) | https://www.clarku.edu/departments/geography/faculty/
+p: Karen Frey | GS (viễn thám vệ tinh Bắc Cực, băng biển & khí hậu vùng cực) | https://www.clarku.edu/departments/geography/faculty/
+p: Florencia Sangermano | PGS (GIS, viễn thám & sinh thái cảnh quan) | https://www.clarku.edu/departments/geography/faculty/
+p: Lyndon Estes | GS (biến đổi nông nghiệp & quan sát Trái Đất châu Phi) | https://www.clarku.edu/departments/geography/faculty/
+p: Rinku Roy Chowdhury | GS (hệ thống đất đai & hệ sinh thái đô thị hóa) | https://www.clarku.edu/departments/geography/faculty/
+p: Christopher Williams | GS (hệ sinh thái mặt đất & tương tác rừng–khí hậu) | https://www.clarku.edu/departments/geography/faculty/
+p: Dominik Kulakowski | GS (sinh thái rừng & xáo trộn tự nhiên) | https://www.clarku.edu/departments/geography/faculty/
+p: Yelena Ogneva-Himmelberger | GS (GIScience, môi trường & sức khỏe cộng đồng) | https://www.clarku.edu/
+p: Deborah Martin | GS (địa lý đô thị) | https://www.clarku.edu/departments/geography/faculty/
+p: Jie Tian | GV chính (cố vấn GIS & phân tích không gian) | https://www.clarku.edu/
+p: J. Ronald Eastman | EM | https://clarku.edu/cga
+
+@inst University of New Hampshire (UNH) — Earth Systems Research Center (EOS)
+city: durham_nh
+type: university
+url: https://eos.unh.edu/earth-systems-research-center
+research: Chuyên sâu về viễn thám quang phổ hình ảnh hóa học tán rừng, UAV/vệ tinh giám sát rừng nhiệt đới và chu trình carbon toàn cầu, đánh giá độ chính xác bản đồ viễn thám (Congalton), sinh địa hóa đất–khí quyển và mô hình hóa tài nguyên nước toàn cầu (WSAG).
+coverage: partial
+structure: Earth Systems Research Center (ESRC) thuộc Viện Nghiên cứu Trái Đất, Đại dương & Không gian (EOS), phối hợp chặt với Khoa Tài nguyên Thiên nhiên & Môi trường (NRE).
+structureUrl: https://eos.unh.edu/earth-systems-research-center/people
+scope: Bao gồm giám đốc, giáo sư biên chế, giáo sư nghiên cứu và chuyên gia kỹ thuật chủ chốt của ESRC và nhóm viễn thám NRE.
+
+#unit Earth Systems Research Center (ESRC) & Remote Sensing Faculty
+kind: Trung tâm nghiên cứu
+parent: Institute for the Study of Earth, Oceans, and Space (EOS)
+topics: quang phổ hình ảnh tán rừng, UAV & vệ tinh rừng nhiệt đới, chu trình carbon, kiểm định độ chính xác viễn thám, thủy văn toàn cầu
+url: https://eos.unh.edu/earth-systems-research-center/people
+src: https://eos.unh.edu/earth-systems-research-center/people ; https://eos.unh.edu/
+p: Scott Ollinger | GS (GD ESRC; sinh địa hóa rừng & viễn thám quang học) | https://eos.unh.edu/earth-systems-research-center/people
+p: Jingfeng Xiao | GS nghiên cứu (sinh thái toàn cầu, viễn thám & chu trình carbon) | https://eos.unh.edu/earth-systems-research-center/people
+p: Michael Palace | PGS (GD lab viễn thám vệ tinh/hàng không/UAV; rừng nhiệt đới) | https://eos.unh.edu/earth-systems-research-center/people
+p: Mary Martin | TrGS nghiên cứu (quang phổ hình ảnh hóa học tán cây) | https://eos.unh.edu/earth-systems-research-center/people
+p: Richard Lammers | PGS nghiên cứu (đồng GD WSAG; chu trình nước toàn cầu) | https://eos.unh.edu/earth-systems-research-center/people
+p: Ruth Varner | GS (sinh địa hóa & khí methane Bắc Cực, EOS/ESRC) | https://eos.unh.edu/earth-systems-research-center/people
+p: Russell Congalton | GS (NRE; viễn thám, GIS & đánh giá độ chính xác bản đồ) | https://www.unh.edu/
+p: Mark Ducey | GS (NRE; sinh trắc học rừng & sinh thái ứng dụng) | https://www.unh.edu/
+p: Alexander Prusevich | NCV cao cấp (ESRC/WSAG; mô hình thủy khí hậu) | https://eos.unh.edu/earth-systems-research-center/people
+p: Stanley Glidden | Chuyên viên CNTT (quản trị dữ liệu mô hình ESRC) | https://eos.unh.edu/earth-systems-research-center/people
+p: Steve Frolking | EM | https://eos.unh.edu/earth-systems-research-center/people
+
+@inst University of Maine — School of Forest Resources & Climate Change Institute
+city: orono
+type: university
+url: https://forest.umaine.edu/
+research: Kết hợp viễn thám lidar/vệ tinh/nhiệt hồng ngoại giám sát sinh khối và carbon rừng (SFR/CRSF/CFRU) với viễn thám radar xuyên đất, địa vật lý và lõi băng tại Viện Biến đổi Khí hậu (CCI).
+coverage: partial
+structure: Gồm Trường Tài nguyên Lâm nghiệp (School of Forest Resources) và Viện Biến đổi Khí hậu (Climate Change Institute — CCI).
+structureUrl: https://forest.umaine.edu/faculty-staff/
+scope: Tổng hợp giảng viên và nhà khoa học nòng cốt về viễn thám rừng, sinh trắc học và băng quyển tại UMaine.
+
+#unit School of Forest Resources — Remote Sensing & Forest Biometrics
+kind: Trường
+parent: University of Maine
+topics: lidar & sinh khối rừng, viễn thám nhiệt hồng ngoại, học máy lập bản đồ rừng, sinh trắc học rừng
+url: https://forest.umaine.edu/faculty-staff/
+src: https://forest.umaine.edu/faculty-staff/ ; https://forest.umaine.edu/
+p: Adam Daigneault | GS (GD School of Forest Resources; kinh tế & chính sách rừng) | https://forest.umaine.edu/faculty-staff/
+p: Aaron Weiskittel | GS (GD CRSF; sinh trắc học & mô hình hóa rừng tích hợp vệ tinh) | https://forest.umaine.edu/faculty-staff/
+p: Daniel Hayes | PGS nghiên cứu (lidar, vệ tinh, sinh khối & chu trình carbon rừng) | https://forest.umaine.edu/faculty-staff/
+p: Kasey Legaard | NCV (viễn thám vệ tinh, học máy & lập bản đồ thuộc tính rừng) | https://forest.umaine.edu/faculty-staff/
+p: Parinaz Rahimzadeh-Bajgiran | NCV (viễn thám thực vật & nhiệt hồng ngoại CFRU) | https://forest.umaine.edu/faculty-staff/
+p: Shawn Fraver | PGS (sinh thái rừng) | https://forest.umaine.edu/faculty-staff/
+p: Jay Wason | TrGS (sinh lý học hệ sinh thái rừng) | https://forest.umaine.edu/faculty-staff/
+p: Nicole Rogers | TrGS (lâm sinh học & CFRU) | https://forest.umaine.edu/faculty-staff/
+p: Jessica Leahy | GS (kích thước con người của tài nguyên thiên nhiên) | https://forest.umaine.edu/faculty-staff/
+p: Sandra De Urioste-Stone | GS (du lịch thiên nhiên; Phó chủ tịch phụ trách nghiên cứu) | https://forest.umaine.edu/faculty-staff/
+p: Mehdi Tajvidi | GS (vật liệu nano tái tạo) | https://forest.umaine.edu/faculty-staff/
+p: Tora Johnson | EM | https://forest.umaine.edu/faculty-staff/
+
+#unit Climate Change Institute (CCI) — Glaciology & Geophysics
+kind: Viện nghiên cứu
+parent: University of Maine
+topics: sông băng & băng quyển, radar xuyên đất, lõi băng & khí hậu cực
+url: https://climatechange.umaine.edu/
+src: https://climatechange.umaine.edu/ ; https://umaine.edu/
+p: Paul Mayewski | GS xuất sắc (băng học, lõi băng cực & CCI) | https://climatechange.umaine.edu/
+p: Seth Campbell | PGS (viễn thám, radar xuyên đất & băng quyển) | https://climatechange.umaine.edu/
+p: Ivan Fernandez | GS xuất sắc (khoa học đất & khí hậu) | https://climatechange.umaine.edu/
+
+@inst The Pennsylvania State University (Penn State) — Geography & Meteorology and Atmospheric Science
+city: university_park
+type: university
+url: https://www.geog.psu.edu/
+research: Thế mạnh lớn về viễn thám ứng dụng tai biến thiên nhiên, Geoinformatics và học sâu (GEOLab), trực quan hóa địa lý (GeoVISTA), cùng khí tượng radar phân cực kép, viễn thám mây/bức xạ khí quyển và đồng hóa dữ liệu tại ADAPT.
+coverage: partial
+structure: Gồm Khoa Địa lý (Geography) và Khoa Khí tượng & Khoa học Khí quyển (Meteorology & Atmospheric Science) thuộc College of Earth and Mineral Sciences.
+structureUrl: https://www.met.psu.edu/people
+scope: Tổng hợp giảng viên biên chế và giáo sư danh dự chủ chốt mảng viễn thám, GIScience, radar khí tượng và khí quyển tại Penn State.
+
+#unit Department of Geography — Remote Sensing, GIScience & Geovisualization
+kind: Khoa
+parent: College of Earth and Mineral Sciences
+topics: viễn thám & học máy, tai biến thiên nhiên, trực quan hóa địa lý GeoVISTA, sinh thái cháy rừng, nhận thức không gian
+url: https://www.geog.psu.edu/
+src: https://www.geog.psu.edu/
+p: Brian King | GS (Trưởng khoa; sinh thái chính trị & biến đổi môi trường) | https://www.geog.psu.edu/
+p: Guido Cervone | GS (viễn thám, khai phá dữ liệu & rủi ro thiên tai) | https://www.geog.psu.edu/
+p: Manzhu Yu | PGS (GD GEOLab; GIScience, học sâu & viễn thám thiên tai) | https://www.geog.psu.edu/
+p: Erica Smithwick | GS xuất sắc (GD EESI; sinh thái cảnh quan, cháy rừng & carbon) | https://www.geog.psu.edu/
+p: Anthony Robinson | PGS (bản đồ học & phân tích trực quan địa lý) | https://www.geog.psu.edu/
+p: Alexander Klippel | GS (thực tế ảo địa không gian & nhận thức không gian) | https://www.geog.psu.edu/
+p: Clio Andris | PGS (mạng lưới không gian & dữ liệu lớn đô thị) | https://www.geog.psu.edu/
+p: Jennifer Baka | PGS (địa lý năng lượng & quản trị môi trường) | https://www.geog.psu.edu/
+p: Melissa Wright | GS (địa lý phê phán & biên giới) | https://www.geog.psu.edu/
+p: Alan MacEachren | EM | https://www.geog.psu.edu/
+p: Donna Peuquet | EM | https://www.geog.psu.edu/
+p: Alan Taylor | EM | https://www.geog.psu.edu/
+p: Douglas Miller | EM | https://www.geog.psu.edu/
+
+#unit Department of Meteorology and Atmospheric Science — Radar, Cloud & Data Assimilation
+kind: Khoa
+parent: College of Earth and Mineral Sciences
+topics: radar khí tượng phân cực kép, viễn thám mây & bức xạ, đồng hóa dữ liệu ADAPT, bão nhiệt đới, chu trình carbon
+url: https://www.met.psu.edu/people
+src: https://www.met.psu.edu/people ; https://www.met.psu.edu/
+p: Eugene Clothiaux | GS (vật lý mây, bức xạ & viễn thám radar/lidar) | https://www.met.psu.edu/people
+p: Johannes Verlinde | GS (mây hỗn hợp pha Bắc Cực & viễn thám mây) | https://www.met.psu.edu/people
+p: Matthew Kumjian | GS (khí tượng radar & viễn thám radar phân cực kép) | https://www.met.psu.edu/people
+p: Anthony C. Didlake Jr. | PGS (radar khí tượng, mây & cấu trúc bão) | https://www.met.psu.edu/people
+p: Kenneth J. Davis | GS (chu trình carbon, lớp biên & khí vết) | https://www.met.psu.edu/people
+p: Christopher Forest | GS (động lực học khí hậu & dự báo khí hậu) | https://www.met.psu.edu/people
+p: Yunji Zhang | TrGS (phó GD ADAPT; đồng hóa dữ liệu & dự báo bão) | https://www.met.psu.edu/people
+p: Xingchao Chen | PGS (đồng hóa dữ liệu, đối lưu & xoáy thuận nhiệt đới) | https://www.met.psu.edu/people
+p: Kelly Lombardo | PGS (khí tượng quy mô vừa & ven biển) | https://www.met.psu.edu/people
+p: Ying Pan | PGS (lớp biên khí quyển & nhiễu động) | https://www.met.psu.edu/people
+p: Jerry Y. Harrington | GS (vi vật lý mây & tương tác mây–bức xạ) | https://www.met.psu.edu/people
+p: Raymond Najjar | GS (hải dương học & sinh địa hóa biển) | https://www.met.psu.edu/people
+
+@inst Rutgers University — CRSSA, Geography, Environmental Sciences & Marine Sciences
+city: new_brunswick
+type: university
+url: https://crssa.rutgers.edu/
+research: Kết hợp Trung tâm Viễn thám & Phân tích Không gian (CRSSA) về sinh thái cảnh quan và độ che phủ đất, với viễn thám tuyết/băng quyển Greenland tại Khoa Địa lý, viễn thám khí quyển–mây tại Environmental Sciences và mạng lưới quan sát đại dương/màu nước (RUCOOL) tại DMCS.
+coverage: partial
+structure: Liên ngành giữa CRSSA/EENR, Khoa Địa lý, Khoa Khoa học Môi trường và Khoa Khoa học Biển & Ven biển (DMCS / RUCOOL).
+structureUrl: https://geography.rutgers.edu/
+scope: Tổng hợp giảng viên và điều phối viên nòng cốt của mảng viễn thám, băng quyển, khí quyển và hải dương quan sát tại Rutgers New Brunswick.
+
+#unit CRSSA, Geography, Environmental Sciences & DMCS (RUCOOL)
+kind: Mạng lưới liên ngành
+parent: Rutgers University — New Brunswick
+topics: viễn thám cảnh quan CRSSA, tuyết & albedo băng Greenland, viễn thám mây khí quyển, quan sát đại dương RUCOOL, mực nước biển
+url: https://crssa.rutgers.edu/
+src: https://crssa.rutgers.edu/ ; https://geography.rutgers.edu/ ; https://dmcs.rutgers.edu/
+p: Richard G. Lathrop Jr. | GS (GD CRSSA; sinh thái cảnh quan & viễn thám môi trường) | https://crssa.rutgers.edu/
+p: John Bognar | Chuyên viên điều phối GIS (CRSSA) | https://crssa.rutgers.edu/
+p: David Robinson | GS xuất sắc (nhà khí hậu học bang NJ; viễn thám độ phủ tuyết) | https://geography.rutgers.edu/
+p: Åsa Rennermalm | GS (thủy văn, băng quyển & kiểm định albedo vệ tinh Greenland) | https://geography.rutgers.edu/
+p: Laura C. Schneider | GS (khoa học hệ thống đất & viễn thám nhiệt đới) | https://geography.rutgers.edu/
+p: Mark A. Miller | GS (vật lý mây & viễn thám khí quyển biển) | https://www.rutgers.edu/
+p: Anthony Broccoli | GS xuất sắc (đồng GD Rutgers Climate Institute; động lực khí hậu) | https://www.rutgers.edu/
+p: Robert Kopp | GS xuất sắc (khí hậu & mực nước biển) | https://www.rutgers.edu/
+p: Oscar Schofield | GS (DMCS/RUCOOL; sinh thái đại dương & màu nước vệ tinh) | https://dmcs.rutgers.edu/
+p: Scott Glenn | GS (DMCS/RUCOOL; hải dương học vật lý & hệ thống quan sát) | https://dmcs.rutgers.edu/
+p: Josh Kohut | GS (DMCS; công nghệ quan sát đại dương) | https://dmcs.rutgers.edu/
+p: Travis Miles | PGS (DMCS/RUCOOL; tương tác biển–khí quyển) | https://dmcs.rutgers.edu/
+
+@inst University of Delaware — Geography & Spatial Sciences & Center for Remote Sensing
+city: newark
+type: university
+url: https://www.udel.edu/academics/colleges/ceoe/
+research: Trung tâm Viễn thám biển (CRS) nổi tiếng về hải dương học vệ tinh, El Niño, động lực học mực nước biển và tương tác khí–biển, kết hợp viễn thám môi trường, khoa học dữ liệu địa không gian và robot/cảm biến đáy biển tại Trường Khoa học & Chính sách Biển (SMSP).
+coverage: partial
+structure: Thuộc College of Earth, Ocean & Environment (CEOE), gồm Khoa Địa lý & Khoa học Không gian và Trường Khoa học & Chính sách Biển (chứa Center for Remote Sensing).
+structureUrl: https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+scope: Tổng hợp giảng viên biên chế và giáo sư danh dự mảng viễn thám, GIS, hải dương học vệ tinh và khí hậu tại CEOE.
+
+#unit Department of Geography & Spatial Sciences and Center for Remote Sensing (SMSP)
+kind: Khoa & trung tâm nghiên cứu
+parent: College of Earth, Ocean and Environment (CEOE)
+topics: hải dương học vệ tinh, El Niño, cảm biến màu biển/ORB Lab, khoa học dữ liệu địa không gian, robot dưới nước
+url: https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+src: https://www.udel.edu/academics/colleges/ceoe/departments/gss/ ; https://www.udel.edu/academics/colleges/ceoe/
+p: Xiao-Hai Yan | GS (GD Center for Remote Sensing; hải dương học vệ tinh & El Niño) | https://www.udel.edu/academics/colleges/ceoe/
+p: Tracy DeLiberty | GS (GIS, khí hậu học & viễn thám môi trường) | https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+p: Dana Veron | GS (mô hình khí quyển & tương tác đất–biển–khí) | https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+p: Jing Gao | PGS (khoa học dữ liệu địa không gian & học máy đô thị) | https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+p: Matthew Oliver | GS (trưởng ORB Lab; viễn thám biển & thực vật phù du) | https://www.udel.edu/academics/colleges/ceoe/
+p: Art Trembanis | GS (trưởng CSHEL; robot biển & lập bản đồ đáy biển) | https://www.udel.edu/academics/colleges/ceoe/
+p: Fabrice Veron | GS (Hiệu trưởng CEOE; tương tác sóng–khí–biển) | https://www.udel.edu/academics/colleges/ceoe/
+p: Tobias Kukulka | GS (hải dương học vật lý & lớp biên mặt biển) | https://www.udel.edu/academics/colleges/ceoe/
+p: Carlos Moffat | PGS (tương tác băng hà–đại dương vùng cực) | https://www.udel.edu/academics/colleges/ceoe/
+p: Wei-Jun Cai | GS (chu trình carbon biển & thông lượng CO2 khí–biển) | https://www.udel.edu/academics/colleges/ceoe/
+p: Jonathan Cohen | GS (sinh học biển & tác động môi trường cực) | https://www.udel.edu/academics/colleges/ceoe/
+p: Andrew Wozniak | PGS (địa hóa hữu cơ biển & khí–biển) | https://www.udel.edu/academics/colleges/ceoe/
+p: Daniel J. Leathers | EM | https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+p: David R. Legates | NH | https://www.udel.edu/academics/colleges/ceoe/departments/gss/
+
+@inst George Mason University — Center for Spatial Information Science and Systems (CSISS)
+city: fairfax
+type: university
+url: https://csiss.gmu.edu/
+research: Trung tâm tiên phong về hạ tầng dữ liệu không gian địa lý, chuẩn tương tác OGC/ISO, GeoAI nông nghiệp (Crop-CASMA/CropSmart), viễn thám độ ẩm đất, lidar/SAR cấu trúc thực vật 3D, điện toán đám mây địa không gian và cặp song sinh số Trái Đất.
+coverage: partial
+structure: Liên kết giữa CSISS, Khoa Địa lý & Khoa học Thông tin Địa không gian (GGS) và Khoa Khoa học Tính toán & Dữ liệu (CDS) trong College of Science.
+structureUrl: https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+scope: Tổng hợp lãnh đạo, giáo sư biên chế và giáo sư nghiên cứu tại CSISS, GGS và CDS liên quan đến viễn thám, hệ thống dữ liệu vệ tinh và GIScience.
+
+#unit CSISS, GGS & Geospatial Data Science Faculty
+kind: Trung tâm & khoa liên ngành
+parent: College of Science
+topics: chuẩn dữ liệu OGC/ISO, GeoAI nông nghiệp Crop-CASMA, điện toán đám mây không gian, lidar/SAR 3D, dữ liệu lớn NASA/NOAA
+url: https://csiss.gmu.edu/
+src: https://csiss.gmu.edu/ ; https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Liping Di | GS (GD sáng lập CSISS; GeoAI, viễn thám nông nghiệp & chuẩn OGC) | https://csiss.gmu.edu/
+p: John Qu | GS (viễn thám vệ tinh, hạn hán & khí quyển) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Ruixin Yang | PGS (CSISS/GGS; quản lý dữ liệu khoa học Trái Đất) | https://csiss.gmu.edu/
+p: Chaowei Yang | GS (hạ tầng mạng địa không gian & điện toán đám mây) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Zhong Liu | GS nghiên cứu (CSISS; hệ thống dữ liệu vệ tinh NASA) | https://csiss.gmu.edu/
+p: Paul Houser | GS (thủy văn viễn thám, độ ẩm đất & nước ngầm) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Konrad Wessels | PGS (lidar/SAR cấu trúc thực vật 3D & sinh khối) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Donglian Sun | NCV (viễn thám mặt đất MODIS/VIIRS & thiên tai) | https://csiss.gmu.edu/
+p: Menas Kafatos | GS đại học (khoa học hệ thống Trái Đất & tai biến thiên nhiên) | https://science.gmu.edu/
+p: Dieter Pfoser | GS (Trưởng khoa GGS; dữ liệu không gian–thời gian & di động) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Andreas Züfle | GS (khoa học dữ liệu không gian & mô hình tác nhân) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Arie Croitoru | GS (Trưởng khoa CDS; xử lý ảnh & dữ liệu không gian–thời gian) | https://science.gmu.edu/
+p: Anthony Stefanidis | GS (GD CINA; phân tích ảnh số địa không gian) | https://science.gmu.edu/
+p: Taylor Anderson | PGS (GIScience & mô hình dịch tễ đô thị) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Nathan Burtch | PGS (bản đồ học & trực quan hóa địa lý) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Timothy F. Leslie | PGS (địa lý đô thị & phương pháp định lượng) | https://science.gmu.edu/academics/departments-units/geography-geoinformation-science
+p: Hamdi Kavak | TrGS (mô phỏng & khoa học dữ liệu) | https://science.gmu.edu/
+
+@inst University of Virginia (UVA) — Department of Environmental Sciences & Engineering
+city: charlottesville
+type: university
+url: https://evsc.as.virginia.edu/
+research: Thế mạnh về viễn thám quang phổ huỳnh quang/quang hợp thực vật, viễn thám thủy văn vệ tinh và độ ẩm đất/hạn hán (Lakshmi), sinh thái tundra và lãnh nguyên Bắc Cực, mô hình hóa sinh thái rừng (Shugart), hóa học khí quyển và tin học thủy văn.
+coverage: partial
+structure: Tập trung tại Khoa Khoa học Môi trường (EVSC) thuộc College of Arts & Sciences, phối hợp với Khoa Kỹ thuật Dân dụng & Môi trường (UVA Engineering).
+structureUrl: https://evsc.as.virginia.edu/people/faculty
+scope: Tổng hợp giảng viên biên chế nghiên cứu viễn thám, thủy văn vệ tinh, khí quyển và sinh thái môi trường tại UVA.
+
+#unit Environmental Sciences & Hydrologic Remote Sensing Faculty
+kind: Khoa
+parent: University of Virginia
+topics: viễn thám thủy văn vệ tinh, quang phổ & hiện tượng học thực vật, lãnh nguyên Bắc Cực, hóa học khí quyển, sinh thái ven bờ VCR-LTER
+url: https://evsc.as.virginia.edu/people/faculty
+src: https://evsc.as.virginia.edu/people/faculty ; https://engineering.virginia.edu/
+p: Xi Yang | PGS (viễn thám UAV/vệ tinh, quang phổ & sinh lý quang hợp) | https://evsc.as.virginia.edu/people/faculty
+p: Venkat Lakshmi | GS (Kỹ thuật; viễn thám thủy văn, độ ẩm đất & lũ lụt/hạn hán) | https://engineering.virginia.edu/
+p: Howard E. Epstein | GS (sinh thái tundra Bắc Cực & phân tích không gian) | https://evsc.as.virginia.edu/people/faculty
+p: H. H. Shugart | GS (mô hình hóa sinh thái rừng & carbon) | https://evsc.as.virginia.edu/people/faculty
+p: Sally Pusede | PGS (hóa học khí quyển & chất lượng không khí) | https://evsc.as.virginia.edu/people/faculty
+p: Stephan De Wekker | GS (khí tượng lớp biên & địa hình phức tạp) | https://evsc.as.virginia.edu/people/faculty
+p: Todd Scanlon | GS (thủy văn lưu vực & tương tác đất–khí quyển) | https://evsc.as.virginia.edu/people/faculty
+p: Kevin Grise | GS (động lực học khí hậu & dòng tia) | https://evsc.as.virginia.edu/people/faculty
+p: Karen McGlathery | GS (GD VCR-LTER; sinh thái biển ven bờ & carbon xanh) | https://evsc.as.virginia.edu/people/faculty
+p: Deborah Lawrence | GS (phá rừng nhiệt đới & biến đổi khí hậu) | https://evsc.as.virginia.edu/people/faculty
+p: Manuel Lerdau | GS (sinh thái thực vật & trao đổi khí–thực vật) | https://evsc.as.virginia.edu/people/faculty
+p: Matthew Reidenbach | GS (Trưởng khoa EVSC; động lực học chất lưu môi trường & ven biển) | https://evsc.as.virginia.edu/people/faculty
+p: John Porter | PGS nghiên cứu (tin học dữ liệu sinh thái LTER) | https://evsc.as.virginia.edu/people/faculty
+p: Jonathan Goodall | GS (Kỹ thuật; tin học thủy văn & dự báo lũ) | https://engineering.virginia.edu/
+
+@inst Virginia Tech — CEARS, Forest Resources (FREC) & Geography
+city: blacksburg
+type: university
+url: https://cears.cnre.vt.edu/
+research: Nổi tiếng với Trung tâm Phân tích Môi trường & Viễn thám (CEARS) và giáo trình kinh điển *Introduction to Remote Sensing* (Campbell & Wynne); mạnh về viễn thám lidar/vệ tinh giám sát tán rừng, biến đổi sử dụng đất, mô hình hóa hệ sinh thái và chương trình đào tạo sau đại học liên ngành RS IGEP.
+coverage: partial
+structure: Liên kết giữa CEARS, Khoa Tài nguyên Lâm nghiệp & Bảo tồn Môi trường (FREC), Khoa Địa lý (Geography) và chương trình RS IGEP.
+structureUrl: https://cears.cnre.vt.edu/
+scope: Tổng hợp lãnh đạo sáng lập/đương nhiệm của CEARS và các giảng viên liên quan đến viễn thám, GIS và lâm nghiệp tại Virginia Tech.
+
+#unit CEARS, FREC & Geography Remote Sensing Faculty
+kind: Trung tâm & khoa liên ngành
+parent: College of Natural Resources and Environment
+topics: lidar tán rừng, chuỗi thời gian vệ tinh, biến đổi sử dụng đất, sinh trắc học rừng, chương trình RS IGEP
+url: https://cears.cnre.vt.edu/
+src: https://cears.cnre.vt.edu/ ; https://www.vt.edu/
+p: Valerie A. Thomas | GS (đồng GD CEARS; viễn thám rừng & lidar) | https://cears.cnre.vt.edu/
+p: Yang Shao | PGS (đồng GD CEARS; viễn thám & phân tích địa không gian) | https://cears.cnre.vt.edu/
+p: Randolph H. Wynne | GS (đồng sáng lập CEARS; viễn thám rừng & đồng tác giả giáo trình RS) | https://cears.cnre.vt.edu/
+p: R. Quinn Thomas | PGS (mô hình hóa hệ sinh thái rừng & tương tác khí hậu) | https://www.vt.edu/
+p: Philip Radtke | PGS (sinh trắc học & mô hình hóa rừng) | https://www.vt.edu/
+p: Lynn M. Resler | GS (địa lý tự nhiên & địa sinh học vùng núi) | https://www.vt.edu/
+p: Anamaria Bukvic | PGS (tổn thương ven biển & thích ứng biến đổi khí hậu) | https://www.vt.edu/
+p: Korine Kolivras | GS (địa lý sức khỏe & biến thiên môi trường) | https://www.vt.edu/
+p: Luke Juran | PGS (sinh thái nhân văn nguồn nước & thiên tai) | https://www.vt.edu/
+p: David Carroll | GV cao cấp (khí tượng học & thời tiết cực đoan) | https://www.vt.edu/
+p: A. Lynn Abbott | PGS (ECE; thị giác máy tính & nhận dạng mẫu) | https://www.vt.edu/
+p: James B. Campbell | EM | https://cears.cnre.vt.edu/
+p: Laurence W. Carstensen Jr. | EM | https://www.vt.edu/
+p: Thomas Fox | EM | https://www.vt.edu/
+
+@inst Johns Hopkins University (JHU) — Earth & Planetary Sciences & Environmental Health
+city: baltimore
+type: university
+url: https://eps.jhu.edu/
+research: Kết hợp viễn thám thủy văn và cực đoan khí hậu gắn với sức khỏe hành tinh (Zaitchik), sử dụng dữ liệu vệ tinh CO2/CH4 như NASA OCO-2 định lượng phát thải khí nhà kính (Miller), động lực học tầng bình lưu–đối lưu, hải dương học vật lý và bản đồ hóa không khí đô thị.
+coverage: partial
+structure: Liên ngành giữa Khoa Khoa học Trái Đất & Hành tinh (EPS) và Khoa Kỹ thuật & Sức khỏe Môi trường (EHE).
+structureUrl: https://eps.jhu.edu/people/faculty/
+scope: Tập trung vào các giảng viên nghiên cứu viễn thám, thủy khí hậu, khí nhà kính vệ tinh và chất lượng không khí tại JHU Homewood/Bloomberg.
+
+#unit Department of Earth & Planetary Sciences & Environmental Health and Engineering
+kind: Khoa liên ngành
+parent: Johns Hopkins University
+topics: viễn thám khí nhà kính OCO-2, thủy khí hậu cực đoan, tầng bình lưu, hải dương học vật lý, bản đồ chất lượng không khí
+url: https://eps.jhu.edu/people/faculty/
+src: https://eps.jhu.edu/people/faculty/ ; https://engineering.jhu.edu/ehe/
+p: Benjamin Zaitchik | GS (Trưởng khoa EPS; viễn thám thủy văn, khí hậu & sức khỏe hành tinh) | https://eps.jhu.edu/people/faculty/
+p: Scot Miller | PGS (EHE/EPS; viễn thám vệ tinh OCO-2 & phát thải khí nhà kính) | https://engineering.jhu.edu/ehe/
+p: Darryn Waugh | GS (EPS; động lực học khí quyển & chất đánh dấu tầng bình lưu) | https://eps.jhu.edu/people/faculty/
+p: Anand Gnanadesikan | GS (EPS; tuần hoàn đại dương & sinh địa hóa biển) | https://eps.jhu.edu/people/faculty/
+p: Thomas Haine | GS (EPS; hải dương học vật lý & Bắc Cực) | https://eps.jhu.edu/people/faculty/
+p: Ciaran Harman | PGS (EHE/EPS; thủy văn lưu vực) | https://engineering.jhu.edu/ehe/
+p: Kirsten Koehler | GS (EHE; bản đồ không gian–thời gian chất lượng không khí) | https://engineering.jhu.edu/ehe/
+p: Gurumurthy Ramachandran | GS (EHE; đánh giá phơi nhiễm chất ô nhiễm khí) | https://engineering.jhu.edu/ehe/
+p: Peter Olson | EM | https://eps.jhu.edu/people/faculty/
+
+@inst University of Maryland, Baltimore County (UMBC) — JCET, GESTAR II & GES
+city: baltimore
+type: university
+url: https://jcet.umbc.edu/
+research: Đối tác chiến lược cận kề của NASA GSFC thông qua JCET và GESTAR II: phát triển cảm biến phân cực đa góc không gian HARP/HARP2 trên PACE, thuật toán sol khí MODIS/mây, truyền bức xạ liên hợp khí quyển–đại dương, lidar biên khí quyển TOLNet và khoa học sử dụng đất toàn cầu (Anthropocene).
+coverage: partial
+structure: Gồm Trung tâm Hợp tác JCET, GESTAR II, Viện Trái Đất & Không gian (ESI) gắn với Khoa Vật lý và Khoa Địa lý & Hệ thống Môi trường (GES).
+structureUrl: https://ges.umbc.edu/faculty-and-staff/
+scope: Tổng hợp giảng viên UMBC và các nhà khoa học NASA Goddard liên kết mật thiết qua JCET/GESTAR II.
+
+#unit JCET, GESTAR II & Physics Atmospheric Remote Sensing
+kind: Trung tâm hợp tác & khoa
+parent: UMBC / NASA GSFC Partnership
+topics: cảm biến phân cực HARP/PACE, viễn thám sol khí & mây, truyền bức xạ khí quyển–đại dương, lidar TOLNet
+url: https://jcet.umbc.edu/
+src: https://jcet.umbc.edu/ ; https://umbc.edu/
+p: J. Vanderlei Martins | GS (GD Earth and Space Institute; cảm biến phân cực HARP) | https://umbc.edu/
+p: Zhibo Zhang | GS (Vật lý; viễn thám vệ tinh mây, sol khí & truyền bức xạ) | https://umbc.edu/
+p: Pengwang Zhai | GS (Vật lý; truyền bức xạ vector khí quyển–đại dương) | https://umbc.edu/
+p: Belay Demoz | GS (Vật lý; phó GD GESTAR II; lidar khí quyển TOLNet) | https://umbc.edu/
+p: Lorraine Remer | GS nghiên cứu liên kết (JCET; thuật toán sol khí MODIS) | https://jcet.umbc.edu/
+x: Robert Levy | LK | https://jcet.umbc.edu/
+x: Mian Chin | LK | https://jcet.umbc.edu/
+x: Ralph Kahn | LK | https://jcet.umbc.edu/
+
+#unit Department of Geography and Environmental Systems (GES)
+kind: Khoa
+parent: UMBC
+topics: Anthropocene & sử dụng đất toàn cầu, thủy văn lưu vực, bảo tồn rừng, GIS phản biện, khí tượng bão
+url: https://ges.umbc.edu/faculty-and-staff/
+src: https://ges.umbc.edu/faculty-and-staff/
+p: Erle Ellis | GS (lịch sử sử dụng đất toàn cầu & Anthropocene) | https://ges.umbc.edu/faculty-and-staff/
+p: Margaret Buck Holland | PGS (Trưởng khoa; bảo tồn rừng & chính sách khí hậu) | https://ges.umbc.edu/faculty-and-staff/
+p: Matthew Baker | GS (thủy văn lưu vực & sinh thái cảnh quan) | https://ges.umbc.edu/faculty-and-staff/
+p: Jeffrey Halverson | GS (bão cực đoan, khí tượng học & khí hậu) | https://ges.umbc.edu/faculty-and-staff/
+p: Dillon Mahmoudi | PGS (GD sau đại học GIS/GES; GIS & cấu trúc không gian) | https://ges.umbc.edu/faculty-and-staff/
+p: Dawn Biehler | GS (sinh thái chính trị đô thị & không gian xanh) | https://ges.umbc.edu/faculty-and-staff/
+
+@inst Brown University — Department of Earth, Environmental, and Planetary Sciences (DEEPS)
+city: providence
+type: university
+url: https://deeps.brown.edu/
+research: Thế mạnh về viễn thám quang phổ phản xạ bề mặt Trái Đất & hành tinh (Mặt Trăng, Sao Hỏa), viễn thám thủy văn sông hồ, băng giá và băng tan Bắc Cực, hải dương học vật lý và hóa học khí quyển.
+coverage: partial
+structure: Trực thuộc Khoa Khoa học Trái Đất, Môi trường & Hành tinh (DEEPS) liên kết với Viện IBES.
+structureUrl: https://deeps.brown.edu/people/faculty
+scope: Tổng hợp các giáo sư chuyên sâu về viễn thám, quan sát Trái Đất/hành tinh và khí hậu tại DEEPS.
+
+#unit Department of Earth, Environmental, and Planetary Sciences (DEEPS)
+kind: Khoa
+parent: Brown University
+topics: quang phổ phản xạ Trái Đất/Sao Hỏa, viễn thám sông hồ & băng Bắc Cực, hải dương học vật lý, hóa học khí quyển
+url: https://deeps.brown.edu/people/faculty
+src: https://deeps.brown.edu/people/faculty ; https://deeps.brown.edu/
+p: John Mustard | GS (quang phổ phản xạ & viễn thám môi trường toàn cầu) | https://deeps.brown.edu/people/faculty
+p: Ralph Milliken | GS (viễn thám bề mặt Trái Đất & hành tinh) | https://deeps.brown.edu/people/faculty
+p: Laurence C. Smith | GS (viễn thám sông, hồ, tầng đất đóng băng vĩnh cửu & băng tan Bắc Cực) | https://deeps.brown.edu/people/faculty
+p: Amanda Lynch | GS xuất sắc (khí hậu học vùng cực & mô hình khí quyển) | https://deeps.brown.edu/people/faculty
+p: Baylor Fox-Kemper | GS (hải dương học vật lý & tích hợp dữ liệu vệ tinh) | https://deeps.brown.edu/people/faculty
+p: Jung-Eun Lee | PGS (chu trình nước, tương tác sinh quyển–khí hậu & vệ tinh) | https://deeps.brown.edu/people/faculty
+p: Meredith Hastings | GS (hóa học khí quyển & chu trình nitơ/carbon) | https://deeps.brown.edu/people/faculty
+p: James Head | EM | https://deeps.brown.edu/people/faculty
+
+@inst Princeton University — HMEI, AOS & Civil and Environmental Engineering
+city: princeton
+type: university
+url: https://environment.princeton.edu/
+research: Đóng góp nền tảng cho mô hình hóa thủy văn vệ tinh và đất liền toàn cầu, khí hậu đô thị và vi khí hậu lớp biên, cảm biến laser khí quyển, rủi ro bão nhiệt đới và chu trình carbon đại dương qua hợp tác AOS/CIMES với NOAA GFDL.
+coverage: partial
+structure: Liên ngành giữa High Meadows Environmental Institute (HMEI), Program in Atmospheric and Oceanic Sciences (AOS) và Khoa Kỹ thuật Dân dụng & Môi trường (CEE).
+structureUrl: https://aos.princeton.edu/people
+scope: Tập trung vào giảng viên nòng cốt nghiên cứu khí quyển, thủy văn, cảm biến quang học và tương tác đại dương–khí hậu tại Princeton.
+
+#unit HMEI, AOS & CEE — Climate, Hydrology & Atmospheric Sensing
+kind: Viện & chương trình liên ngành
+parent: Princeton University
+topics: viễn thám thủy văn, cảm biến laser khí quyển, vi khí hậu đô thị, bão nhiệt đới, carbon đại dương
+url: https://aos.princeton.edu/people
+src: https://aos.princeton.edu/people ; https://environment.princeton.edu/
+p: Gabriel Vecchi | GS (GD HMEI; khoa học khí hậu & bão nhiệt đới) | https://environment.princeton.edu/
+p: Stephan Fueglistaler | GS (GD AOS & CIMES; vật lý tầng bình lưu & khí quyển) | https://aos.princeton.edu/people
+p: Laure Resplandy | PGS (sinh địa hóa đại dương & hấp thụ CO2) | https://environment.princeton.edu/
+p: Michael Oppenheimer | GS (tác động khí hậu & mực nước biển) | https://environment.princeton.edu/
+p: Elie Bou-Zeid | GS (CEE; vi khí hậu & lớp biên đô thị) | https://www.princeton.edu/
+p: Ning Lin | GS (CEE; rủi ro bão & thời tiết cực đoan) | https://www.princeton.edu/
+p: Mark Zondlo | GS (CEE; hóa học khí quyển & cảm biến laser) | https://www.princeton.edu/
+p: Eric Wood | EM | https://www.princeton.edu/
