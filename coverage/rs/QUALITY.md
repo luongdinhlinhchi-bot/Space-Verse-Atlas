@@ -1,9 +1,9 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (1792 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 843 dòng là người hướng dẫn được.
-- Trung bình (733): chức danh rõ, chỉ có link trang chung của nhóm/viện.
-- Thấp (166): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
+- Cao (1823 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 849 dòng là người hướng dẫn được.
+- Trung bình (781): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Thấp (178): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
 - Bỏ 11 người chỉ có tên trong bài báo cũ, không có bằng chứng vẫn làm ở đó: Iceland (tóm tắt EGU 2016, 5 người), Latvia EDI (bài 2012, 4 người), Trento (bài giải thưởng 2022, 2 người).
@@ -81,3 +81,12 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - Đại học Warszawa: phòng viễn thám (phòng 106) và người làm UAV; bỏ người làm bản đồ học và thành viên cũ.
 - Sửa công cụ thêm người: hai người cùng họ và cùng chữ cái đầu của tên từng bị coi là một người (Ochtyra); đã thêm lại thủ công.
 - Không vào được: BEYOND/NOA (trang từ chối truy cập), CAVElab Ghent (trang cũ đã gỡ).
+
+## Đợt 8 ngày 19/12/2026
+- TU Delft GRS (Hà Lan): bổ sung cán bộ khoa học còn thiếu và toàn bộ danh sách nghiên cứu sinh chính (không lấy nghiên cứu sinh bên ngoài vì trang bị lẫn tên).
+- UCL Geography (Anh): chỉ lấy người làm quan sát Trái Đất trong cụm Environmental Modelling and Observation; bỏ giáo sư danh dự.
+- Imperial College (Anh): chỉ người có hướng nghiên cứu ghi rõ quan sát Trái Đất, mây, sol khí, vệ tinh. Trang không ghi bảng nào là giảng viên nên chỉ lấy chức danh có ghi rõ.
+- NTUA (Hy Lạp), Remote Sensing Laboratory: cán bộ giảng dạy phòng thí nghiệm (EDIP) không tính là hướng dẫn được.
+- AGH Kraków (Ba Lan): nhóm đo ảnh và viễn thám môi trường; bỏ 2 người làm sinh thái; người chỉ có M.Sc. để "Chưa rõ".
+- Aberystwyth (Anh), nhóm EOED: người trong mục "Staff and PhD Researchers" không ghi vai trò để "Chưa rõ".
+- Wageningen GRS: đối chiếu danh sách mới, không có người mới (đã đủ từ trước).

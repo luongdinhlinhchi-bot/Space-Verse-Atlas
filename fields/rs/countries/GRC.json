@@ -42,6 +42,81 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "National Technical University of Athens (NTUA) — Remote Sensing Laboratory",
+     "type": "university",
+     "research": "Viễn thám đa phổ, siêu phổ, nhiệt; UAV; học máy cho quan sát Trái Đất.",
+     "url": "https://www.survey.ntua.gr/en/departments/topo/topo-labs/rslab",
+     "coverage": "partial",
+     "structure": "Phòng thí nghiệm thuộc Khoa Kỹ thuật Nông thôn, Trắc địa và Địa tin học.",
+     "structureUrl": "https://geoinformatics.ntua.gr/people",
+     "scopeNote": "Theo trang People của chương trình Geoinformatics NTUA; bỏ giáo sư danh dự. Trưởng phòng (Prof. V. Karathanassi) chưa có trên trang này.",
+     "units": [
+      {
+       "name": "Remote Sensing Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Viễn thám",
+       "url": "https://geoinformatics.ntua.gr/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Konstantinos Karantzalos",
+          "role": "Giáo sư (Professor)",
+          "url": "http://users.ntua.gr/karank/"
+         },
+         {
+          "name": "Ioanis Papoutsis",
+          "role": "Phó giáo sư trợ lý (Assistant Professor)",
+          "url": "https://orionlab.space.noa.gr/author/ioannis-papoutsis/"
+         },
+         {
+          "name": "Vassilis Andronis",
+          "role": "Cán bộ kỹ thuật–giảng dạy phòng thí nghiệm (Laboratory Teaching Staff; không thuộc đội ngũ giảng viên chính)",
+          "url": "http://users.ntua.gr/andronis/"
+         },
+         {
+          "name": "Polychronis Kolokoussis",
+          "role": "Cán bộ kỹ thuật–giảng dạy phòng thí nghiệm (Laboratory Teaching Staff; không thuộc đội ngũ giảng viên chính)",
+          "url": "http://users.ntua.gr/polkol/"
+         },
+         {
+          "name": "Konstantinos Vamvoukakis",
+          "role": "Cán bộ kỹ thuật–giảng dạy phòng thí nghiệm (Laboratory Teaching Staff; không thuộc đội ngũ giảng viên chính)",
+          "url": "https://geoinformatics.ntua.gr/people"
+         },
+         {
+          "name": "Valsamis Ntouskos",
+          "role": "Nghiên cứu viên sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://mdouskos.github.io/"
+         },
+         {
+          "name": "Athena Psalta",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://geoinformatics.ntua.gr/people"
+         },
+         {
+          "name": "Bill Psomas",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "http://users.ntua.gr/psomasbill"
+         },
+         {
+          "name": "Vasileios Tsironis",
+          "role": "Nghiên cứu sinh (PhD Student)",
+          "url": "https://geoinformatics.ntua.gr/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geoinformatics.ntua.gr/people"
+        ],
+        "note": "",
+        "checked": "2026-12-06"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   }
