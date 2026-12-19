@@ -1,0 +1,2873 @@
+{
+ "cities": [
+  {
+   "id": "calgary",
+   "city": "Calgary",
+   "coordinates": [
+    -114.07,
+    51.05
+   ],
+   "institutions": [
+    {
+     "name": "University of Calgary — Schulich Geomatics (PLAN Group) & Space Physics",
+     "type": "university",
+     "research": "Hệ thống định vị vệ tinh GNSS/INS, PPP, định vị chính xác cao và chống giả mạo tín hiệu (PLAN Group); vật lý không gian và thiết bị vệ tinh đo trường điện từ (Swarm EFI, CASSIOPE/e-POP).",
+     "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members",
+     "scopeNote": "Giảng viên, giáo sư liên kết, giáo sư danh dự Khoa Geomatics Engineering và nhóm Vật lý không gian Khoa Vật lý & Thiên văn (12/2026).",
+     "units": [
+      {
+       "name": "Department of Geomatics Engineering & PLAN Group",
+       "kind": "Khoa / Nhóm nghiên cứu",
+       "parent": "Schulich School of Engineering, University of Calgary",
+       "topics": "Định vị vệ tinh GNSS, PPP/RTK, tích hợp GNSS/INS, LEO-PNT, viễn thám AI, chống giả mạo tín hiệu.",
+       "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kyle O'Keefe",
+          "role": "Giáo sư (GNSS độ chính xác cao, PPP/RTK, tích hợp cảm biến)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Naser El-Sheimy",
+          "role": "Giáo sư; nguyên Trưởng khoa (tích hợp GNSS/INS, hệ thống đa cảm biến)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Yang Gao",
+          "role": "Giáo sư; Phó trưởng khoa nghiên cứu (GNSS, PPP, PNT)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Susan Skone",
+          "role": "Giáo sư; Phó hiệu trưởng phụ trách nghiên cứu (GNSS, thời tiết vũ trụ, chống giả mạo)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Mark Petovello",
+          "role": "Giáo sư (xử lý tín hiệu GNSS, bộ thu phần mềm, định vị quán tính)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Sayeh Bayat",
+          "role": "Giảng viên / nhà nghiên cứu (định vị và điều hướng)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Hongzhou Yang",
+          "role": "Giảng viên / nhà nghiên cứu (định vị và điều hướng vô tuyến)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Xin Wang",
+          "role": "Giáo sư (CSDL không gian và AI ứng dụng không gian)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Linlin (Lincoln) Xu",
+          "role": "Trợ lý giáo sư (AI cho viễn thám, quan sát Trái Đất, radar/hyperspectral)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Gérard Lachapelle",
+          "role": "Giáo sư danh dự (Professor Emeritus) — tiên phong GNSS",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Elizabeth Cannon",
+          "role": "Chủ tịch danh dự (President Emerita) — tiên phong GNSS",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Edward Julian Krakiwsky",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Michael Sideris",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Michael Brendan Barry",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Michael Collins",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         }
+        ],
+        "external": [
+         {
+          "name": "Mohamed Elhabiby",
+          "role": "Giáo sư liên kết (Adjunct Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "David Clausi",
+          "role": "Giáo sư liên kết (Adjunct Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Ali Broumandan",
+          "role": "Phó giáo sư liên kết (Adjunct Associate Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Jacky Chow",
+          "role": "Phó giáo sư liên kết (Adjunct Associate Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Shabnam Jabari",
+          "role": "Phó giáo sư liên kết (Adjunct Associate Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Robert Radovanovic",
+          "role": "Phó giáo sư liên kết (Adjunct Associate Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         },
+         {
+          "name": "Sara Saeedi",
+          "role": "Trợ lý giáo sư liên kết (Adjunct Assistant Professor)",
+          "url": "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+         }
+        ],
+        "sources": [
+         "https://schulich.ucalgary.ca/geomatics/contact/faculty-members"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Space Physics Group (Swarm / CASSIOPE e-POP)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Department of Physics and Astronomy, University of Calgary",
+       "topics": "Thiết bị plasma trên vệ tinh (ESA Swarm EFI, CubeSat), sứ mệnh CASSIOPE/e-POP, vật lý cực quang và thời tiết vũ trụ.",
+       "url": "https://www.ucalgary.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eric Donovan",
+          "role": "Giáo sư (mạng lưới quan trắc cực quang, Swarm-Aurora)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "David Knudsen",
+          "role": "Giáo sư (PI thiết bị đo điện trường EFI trên vệ tinh ESA Swarm)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Emma Spanswick",
+          "role": "Phó giáo sư; Trưởng khoa Vật lý & Thiên văn (môi trường địa không gian)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Johnathan Burchill",
+          "role": "Trợ lý giáo sư (thiết bị plasma vệ tinh nhỏ, rác vũ trụ, Swarm)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Christopher Cully",
+          "role": "Phó giáo sư (tương tác sóng-hạt, thiết bị đo điện trường plasma)",
+          "url": "https://www.ucalgary.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucalgary.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "edmonton",
+   "city": "Edmonton",
+   "coordinates": [
+    -113.49,
+    53.54
+   ],
+   "institutions": [
+    {
+     "name": "University of Alberta — AlbertaSat & Space Physics",
+     "type": "university",
+     "research": "Loạt vệ tinh nano Ex-Alta 1, Ex-Alta 2, Ex-Alta 3 (chương trình AlbertaSat), từ kế số thu nhỏ DFGM, ảnh đa phổ Iris, vật lý khí quyển trên và thời tiết vũ trụ (ISSET).",
+     "url": "https://www.ualberta.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ualberta.ca/",
+     "scopeNote": "Giảng viên sáng lập và cố vấn học thuật chính của AlbertaSat cùng nhóm Space Physics (12/2026).",
+     "units": [
+      {
+       "name": "AlbertaSat và Nhóm Vật lý Không gian",
+       "kind": "Nhóm nghiên cứu / Dự án vệ tinh",
+       "parent": "University of Alberta",
+       "topics": "CubeSat Ex-Alta 1/2/3, tải trọng từ kế DFGM, cảm biến đa phổ Iris, thời tiết vũ trụ, từ quyển.",
+       "url": "https://www.ualberta.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian Mann",
+          "role": "Giáo sư Vật lý; PI và đồng sáng lập AlbertaSat (sứ mệnh Ex-Alta)",
+          "url": "https://www.ualberta.ca/"
+         },
+         {
+          "name": "Carlos Lange",
+          "role": "Giáo sư Cơ khí; đồng hướng dẫn AlbertaSat",
+          "url": "https://www.ualberta.ca/"
+         },
+         {
+          "name": "Duncan Elliott",
+          "role": "Giáo sư Kỹ thuật Điện & Máy tính; đồng lãnh đạo AlbertaSat (vi điện tử vũ trụ)",
+          "url": "https://www.ualberta.ca/"
+         },
+         {
+          "name": "David Milling",
+          "role": "Phó giáo sư Vật lý (mảng từ kế mặt đất và tải trọng khinh khí cầu)",
+          "url": "https://www.ualberta.ca/"
+         },
+         {
+          "name": "Richard Marchand",
+          "role": "Giáo sư (vật lý plasma không gian tính toán)",
+          "url": "https://www.ualberta.ca/"
+         },
+         {
+          "name": "Robert Rankin",
+          "role": "Giáo sư danh dự (Professor Emeritus) về vật lý plasma không gian",
+          "url": "https://www.ualberta.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ualberta.ca/",
+         "https://albertasat.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "fredericton",
+   "city": "Fredericton",
+   "coordinates": [
+    -66.64,
+    45.96
+   ],
+   "institutions": [
+    {
+     "name": "University of New Brunswick (UNB) — Geodesy & Geomatics Engineering",
+     "type": "university",
+     "research": "Trắc địa vệ tinh, hiện đại hóa GPS/GNSS, ảnh hưởng tầng điện ly lên sóng vệ tinh, định vị điểm chính xác PPP (phần mềm GAPS), viễn thám và bản đồ 3D.",
+     "url": "https://www.unb.ca/fredericton/engineering/depts/gge/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.unb.ca/fredericton/engineering/depts/gge/",
+     "scopeNote": "Đầy đủ giảng viên chính thức, giáo sư danh dự, giáo sư liên kết, cộng tác viên nghiên cứu danh dự và nhân sự kỹ thuật của Khoa GGE (12/2026).",
+     "units": [
+      {
+       "name": "Giảng viên chính thức (GGE)",
+       "kind": "Khoa",
+       "parent": "Faculty of Engineering, University of New Brunswick",
+       "topics": "GNSS, trắc địa vệ tinh, tầng điện ly, PPP, viễn thám và thị giác máy tính, lập bản đồ đại dương.",
+       "url": "https://www.unb.ca/fredericton/engineering/depts/gge/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Kingdon",
+          "role": "Phó giáo sư giảng dạy; Trưởng khoa GGE (trắc địa và GNSS)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Richard B. Langley",
+          "role": "Giáo sư; Giám đốc sau đại học (GNSS và viễn thám tầng điện ly)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Marcelo Santos",
+          "role": "Giáo sư (trắc địa và GNSS)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Michael Sheng",
+          "role": "Trợ lý giáo sư giảng dạy; Giám đốc đại học (GNSS và định vị)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Yun Zhang",
+          "role": "Giáo sư (viễn thám vệ tinh và thị giác máy tính)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Shabnam Jabari",
+          "role": "Phó giáo sư (quang trắc và GIS 3D)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Ian Church",
+          "role": "Phó giáo sư (lập bản đồ đại dương)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Ge Cui",
+          "role": "Trợ lý giáo sư (khai phá dữ liệu không gian)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Kevin Wilcox",
+          "role": "Trợ lý giáo sư (mô hình hóa thủy động lực và đại dương)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Anna Szostak-Chrzanowski",
+          "role": "Giáo sư chính thức (Titular Professor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Joey Chessie",
+          "role": "Giảng viên (Instructor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Nasrin Eshraghi Ivari",
+          "role": "Giảng viên (Instructor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unb.ca/fredericton/engineering/depts/gge/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Giáo sư danh dự, liên kết và nhân sự kỹ thuật (GGE)",
+       "kind": "Nhân sự liên kết và hỗ trợ",
+       "parent": "Department of Geodesy and Geomatics Engineering, UNB",
+       "topics": "Trắc địa, GNSS, viễn thám và kỹ thuật bản đồ.",
+       "url": "https://www.unb.ca/fredericton/engineering/depts/gge/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adam Chrzanowski",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "David Coleman",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Wolfgang Faig",
+          "role": "Trưởng khoa và Giáo sư danh dự (Dean & Professor Emeritus)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "John McLaughlin",
+          "role": "Hiệu trưởng và Giáo sư danh dự (President & Professor Emeritus)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Susan Nichols",
+          "role": "Giáo sư danh dự (Professor Emerita)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Petr Vaníček",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "David Wells",
+          "role": "Giáo sư danh dự (Professor Emeritus)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Stephen Rosenberg",
+          "role": "Nghiên cứu viên (Researcher)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "David Fraser",
+          "role": "Chuyên viên kỹ thuật bản đồ (Mapping Technologist)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "William Liu",
+          "role": "Chuyên viên CNTT địa tin học",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Greg Smith",
+          "role": "Chuyên viên kỹ thuật thiết bị",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Michelle Ryan",
+          "role": "Điều phối viên chương trình đại học",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Lisa Valenta",
+          "role": "Trợ lý hành chính sau đại học",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Maciej Bazanowski",
+          "role": "Giáo sư liên kết (Adjunct Professor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Ismael Foroughi",
+          "role": "Giáo sư liên kết (Adjunct Professor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Rakesh Mishra",
+          "role": "Giáo sư liên kết (Adjunct Professor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Michael Sutherland",
+          "role": "Giáo sư liên kết (Adjunct Professor)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Izaak de Rijcke",
+          "role": "Cộng tác viên nghiên cứu danh dự (Honorary Research Associate)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Susan Haigh",
+          "role": "Cộng tác viên nghiên cứu danh dự (Honorary Research Associate)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Felipe Nievinski",
+          "role": "Cộng tác viên nghiên cứu danh dự (Honorary Research Associate)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         },
+         {
+          "name": "Thalia Nikolaidou",
+          "role": "Cộng tác viên nghiên cứu danh dự (Honorary Research Associate)",
+          "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
+         }
+        ],
+        "sources": [
+         "https://www.unb.ca/fredericton/engineering/depts/gge/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "halifax",
+   "city": "Halifax",
+   "coordinates": [
+    -63.57,
+    44.65
+   ],
+   "institutions": [
+    {
+     "name": "Dalhousie University — Dalhousie Space Systems Lab (LORIS / M.A.N.T.I.S.)",
+     "type": "university",
+     "research": "Vệ tinh nano LORIS (vệ tinh đầu tiên của vùng Đại Tây Dương Canada), sứ mệnh tiếp nối M.A.N.T.I.S. (CUBICS), hệ thống tự hành, điều khiển đa tác nhân và robot trong môi trường khắc nghiệt.",
+     "url": "https://www.dal.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.dal.ca/",
+     "scopeNote": "Giảng viên nghiên cứu hệ thống tự hành, điều khiển và robot liên quan đến các sứ mệnh CubeSat của Dalhousie (12/2026).",
+     "units": [
+      {
+       "name": "Hệ thống không gian, Tự hành và Điều khiển (Faculty of Engineering)",
+       "kind": "Phòng thí nghiệm / Khoa",
+       "parent": "Dalhousie University",
+       "topics": "CubeSat LORIS và M.A.N.T.I.S., hệ thống tự hành trong môi trường khắc nghiệt, điều khiển từ xa và đa tác nhân.",
+       "url": "https://www.dal.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mae Seto",
+          "role": "Phó giáo sư Cơ khí / ECE; Giám đốc Intelligent Systems Lab (hệ tự hành, sáng kiến CUBICS)",
+          "url": "https://www.dal.ca/"
+         },
+         {
+          "name": "Jason Gu",
+          "role": "Giáo sư ECE (robot di động, động lực học robot và hợp nhất đa cảm biến)",
+          "url": "https://www.dal.ca/"
+         },
+         {
+          "name": "Ya-Jun Pan",
+          "role": "Giáo sư Cơ khí; Giám đốc Advanced Control and Mechatronics Lab (điều khiển đa tác nhân, teleoperation)",
+          "url": "https://www.dal.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.dal.ca/",
+         "https://dsslabs.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kingston",
+   "city": "Kingston",
+   "coordinates": [
+    -76.48,
+    44.23
+   ],
+   "institutions": [
+    {
+     "name": "Queen's University — Ingenuity Labs & Smith Engineering (QSET)",
+     "type": "university",
+     "research": "Robot, hệ thống tự hành và điều khiển thông minh ứng dụng cho không gian (Ingenuity Labs), điện tử công suất cao tần cho trạm không gian ISS (ePOWER), cùng đội vệ tinh sinh viên QSET (QSAT).",
+     "url": "https://ingenuitylabs.queensu.ca/people",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://ingenuitylabs.queensu.ca/people",
+     "scopeNote": "Giảng viên thành viên Ingenuity Labs Research Institute và trung tâm ePOWER có hướng nghiên cứu robot, điều khiển và năng lượng không gian (12/2026).",
+     "units": [
+      {
+       "name": "Ingenuity Labs Research Institute & ePOWER",
+       "kind": "Viện nghiên cứu đại học",
+       "parent": "Smith Engineering, Queen's University",
+       "topics": "Robot và điều khiển tự hành, thị giác máy tính, điện tử công suất vũ trụ, hệ thống thông minh.",
+       "url": "https://ingenuitylabs.queensu.ca/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Praveen Jain",
+          "role": "Giáo sư; Giám đốc ePOWER (điện tử công suất cao tần cho ISS và ứng dụng không gian)",
+          "url": "https://www.queensu.ca/"
+         },
+         {
+          "name": "Ryan Grant",
+          "role": "Trợ lý giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Melissa Greeff",
+          "role": "Trợ lý giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Michael Greenspan",
+          "role": "Giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Keyvan Hashtrudi-Zaad",
+          "role": "Giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Ali Etemad",
+          "role": "Phó giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Joshua Marshall",
+          "role": "Giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Joshua Woods",
+          "role": "Trợ lý giáo sư Kỹ thuật Xây dựng (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Karen Rudie",
+          "role": "Giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Matthew Pan",
+          "role": "Trợ lý giáo sư ECE (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Matthew Robertson",
+          "role": "Phó giáo sư Cơ khí & Vật liệu (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Qingguo Li",
+          "role": "Giáo sư Cơ khí & Vật liệu (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Paul Hungler",
+          "role": "Phó giáo sư Kỹ thuật Hóa học (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Neil Hoult",
+          "role": "Giáo sư Kỹ thuật Xây dựng (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Brian Surgenor",
+          "role": "Giáo sư Cơ khí & Vật liệu (Smith Engineering)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Sidney Givigi",
+          "role": "Giáo sư Trường Tin học (School of Computing)",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Ting Hu",
+          "role": "Phó giáo sư Trường Tin học",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Christian Muise",
+          "role": "Trợ lý giáo sư Trường Tin học",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Sara Nabil",
+          "role": "Trợ lý giáo sư Trường Tin học",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Catherine Stinson",
+          "role": "Trợ lý giáo sư Triết học / Trường Tin học",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Tracy Trothen",
+          "role": "Giáo sư",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         },
+         {
+          "name": "Tracy Jenkin",
+          "role": "Phó giáo sư Smith School of Business",
+          "url": "https://ingenuitylabs.queensu.ca/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ingenuitylabs.queensu.ca/people",
+         "https://www.queensu.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "london-on",
+   "city": "London (ON)",
+   "coordinates": [
+    -81.25,
+    42.98
+   ],
+   "institutions": [
+    {
+     "name": "Western University — Western Space (Institute for Earth and Space Exploration)",
+     "type": "university",
+     "research": "Thám hiểm hành tinh và Mặt Trăng (PI sứ mệnh xe tự hành Mặt Trăng Canada), thiết bị quang tử và cảm biến không gian, quan sát thiên thạch/NEO, kỹ thuật hệ thống và điều khiển không gian.",
+     "url": "https://space.uwo.ca/people/index.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://space.uwo.ca/people/directors/index.html",
+     "scopeNote": "Ban lãnh đạo và giảng viên liên ngành Khoa học & Kỹ thuật chủ chốt của Western Space (12/2026).",
+     "units": [
+      {
+       "name": "Lãnh đạo và Giảng viên Western Space",
+       "kind": "Viện nghiên cứu đại học",
+       "parent": "Western University",
+       "topics": "Thiết bị không gian, thám hiểm hành tinh và Mặt Trăng, điều khiển hệ thống, vật liệu và cảm biến quang tử.",
+       "url": "https://space.uwo.ca/people/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sarah Gallagher",
+          "role": "Giáo sư; Giám đốc Western Space (nguyên Cố vấn khoa học Chủ tịch CSA)",
+          "url": "https://space.uwo.ca/people/directors/index.html"
+         },
+         {
+          "name": "Jayshri Sabarinathan",
+          "role": "Phó giáo sư ECE; Phó giám đốc Western Space (Nghiên cứu & Đối tác)",
+          "url": "https://space.uwo.ca/people/directors/index.html"
+         },
+         {
+          "name": "Gordon Osinski",
+          "role": "Giáo sư Khoa học Trái Đất; Nhà sáng lập Western Space; PI xe tự hành Mặt Trăng Canada",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Paul Wiegert",
+          "role": "Giáo sư Vật lý & Thiên văn (cơ học thiên thể và vật thể gần Trái Đất)",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Peter Brown",
+          "role": "Giáo sư Vật lý & Thiên văn (mạng lưới theo dõi thiên thạch)",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Joshua Pearce",
+          "role": "Giáo sư ECE & MME (công nghệ mở cho không gian và năng lượng)",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Rajnikant Patel",
+          "role": "Giáo sư xuất sắc (Distinguished Professor) ECE",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Elli Gkouti",
+          "role": "Trợ lý giáo sư Kỹ thuật Cơ khí & Vật liệu (MME)",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Yili (Kelly) Tang",
+          "role": "Trợ lý giáo sư Kỹ thuật Xây dựng & ECE",
+          "url": "https://space.uwo.ca/people/index.html"
+         },
+         {
+          "name": "Apurva Narayan",
+          "role": "Trợ lý giáo sư ECE / Khoa học máy tính",
+          "url": "https://space.uwo.ca/people/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://space.uwo.ca/people/index.html",
+         "https://space.uwo.ca/people/directors/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -1,
+    2
+   ]
+  },
+  {
+   "id": "montreal",
+   "city": "Montréal",
+   "coordinates": [
+    -73.57,
+    45.5
+   ],
+   "institutions": [
+    {
+     "name": "McGill University — Institute for Aerospace Engineering (MIAE) & AML",
+     "type": "university",
+     "research": "Robot không gian và tay máy bắt giữ rác vũ trụ (Aerospace Mechatronics Lab), động cơ đẩy năng lượng định hướng, hệ thống điện tử hàng không và điều khiển bay, kết cấu composite và tối ưu hóa đa ngành.",
+     "url": "https://www.mcgill.ca/miae/research",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.mcgill.ca/miae/research",
+     "scopeNote": "Ban lãnh đạo MIAE và giảng viên chủ chốt các nhóm Hệ thống vũ trụ & Robot, Điện tử hàng không, Động cơ đẩy và Thiết kế kết cấu (12/2026).",
+     "units": [
+      {
+       "name": "Lãnh đạo và Giảng viên MIAE",
+       "kind": "Viện nghiên cứu đại học",
+       "parent": "McGill University",
+       "topics": "Hệ thống vũ trụ và robot, điều khiển bay và avionics, động cơ đẩy, khí động học, kết cấu composite.",
+       "url": "https://www.mcgill.ca/miae/research",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sivakumaran Nadarajah",
+          "role": "Giáo sư; Giám đốc MIAE (khí động học và động cơ đẩy)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Jovan Nedić",
+          "role": "Giáo sư; Phó giám đốc nghiên cứu MIAE",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Mathias Legrand",
+          "role": "Giáo sư; Phó giám đốc học thuật MIAE",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Mathieu Brochu",
+          "role": "Giáo sư (vật liệu hàng không vũ trụ)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Inna Sharf",
+          "role": "Giáo sư; Giám đốc Aerospace Mechatronics Lab (robot vũ trụ, bắt giữ rác vũ trụ)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Meyer Nahon",
+          "role": "Giáo sư (động lực học và điều khiển, đồng giám đốc AML)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Jorge Angeles",
+          "role": "Giáo sư (thiết kế và điều khiển robot, hệ thống không gian)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Thomas Workman",
+          "role": "Giáo sư (hệ thống điều khiển bay và robot không gian)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Benoit Boulet",
+          "role": "Giáo sư Kỹ thuật Điện & Máy tính (điều khiển bay và avionics)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Haibo Zeng",
+          "role": "Giáo sư (avionics và hệ thống điều khiển)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Frank Ferrie",
+          "role": "Giáo sư (avionics, thị giác máy tính và robot)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Jeffrey Bergthorson",
+          "role": "Giáo sư (động cơ đẩy và cháy nhiên liệu sạch)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Luca Cortelezzi",
+          "role": "Giáo sư (cơ học chất lưu)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Luc Mongeau",
+          "role": "Giáo sư (cơ học chất lưu và âm học khí động)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Marco Amabili",
+          "role": "Giáo sư (thiết kế kết cấu và dao động)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Pascal Hubert",
+          "role": "Giáo sư (vật liệu và chế tạo composite hàng không vũ trụ)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Larry Lessard",
+          "role": "Giáo sư (kết cấu composite)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Michael Kokkolaras",
+          "role": "Giáo sư (tối ưu hóa thiết kế đa ngành MDO)",
+          "url": "https://www.mcgill.ca/miae/research"
+         },
+         {
+          "name": "Matthew Roth",
+          "role": "Cán bộ quản lý hành chính (Administrative Officer) MIAE",
+          "url": "https://www.mcgill.ca/miae/research"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mcgill.ca/miae/research"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Polytechnique Montréal — Poly-Grames & Aerospace",
+     "type": "university",
+     "research": "Điện tử không gian, vi sóng và sóng milimet (Poly-Grames), anten vệ tinh, truyền thông vệ tinh/6G NTN, dự án nanosatellite CubeSat sinh viên PolyOrbite.",
+     "url": "https://www.polymtl.ca/aero/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.polymtl.ca/aero/",
+     "scopeNote": "Ban lãnh đạo, giảng viên thành viên và nhân sự kỹ thuật của Trung tâm nghiên cứu Poly-Grames (điện tử không gian & vi sóng) (12/2026).",
+     "units": [
+      {
+       "name": "Centre de recherche Poly-Grames",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "Polytechnique Montréal",
+       "topics": "Điện tử không gian, anten vệ tinh, vi sóng và sóng milimet, mạch tích hợp nền (SIC), truyền thông không gian.",
+       "url": "https://www.polymtl.ca/aero/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gunes Karabulut Kurt",
+          "role": "Giáo sư; Giám đốc Trung tâm Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Ke Wu",
+          "role": "Giáo sư (vi sóng, sóng milimet, mạch tích hợp nền)",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Elham Baladi",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Julien Cohen-Adad",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Tri Nhu Do",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Gabriel Ethier-Majcher",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Jean-François Frigon",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Antoine Lesage-Landry",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Sébastien Loranger",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Chahé Nerguizian",
+          "role": "Giáo sư thành viên Poly-Grames",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Jean-Jacques Laurin",
+          "role": "Giáo sư danh dự (Professeur émérite); đồng sáng lập Poly-Grames (anten & điện từ)",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Steve Dubé",
+          "role": "Chuyên gia kỹ thuật gia công cơ khí chính xác (Poly-Grames)",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Traian Antonescu",
+          "role": "Chuyên gia kỹ thuật mạch in và công nghệ in (Poly-Grames)",
+          "url": "https://www.polymtl.ca/aero/"
+         },
+         {
+          "name": "Vincent Rolko",
+          "role": "Chuyên gia kỹ thuật đo kiểm anten và mạch MHMIC (Poly-Grames)",
+          "url": "https://www.polymtl.ca/aero/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.polymtl.ca/aero/",
+         "https://www.polymtl.ca/expertises/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Concordia University — MIAE & Space Concordia",
+     "type": "university",
+     "research": "Thiết kế hàng không vũ trụ (CIIA), robot không gian và xe tự hành hành tinh, điều khiển chịu lỗi, vật liệu composite hàng không, đẩy và động lực học khí nổ; câu lạc bộ sinh viên Space Concordia (Spacecraft/CubeSat, tên lửa).",
+     "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html",
+     "scopeNote": "Giảng viên chủ chốt về hàng không vũ trụ, robot không gian, điều khiển và vật liệu composite thuộc MIAE, ECE và CIIA (12/2026).",
+     "units": [
+      {
+       "name": "Giảng viên Hàng không & Vũ trụ, Robot và Composite",
+       "kind": "Khoa / Viện nghiên cứu",
+       "parent": "Gina Cody School of Engineering and Computer Science, Concordia University",
+       "topics": "Robot không gian, xe tự hành hành tinh, điều khiển bay và avionics, kết cấu composite hàng không, đẩy tên lửa.",
+       "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Krzysztof Skonieczny",
+          "role": "Giáo sư (ECE); Canada Research Chair in Aerospace Robotics (xe tự hành hành tinh)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Youmin Zhang",
+          "role": "Giáo sư MIAE / CIIA (điều khiển chịu lỗi cho hệ thống hàng không vũ trụ)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Luis Rodrigues",
+          "role": "Giáo sư ECE (avionics, điều khiển bay và hệ thống nhúng)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Mehdi Hojjati",
+          "role": "Giáo sư MIAE / CIIA (chế tạo composite và thiết kế kết cấu hàng không vũ trụ)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Ramin Sedaghati",
+          "role": "Giáo sư MIAE (vật liệu thông minh và tối ưu kết cấu nhẹ)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Hoi Dick Ng",
+          "role": "Giáo sư MIAE (cháy, kích nổ và CFD ứng dụng động cơ đẩy)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Mamoun Medraj",
+          "role": "Giáo sư MIAE / CIIA (vật liệu và lưu trữ hydro hàng không vũ trụ)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Hamid Taghavifar",
+          "role": "Phó giáo sư MIAE (điều khiển tự hành, robot và cơ điện tử)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Ayhan Ince",
+          "role": "Giáo sư MIAE (điều khiển, cơ điện tử và robot)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Hang Xu",
+          "role": "Trợ lý giáo sư MIAE (siêu vật liệu cơ học cho kết cấu hàng không vũ trụ)",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         },
+         {
+          "name": "Suong Van Hoa",
+          "role": "Giáo sư danh dự (Professor Emeritus) về vật liệu và kết cấu composite hàng không vũ trụ",
+          "url": "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.concordia.ca/ginacody/mechanical-industrial-aerospace-eng/about/faculty.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ÉTS Montréal — Génie aérospatial & LASSENA",
+     "type": "university",
+     "research": "Kỹ thuật hàng không vũ trụ, điện tử không gian, dẫn đường vệ tinh GNSS/PNT chống nhiễu, hệ thống nhúng và avionics (Phòng thí nghiệm LASSENA).",
+     "url": "https://www.etsmtl.ca/departements/genie-aerospatial",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.etsmtl.ca/departements/genie-aerospatial",
+     "scopeNote": "Giảng viên Khoa Kỹ thuật Hàng không vũ trụ và lãnh đạo phòng thí nghiệm LASSENA (12/2026).",
+     "units": [
+      {
+       "name": "Khoa Kỹ thuật Hàng không vũ trụ và Phòng thí nghiệm LASSENA",
+       "kind": "Khoa / Phòng thí nghiệm",
+       "parent": "École de technologie supérieure (ÉTS Montréal)",
+       "topics": "Hệ thống vệ tinh, dẫn đường GNSS/PNT bền vững, điện tử không gian, avionics, khí động học.",
+       "url": "https://www.etsmtl.ca/departements/genie-aerospatial",
+       "researchers": {
+        "people": [
+         {
+          "name": "Patrick Germain",
+          "role": "Giáo sư; Trưởng khoa Kỹ thuật Hàng không vũ trụ",
+          "url": "https://www.etsmtl.ca/repertoire/germain-patrick"
+         },
+         {
+          "name": "René Jr. Landry",
+          "role": "Giáo sư Kỹ thuật Điện; Nhà sáng lập và Giám đốc LASSENA (GNSS/PNT & điện tử không gian)",
+          "url": "https://lassena.etsmtl.ca/"
+         },
+         {
+          "name": "Jesus David Gonzalez Llorente",
+          "role": "Giáo sư Khoa Kỹ thuật Hàng không vũ trụ",
+          "url": "https://www.etsmtl.ca/departements/genie-aerospatial"
+         },
+         {
+          "name": "François Garnier",
+          "role": "Giáo sư Khoa Kỹ thuật Hàng không vũ trụ",
+          "url": "https://www.etsmtl.ca/repertoire/garnier-francois"
+         },
+         {
+          "name": "Gelareh Momen",
+          "role": "Giáo sư Khoa Kỹ thuật Hàng không vũ trụ",
+          "url": "https://www.etsmtl.ca/departements/genie-aerospatial"
+         },
+         {
+          "name": "François Morency",
+          "role": "Giáo sư Khoa Kỹ thuật Hàng không vũ trụ",
+          "url": "https://www.etsmtl.ca/departements/genie-aerospatial"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.etsmtl.ca/departements/genie-aerospatial",
+         "https://lassena.etsmtl.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -4,
+    3
+   ]
+  },
+  {
+   "id": "ottawa",
+   "city": "Ottawa",
+   "coordinates": [
+    -75.7,
+    45.42
+   ],
+   "institutions": [
+    {
+     "name": "Carleton University — Mechanical & Aerospace Engineering (MAE)",
+     "type": "university",
+     "research": "Thiết kế và động lực học tàu vũ trụ, robot không gian, tiếp cận và ghép nối tự hành (GN&C), quản lý nhiệt vệ tinh, động cơ đẩy liên tầng khí quyển, kết cấu composite hàng không vũ trụ.",
+     "url": "https://carleton.ca/aerospace/researchers/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://carleton.ca/aerospace/researchers/",
+     "scopeNote": "Giảng viên nghiên cứu không gian/hàng không vũ trụ của MAE và toàn bộ thành viên hiện tại của Spacecraft Robotics and Control Laboratory (12/2026).",
+     "units": [
+      {
+       "name": "Giảng viên Hàng không & Vũ trụ (MAE)",
+       "kind": "Khoa / Bộ môn",
+       "parent": "Carleton University",
+       "topics": "Động lực học tàu vũ trụ, GN&C, robot không gian, bảo trì vệ tinh trên quỹ đạo, quản lý nhiệt tàu vũ trụ, kết cấu composite.",
+       "url": "https://carleton.ca/aerospace/researchers/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Steve Ulrich",
+          "role": "Giáo sư; Trưởng phòng thí nghiệm Spacecraft Robotics and Control",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Alex Ellery",
+          "role": "Giáo sư; Canada Research Chair (robot không gian, bảo trì vệ tinh, ISRU)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Jason Etele",
+          "role": "Giáo sư (cơ học bay, động lực học tàu vũ trụ, đẩy RBCC)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Tarik Kaya",
+          "role": "Giáo sư (quản lý nhiệt tàu vũ trụ và vệ tinh)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Jeremy Laliberté",
+          "role": "Giáo sư; Giám đốc Carleton Aerospace; Phó trưởng bộ môn",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Xiao Huang",
+          "role": "Giáo sư (hệ thống đẩy tiên tiến)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Henry Saari",
+          "role": "Phó giáo sư (cố vấn chương trình Hàng không vũ trụ)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Robin Chhabra",
+          "role": "Giáo sư liên kết (Adjunct Research Professor); Giám đốc ASRoM-Lab",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         }
+        ],
+        "sources": [
+         "https://carleton.ca/aerospace/researchers/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Spacecraft Robotics and Control Laboratory (SRCL)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "MAE, Carleton University",
+       "topics": "Dẫn đường, điều hướng và điều khiển (GN&C), thị giác máy tính cho hoạt động tiệm cận tàu vũ trụ, ghép nối tự hành, bay theo đội hình.",
+       "url": "https://carleton.ca/aerospace/researchers/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexander Crain",
+          "role": "Nghiên cứu viên và Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Arash Vahedi Kasbakhi",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Raha Hojjati",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Courtney Savytska",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Michelle Kao",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Sarah Muzika",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "James Makhlouf",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Jeremy Peters",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Amber Sargeant",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Nehsy Poinen",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Daan Singh",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Declan McCloskey",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Maia Elizabeth Gorham",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Ryan Goodridge",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Alexis Valdez Cascajares",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Kristian Delaney",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         },
+         {
+          "name": "Aaron vandenEnden",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Kenta Iizuka",
+          "role": "Nhà nghiên cứu thỉnh giảng (Visiting Researcher, Tohoku University)",
+          "url": "https://carleton.ca/aerospace/researchers/"
+         }
+        ],
+        "sources": [
+         "https://carleton.ca/aerospace/researchers/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "NRC — Aerospace Research Centre",
+     "type": "institute",
+     "research": "Trung tâm nghiên cứu hàng không vũ trụ quốc gia Canada: khí động học, động cơ đẩy, nghiên cứu và mô phỏng bay, kết cấu và vật liệu nhiệt độ cao, đóng góp kỹ thuật cho các sứ mệnh vũ trụ Canada.",
+     "url": "https://nrc.canada.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://nrc.canada.ca/",
+     "scopeNote": "Lãnh đạo và một số cán bộ nghiên cứu tiêu biểu có tên công khai; NRC không công bố danh bạ toàn bộ từng viên chức nghiên cứu (12/2026).",
+     "units": [
+      {
+       "name": "Lãnh đạo và Cán bộ nghiên cứu",
+       "kind": "Trung tâm nghiên cứu quốc gia",
+       "parent": "National Research Council Canada (NRC)",
+       "topics": "Hàng không vũ trụ, điều khiển và mô phỏng bay, động cơ đẩy, vật liệu nhiệt độ cao.",
+       "url": "https://nrc.canada.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mouhab Meshreki",
+          "role": "Tổng giám đốc (Director General) Aerospace Research Centre",
+          "url": "https://nrc.canada.ca/"
+         },
+         {
+          "name": "Mengistu Wolde",
+          "role": "Cán bộ nghiên cứu (Research Officer), NRC Aerospace",
+          "url": "https://nrc.canada.ca/"
+         },
+         {
+          "name": "Zekai Hong",
+          "role": "Cán bộ nghiên cứu (Research Officer), NRC Aerospace",
+          "url": "https://nrc.canada.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://nrc.canada.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "DRDC — Ottawa Research Centre (Space & SSA)",
+     "type": "institute",
+     "research": "Nhận thức miền không gian (SSA / SDA), vệ tinh giám sát không gian NEOSSat (HEOSS), SAPPHIRE, dự án Redwing và cặp vệ tinh nano LISSA, viễn thám radar/EO-IR Bắc Cực.",
+     "url": "https://www.canada.ca/en/defence-research-development.html",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.canada.ca/en/defence-research-development.html",
+     "scopeNote": "Các nhà khoa học quốc phòng chủ chốt có công bố công khai về sứ mệnh không gian và SSA (NEOSSat); đơn vị quốc phòng không công khai danh bạ đầy đủ (12/2026).",
+     "units": [
+      {
+       "name": "Nghiên cứu miền không gian và giám sát vệ tinh (SSA)",
+       "kind": "Trung tâm nghiên cứu quốc phòng",
+       "parent": "Defence Research and Development Canada (DRDC)",
+       "topics": "Giám sát không gian NEOSSat/HEOSS, nhận thức miền không gian (SSA/SDA), theo dõi rác vũ trụ, dự án Redwing/LISSA.",
+       "url": "https://www.canada.ca/en/defence-research-development.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Brad Wallace",
+          "role": "Nhà khoa học quốc phòng; PI sứ mệnh NEOSSat / HEOSS",
+          "url": "https://www.canada.ca/en/defence-research-development.html"
+         },
+         {
+          "name": "Robert (Lauchie) Scott",
+          "role": "Nhà khoa học nghiên cứu (vận hành SSA trên không gian, NEOSSat)",
+          "url": "https://www.canada.ca/en/defence-research-development.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.canada.ca/en/defence-research-development.html",
+         "https://science.gc.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CCRS — Canada Centre for Remote Sensing (Natural Resources Canada)",
+     "type": "institute",
+     "research": "Viễn thám vệ tinh quốc gia, xử lý và ứng dụng dữ liệu radar khẩu độ tổng hợp (RADARSAT-1/2/RCM), theo dõi băng biển và cháy rừng (WildFireSat).",
+     "url": "https://natural-resources.canada.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://natural-resources.canada.ca/",
+     "scopeNote": "Lãnh đạo khoa học và nhà khoa học chủ chốt có hồ sơ công khai liên quan trực tiếp đến RADARSAT/RCM và WildFireSat (12/2026).",
+     "units": [
+      {
+       "name": "Khoa học viễn thám vệ tinh và sứ mệnh RADARSAT / WildFireSat",
+       "kind": "Trung tâm nghiên cứu quốc gia",
+       "parent": "Natural Resources Canada (NRCan)",
+       "topics": "Viễn thám SAR (RADARSAT/RCM), giám sát băng biển, sứ mệnh vệ tinh cháy rừng WildFireSat.",
+       "url": "https://natural-resources.canada.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Roger De Abreu",
+          "role": "Nhà khoa học cấp cao / Quyền Giám đốc CCRS (viễn thám SAR và băng biển, RCM)",
+          "url": "https://geds-sage.gc.ca/"
+         },
+         {
+          "name": "Josh Johnston",
+          "role": "Nhà khoa học nghiên cứu cháy rừng (NRCan/CFS); PI khoa học sứ mệnh WildFireSat",
+          "url": "https://natural-resources.canada.ca/"
+         },
+         {
+          "name": "Vern Singhroy",
+          "role": "Nhà khoa học trưởng danh dự (nguyên Chief Scientist CCRS; radar RADARSAT & phân cực SAR)",
+          "url": "https://natural-resources.canada.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://natural-resources.canada.ca/",
+         "https://geds-sage.gc.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "saint-hubert",
+   "city": "Saint-Hubert",
+   "coordinates": [
+    -73.4,
+    45.52
+   ],
+   "institutions": [
+    {
+     "name": "Canadian Space Agency (CSA / ASC)",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ quốc gia Canada; điều phối các sứ mệnh vệ tinh quan sát Trái Đất và khoa học vũ trụ (RADARSAT/RCM, SCISAT, NEOSSat, WildFireSat, Swarm), robot không gian (Canadarm2, Dextre).",
+     "url": "https://www.asc-csa.gc.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.asc-csa.gc.ca/",
+     "scopeNote": "Lãnh đạo cấp cao và các nhà khoa học, kỹ sư, quản lý sứ mệnh tiêu biểu có hồ sơ công khai tại ASC/CSA (12/2026); không có danh bạ đầy đủ toàn cơ quan.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và Khoa học & Công nghệ vũ trụ",
+       "kind": "Cơ quan vũ trụ quốc gia",
+       "parent": "Canadian Space Agency (CSA / ASC)",
+       "topics": "Lãnh đạo chương trình vũ trụ quốc gia, khoa học và công nghệ vũ trụ, quản lý sứ mệnh vệ tinh.",
+       "url": "https://www.asc-csa.gc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexander MacDonald",
+          "role": "Chủ tịch (President) kiêm Trưởng Cơ quan Vũ trụ Canada",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Jean-Claude Piedboeuf",
+          "role": "Phó chủ tịch cấp cao phụ trách Chương trình vũ trụ (Senior Vice-President, Space Programs)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Stéphanie Durand",
+          "role": "Phó chủ tịch Chính sách, Truyền thông và Hoạch định chiến lược",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Josée Saint-Marseille",
+          "role": "Quyền Phó chủ tịch Chiến lược & Đổi mới và Giám đốc tài chính (CFO)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Tuan Huynh",
+          "role": "Tổng giám đốc Khoa học và Công nghệ vũ trụ (Director General, Space Science and Technology)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Christian Lange",
+          "role": "Cố vấn khoa học và Quyền Tổng giám đốc Khoa học & Công nghệ vũ trụ",
+          "url": "https://www.asc-csa.gc.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.asc-csa.gc.ca/",
+         "https://geds-sage.gc.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Sứ mệnh vệ tinh, quan sát Trái Đất và robot không gian",
+       "kind": "Chương trình sứ mệnh vệ tinh",
+       "parent": "Canadian Space Agency (CSA / ASC)",
+       "topics": "RADARSAT Constellation Mission (RCM), dữ liệu SAR, WildFireSat, kỹ thuật hệ thống vệ tinh, robot không gian.",
+       "url": "https://www.asc-csa.gc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Denis Dufour",
+          "role": "Quản lý sứ mệnh (Mission Manager) WildFireSat",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Christine Giguère",
+          "role": "Quản lý dữ liệu SAR (Manager, SAR Data)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Tim Haltigin",
+          "role": "Nhà khoa học sứ mệnh cấp cao (Senior Mission Scientist)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Geneviève Houde",
+          "role": "Kỹ sư hệ thống cấp cao (Senior Systems Engineer) — RADARSAT Constellation Mission",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Jamie Sevigny",
+          "role": "Kỹ sư điện & Quản lý dự án (RADARSAT Constellation Mission / robot)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Helena van Mierlo",
+          "role": "Kỹ sư hoạch định & hệ thống quan sát Trái Đất",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Pierre Allard",
+          "role": "Kỹ sư robot không gian (hệ thống điều khiển mặt đất)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Sébastien Gemme",
+          "role": "Kỹ sư robot không gian (hệ thống cơ khí)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Natasha Jackson",
+          "role": "Kỹ sư robot không gian (thị giác máy tính)",
+          "url": "https://www.asc-csa.gc.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Peter Bernath",
+          "role": "Nhà khoa học sứ mệnh (Mission Scientist) SCISAT/ACE",
+          "url": "https://www.asc-csa.gc.ca/"
+         }
+        ],
+        "sources": [
+         "https://www.asc-csa.gc.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    3,
+    -4
+   ]
+  },
+  {
+   "id": "saskatoon",
+   "city": "Saskatoon",
+   "coordinates": [
+    -106.67,
+    52.13
+   ],
+   "institutions": [
+    {
+     "name": "University of Saskatchewan — ISAS (OSIRIS & HAWC)",
+     "type": "university",
+     "research": "Thiết bị viễn thám khí quyển trên vệ tinh (OSIRIS trên vệ tinh Odin, OSIRIS-3 CubeSat, sứ mệnh HAWC đóng góp của Canada cho NASA AOS với các thiết bị ALI và SHOW), radar tầng điện ly SuperDARN.",
+     "url": "https://artsandscience.usask.ca/physics/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://artsandscience.usask.ca/physics/",
+     "scopeNote": "Giảng viên và nhân sự nghiên cứu công khai của Viện Nghiên cứu Không gian và Khí quyển (ISAS) (12/2026).",
+     "units": [
+      {
+       "name": "Institute of Space and Atmospheric Studies (ISAS)",
+       "kind": "Viện nghiên cứu",
+       "parent": "Department of Physics and Engineering Physics, University of Saskatchewan",
+       "topics": "Sứ mệnh vệ tinh HAWC (ALI/SHOW), OSIRIS/OSIRIS-3, viễn thám ozone và sol khí, radar SuperDARN.",
+       "url": "https://artsandscience.usask.ca/physics/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Doug Degenstein",
+          "role": "Giáo sư; PI sứ mệnh Odin-OSIRIS; đồng trưởng dự án HAWC",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Adam Bourassa",
+          "role": "Giáo sư; Phó PI OSIRIS; đồng trưởng dự án HAWC",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Kathryn McWilliams",
+          "role": "Giáo sư Vật lý không gian (SuperDARN)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Glenn Hussey",
+          "role": "Giáo sư (hệ thống radar và tầng điện ly SuperDARN)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Sasha Koustov",
+          "role": "Giáo sư (radar HF-VHF và nghiên cứu tầng điện ly)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Susann Tegtmeier",
+          "role": "Phó giáo sư (khí quyển tầng bình lưu và viễn thám)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Matthew Toohey",
+          "role": "Phó giáo sư (động lực học tầng bình lưu và khí hậu)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Daniel Billett",
+          "role": "Trợ lý giáo sư (vật lý tầng điện ly / ISAS)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Dieter Andre",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Don Danskin",
+          "role": "Kỹ sư nghiên cứu (Research Engineer)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Alexis Bourassa",
+          "role": "Quản lý dự án (Project Manager)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Marissa Alarcon",
+          "role": "Điều phối viên chương trình (Program Coordinator, ISAS)",
+          "url": "https://artsandscience.usask.ca/physics/"
+         },
+         {
+          "name": "Ted Llewellyn",
+          "role": "Giáo sư danh dự (Professor Emeritus) — đồng sáng lập chương trình OSIRIS",
+          "url": "https://artsandscience.usask.ca/physics/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://artsandscience.usask.ca/physics/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sherbrooke",
+   "city": "Sherbrooke",
+   "coordinates": [
+    -71.89,
+    45.4
+   ],
+   "institutions": [
+    {
+     "name": "Université de Sherbrooke — QMSat & CARTEL",
+     "type": "university",
+     "research": "Vệ tinh nano QMSat (chương trình CubeSat của CSA), công nghệ viễn thám và xử lý ảnh vệ tinh độ phân giải cao (CARTEL), thám hiểm Mặt Trăng và khoa học hành tinh.",
+     "url": "https://www.usherbrooke.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.usherbrooke.ca/",
+     "scopeNote": "Giảng viên hướng dẫn dự án CubeSat QMSat và danh sách thành viên thường trực của Trung tâm CARTEL (12/2026).",
+     "units": [
+      {
+       "name": "Dự án vệ tinh nano QMSat (Génie mécanique)",
+       "kind": "Nhóm nghiên cứu vệ tinh nhỏ",
+       "parent": "Faculté de génie, Université de Sherbrooke",
+       "topics": "CubeSat QMSat, thiết kế tàu vũ trụ nhỏ, công nghệ nhúng trên vệ tinh.",
+       "url": "https://www.usherbrooke.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Rancourt",
+          "role": "Giáo sư Cơ khí; đồng hướng dẫn dự án CubeSat QMSat",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Julien Sylvestre",
+          "role": "Giáo sư Cơ khí; đồng hướng dẫn dự án CubeSat QMSat",
+          "url": "https://www.usherbrooke.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.usherbrooke.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CARTEL (Centre d'applications et de recherches en télédétection)",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "Université de Sherbrooke",
+       "topics": "Viễn thám vệ tinh, quan sát Trái Đất, AI cho ảnh vệ tinh, thám hiểm Mặt Trăng và hành tinh.",
+       "url": "https://www.usherbrooke.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre Langlois",
+          "role": "Giáo sư; Giám đốc CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Myriam Lemelin",
+          "role": "Phó giáo sư (cộng tác sứ mệnh Mặt Trăng VIPER, Lunar Vertex, OSIRIS-REx)",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Yacine Bouroubi",
+          "role": "Giáo sư (AI và xử lý ảnh vệ tinh độ phân giải cao)",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Mickaël Germain",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Mathieu Peros",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Philippe Apparicio",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Samuel Foucher",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Kalifa Goïta",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Elisabeth Levac",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Jason Rowe",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Frédéric Bouchard",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Richard Fournier",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Yannick Huot",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Ramata Magagi",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         },
+         {
+          "name": "Jérôme Théau",
+          "role": "Giáo sư thành viên thường trực CARTEL",
+          "url": "https://www.usherbrooke.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.usherbrooke.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    1,
+    0
+   ]
+  },
+  {
+   "id": "st-johns",
+   "city": "St. John's",
+   "coordinates": [
+    -52.71,
+    47.56
+   ],
+   "institutions": [
+    {
+     "name": "Memorial University of Newfoundland — Killick-1 / MUNStar-1 & C-CORE",
+     "type": "university",
+     "research": "Vệ tinh nano quan sát Trái Đất Killick-1 (GNSS-Reflectometry) và MUNStar-1 (trước đây là Killick-2, CUBICS), viễn thám radar biển và băng biển hợp tác với C-CORE.",
+     "url": "https://www.mun.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.mun.ca/",
+     "scopeNote": "Nhóm giảng viên hướng dẫn và cố vấn công nghiệp chính của các sứ mệnh vệ tinh Killick-1 và MUNStar-1 (12/2026).",
+     "units": [
+      {
+       "name": "Dự án CubeSat Killick-1 & MUNStar-1",
+       "kind": "Nhóm nghiên cứu vệ tinh nhỏ",
+       "parent": "Faculty of Engineering and Applied Science, Memorial University",
+       "topics": "GNSS-Reflectometry (GNSS-R), CubeSat Killick-1 và MUNStar-1, viễn thám đại dương và băng biển.",
+       "url": "https://www.mun.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Weimin Huang",
+          "role": "Giáo sư Kỹ thuật; Đồng chủ nhiệm học thuật (PI) Killick-1 & MUNStar-1 (radar & GNSS-R)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Theo Norvell",
+          "role": "Giáo sư Kỹ thuật Điện & Máy tính (hướng dẫn sứ mệnh CubeSat)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Jon Anderson",
+          "role": "Giáo sư Kỹ thuật Điện & Máy tính (hướng dẫn sứ mệnh CubeSat)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Oscar De Silva",
+          "role": "Phó giáo sư Cơ điện tử / ECE (hướng dẫn sứ mệnh CubeSat)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Reza Shahidi",
+          "role": "Phó giáo sư Kỹ thuật (hướng dẫn sứ mệnh CubeSat)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Liam Morrissey",
+          "role": "Trợ lý giáo sư Kỹ thuật (hướng dẫn sứ mệnh CubeSat)",
+          "url": "https://www.mun.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Desmond Power",
+          "role": "Phó chủ tịch Viễn thám, C-CORE; Đồng trưởng dự án công nghiệp Killick-1 & MUNStar-1",
+          "url": "https://www.c-core.ca/"
+         },
+         {
+          "name": "Robert Cove",
+          "role": "Cố vấn công nghiệp (Solace Power)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Andre Pant",
+          "role": "Cố vấn công nghiệp (Xona Space Systems)",
+          "url": "https://www.mun.ca/"
+         }
+        ],
+        "sources": [
+         "https://www.mun.ca/",
+         "https://www.c-core.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "toronto",
+   "city": "Toronto",
+   "coordinates": [
+    -79.4,
+    43.65
+   ],
+   "institutions": [
+    {
+     "name": "SFL Missions Inc. (tiền thân UTIAS Space Flight Laboratory)",
+     "type": "institute",
+     "research": "Vệ tinh nhỏ (microsatellite và nanosatellite), kiến trúc Microspace (CanX, BRITE, NEMO, MOST), bay theo đội hình, GNC, quan sát Trái Đất và giám sát hàng hải.",
+     "url": "https://sflmissions.com/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://sflmissions.com/",
+     "scopeNote": "Lãnh đạo và kỹ sư hệ thống tiêu biểu; SFL được thành lập tại UTIAS năm 1998 và đã chuyển đổi thành công ty độc lập SFL Missions Inc.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và kỹ sư hệ thống SFL",
+       "kind": "Tổ chức phát triển vệ tinh nhỏ",
+       "parent": "SFL Missions Inc.",
+       "topics": "Microsatellite, nanosatellite, GNC, kiến trúc tàu vũ trụ giá thấp, bay theo đội hình.",
+       "url": "https://sflmissions.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert E. Zee",
+          "role": "Nhà sáng lập và Giám đốc SFL / SFL Missions Inc.",
+          "url": "https://sflmissions.com/"
+         },
+         {
+          "name": "Simon Grocott",
+          "role": "Trưởng bộ phận Kỹ thuật và Phó giám đốc Sứ mệnh (Head of Engineering & Deputy Director of Missions)",
+          "url": "https://sflmissions.com/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Cordell Grant",
+          "role": "Cựu Quản lý hệ thống vệ tinh / Kỹ sư cơ khí trưởng SFL (CanX-2, CanX-4/5, BRITE)",
+          "url": "https://sflmissions.com/"
+         },
+         {
+          "name": "Karan Sarda",
+          "role": "Cựu Kỹ sư hệ thống tàu vũ trụ SFL (CanX-2, GNB, HawkEye 360)",
+          "url": "https://sflmissions.com/"
+         }
+        ],
+        "sources": [
+         "https://sflmissions.com/",
+         "https://www.utias-sfl.net/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University of Toronto — UTIAS (Institute for Aerospace Studies)",
+     "type": "university",
+     "research": "Động lực học và điều khiển tàu vũ trụ, robot vũ trụ tự hành (ASRL, STARS, SRG), cơ học quỹ đạo, động cơ đẩy, kết cấu nhẹ và vật liệu composite hàng không vũ trụ.",
+     "url": "https://www.utias.utoronto.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.utias.utoronto.ca/",
+     "scopeNote": "Giảng viên chính và nhân sự nghiên cứu công khai của ba phòng thí nghiệm vũ trụ/robot trọng điểm (ASRL, STARS, SDCL) (12/2026).",
+     "units": [
+      {
+       "name": "Giảng viên UTIAS",
+       "kind": "Viện nghiên cứu hàng không vũ trụ",
+       "parent": "University of Toronto",
+       "topics": "Động lực học tàu vũ trụ, robot vũ trụ, cơ học quỹ đạo, động cơ đẩy, khí động học tính toán, kết cấu tàu vũ trụ.",
+       "url": "https://www.utias.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tim Barfoot",
+          "role": "Giáo sư; Giám đốc UTIAS; Trưởng phòng thí nghiệm ASRL",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Christopher J. Damaren",
+          "role": "Giáo sư động lực học và điều khiển tàu vũ trụ; Trưởng phòng thí nghiệm SDCL",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Gabriele M.T. D'Eleuterio",
+          "role": "Giáo sư; Trưởng nhóm Space Robotics Group (SRG)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Jonathan Kelly",
+          "role": "Giáo sư; Phó giám đốc UTIAS; Trưởng phòng thí nghiệm STARS",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Angela Schoellig",
+          "role": "Giáo sư; Phó giám đốc UTIAS (robot và điều khiển học máy)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "O. Boodram",
+          "role": "Giáo sư cơ học bay vũ trụ và quỹ đạo",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "M.R. Emami",
+          "role": "Giáo sư cơ điện tử hàng không vũ trụ (Aerospace Mechatronics Lab)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Hugh H.T. Liu",
+          "role": "Giáo sư hệ thống bay và điều khiển (FSC Lab)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Craig A. Steeves",
+          "role": "Giáo sư; Phó giám đốc UTIAS (kết cấu tàu vũ trụ nhẹ và composite)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Christopher P.T. Groth",
+          "role": "Giáo sư CFD và động cơ đẩy",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Swetaprovo Chaudhuri",
+          "role": "Giáo sư động cơ đẩy và chuyển đổi năng lượng",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Ömer L. Gülder",
+          "role": "Giáo sư cháy và động cơ đẩy",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Adam M. Steinberg",
+          "role": "Giáo sư phòng thí nghiệm động cơ thực nghiệm (cháy & đẩy)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "David W. Zingg",
+          "role": "Giáo sư khí động học tính toán",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Prasanth B. Nair",
+          "role": "Giáo sư tính toán kỹ thuật và tối ưu hóa",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Philippe Lavoie",
+          "role": "Giáo sư cơ học chất lưu thực nghiệm",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Alis Ekmekci",
+          "role": "Giáo sư cơ học chất lưu thực nghiệm",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Masayuki Yano",
+          "role": "Phó giáo sư tính toán kỹ thuật hàng không vũ trụ",
+          "url": "https://www.utias.utoronto.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.utias.utoronto.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Autonomous Space Robotics Lab (ASRL)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "UTIAS, University of Toronto",
+       "topics": "Định vị thị giác cho robot không gian, ước lượng trạng thái, LiDAR teach and repeat, địa hình hành tinh.",
+       "url": "https://asrl.utias.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Abhishek Goudar",
+          "role": "Sau tiến sĩ (Postdoc) — ước lượng trạng thái",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Wenda Zhao",
+          "role": "Sau tiến sĩ (Postdoc) — LiDAR teach and repeat",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Andreas Ziegler",
+          "role": "Sau tiến sĩ (Postdoc) — ước lượng trạng thái",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Luka Antonyshyn",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Anthony Beca",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Daniel Guo",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Ilir Gusija",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Connor Holmes",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Aoran Jiao",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Alec Krawciw",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Daniil Lisus",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         },
+         {
+          "name": "Spencer Teetaert",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://asrl.utias.utoronto.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://asrl.utias.utoronto.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "STARS Laboratory",
+       "kind": "Phòng thí nghiệm",
+       "parent": "UTIAS, University of Toronto",
+       "topics": "Robot tự hành không gian và mặt đất, điều hướng xe tự hành hành tinh (hợp tác NASA JPL), SLAM, học máy cho robot.",
+       "url": "https://starslab.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olivier Lamarre",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD) — điều hướng xe tự hành hành tinh",
+          "url": "https://starslab.ca/"
+         },
+         {
+          "name": "Miguel Rogel",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://starslab.ca/"
+         },
+         {
+          "name": "Vincenzo Polizzi",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://starslab.ca/"
+         },
+         {
+          "name": "Phone Thiha Kyaw",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://starslab.ca/"
+         },
+         {
+          "name": "Rahul Goel",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://starslab.ca/"
+         },
+         {
+          "name": "Jerry (Qilong) Cheng",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://starslab.ca/"
+         },
+         {
+          "name": "Charlotte Morissette",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://starslab.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://starslab.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Spacecraft Dynamics and Control Laboratory (SDCL)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "UTIAS, University of Toronto",
+       "topics": "Tối ưu quỹ đạo lực đẩy thấp vùng cislunar, điều khiển kết cấu không gian đàn hồi, dọn rác vũ trụ chủ động, buồm mặt trời, bay đội hình.",
+       "url": "https://www.utias.utoronto.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bradley Holder",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD) — điều khiển tư thế kính thiên văn khinh khí cầu",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Bryan Pawlina",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD) — điều khiển hình dạng kết cấu không gian lớn",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Harshul Sharma",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD) — tối ưu quỹ đạo lực đẩy thấp cislunar",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Mingde Yin",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD) — lập kế hoạch quỹ đạo dọn rác vũ trụ",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Israe Zakaria",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD) — điều khiển quỹ đạo bài toán 3 vật thể (CR3BP)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Jeremy Bryce",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Anjali Jindal",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Parker Stewart",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://www.utias.utoronto.ca/"
+         },
+         {
+          "name": "Alex Wlodarczyk",
+          "role": "Học viên thạc sĩ nghiên cứu (MASc)",
+          "url": "https://www.utias.utoronto.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.utias.utoronto.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "York University — Lassonde School of Engineering (ESSE / CRESS)",
+     "type": "university",
+     "research": "Kỹ thuật không gian (chương trình đại học Space Engineering duy nhất tại Canada), vệ tinh nano, động lực học và điều khiển tàu vũ trụ (SDCNLab), định vị vệ tinh GNSS/PPP, thiết bị khoa học hành tinh (OSIRIS-REx/OLA).",
+     "url": "https://lassonde.yorku.ca/esse/people/faculty/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://lassonde.yorku.ca/esse/people/faculty/",
+     "scopeNote": "Toàn bộ giảng viên ESSE và nhân sự nghiên cứu công khai của ba phòng thí nghiệm vệ tinh/GNSS/điều khiển chính (12/2026).",
+     "units": [
+      {
+       "name": "Khoa Kỹ thuật và Khoa học Trái Đất & Không gian (ESSE)",
+       "kind": "Khoa",
+       "parent": "Lassonde School of Engineering, York University",
+       "topics": "Kỹ thuật không gian, vệ tinh nano, GNSS/PPP, thiết bị quang học hành tinh, viễn thám khí quyển.",
+       "url": "https://lassonde.yorku.ca/esse/people/faculty/",
+       "researchers": {
+        "people": [
+         {
+          "name": "James Whiteway",
+          "role": "Giáo sư; Quyền Trưởng khoa (Interim Chair) ESSE",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Regina Lee",
+          "role": "Giáo sư; Giám đốc chương trình sau đại học; Trưởng phòng thí nghiệm vệ tinh nano",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Michael Bazzocchi",
+          "role": "Phó giáo sư; Giám đốc chương trình đại học Kỹ thuật không gian",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Franz Newland",
+          "role": "Trợ lý giáo sư Kỹ thuật không gian; Giám đốc chương trình đại học",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Michael Daly",
+          "role": "Giáo sư Khoa học không gian; Giám đốc CRESS (PI thiết bị OSIRIS-REx Laser Altimeter)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Jinjun Shan",
+          "role": "Giáo sư Kỹ thuật không gian; Trưởng phòng thí nghiệm SDCNLab",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Sunil Bisnath",
+          "role": "Giáo sư Kỹ thuật trắc địa (GNSS / PPP)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Spiros Pagiatakis",
+          "role": "Giáo sư Kỹ thuật trắc địa",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Ryan Orszulik",
+          "role": "Phó giáo sư Kỹ thuật không gian",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "John Moores",
+          "role": "Giáo sư Khoa học hành tinh",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Isaac Smith",
+          "role": "Phó giáo sư Khoa học hành tinh",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Yongsheng Chen",
+          "role": "Phó giáo sư Khoa học khí quyển",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Mark Gordon",
+          "role": "Phó giáo sư Khoa học khí quyển",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Neil Tandon",
+          "role": "Phó giáo sư",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Peter Taylor",
+          "role": "Giáo sư",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Hugh Chesser",
+          "role": "Giảng viên / cán bộ giảng dạy ESSE",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Jianguo Wang",
+          "role": "Giáo sư giảng dạy (Professor, Teaching Stream)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Zahra Arjmandi",
+          "role": "Trợ lý giáo sư thỉnh giảng (Sessional Assistant Professor)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lassonde.yorku.ca/esse/people/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Nanosatellite Research Laboratory (Regina Lee)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "ESSE, York University",
+       "topics": "Vệ tinh nano, nhận thức tình huống không gian (SSA), tải trọng quang học, star tracker, cảm biến vi mô.",
+       "url": "https://lassonde.yorku.ca/esse/people/faculty/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Junquan Li",
+          "role": "Sau tiến sĩ (Postdoc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Mark Post",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Patrick Irvin",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Natasha Gadkari",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Kartheephan Satiyanathan",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Sriyan Wisnarama",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Thomas Wright",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lassonde.yorku.ca/esse/people/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Spacecraft Dynamics Control and Navigation Lab (SDCNLab)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "ESSE, York University",
+       "topics": "Động lực học tàu vũ trụ, điều khiển và dẫn đường, kết cấu thông minh, hệ đa tác nhân.",
+       "url": "https://lassonde.yorku.ca/esse/people/faculty/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ti Chen",
+          "role": "Sau tiến sĩ (Postdoc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Shiyuan Jia",
+          "role": "Sau tiến sĩ (Postdoc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Hassan Alkomy",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Samira Eshghi",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Marc Savoie",
+          "role": "Nghiên cứu sinh tiến sĩ (PhD)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "William Peng-Hai Zhao",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Ali Raza Syed",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Ganesh Ramkumar",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Scott Judzentis",
+          "role": "Học viên cao học (MSc)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Zeng Wang",
+          "role": "Học giả thỉnh giảng (Visiting Scholar)",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         }
+        ],
+        "sources": [
+         "https://lassonde.yorku.ca/esse/people/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "York GNSS Lab (Sunil Bisnath)",
+       "kind": "Phòng thí nghiệm",
+       "parent": "ESSE, York University",
+       "topics": "Định vị điểm chính xác (PPP), đa hệ GNSS, bộ thu định nghĩa bằng phần mềm, định vị bằng học máy.",
+       "url": "https://lassonde.yorku.ca/esse/people/faculty/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jihang Lin",
+          "role": "Nghiên cứu sinh / học viên sau đại học",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Jiahuan Hu",
+          "role": "Nghiên cứu sinh / học viên sau đại học",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Yi Ding",
+          "role": "Nghiên cứu sinh / học viên sau đại học",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Sihan Yang",
+          "role": "Nghiên cứu sinh / học viên sau đại học",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         },
+         {
+          "name": "Benjamin Adu",
+          "role": "Nghiên cứu sinh / học viên sau đại học",
+          "url": "https://lassonde.yorku.ca/esse/people/faculty/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lassonde.yorku.ca/esse/people/faculty/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    2,
+    0
+   ]
+  },
+  {
+   "id": "vancouver",
+   "city": "Vancouver",
+   "coordinates": [
+    -123.12,
+    49.28
+   ],
+   "institutions": [
+    {
+     "name": "University of British Columbia (UBC) — Aerospace & Space Systems",
+     "type": "university",
+     "research": "Điều khiển tối ưu cho hệ thống hàng không vũ trụ và robot (AOCL), tương tác chất lưu-kết cấu, sản xuất cộng thêm cho vật liệu hàng không vũ trụ, kiến trúc phần mềm hệ thống lớn; nhóm sinh viên vệ tinh UBC Orbit.",
+     "url": "https://mech.ubc.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://mech.ubc.ca/",
+     "scopeNote": "Giảng viên Mechanical Engineering và ECE có hướng nghiên cứu trực tiếp liên quan đến hàng không vũ trụ và hệ thống không gian (12/2026).",
+     "units": [
+      {
+       "name": "Giảng viên Cơ khí, Hàng không vũ trụ & Điện-Máy tính",
+       "kind": "Khoa",
+       "parent": "Faculty of Applied Science, University of British Columbia",
+       "topics": "Điều khiển dự báo mô hình (MPC), tối ưu hóa hệ thống hàng không vũ trụ, chế tạo phụ gia vật liệu, kiến trúc phần mềm.",
+       "url": "https://mech.ubc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dominic Liao-McPherson",
+          "role": "Trợ lý giáo sư (MECH / ECE); Trưởng nhóm AOCL (điều khiển hàng không vũ trụ & robot)",
+          "url": "https://mech.ubc.ca/"
+         },
+         {
+          "name": "Rajeev Jaiman",
+          "role": "Giáo sư MECH (tương tác chất lưu-kết cấu & tính toán đa vật lý)",
+          "url": "https://mech.ubc.ca/"
+         },
+         {
+          "name": "Adam Clare",
+          "role": "Giáo sư MECH (sản xuất cộng thêm và vật liệu cho hàng không vũ trụ)",
+          "url": "https://mech.ubc.ca/"
+         },
+         {
+          "name": "Juan Abelló",
+          "role": "Phó giáo sư giảng dạy MECH (khí động học)",
+          "url": "https://mech.ubc.ca/"
+         },
+         {
+          "name": "Philippe Kruchten",
+          "role": "Giáo sư ECE (kiến trúc phần mềm cho hệ thống hàng không vũ trụ & quốc phòng)",
+          "url": "https://ece.ubc.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://mech.ubc.ca/",
+         "https://ece.ubc.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "waterloo",
+   "city": "Waterloo",
+   "coordinates": [
+    -80.52,
+    43.47
+   ],
+   "institutions": [
+    {
+     "name": "University of Waterloo — WISA & UW Orbital",
+     "type": "university",
+     "research": "Vệ tinh CubeSat UW Orbital (kế thừa WatSat), truyền thông và radar vô tuyến, kết cấu composite hàng không vũ trụ, hệ thống tự hành và phần mềm nhúng an toàn (WISA).",
+     "url": "https://uwaterloo.ca/sustainable-aeronautics/people",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://uwaterloo.ca/sustainable-aeronautics/people",
+     "scopeNote": "Giảng viên liên kết chủ chốt của WISA và cố vấn học thuật cho đội vệ tinh UW Orbital (12/2026).",
+     "units": [
+      {
+       "name": "Waterloo Institute for Sustainable Aeronautics (WISA) & UW Orbital",
+       "kind": "Viện nghiên cứu đại học",
+       "parent": "Faculty of Engineering, University of Waterloo",
+       "topics": "CubeSat UW Orbital, hệ thống vô tuyến và radar, kết cấu composite hàng không vũ trụ, tự hành và điều khiển.",
+       "url": "https://uwaterloo.ca/sustainable-aeronautics/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "George Shaker",
+          "role": "Phó giáo sư liên kết (ECE / MME); Cố vấn trưởng đội vệ tinh UW Orbital",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Mehrdad Pirnia",
+          "role": "Phó giám đốc WISA (Management Sciences / ECE)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Alfredo R. de Faria",
+          "role": "Giáo sư Cơ khí & Cơ điện tử (mô phỏng kết cấu composite hàng không vũ trụ)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Baris Fidan",
+          "role": "Giáo sư Cơ khí & Cơ điện tử / ECE",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "John Z. Wen",
+          "role": "Giáo sư Cơ khí & Cơ điện tử (năng lượng mới)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Hamid Jahed Motlagh",
+          "role": "Giáo sư Cơ khí & Cơ điện tử (phân tích mỏi và ứng suất)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Peng Peng",
+          "role": "Phó giáo sư Cơ khí & Cơ điện tử (vật liệu và xử lý laser hàng không vũ trụ)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Fu-Sheng Lien",
+          "role": "Giáo sư Cơ khí & Cơ điện tử (cơ học chất lưu)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Michael Worswick",
+          "role": "Giáo sư Cơ khí & Cơ điện tử (vật liệu nhẹ biến dạng cực hạn)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Roya Firoozi",
+          "role": "Trợ lý giáo sư ECE (robot, lý thuyết điều khiển và tự hành an toàn)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Stephen L. Smith",
+          "role": "Giáo sư ECE; Giám đốc Autonomous Systems Lab",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         },
+         {
+          "name": "Sebastian Fischmeister",
+          "role": "Giáo sư ECE (hệ thống nhúng thời gian thực an toàn tới hạn)",
+          "url": "https://uwaterloo.ca/sustainable-aeronautics/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uwaterloo.ca/sustainable-aeronautics/people",
+         "https://uworbital.com/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    0,
+    -2
+   ]
+  },
+  {
+   "id": "winnipeg",
+   "city": "Winnipeg",
+   "coordinates": [
+    -97.14,
+    49.9
+   ],
+   "institutions": [
+    {
+     "name": "University of Manitoba — STARLab & TSAT / UMSATS",
+     "type": "university",
+     "research": "Kỹ thuật vệ tinh nhỏ (Iris, ArcticSat, Little Innovator), dẫn đường và điều khiển vệ tinh, mạng vệ tinh phi mặt đất (NTN/6G), viễn thám radar vùng Bắc Cực; đội sinh viên UMSATS (loạt CubeSat TSAT).",
+     "url": "https://umstarlab.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://umstarlab.ca/",
+     "scopeNote": "Các giáo sư chủ chốt phụ trách vệ tinh, mạng không gian và viễn thám radar tại Price Faculty of Engineering (12/2026).",
+     "units": [
+      {
+       "name": "STARLab và Kỹ thuật Vệ tinh (Price Faculty of Engineering)",
+       "kind": "Phòng thí nghiệm / Khoa",
+       "parent": "University of Manitoba",
+       "topics": "CubeSat Iris/ArcticSat/TSAT, dẫn đường và điều khiển vệ tinh, mạng vệ tinh phi mặt đất (NTN), viễn thám SAR vùng cực.",
+       "url": "https://umstarlab.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philip Ferguson",
+          "role": "Phó giáo sư Cơ khí; Giám đốc STARLab; NSERC/Magellan Aerospace Research Chair in Satellite Engineering",
+          "url": "https://umstarlab.ca/"
+         },
+         {
+          "name": "Peng Hu",
+          "role": "Phó giáo sư ECE; Giám đốc AEL (mạng không gian-trời-đất tích hợp, mega-constellation, 6G NTN)",
+          "url": "https://www.umanitoba.ca/"
+         },
+         {
+          "name": "Dustin Isleifson",
+          "role": "Phó giáo sư ECE; Giám đốc CEOS (viễn thám radar vi sóng và dữ liệu vệ tinh)",
+          "url": "https://www.umanitoba.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://umstarlab.ca/",
+         "https://umsats.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "CAN",
+ "checked": "2026-12-19",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}

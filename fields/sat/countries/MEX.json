@@ -1,0 +1,2067 @@
+{
+ "cities": [
+  {
+   "id": "cdmx",
+   "city": "Ciudad de México",
+   "coordinates": [
+    -99.13,
+    19.43
+   ],
+   "institutions": [
+    {
+     "name": "Agencia Espacial Mexicana (AEM)",
+     "type": "institute",
+     "research": "Cơ quan vũ trụ quốc gia Mexico: chính sách không gian, đào tạo nhân lực vũ trụ, nghiên cứu khoa học và phát triển công nghệ vệ tinh, hợp tác quốc tế.",
+     "url": "https://www.gob.mx/aem",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.gob.mx/aem",
+     "scopeNote": "Theo cổng chính thức gob.mx/aem và thông tin tái cơ cấu 2025–2026: gồm ban lãnh đạo, các điều phối viên tổng hợp của AEM và lãnh đạo ATDT phụ trách quá trình chuyển đổi sang Chương trình Vũ trụ Mexico 2026–2030.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và tái cơ cấu ATDT",
+       "kind": "Cơ quan quản lý",
+       "parent": "Agencia Espacial Mexicana",
+       "topics": "Định hướng chính sách vũ trụ quốc gia, tích hợp năng lực vệ tinh MEXSAT và chuyển đổi thể chế sang Chương trình Vũ trụ Mexico (2026–2030).",
+       "url": "https://www.gob.mx/aem",
+       "researchers": {
+        "people": [
+         {
+          "name": "Salvador Landeros Ayala",
+          "role": "Cựu Tổng giám đốc AEM (2019–2023, tái bổ nhiệm 2023–2027, từ chức 01/2025)",
+          "url": "https://www.gob.mx/aem"
+         },
+         {
+          "name": "José Antonio Peña Merino",
+          "role": "Người đứng đầu ATDT, phụ trách điều phối tái cơ cấu AEM (2025–2026)",
+          "url": "https://www.gob.mx/aem"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gob.mx/aem"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Các điều phối tổng hợp và kiểm soát nội bộ",
+       "kind": "Ban điều phối",
+       "parent": "Agencia Espacial Mexicana",
+       "topics": "Đào tạo nhân lực ngành vũ trụ, nghiên cứu khoa học và công nghệ vệ tinh, phát triển công nghiệp không gian và giám sát nội bộ.",
+       "url": "https://www.gob.mx/aem",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Roberto de Jesús Duarte Muñoz",
+          "role": "Điều phối viên Tổng hợp Đào tạo Nhân lực trong lĩnh vực Vũ trụ",
+          "url": "https://www.gob.mx/aem"
+         },
+         {
+          "name": "Francisco Romero Aguilar",
+          "role": "Điều phối viên Tổng hợp Phát triển Công nghiệp, Thương mại và Cạnh tranh Vũ trụ",
+          "url": "https://www.gob.mx/aem"
+         },
+         {
+          "name": "Erika del Carmen Sevilla García",
+          "role": "Điều phối viên Tổng hợp Nghiên cứu Khoa học và Phát triển Công nghệ Vũ trụ",
+          "url": "https://www.gob.mx/aem"
+         },
+         {
+          "name": "Marco Antonio Maldonado Ulloa",
+          "role": "Trưởng Cơ quan Kiểm soát Nội bộ (OIC)",
+          "url": "https://www.gob.mx/aem/organo-interno-de-control"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gob.mx/aem/organo-interno-de-control"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": [],
+     "note": "Tiến sĩ Salvador Landeros Ayala từ chức Tổng giám đốc ngày 24/01/2025; sau đó AEM được tái cơ cấu hành chính dưới sự điều phối của Cơ quan Chuyển đổi Số và Viễn thông (ATDT) và công bố Programa Espacial Mexicano (2026–2030) vào tháng 6/2026."
+    },
+    {
+     "name": "UNAM — Laboratorio de Instrumentación Espacial (LINX), Instituto de Ciencias Nucleares",
+     "type": "university",
+     "research": "Thiết kế và chế tạo vệ tinh nano (NanoConnect-2), thiết bị vũ trụ, sứ mệnh Mặt Trăng Colmena (bầy micro-robot tự hành) và tải trọng tầng bình lưu.",
+     "url": "https://linx.nucleares.unam.mx/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://linx.nucleares.unam.mx/",
+     "scopeNote": "Theo trang chính thức LINX và hồ sơ dự án Colmena/NanoConnect-2: chỉ ghi nhận lãnh đạo phòng thí nghiệm và trưởng nhóm đề xuất kỹ thuật ban đầu; phần lớn nhóm gồm khoảng 250–300 sinh viên luân phiên không công bố danh bạ công khai đầy đủ.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo LINX và sứ mệnh Colmena / NanoConnect-2",
+       "kind": "Phòng thí nghiệm",
+       "parent": "Instituto de Ciencias Nucleares (UNAM)",
+       "topics": "Sứ mệnh Mặt Trăng Colmena-1 (phóng đầu năm 2024) và Colmena-2; vệ tinh nano NanoConnect-2; thiết bị đo đạc không gian và bầy micro-robot bề mặt Mặt Trăng.",
+       "url": "https://linx.nucleares.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gustavo Adolfo Medina Tanco",
+          "role": "NCV / nhà sáng lập và Trưởng LINX; trưởng dự án NanoConnect-2 và điều phối chính sứ mệnh Colmena",
+          "url": "https://linx.nucleares.unam.mx/"
+         },
+         {
+          "name": "Miguel Alcubierre Moya",
+          "role": "NCV / phụ trách kỹ thuật giai đoạn đề xuất ban đầu của dự án Colmena với AEM",
+          "url": "https://linx.nucleares.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://linx.nucleares.unam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Programa Espacial Universitario (PEU)",
+     "type": "university",
+     "research": "Điều phối liên khoa/viện về khoa học và công nghệ vũ trụ tại UNAM: an ninh và phòng chống thiên tai, viễn thông, viễn thám, nền tảng vệ tinh CanSat/nanosat và thời tiết không gian.",
+     "url": "https://peu.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://peu.unam.mx",
+     "scopeNote": "Theo danh bạ ban điều hành chính thức trên trang peu.unam.mx (chưa bao gồm toàn bộ thành viên ủy ban học thuật thuộc các viện/khoa liên kết).",
+     "units": [
+      {
+       "name": "Ban điều phối Chương trình Vũ trụ Đại học",
+       "kind": "Chương trình liên viện",
+       "parent": "UNAM",
+       "topics": "Kết nối năng lực nghiên cứu không gian của các viện Vật lý Địa cầu, Thiên văn, Khoa học Hạt nhân và Khoa Kỹ thuật; thúc đẩy dự án vệ tinh nhỏ và đào tạo nhân lực.",
+       "url": "https://peu.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Francisco Valdés Galicia",
+          "role": "Điều phối viên Tổng hợp PEU; NCV chính Viện Vật lý Địa cầu UNAM",
+          "url": "https://peu.unam.mx"
+         },
+         {
+          "name": "Francisco Moisés García Hernández",
+          "role": "Thư ký điều hành PEU",
+          "url": "https://peu.unam.mx"
+         },
+         {
+          "name": "Ana Carolina Keiman Freire",
+          "role": "Thư ký Khoa học và Công nghệ PEU",
+          "url": "https://peu.unam.mx"
+         },
+         {
+          "name": "Alejandro Farah Simón",
+          "role": "Thư ký Đào tạo và Truyền thông Khoa học PEU",
+          "url": "https://peu.unam.mx"
+         },
+         {
+          "name": "Gustavo Jiménez Montoya",
+          "role": "Phụ trách Liên kết hợp tác PEU",
+          "url": "https://peu.unam.mx"
+         },
+         {
+          "name": "Karla Berónica López Padilla",
+          "role": "Phụ trách Truyền thông PEU",
+          "url": "https://peu.unam.mx"
+         },
+         {
+          "name": "María Guadalupe Solís Jiménez",
+          "role": "Trợ lý hành chính PEU",
+          "url": "https://peu.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://peu.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Instituto de Ingeniería (IIUNAM / GiiTraL)",
+     "type": "university",
+     "research": "Xử lý ảnh vệ tinh tài nguyên thiên nhiên, viễn thám và hệ thống thông tin địa lý (GIS) phục vụ nghiên cứu đô thị, môi trường, giao thông và hậu cần.",
+     "url": "https://giitral.iingen.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://giitral.iingen.unam.mx",
+     "scopeNote": "Theo trang chính thức nhóm GiiTraL thuộc Viện Kỹ thuật UNAM (IIUNAM); tập trung vào các nhà nghiên cứu sử dụng dữ liệu ảnh vệ tinh và hệ thống thông tin địa lý.",
+     "units": [
+      {
+       "name": "Nhóm nghiên cứu GiiTraL (GIS và Ảnh vệ tinh)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Instituto de Ingeniería (UNAM)",
+       "topics": "Hệ thống thông tin địa lý (GIS), giải đoán ảnh vệ tinh, phân tích dữ liệu không gian cho đô thị, môi trường và hệ thống giao thông thông minh (ITS).",
+       "url": "https://giitral.iingen.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Angélica del Rocío Lozano Cuevas",
+          "role": "NCV chính; Trưởng nhóm GiiTraL (GIS và giải đoán ảnh vệ tinh)",
+          "url": "https://giitral.iingen.unam.mx"
+         },
+         {
+          "name": "Alejandro Guzmán Castro",
+          "role": "NCV (xử lý dữ liệu không gian lớn và GIS)",
+          "url": "https://giitral.iingen.unam.mx"
+         },
+         {
+          "name": "Maribel Miranda Estrada",
+          "role": "NCV (phân tích không gian và phần mềm dữ liệu địa lý)",
+          "url": "https://giitral.iingen.unam.mx"
+         },
+         {
+          "name": "David López Flores",
+          "role": "NCV (ITS và GIS)",
+          "url": "https://giitral.iingen.unam.mx"
+         },
+         {
+          "name": "Francisco J. Granados Villafuerte",
+          "role": "NCV (kỹ thuật giao thông và quy hoạch đô thị)",
+          "url": "https://giitral.iingen.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://giitral.iingen.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Laboratorio Nacional de Observación de la Tierra (LANOT), Instituto de Geografía",
+     "type": "university",
+     "research": "Thu nhận và xử lý ảnh vệ tinh thời gian thực phục vụ quan trắc khí tượng, môi trường, cháy rừng và thiên tai tại Mexico.",
+     "url": "https://www.lanot.unam.mx/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.lanot.unam.mx/",
+     "scopeNote": "Theo danh bạ chính thức trên lanot.unam.mx: gồm ban lãnh đạo, các nhà nghiên cứu và toàn bộ cán bộ kỹ thuật học thuật được công bố.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và nhà nghiên cứu LANOT",
+       "kind": "Phòng thí nghiệm quốc gia",
+       "parent": "Instituto de Geografía (UNAM)",
+       "topics": "Trạm thu vệ tinh quan sát Trái Đất thời gian thực, viễn thám môi trường, khí tượng vệ tinh và giám sát rủi ro thiên tai.",
+       "url": "https://www.lanot.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "María Teresa Sánchez Salazar",
+          "role": "Phụ trách kỹ thuật LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Jorge Prado Molina",
+          "role": "Điều phối viên LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Raúl Aguirre Gómez",
+          "role": "NCV LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Stéphane André Pierre Couturier",
+          "role": "NCV LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Víctor Orlando Magaña Rueda",
+          "role": "NCV LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Jean-Francois Yves Pierre Parrot Faure",
+          "role": "NCV LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Ángel Emmanuel Zuñiga Tovar",
+          "role": "NCV LANOT",
+          "url": "https://www.lanot.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lanot.unam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Cán bộ kỹ thuật học thuật LANOT",
+       "kind": "Đội ngũ kỹ thuật",
+       "parent": "Instituto de Geografía (UNAM)",
+       "topics": "Vận hành trạm thu, xử lý dữ liệu ảnh vệ tinh và phát triển hệ thống phân phối sản phẩm quan sát Trái Đất.",
+       "url": "https://www.lanot.unam.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lilia de Lourdes Manzo Delgado",
+          "role": "TS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Olivia Salmerón García",
+          "role": "TS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Gabriela Gómez Rodríguez",
+          "role": "ThS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Victor Manuel Jiménez Escudero",
+          "role": "ThS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Alejandro Aguilar Sierra",
+          "role": "ThS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Armando Peralta Higuera",
+          "role": "Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Francisco Javier Osorno Covarrubias",
+          "role": "ThS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "José Antonio Quintero Pérez",
+          "role": "ThS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Miguel Ángel Ramírez Beltrán",
+          "role": "Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         },
+         {
+          "name": "Uriel de Jesús Mendoza Castillo",
+          "role": "ThS / Cán bộ kỹ thuật học thuật",
+          "url": "https://www.lanot.unam.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lanot.unam.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAM — Instituto de Ciencias Aplicadas y Tecnología (ICAT)",
+     "type": "university",
+     "research": "Quang học, thiết kế quang học, đo lường bề mặt chính xác, quang học thích ứng, truyền thông quang không gian và trạm bám bắt tự động cho vệ tinh nhỏ.",
+     "url": "https://www.icat.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.icat.unam.mx",
+     "scopeNote": "Theo danh sách nhà nghiên cứu tiêu biểu thuộc Bộ môn Quang học, Vi sóng và Âm học của ICAT và đơn vị UNITA (Apodaca, Nuevo León) liên quan đến thiết bị quang học và hệ thống quang không gian.",
+     "units": [
+      {
+       "name": "Quang học, Vi sóng và Thiết bị đo lường quang học",
+       "kind": "Bộ môn / Nhóm nghiên cứu",
+       "parent": "Instituto de Ciencias Aplicadas y Tecnología (UNAM)",
+       "topics": "Thiết kế quang học, giao thoa kế, phân cực kế, quang học thích ứng, xung cực ngắn và hệ thống đồng bộ/bám bắt quang cho vệ tinh LEO.",
+       "url": "https://www.icat.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martha Rosete Aguilar",
+          "role": "Điều phối nhóm Quang học và Quang tử (thiết kế và thiết bị quang học)",
+          "url": "https://www.icat.unam.mx"
+         },
+         {
+          "name": "Rufino Díaz Uribe",
+          "role": "NCV chính (quang học, đo lường quang học và bề mặt phi cầu)",
+          "url": "https://www.icat.unam.mx"
+         },
+         {
+          "name": "Jesús Garduño Mejía",
+          "role": "NCV chính; Điều phối nhóm Quang học phi tuyến (quang học thích ứng)",
+          "url": "https://www.icat.unam.mx"
+         },
+         {
+          "name": "Daniel Aguirre Aguirre",
+          "role": "NCV tại UNITA Apodaca; phụ trách LIMO (đo lường và chế tạo bề mặt quang học)",
+          "url": "https://www.icat.unam.mx"
+         },
+         {
+          "name": "Manuel Campos García",
+          "role": "NCV chính (đo lường và thiết bị quang học)",
+          "url": "https://www.icat.unam.mx"
+         },
+         {
+          "name": "Claudio Narciso Ramírez",
+          "role": "PGS / NCV (giao thoa kế, phân cực kế và mặt sóng quang)",
+          "url": "https://www.icat.unam.mx"
+         },
+         {
+          "name": "Jesús Delgado Aguillón",
+          "role": "PGS / NCV (quang học phi tuyến và xung femtosecond)",
+          "url": "https://www.icat.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.icat.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "IPN — Centro de Desarrollo Aeroespacial (CDA)",
+     "type": "university",
+     "research": "Thiết kế cấu trúc CubeSat, máy tính bay, hệ thống nguồn, truyền thông quang/laser vệ tinh, thử nghiệm rung động theo chuẩn NASA GEVS và nhiệm vụ tầng bình lưu EMIDSS.",
+     "url": "https://www.ipn.mx/cda/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ipn.mx/cda/",
+     "scopeNote": "Theo danh bạ chính thức của CDA và danh sách nhà nghiên cứu SNII liên quan đến CDA trên ipn.mx.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo và nhà nghiên cứu CDA",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "Instituto Politécnico Nacional (IPN)",
+       "topics": "Vệ tinh nano CubeSat quan sát Trái Đất và quản lý thiên tai, truyền thông laser vệ tinh, phân tích độ tin cậy hệ thống tới hạn và chuẩn hóa vũ trụ.",
+       "url": "https://www.ipn.mx/cda/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Diego Alfredo Padilla Pérez",
+          "role": "GD Trung tâm CDA (phân tích độ tin cậy và hệ thống tới hạn)",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Emilio Noé Jiménez Navarro",
+          "role": "Phó giám đốc Chuẩn hóa và Dịch vụ Khoa học–Công nghệ",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Jhonatan Fernando Eulopa Hernández",
+          "role": "Điều phối Phát triển Công nghiệp; trưởng dự án cấu trúc, nguồn và máy tính bay CubeSat",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "José Carlos Ortiz Alemán",
+          "role": "Phó giám đốc Dự án hợp tác (NCV SNII bậc 3 về Vật lý Địa cầu)",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Mario Alberto Mendoza Bárcenas",
+          "role": "Điều phối Hợp tác, Quy định và Truyền thông",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Marco Antonio Adame González",
+          "role": "Phó giám đốc Thúc đẩy Hợp tác",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Jorge Guillermo Meléndez Franco",
+          "role": "Phó giám đốc Quy định và Truyền thông",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Carlos Couder Castañeda",
+          "role": "NCV lĩnh vực hàng không vũ trụ (SNII bậc 2)",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Isaac Medina Sánchez",
+          "role": "NCV Khoa học Không gian (truyền thông quang/laser vệ tinh, SNII bậc 1)",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Pablo Alejandro Arizpe Carreón",
+          "role": "NCV liên kết CDA (ứng viên SNII)",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Jesús Irán Grajeda Arellano",
+          "role": "NCV tham gia kiểm chứng phân hệ và thử nghiệm kỹ thuật",
+          "url": "https://www.ipn.mx/cda/"
+         },
+         {
+          "name": "Eusebio Eduardo Hernández Martínez",
+          "role": "NCV tham gia kiểm chứng phân hệ và thử nghiệm kỹ thuật",
+          "url": "https://www.ipn.mx/cda/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipn.mx/cda/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "IPN — ESIME Ticomán (SEPI, Ingeniería Aeronáutica y Espacial)",
+     "type": "university",
+     "research": "Đào tạo sau đại học và nghiên cứu kỹ thuật hàng không vũ trụ: mô hình hóa vệ tinh vi sóng, vật liệu tổng hợp, kết cấu hàng không vũ trụ, điều khiển bền vững và UAV.",
+     "url": "https://sepi.esimetic.ipn.mx/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://sepi.esimetic.ipn.mx/",
+     "scopeNote": "Theo danh sách giảng viên–nhà nghiên cứu tiêu biểu thuộc SEPI ESIME Ticomán (chương trình Thạc sĩ Kỹ thuật Hàng không và Không gian — MCIAE).",
+     "units": [
+      {
+       "name": "Khoa Sau đại học và Nghiên cứu (SEPI)",
+       "kind": "Bộ môn sau đại học",
+       "parent": "IPN ESIME Ticomán",
+       "topics": "Khoa học Trái Đất và Không gian (mô hình hóa vệ tinh, vi sóng), vật liệu/kết cấu hàng không vũ trụ, điều khiển tự động bền vững và thử nghiệm quang học kết cấu.",
+       "url": "https://sepi.esimetic.ipn.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alejandro Monsiváis Huertero",
+          "role": "NCV (Khoa học Trái Đất và Không gian, mô hình hóa vệ tinh và vi sóng)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Ángel Adalberto Durán Ledezma",
+          "role": "NCV (vật liệu và kết cấu composite tiên tiến)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Jorge Ángel Dávila Montoya",
+          "role": "NCV (điều khiển tự động, điều khiển bền vững và hệ đa tác tử)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Asur Cortés Gómez",
+          "role": "NCV (toàn vẹn kết cấu máy bay, phân tích phá hủy và điều khiển chịu lỗi)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Marco Antonio García Bernal",
+          "role": "NCV (vật liệu hàng không vũ trụ và hợp kim nhôm)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Hilario Hernández Moreno",
+          "role": "NCV (thiết bị đo, thử nghiệm kết cấu và đo chuyển vị quang học)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Carlos José Jiménez Escalona",
+          "role": "NCV (UAV, điều khiển hệ phi holonom và động lực học đường bay)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         },
+         {
+          "name": "Manuel Leonardo Mera Hernández",
+          "role": "NCV (kỹ thuật điều khiển hệ thống bay và robot di động)",
+          "url": "https://sepi.esimetic.ipn.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sepi.esimetic.ipn.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CINVESTAV — Unidad Zacatenco (Sección de Comunicaciones)",
+     "type": "institute",
+     "research": "Truyền thông vô tuyến và không gian, anten băng rộng, truyền sóng, mạng di động 4G/5G/6G, tương thích điện từ và điều khiển tư thế vệ tinh nano.",
+     "url": "https://comunica.cinvestav.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.cinvestav.mx/Directorio-institucional",
+     "scopeNote": "Theo danh bạ Bộ phận Truyền thông (Khoa Kỹ thuật Điện) và giảng viên điều khiển phối hợp với AEM về nanosat tại Unidad Zacatenco.",
+     "units": [
+      {
+       "name": "Bộ phận Truyền thông và Điều khiển Không gian",
+       "kind": "Bộ môn nghiên cứu",
+       "parent": "CINVESTAV Unidad Zacatenco",
+       "topics": "Truyền sóng vô tuyến, truyền thông không gian và UAV, mạng thông tin thông minh, xử lý tín hiệu số và hệ thống xác định/điều khiển tư thế cho nanosat.",
+       "url": "https://comunica.cinvestav.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Giselle Monserrat Galván Tejada",
+          "role": "NCV (truyền sóng, anten băng rộng và truyền thông không gian/UAV)",
+          "url": "https://comunica.cinvestav.mx"
+         },
+         {
+          "name": "Felipe Alejandro Cruz Pérez",
+          "role": "NCV (mạng truyền thông di động 4G/5G và quản lý tài nguyên)",
+          "url": "https://comunica.cinvestav.mx"
+         },
+         {
+          "name": "Raúl García Ruiz",
+          "role": "NCV (mạng truyền thông)",
+          "url": "https://comunica.cinvestav.mx"
+         },
+         {
+          "name": "Hildeberto Jardón Aguilar",
+          "role": "NCV (vô tuyến và tương thích điện từ cao tần)",
+          "url": "https://comunica.cinvestav.mx"
+         },
+         {
+          "name": "Mauricio Lara Barrón",
+          "role": "NCV (lý thuyết truyền thông và mạng thông minh)",
+          "url": "https://comunica.cinvestav.mx"
+         },
+         {
+          "name": "Aldo Gustavo Orozco Lugo",
+          "role": "NCV (lý thuyết truyền thông và xử lý tín hiệu số)",
+          "url": "https://comunica.cinvestav.mx"
+         },
+         {
+          "name": "Hugo Rodríguez Cortés",
+          "role": "NCV (điều khiển tự động, xác định và điều khiển tư thế cho nanosat hợp tác AEM)",
+          "url": "https://www.cinvestav.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://comunica.cinvestav.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cholula",
+   "city": "San Andrés Cholula",
+   "coordinates": [
+    -98.3,
+    19.05
+   ],
+   "institutions": [
+    {
+     "name": "UDLAP — Universidad de las Américas Puebla (Escuela de Ingeniería)",
+     "type": "university",
+     "research": "Cảm biến điện–quang, truyền thông quang học, hệ thống điện tử công suất, xử lý tín hiệu/thị giác máy tính và liên kết nghiên cứu quang–vũ trụ với INAOE.",
+     "url": "https://www.udlap.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.udlap.mx/investigacion/investigadores-snii.aspx",
+     "scopeNote": "Theo danh sách giảng viên–nhà nghiên cứu SNII tiêu biểu thuộc Trường Kỹ thuật UDLAP có hướng nghiên cứu điện–quang, viễn thông và điện tử công suất phục vụ hệ thống không gian.",
+     "units": [
+      {
+       "name": "Điện–Quang, Tín hiệu và Hệ thống Điện tử (Trường Kỹ thuật)",
+       "kind": "Nhóm giảng viên nghiên cứu",
+       "parent": "UDLAP Escuela de Ingeniería",
+       "topics": "Cảm biến điện–quang, truyền thông quang, vi sóng (kinh nghiệm dự án GTM/INAOE), điện tử công suất và xử lý tín hiệu thông minh.",
+       "url": "https://www.udlap.mx/investigacion/investigadores-snii.aspx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jorge Rodríguez Asomoza",
+          "role": "GS toàn thời gian (cảm biến điện–quang, truyền thông quang; từng tham gia dự án GTM tại INAOE)",
+          "url": "https://www.udlap.mx/investigacion/investigadores-snii.aspx"
+         },
+         {
+          "name": "Roberto Rosas Romero",
+          "role": "GS hệ thống thông minh (xử lý tín hiệu và ứng dụng phát hiện ngoại hành tinh)",
+          "url": "https://www.udlap.mx/investigacion/investigadores-snii.aspx"
+         },
+         {
+          "name": "Pedro Bañuelos Sánchez",
+          "role": "GS / NCV SNII (điện tử công suất và nguồn năng lượng cho hệ tự hành)",
+          "url": "https://www.udlap.mx/investigacion/investigadores-snii.aspx"
+         },
+         {
+          "name": "Oleg Starostenko",
+          "role": "GS (hệ thống truyền dẫn, xử lý đa phương tiện và mạng không dây)",
+          "url": "https://www.udlap.mx/investigacion/investigadores-snii.aspx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.udlap.mx/investigacion/investigadores-snii.aspx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -2,
+    -6
+   ]
+  },
+  {
+   "id": "ensenada",
+   "city": "Ensenada",
+   "coordinates": [
+    -116.6,
+    31.87
+   ],
+   "institutions": [
+    {
+     "name": "CICESE — Centro de Investigación Científica y de Educación Superior de Ensenada",
+     "type": "institute",
+     "research": "Truyền thông quang không gian và vệ tinh, vi sóng, mạch RF, mạng vô tuyến, cảm biến sợi quang và laser thuộc Khối Vật lý Ứng dụng (División de Física Aplicada).",
+     "url": "https://www.cicese.edu.mx/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://posgrados.cicese.mx/",
+     "scopeNote": "Theo danh bạ của Bộ môn Điện tử & Viễn thông và Bộ môn Quang học thuộc Khối Vật lý Ứng dụng của CICESE (chưa gồm toàn bộ cán bộ kỹ thuật).",
+     "units": [
+      {
+       "name": "Bộ môn Điện tử và Viễn thông",
+       "kind": "Bộ môn nghiên cứu",
+       "parent": "CICESE",
+       "topics": "Hệ thống vi sóng, mạng vô tuyến, truyền thông quang không gian/vệ tinh (hợp tác AEM) và thiết kế mạch tần số cao.",
+       "url": "https://www.cicese.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Horacio Soto Ortiz",
+          "role": "Giám đốc Khối Vật lý Ứng dụng; NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Francisco Javier Mendieta Jiménez",
+          "role": "NCV (viễn thông và hệ thống quang không gian; cựu Tổng giám đốc AEM)",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "David Hilario Covarrubias Rosales",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Humberto Lobato Morales",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Marco Antonio Panduro Mendoza",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "J. Apolinar Reynoso Hernández",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Raúl Rivera Rodríguez",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Javier Pliego Jiménez",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Jassiel Rolando Rodríguez Barreras",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Jaime Sánchez García",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Daniel Sauceda Carvajal",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Salvador Villarreal Reyes",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Ivett Zavala Guillén",
+          "role": "NCV Điện tử và Viễn thông",
+          "url": "https://www.cicese.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://posgrados.cicese.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Bộ môn Quang học",
+       "kind": "Bộ môn nghiên cứu",
+       "parent": "CICESE",
+       "topics": "Laser, sợi quang và ống dẫn quang, cảm biến quang, quang học phi tuyến, quang học lượng tử và truyền thông quang học.",
+       "url": "https://www.cicese.edu.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Daniel Jáuregui Vázquez",
+          "role": "Điều phối chương trình Sau đại học Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Santiago Camacho López",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Roger Sean Cudney Bueno",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Karina Garay Palmett",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Anatoly Khomenko",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Serguei Miridonov",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Kevin Arthur O'Donnel",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Raúl Rangel Rojo",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Israel Rocha Mendoza",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Serguei Stepanov",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Eugenio Rafael Méndez Méndez",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Mikhail Shlyagin",
+          "role": "NCV Quang học (cảm biến sợi quang)",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Elena Tchaikina Kolesnikova",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Diana Tentori Santa Cruz",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Alfonso García Weidner",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Heriberto Márquez Becerra",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Alma Georgina Navarrete Alcalá",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "David Salazar Miranda",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Héctor Manuel Escamilla Taylor",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Pedro Negrete Regagnon",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Víctor Ruiz Cortes",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         },
+         {
+          "name": "Francisco Antonio Dominguez Serna",
+          "role": "NCV Quang học",
+          "url": "https://www.cicese.edu.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cicese.edu.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "guadalajara",
+   "city": "Guadalajara",
+   "coordinates": [
+    -103.35,
+    20.66
+   ],
+   "institutions": [
+    {
+     "name": "CINVESTAV — Unidad Guadalajara (Telecomunicaciones)",
+     "type": "institute",
+     "research": "Xử lý tín hiệu thích ứng cho hệ thống radar và dẫn đường, mạng không dây, MIMO, mạch VLSI tốc độ cao và giao thức truyền thông.",
+     "url": "https://unidad.gdl.cinvestav.mx/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://unidad.gdl.cinvestav.mx/",
+     "scopeNote": "Theo danh sách giảng viên–nhà nghiên cứu nhánh Viễn thông trên unidad.gdl.cinvestav.mx.",
+     "units": [
+      {
+       "name": "Nhóm nghiên cứu Viễn thông",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CINVESTAV Unidad Guadalajara",
+       "topics": "Hệ thống radar và dẫn đường, mã hóa kênh/MIMO, kiến trúc chuyển mạch số tốc độ cao và truyền thông cho IoT.",
+       "url": "https://unidad.gdl.cinvestav.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Deni Librado Torres Román",
+          "role": "NCV Viễn thông",
+          "url": "https://unidad.gdl.cinvestav.mx/"
+         },
+         {
+          "name": "Pedro Mejía Álvarez",
+          "role": "NCV Viễn thông / Hệ thống thời gian thực và IoT",
+          "url": "https://unidad.gdl.cinvestav.mx/"
+         },
+         {
+          "name": "Arturo Díaz Pérez",
+          "role": "NCV Viễn thông",
+          "url": "https://unidad.gdl.cinvestav.mx/"
+         },
+         {
+          "name": "Fernando Peña Campos",
+          "role": "NCV (hệ thống truyền thông không dây và 5G)",
+          "url": "https://unidad.gdl.cinvestav.mx/"
+         },
+         {
+          "name": "Ramón Parra Michel",
+          "role": "NCV (mô hình hóa kênh vô tuyến và xử lý tín hiệu ngẫu nhiên)",
+          "url": "https://unidad.gdl.cinvestav.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://unidad.gdl.cinvestav.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "mexicali",
+   "city": "Mexicali",
+   "coordinates": [
+    -115.45,
+    32.62
+   ],
+   "institutions": [
+    {
+     "name": "UABC — Ingeniería Aeroespacial (Mexicali & Tijuana)",
+     "type": "university",
+     "research": "Vệ tinh kích thước nhỏ (CubeSat), cảm biến quán tính, thiết bị bay, động lực học chất lưu, lực đẩy và vật liệu/chế tạo hàng không vũ trụ tại các cơ sở Mexicali và Tijuana.",
+     "url": "https://www.uabc.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uabc.mx",
+     "scopeNote": "Theo danh sách giảng viên–nhà nghiên cứu nòng cốt của chương trình Kỹ thuật Hàng không Vũ trụ tại FIM (Mexicali) và FCITEC (Tijuana).",
+     "units": [
+      {
+       "name": "Khoa Kỹ thuật Mexicali (FIM) và FCITEC Tijuana",
+       "kind": "Chương trình đào tạo / Nhóm học thuật",
+       "parent": "UABC",
+       "topics": "Vệ tinh nhỏ, cảm biến quán tính, thiết kế/chế tạo hàng không vũ trụ, cơ học chất lưu, hệ thống đẩy và vệ tinh giáo dục CanSat/CubeSat.",
+       "url": "https://www.uabc.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Manuel Ramírez Zárate",
+          "role": "NCV FIM Mexicali (vệ tinh nhỏ, cảm biến quán tính và giám sát thiết bị bay)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Alejandro Sebastián Ortiz Pérez",
+          "role": "NCV / Phụ trách chương trình Kỹ thuật Hàng không Vũ trụ FIM Mexicali",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Luis Antonio González Uribe",
+          "role": "NCV FIM Mexicali (động lực học chất lưu và hệ thống đẩy)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Emmanuel Santiago Durazo Romero",
+          "role": "NCV FIM Mexicali (truyền nhiệt và công nghệ chế tạo hàng không vũ trụ)",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Irma Uriarte Ramírez",
+          "role": "Điều phối chương trình Kỹ thuật Hàng không Vũ trụ FCITEC Tijuana",
+          "url": "https://www.uabc.mx"
+         },
+         {
+          "name": "Antonio Gómez Roa",
+          "role": "NCV FCITEC Tijuana (tên lửa thực nghiệm và vệ tinh giáo dục)",
+          "url": "https://www.uabc.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uabc.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "monterrey",
+   "city": "Monterrey",
+   "coordinates": [
+    -100.32,
+    25.69
+   ],
+   "institutions": [
+    {
+     "name": "Tecnológico de Monterrey (Tec) — Escuela de Ingeniería y Ciencias",
+     "type": "university",
+     "research": "Nghiên cứu liên cơ sở về cấu trúc CubeSat (tối ưu kết cấu AzTechSat-1), robot không gian, anten vệ tinh, sản xuất hàng không vũ trụ và kinh tế không gian mới (New Space Economy).",
+     "url": "https://tec.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://research.tec.mx",
+     "scopeNote": "Theo danh sách giảng viên–nhà nghiên cứu có hồ sơ về không gian/vệ tinh/hàng không vũ trụ trên cổng Research@Tec (gồm nhiều cơ sở: CDMX, Puebla, Querétaro, Guadalajara, Aguascalientes, Santa Fe; gắn pin tại trụ sở chính Monterrey).",
+     "units": [
+      {
+       "name": "Nhóm giảng viên Không gian, Vệ tinh và Hàng không Vũ trụ (đa cơ sở)",
+       "kind": "Mạng lưới nghiên cứu",
+       "parent": "Tecnológico de Monterrey",
+       "topics": "CubeSat, chẩn đoán plasma, robot không gian/vận hành quỹ đạo, anten parabol vệ tinh, kỹ thuật hàng không và kinh tế không gian mới.",
+       "url": "https://research.tec.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Carlos Cisneros-Ortega",
+          "role": "GV cơ sở Puebla (chủ nhiệm tối ưu hóa kết cấu kim loại CubeSat AzTechSat-1)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Javier Izquierdo-Reyes",
+          "role": "PGS cơ sở CDMX (CubeSat, chẩn đoán plasma và hệ thống tự hành)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Luis Arturo Montesinos-Silva",
+          "role": "TrGS nghiên cứu cơ sở CDMX (robot không gian và vận hành quỹ đạo)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Jorge Peñalva-Soto",
+          "role": "GS / Điều phối học thuật cơ sở Querétaro (kỹ thuật hàng không và sản xuất hàng không vũ trụ)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Joel Carlos Huegel West",
+          "role": "GS cơ sở Guadalajara (cơ điện tử; kinh nghiệm kỹ thuật anten parabol truyền thông vệ tinh)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Juan Manuel Campos-Sandoval",
+          "role": "GS / Giám đốc chương trình cơ sở Aguascalientes (hợp tác nghiên cứu không gian với ESA)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Miguel Ignacio Córdova-Espinoza",
+          "role": "PGS Trường Kinh doanh (Kinh tế không gian mới và chuỗi cung ứng toàn cầu)",
+          "url": "https://research.tec.mx"
+         },
+         {
+          "name": "Luis Angel Miró-Zárate",
+          "role": "GS cơ sở Santa Fe (kỹ thuật nhiệt và chẩn đoán động cơ hàng không)",
+          "url": "https://research.tec.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.tec.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UANL — CIIIA / FIME (Centro de Investigación e Innovación en Ingeniería Aeronáutica)",
+     "type": "university",
+     "research": "Kết cấu và vật liệu hàng không vũ trụ, khí động học và lực đẩy, điện tử hàng không–dẫn đường, thử nghiệm nhiệt/chân không vệ tinh và CanSat (liên kết UNISEC-México).",
+     "url": "https://www.uanl.mx/centros_inv/centro-de-investigacion-e-innovacion-en-aeronautica/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.fime.uanl.mx/ciiia/",
+     "scopeNote": "Theo trang chính thức CIIIA và danh sách nhân sự chương trình Thạc sĩ Kỹ thuật Hàng không của FIME–UANL.",
+     "units": [
+      {
+       "name": "CIIIA và chương trình Thạc sĩ Kỹ thuật Hàng không",
+       "kind": "Trung tâm nghiên cứu",
+       "parent": "UANL FIME",
+       "topics": "Thử nghiệm nhiệt–cơ–chân không vệ tinh (chứng nhận Kyutech), CanSat/CubeSat (UNISEC-México), kết cấu/vật liệu hàng không vũ trụ và dẫn đường.",
+       "url": "https://www.fime.uanl.mx/ciiia/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bárbara Bermúdez Reyes",
+          "role": "NCV CIIIA; đại diện quốc gia UNISEC-México (thử nghiệm nhiệt–chân không vệ tinh và CanSat)",
+          "url": "https://www.fime.uanl.mx/ciiia/"
+         },
+         {
+          "name": "Pedro López Cruz",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Patricia del Carmen Zambrano Robledo",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Facundo Almeraya Calderón",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Ulises Matías García Pérez",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Luis Arturo Reyes Osorio",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Pablo Ernesto Tapia González",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Citlalli Gaona Tiburcio",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         },
+         {
+          "name": "Octavio García Salazar",
+          "role": "NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME",
+          "url": "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "morelia",
+   "city": "Morelia",
+   "coordinates": [
+    -101.19,
+    19.7
+   ],
+   "institutions": [
+    {
+     "name": "UNAM — Instituto de Geofísica / SCiESMEX & LANCE",
+     "type": "university",
+     "research": "Dịch vụ Thời tiết Không gian Mexico (SCiESMEX) và Phòng thí nghiệm Quốc gia về Thời tiết Không gian (LANCE): theo dõi hoạt động Mặt Trời, từ quyển, tầng điện ly và tác động lên hạ tầng vệ tinh/viễn thông.",
+     "url": "https://www.sciesmex.unam.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.geofisica.unam.mx",
+     "scopeNote": "Theo danh sách thành viên công bố trên sciesmex.unam.mx (đặt chủ yếu tại Unidad Michoacán, Campus Morelia của Viện Vật lý Địa cầu UNAM, trụ sở chính tại CDMX).",
+     "units": [
+      {
+       "name": "Đội ngũ SCiESMEX và LANCE",
+       "kind": "Phòng thí nghiệm quốc gia",
+       "parent": "Instituto de Geofísica (UNAM)",
+       "topics": "Quan trắc hoạt động Mặt Trời, phun trào khối lượng nhật hoa (CME), nhiễu loạn tầng điện ly, tia vũ trụ và cảnh báo sớm thời tiết không gian cho vệ tinh.",
+       "url": "https://www.sciesmex.unam.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Américo González Esparza",
+          "role": "NCV chính; nhà sáng lập SCiESMEX và phụ trách kỹ thuật LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Pedro Corona Romero",
+          "role": "NCV (từ trường Trái Đất, CME và quản lý chất lượng)",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Maria A. Sergeeva",
+          "role": "NCV (tầng điện ly và phần mềm giám sát Solar Terminator)",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "José Juan González Avilés",
+          "role": "NCV (vật lý Mặt Trời, mô phỏng MHD 3D)",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Luis Xavier González Méndez",
+          "role": "NCV (thời tiết không gian và detector tia vũ trụ)",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Julio C. Mejía Ambriz",
+          "role": "NCV SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Ernesto Andrade Mascote",
+          "role": "Kỹ sư SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Pablo Villanueva Hernández",
+          "role": "ThS / chuyên viên SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Víctor José Gatica Acevedo",
+          "role": "NCV / PD SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Elsa Sánchez García",
+          "role": "NCV SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Carlos Arturo Pérez Alanis",
+          "role": "NCV SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Raúl Gutiérrez Zalapa",
+          "role": "NCV SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         },
+         {
+          "name": "Verónica Ontiveros",
+          "role": "NCV SCiESMEX/LANCE",
+          "url": "https://www.sciesmex.unam.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sciesmex.unam.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "puebla",
+   "city": "Puebla",
+   "coordinates": [
+    -98.21,
+    19.04
+   ],
+   "institutions": [
+    {
+     "name": "UPAEP — Ingeniería Aeroespacial (AzTechSat-1 & Gxiba-1)",
+     "type": "university",
+     "research": "Thiết kế, tích hợp và vận hành vệ tinh nano chuẩn CubeSat hợp tác với NASA và JAXA/UNOOSA (AzTechSat-1 phóng 2019; Gxiba-1 đo tro bụi núi lửa, triển khai từ mô-đun Kibo ISS đầu 2026).",
+     "url": "https://upaep.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://upaep.mx/licenciaturas",
+     "scopeNote": "Theo thông tin chính thức các sứ mệnh AzTechSat-1 và Gxiba-1 của UPAEP; nhóm thực tế có khoảng 7–12 giảng viên/cố vấn cùng hàng chục sinh viên.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo dự án AzTechSat-1 và Gxiba-1",
+       "kind": "Nhóm dự án vệ tinh",
+       "parent": "UPAEP",
+       "topics": "Truyền thông liên vệ tinh Globalstar (AzTechSat-1); giám sát phát tán tro bụi núi lửa Popocatépetl (Gxiba-1, thắng giải KiboCUBE của JAXA/UNOOSA); cấp phép quốc tế và kỹ thuật hệ thống CubeSat.",
+       "url": "https://upaep.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eugenio Urrutia Albisua",
+          "role": "Giám đốc Dự án Hàng không Vũ trụ; Tổng giám đốc dự án AzTechSat-1 và Trưởng sứ mệnh Gxiba-1",
+          "url": "https://upaep.mx"
+         },
+         {
+          "name": "Héctor Simón Vargas Martínez",
+          "role": "NCV Khoa Điện tử; Giám đốc Khoa học dự án AzTechSat-1 và Gxiba-1",
+          "url": "https://upaep.mx"
+         },
+         {
+          "name": "Charles Galindo Jr.",
+          "role": "NCV (từng công tác tại NASA), Khối Kỹ thuật UPAEP",
+          "url": "https://upaep.mx"
+         },
+         {
+          "name": "Alessia Sánchez Amezcua",
+          "role": "Kỹ sư / thành viên đội ngũ sứ mệnh Gxiba-1",
+          "url": "https://upaep.mx"
+         },
+         {
+          "name": "Isaac García Sanabria",
+          "role": "NCV / thành viên đội ngũ theo dõi quốc tế sứ mệnh Gxiba-1",
+          "url": "https://upaep.mx"
+         },
+         {
+          "name": "Enrique Sánchez",
+          "role": "Phụ trách giấy phép pháp lý và tần số quốc tế dự án Gxiba-1",
+          "url": "https://upaep.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://upaep.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    5,
+    1
+   ]
+  },
+  {
+   "id": "queretaro",
+   "city": "Querétaro",
+   "coordinates": [
+    -100.39,
+    20.59
+   ],
+   "institutions": [
+    {
+     "name": "UNAM — Unidad de Alta Tecnología (UAT), Facultad de Ingeniería",
+     "type": "university",
+     "research": "Phát triển CubeSat (K'OTO, KuauhtliSAT/Ulises 2.0, IXAYA-Sat), trạm điều khiển vệ tinh mặt đất (VHF/UHF/S/X), hệ thống xác định và điều khiển tư thế (ADCS), động cơ đẩy Hall và thử nghiệm rung động.",
+     "url": "https://www.ingenieria.unam.mx/uat/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ingenieria.unam.mx/uat/",
+     "scopeNote": "Theo danh bạ giảng viên và thông tin phòng thí nghiệm/giảng dạy của UAT tại Campus Juriquilla (Querétaro). Gồm ban quản lý UAT, Phòng thí nghiệm Hệ thống Không gian/Trạm Mặt đất, giảng viên chuyên đề công nghệ vũ trụ và khoa Kỹ thuật Ô tô cùng cơ sở.",
+     "units": [
+      {
+       "name": "Hệ thống Không gian, Trạm Mặt đất và Khoa Kỹ thuật Hàng không Vũ trụ",
+       "kind": "Phòng thí nghiệm / Khoa",
+       "parent": "Unidad de Alta Tecnología (UNAM)",
+       "topics": "Vệ tinh nano K'OTO (CubeSat 1U giám sát núi lửa Popocatépetl), KuauhtliSAT (Ulises 2.0), IXAYA-Sat, trạm mặt đất LEO và thử nghiệm cơ khí–rung động.",
+       "url": "https://www.ingenieria.unam.mx/uat/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rafael Guadalupe Chávez Moreno",
+          "role": "Trưởng UAT; phụ trách liên kết Campus Juriquilla và chủ nhiệm dự án CubeSat K'OTO",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Bernardo Castillo Hernández",
+          "role": "Trưởng Bộ môn Kỹ thuật Hàng không Vũ trụ",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "José Alberto Ramírez Aguilar",
+          "role": "PGS toàn thời gian; phụ trách Phòng thí nghiệm Hệ thống Không gian, Trạm Mặt đất và điều phối kỹ thuật KuauhtliSAT",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Jorge Alfredo Ferrer Pérez",
+          "role": "Phụ trách chương trình Sau đại học cơ sở Juriquilla",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Kevin Axel Vargas Zamudio",
+          "role": "GV chuyên đề Công nghệ Không gian I",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Carlos Romo Fuentes",
+          "role": "GV Công nghệ Hàng không và Vũ trụ",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Gibrán Jalil Garnica Castro",
+          "role": "GV Công nghệ Hàng không và Vũ trụ",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Alejandra Zenteno Sobrino",
+          "role": "Trợ lý phụ trách Sau đại học cơ sở Juriquilla",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ingenieria.unam.mx/uat/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Bộ môn Kỹ thuật Ô tô và giảng dạy liên ngành UAT",
+       "kind": "Bộ môn",
+       "parent": "Unidad de Alta Tecnología (UNAM)",
+       "topics": "Cơ khí chính xác, cơ điện tử và hỗ trợ giảng dạy liên ngành tại Campus Juriquilla (một số giảng viên kiêm giảng chuyên đề công nghệ vũ trụ).",
+       "url": "https://www.ingenieria.unam.mx/uat/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Javier Ceballos Olivares",
+          "role": "Trưởng Bộ môn Kỹ thuật Ô tô",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Marcelo López Parra",
+          "role": "GS toàn thời gian (Titular C)",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Magdalena Trujillo Barragán",
+          "role": "GS toàn thời gian (Titular C)",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Saúl Daniel Santillán Gutiérrez",
+          "role": "GS toàn thời gian (Titular C)",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         },
+         {
+          "name": "Jesús Manuel Dorador González",
+          "role": "GS toàn thời gian (Titular C), kiêm giảng viên chuyên đề Công nghệ Không gian",
+          "url": "https://www.ingenieria.unam.mx/uat/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ingenieria.unam.mx/uat/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "UNAQ — Universidad Aeronáutica en Querétaro",
+     "type": "university",
+     "research": "Đào tạo và nghiên cứu hàng không vũ trụ: vật liệu composite, hệ thống điện tử/FPGA cấp độ không gian (RTG4), thử nghiệm vệ tinh nano tầng bình lưu phối hợp với MxSpace và tên lửa thực nghiệm.",
+     "url": "https://www.unaq.edu.mx",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.unaq.edu.mx",
+     "scopeNote": "Theo danh bạ chính thức trên unaq.edu.mx; chỉ ghi nhận Hiệu trưởng và Phó giám đốc phụ trách Nghiên cứu & Sau đại học do trang công khai không niêm yết danh sách đầy đủ giảng viên.",
+     "units": [
+      {
+       "name": "Ban giám hiệu và Nghiên cứu – Sau đại học",
+       "kind": "Ban lãnh đạo",
+       "parent": "UNAQ",
+       "topics": "Quản lý đào tạo, nghiên cứu ứng dụng và phát triển công nghệ hàng không vũ trụ tại Khu công nghiệp Hàng không Vũ trụ Querétaro.",
+       "url": "https://www.unaq.edu.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Enrique Gerardo Sosa",
+          "role": "Hiệu trưởng (Rector)",
+          "url": "https://www.unaq.edu.mx"
+         },
+         {
+          "name": "Felipe Augusto López Garduza",
+          "role": "Phó giám đốc Nghiên cứu và Sau đại học",
+          "url": "https://www.unaq.edu.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unaq.edu.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "CIDESI — Centro de Ingeniería y Desarrollo Industrial / CENTA",
+     "type": "institute",
+     "research": "Trung tâm nghiên cứu công lập đạt chuẩn hàng không vũ trụ AS9100; ươm tạo và vận hành CENTA (Trung tâm Quốc gia về Công nghệ Hàng không), thiết bị quang–cơ khí thiên văn, vật liệu tiên tiến và kỹ thuật bề mặt.",
+     "url": "https://cidesi.com/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://cidesi.repositorioinstitucional.mx/",
+     "scopeNote": "Theo nguồn công khai về ban lãnh đạo CIDESI, quản lý CENTA và các nhà nghiên cứu chủ chốt lĩnh vực vật liệu/kỹ thuật bề mặt tại Querétaro.",
+     "units": [
+      {
+       "name": "Ban lãnh đạo CIDESI và CENTA",
+       "kind": "Trung tâm nghiên cứu công lập",
+       "parent": "CIDESI",
+       "topics": "Điều phối CENTA tại Khu Hàng không Vũ trụ Querétaro, thử nghiệm vật liệu composite/kim loại, thiết kế và chế tạo linh kiện hàng không vũ trụ.",
+       "url": "https://cidesi.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "José Cruz Pineda Castillo",
+          "role": "GD Tổng hợp CIDESI",
+          "url": "https://cidesi.com/"
+         },
+         {
+          "name": "Jesús González Hernández",
+          "role": "Cựu GD Tổng hợp CIDESI",
+          "url": "https://cidesi.com/"
+         },
+         {
+          "name": "Ulises Sánchez Santana",
+          "role": "Quản lý CENTA (Centro Nacional de Tecnologías Aeronáuticas)",
+          "url": "https://cidesi.com/"
+         },
+         {
+          "name": "Leonardo Barriga Rodríguez",
+          "role": "Giám đốc Công nghệ Mới nổi tại CENTA",
+          "url": "https://cidesi.com/"
+         },
+         {
+          "name": "Felipe Rubio Castillo",
+          "role": "Cựu giám đốc / nhà sáng lập ban đầu của CENTA",
+          "url": "https://cidesi.com/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cidesi.com/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Vật liệu tiên tiến và Kỹ thuật bề mặt",
+       "kind": "Phòng ban nghiên cứu",
+       "parent": "CIDESI",
+       "topics": "Lớp phủ bảo vệ, luyện kim, khoa học vật liệu và kỹ thuật bề mặt phục vụ công nghiệp hàng không vũ trụ.",
+       "url": "https://cidesi.repositorioinstitucional.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Manuel Alvarado Orozco",
+          "role": "Giám đốc Kỹ thuật Bề mặt",
+          "url": "https://cidesi.repositorioinstitucional.mx/"
+         },
+         {
+          "name": "Diego Germán Espinosa Arbeláez",
+          "role": "NCV / Quản lý Kỹ thuật Bề mặt",
+          "url": "https://cidesi.repositorioinstitucional.mx/"
+         },
+         {
+          "name": "Enrique Martínez Franco",
+          "role": "NCV (Khoa học vật liệu và luyện kim)",
+          "url": "https://cidesi.repositorioinstitucional.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cidesi.repositorioinstitucional.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sanluispotosi",
+   "city": "San Luis Potosí",
+   "coordinates": [
+    -100.98,
+    22.16
+   ],
+   "institutions": [
+    {
+     "name": "UASLP — Universidad Autónoma de San Luis Potosí (Geoinformática & Telecomunicaciones)",
+     "type": "university",
+     "research": "Địa tin học, xử lý ảnh vệ tinh/viễn thám, anten truyền thông không gian chuẩn CubeSat và nhóm học thuật Viễn thông (CATEL).",
+     "url": "https://www.ingenieria.uaslp.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ingenieria.uaslp.mx",
+     "scopeNote": "Theo danh bạ Kỹ thuật Địa tin học (Khoa Kỹ thuật) và nhân sự nòng cốt ngành Viễn thông (Khoa Khoa học / CATEL) của UASLP.",
+     "units": [
+      {
+       "name": "Địa tin học và Phòng thí nghiệm GIS (Khoa Kỹ thuật)",
+       "kind": "Bộ môn / Phòng thí nghiệm",
+       "parent": "UASLP Facultad de Ingeniería",
+       "topics": "Xử lý ảnh vệ tinh, GPS, địa tin học và ứng dụng dữ liệu không gian cho môi trường và quy hoạch lãnh thổ.",
+       "url": "https://www.ingenieria.uaslp.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carlos Arturo Aguirre Salado",
+          "role": "Điều phối chương trình Kỹ thuật Địa tin học",
+          "url": "https://www.ingenieria.uaslp.mx"
+         },
+         {
+          "name": "David Rogelio Martínez Estrada",
+          "role": "Phụ trách Phòng thí nghiệm Trắc địa và GIS",
+          "url": "https://www.ingenieria.uaslp.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ingenieria.uaslp.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Nhóm học thuật Viễn thông (CATEL, Khoa Khoa học)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UASLP Facultad de Ciencias",
+       "topics": "Truyền thông vô tuyến, anten và module RF cho liên kết không gian/trạm mặt đất, xử lý tín hiệu viễn thông.",
+       "url": "https://www.uaslp.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jesús Acosta Elías",
+          "role": "Điều phối ngành Kỹ thuật Viễn thông",
+          "url": "https://www.uaslp.mx"
+         },
+         {
+          "name": "Martín Luna Rivera",
+          "role": "NCV / Trưởng nhóm học thuật Viễn thông (CATEL)",
+          "url": "https://www.uaslp.mx"
+         },
+         {
+          "name": "Enrique Stevens Navarro",
+          "role": "NCV nhóm CATEL",
+          "url": "https://www.uaslp.mx"
+         },
+         {
+          "name": "Carlos Adrián Gutiérrez Díaz de León",
+          "role": "NCV nhóm CATEL",
+          "url": "https://www.uaslp.mx"
+         },
+         {
+          "name": "Marco Aurelio Cárdenas Juárez",
+          "role": "NCV nhóm CATEL",
+          "url": "https://www.uaslp.mx"
+         },
+         {
+          "name": "José Luis Tecpanecatl Xihuitl",
+          "role": "NCV Sau đại học Kỹ thuật Điện tử",
+          "url": "https://www.uaslp.mx"
+         },
+         {
+          "name": "Ulises Pineda Rico",
+          "role": "NCV Sau đại học Kỹ thuật Điện tử",
+          "url": "https://www.uaslp.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uaslp.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "tonantzintla",
+   "city": "Tonantzintla",
+   "coordinates": [
+    -98.31,
+    19.03
+   ],
+   "institutions": [
+    {
+     "name": "INAOE — Instituto Nacional de Astrofísica, Óptica y Electrónica",
+     "type": "institute",
+     "research": "Chương trình Thạc sĩ/Tiến sĩ Khoa học và Công nghệ Không gian (liên kết CRECTEALC/LHQ), thiết kế tải trọng hồng ngoại và vệ tinh nano (constellation Ixtle), quang học không gian và thiết bị thiên văn.",
+     "url": "https://www.inaoep.mx",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.optica.inaoep.mx",
+     "scopeNote": "Gồm thành viên nòng cốt của chương trình Khoa học & Công nghệ Không gian (NAB/CRECTEALC) và danh sách nhà nghiên cứu của Ban Điều phối Quang học (Coordinación de Óptica) trên inaoep.mx.",
+     "units": [
+      {
+       "name": "Khoa học và Công nghệ Không gian (NAB / CRECTEALC)",
+       "kind": "Chương trình sau đại học",
+       "parent": "INAOE",
+       "topics": "Hệ thống vệ tinh và không gian, môi trường liên hành tinh, quan sát Trái Đất, camera hồng ngoại thu nhỏ cho CubeSat và hợp tác CRECTEALC.",
+       "url": "https://www.inaoep.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sergio Camacho Lara",
+          "role": "Điều phối viên Hội đồng Học thuật (Vật lý thiên văn / CRECTEALC)",
+          "url": "https://www.inaoep.mx"
+         },
+         {
+          "name": "Rogerio Adrián Enríquez Caldera",
+          "role": "Đại diện giảng viên (Ban Điều phối Điện tử)",
+          "url": "https://www.inaoep.mx"
+         },
+         {
+          "name": "Daniel Ferrusca Rodríguez",
+          "role": "NCV (thiết bị đo, công nghệ hồng ngoại và nanosat)",
+          "url": "https://www.inaoep.mx"
+         },
+         {
+          "name": "Roberto Murphy",
+          "role": "NCV tham gia chương trình không gian và nghiên cứu vệ tinh",
+          "url": "https://www.inaoep.mx"
+         },
+         {
+          "name": "Leopoldo Altamirano Robles",
+          "role": "NCV (Ban Điều phối Khoa học Máy tính)",
+          "url": "https://www.inaoep.mx"
+         },
+         {
+          "name": "Alberto Carramiñana Alonso",
+          "role": "NCV (Ban Điều phối Vật lý Thiên văn)",
+          "url": "https://astro.inaoep.mx"
+         },
+         {
+          "name": "Miguel Chávez Dagostino",
+          "role": "NCV (Ban Điều phối Vật lý Thiên văn)",
+          "url": "https://astro.inaoep.mx"
+         },
+         {
+          "name": "José S. Guichard Romero",
+          "role": "NCV (Ban Điều phối Vật lý Thiên văn)",
+          "url": "https://astro.inaoep.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://astro.inaoep.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Ban Điều phối Quang học (Coordinación de Óptica)",
+       "kind": "Khoa / Ban điều phối",
+       "parent": "INAOE",
+       "topics": "Thiết bị quang học, quang tử, đo lường quang học, quang học lượng tử và xử lý ảnh phục vụ nghiên cứu khoa học và tải trọng quang không gian.",
+       "url": "https://www.optica.inaoep.mx",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fermín Salomón Granados Agustín",
+          "role": "Điều phối viên Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Félix Aguilar Valdez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Jorge Castro Ramos",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Sabino Chávez Cerda",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Alejandro Cornejo Rodríguez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Ismael Cosme Bolaños",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Angel Sinue Cruz Félix",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Manuel Durán Sánchez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Jesús Emmanuel Gómez Correa",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Celso Gutiérrez Martínez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Baldemar Ibarra Escamilla",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Marcelo David Iturbe Castillo",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Alberto Jaramillo Núñez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Nikolai Korneev Zabello",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Félix Humberto Maldonado Villamizar",
+          "role": "NCV (Investigador por México)",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Svetlana Mansurova",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Gabriel Martínez Niconoff",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Héctor Manuel Moya Cessa",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Javier Muñoz López",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Arturo Olivares Pérez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Julio César Ramírez San Juan",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Rubén Ramos García",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Irán Ramos Prieto",
+          "role": "NCV Quang học; đại diện giảng viên",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Francisco Javier Renero Carrillo",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Bartolomé Reyes Ramírez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Ponciano Rodríguez Montero",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Ulises Ruiz Corona",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Anabel Socorro Sánchez Sánchez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "José Javier Sánchez Mondragón",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Francisco Soto Eguibar",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Teresita Spezzia Mazzocco",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Eduardo Tepichín Rodríguez",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "Carlos Gerardo Treviño Palacios",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         },
+         {
+          "name": "J. Gonzalo Urcid Serrano",
+          "role": "NCV Quang học",
+          "url": "https://www.optica.inaoep.mx"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.optica.inaoep.mx"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -3,
+    5
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "MEX",
+ "checked": "2026-12-19",
+ "pin": 6,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}
