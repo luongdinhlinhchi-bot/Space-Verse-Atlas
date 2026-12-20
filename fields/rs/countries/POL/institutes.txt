@@ -1,5 +1,22 @@
 @city warszawa | Warszawa | 21.01, 52.23
 @city krakow | Kraków | 19.94, 50.06
+@city poznan | Poznań | 16.93, 52.41
+@city lodz | Łódź | 19.46, 51.76
+@city torun | Toruń | 18.60, 53.01
+@city wroclaw | Wrocław | 17.04, 51.11
+@city katowice | Katowice | 19.02, 50.26
+@city gdynia | Gdynia | 18.53, 54.52
+@city bydgoszcz | Bydgoszcz | 18.00, 53.12
+@city kielce | Kielce | 20.63, 50.87
+@city gdansk | Gdańsk | 18.65, 54.35
+@city sekocin | Sękocin Stary | 20.87, 52.10
+@city olsztyn | Olsztyn | 20.49, 53.78
+@city szczecin | Szczecin | 14.55, 53.43
+@city gliwice | Gliwice | 18.67, 50.29
+@city pulawy | Puławy | 21.97, 51.42
+@city radzikow | Radzików | 20.63, 52.21
+@city bialystok | Białystok | 23.16, 53.13
+@city bielsko | Bielsko-Biała | 19.04, 49.82
 
 @inst Uniwersytet Warszawski — Katedra Geoinformatyki, Kartografii i Teledetekcji
 city: warszawa
@@ -78,3 +95,786 @@ p: Mariusz Twardowski | Tiến sĩ (dr inż.), thành viên nhóm | https://home
 p: Adrian Moskal | Chưa rõ — thành viên nhóm, bằng cao nhất M.Sc. (mgr inż.) | https://home.agh.edu.pl/~galia/GPRSE_WG_en.html
 p: Anna Żądło | Chưa rõ — thành viên nhóm, bằng cao nhất M.Sc. (mgr inż.) | https://home.agh.edu.pl/~galia/GPRSE_WG_en.html
 p: Karolina Pargieła | Chưa rõ — thành viên nhóm, bằng cao nhất M.Sc. (mgr inż.) | https://home.agh.edu.pl/~galia/GPRSE_WG_en.html
+
+@inst Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: krakow
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Marta Szostak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 3 luận án viễn thám từ 2019; luận án bảo vệ tại Instytut Badawczy Leśnictwa: “Wykorzystanie zobrazowań hiperspektralnych do szacowania wybranych właściwości fizyko-chemicznych gleb szkółek” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Piotr Wężyk | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 3 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “ANALYSIS AND MODELING OF REMOTE SENSING DATA TO AUTOMATE THE DETECTION OF WINDTHROWS, ROOT PLATES OF FALLEN TR” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Przyrodniczy w Poznaniu — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: poznan
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Bogdan Chojnicki | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Szkoła Główna Gospodarstwa Wiejskiego w Warszawie: “Assessing selected environmental properties of peatlands on a large spatial scale using the remote sensing too” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Mariusz Sojka | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet im. Adama Mickiewicza w Poznaniu: “Optymalizacja przetwarzania zdjęć z bezzałogowych statków powietrznych na potrzeby analizy dynamiki rzeźby ter” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Radosław Juszczak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Ocena przydatności lotniczych zobrazowań hiperspektralnych HySpex do kartowania wybranych gatunków roślin inwa” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Tomasz Kałuża | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Instytut Geofizyki Polskiej Akademii Nauk: “Satellite imagery to support flood risk modelling in large European rivers” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Cezary Beker | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie: “Wykorzystanie danych z lotniczego skanowania laserowego i cyfrowej fotogrametrii lotniczej do kalibracji i akt” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Łódzki — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: lodz
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Będkowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 4 luận án viễn thám từ 2019; luận án bảo vệ tại Instytut Badawczy Leśnictwa: “Wykorzystanie zobrazowań hiperspektralnych do szacowania wybranych właściwości fizyko-chemicznych gleb szkółek” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Fortuniak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “Przestrzenne i sezonowe zróżnicowanie miejskiej wyspy ciepła w Górnośląsko – Zagłębiowskiej Metropolii na pods” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Piotr Minias | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Gdański: ““Remote sensing imagery as a tool for monitoring the abundance of selected marine animal species within the An” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet im. Adama Mickiewicza w Poznaniu — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: poznan
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Jan Piekarczyk | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Warszawski: “Ocena przydatności lotniczych zobrazowań hiperspektralnych HySpex do kartowania wybranych gatunków roślin inwa” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Jacek Tylkowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Szczeciński: “Analiza zmian morfologii wybrzeża wydmowego z wykorzystaniem bezzałogowych statków powietrznych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Zbigniew Zwoliński | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “Opracowanie metodyki ewidencjonowania śródlądowych wód powierzchniowych z wykorzystaniem narzędzi GIS oraz tel” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Marek Ewertowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Wrocławski: “Wyznaczanie i prognozowanie stanów wody w rzekach na wirtualnych stacjach satelitów altimetrycznych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Beata Medyńska-Gulij | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Wrocławski: “Wykorzystanie informatycznego systemu wspierającego wykrywanie ludzi na niskopułapowych zobrazowaniach lotnicz” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Jarosław Jasiewicz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Badania nad wzmocnieniem rozdzielczości zdjęć satelitarnych Sentinel-2 metodami głębokich sieci neuronowych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Mikołaja Kopernika w Toruniu — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: torun
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Mieczysław Kunz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 3 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Wrocławski: “Wykorzystanie informatycznego systemu wspierającego wykrywanie ludzi na niskopułapowych zobrazowaniach lotnicz” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Wrocławski — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: wroclaw
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Mateusz Strzelecki | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet im. Adama Mickiewicza w Poznaniu: “Optymalizacja przetwarzania zdjęć z bezzałogowych statków powietrznych na potrzeby analizy dynamiki rzeźby ter” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Bronisław Wojtuń | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Ocena przydatności lotniczych zobrazowań hiperspektralnych HySpex do kartowania wybranych gatunków roślin inwa” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Małgorzata Werner | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Potencjał zastosowania danych satelitarnych Sentinel-5P, do wsparcia monitoringu zanieczyszczenia powietrza dw” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Marek Kasprzak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “ANALYSIS AND MODELING OF REMOTE SENSING DATA TO AUTOMATE THE DETECTION OF WINDTHROWS, ROOT PLATES OF FALLEN TR” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Świerkosz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Łódzki: “Analiza możliwości wykorzystania danych termalnych pozyskanych z pułapu lotniczego do określenia stanu zdrowot” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Centrum Badań Kosmicznych Polskiej Akademii Nauk — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Stanisław Lewiński | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2022, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Łódzki: “Wykorzystanie technik uczenia maszynowego i teledetekcji do wspomagania interpretacji przestrzeni geograficzne” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Andrzej Kotarba | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Potencjał zastosowania danych satelitarnych Sentinel-5P, do wsparcia monitoringu zanieczyszczenia powietrza dw” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Jolanta Nastula | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Analiza możliwości synergii obserwacji teledetekcyjnych z grawimetrycznymi oraz istotności czynników wpływając” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Geografii i Przestrzennego Zagospodarowania im. Stanisława Leszczyckiego Polskiej Akademii Nauk — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: krakow
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Zofia Rączkowska | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Instytut Geofizyki Polskiej Akademii Nauk: “Badanie procesów zachodzących na powierzchni lodowca andyjskiego w dobie intensyfikacji zmian klimatu w oparci” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Śląski w Katowicach — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: katowice
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Bogdan Gądek | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Instytut Geofizyki Polskiej Akademii Nauk: “Badanie procesów zachodzących na powierzchni lodowca andyjskiego w dobie intensyfikacji zmian klimatu w oparci” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Aleksandra Wentkowska | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Wrocławski: “Wykorzystanie informatycznego systemu wspierającego wykrywanie ludzi na niskopułapowych zobrazowaniach lotnicz” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Mariola Jabłońska | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Integrated analysis of air quality dynamics combining satellite and ground-based retrievals” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Małgorzata Błaszczyk | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Monitoring przemieszczeń poziomych z zastosowaniem uczenia maszynowego do analiz satelitarnych zobrazowań rada” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Maciej Mendecki | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Wrocławska: “Integracja metod satelitarnej interferometrii radarowej z geofizycznym opisem zjawiska wstrząsów indukowanych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Warszawski — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Maciej Dąbski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Instytut Geofizyki Polskiej Akademii Nauk: “Badanie procesów zachodzących na powierzchni lodowca andyjskiego w dobie intensyfikacji zmian klimatu w oparci” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Państwowy Instytut Geologiczny - Państwowy Instytut Badawczy — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Grzegorz Uścinowicz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Szczeciński: “Analiza zmian morfologii wybrzeża wydmowego z wykorzystaniem bezzałogowych statków powietrznych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Morski w Gdyni — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: gdynia
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Adam Krężel | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Szczeciński: “Analiza zmian morfologii wybrzeża wydmowego z wykorzystaniem bezzałogowych statków powietrznych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Warszawska — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Katarzyna Osińska-Skotak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 4 luận án viễn thám từ 2019; luận án bảo vệ tại Centrum Badań Kosmicznych Polskiej Akademii Nauk: “Satelitarny monitoring bioróżnorodności dla Celów Zrównoważonego Rozwoju (SDG) jako jeden z kierunków rozwoju ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Marianna Jacyna | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Federacja Akademii Wojskowych: “Metodyka opracowania danych pozyskanych z niskiego pułapu na potrzeby detekcji i klasyfikacji wybranej grupy p” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Przemysław Kupidura | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Badania nad wzmocnieniem rozdzielczości zdjęć satelitarnych Sentinel-2 metodami głębokich sieci neuronowych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Tomasz Trzciński | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Politechnika Śląska: “„Unmixing of Hyperspectral Images: Where Artificial Intelligence Meets Earth Observation”” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Polska Akademia Nauk — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Magdalena Kuchcik | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “Przestrzenne i sezonowe zróżnicowanie miejskiej wyspy ciepła w Górnośląsko – Zagłębiowskiej Metropolii na pods” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Muzeum i Instytut Zoologii Polskiej Akademii Nauk — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Dominik Marchowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Gdański: ““Remote sensing imagery as a tool for monitoring the abundance of selected marine animal species within the An” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Kazimierza Wielkiego w Bydgoszczy — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: bydgoszcz
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Michał Habel | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 3 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “Opracowanie metodyki ewidencjonowania śródlądowych wód powierzchniowych z wykorzystaniem narzędzi GIS oraz tel” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Jana Kochanowskiego w Kielcach — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: kielce
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Roman Suligowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Śląski w Katowicach: “Opracowanie metodyki ewidencjonowania śródlądowych wód powierzchniowych z wykorzystaniem narzędzi GIS oraz tel” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Tadeusz Ciupa | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Wykorzystanie danych z misji obrazowania satelitarnego Sentinel do analizy dynamiki form korytowych dolnej Wis” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Przyrodniczy we Wrocławiu — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: wroclaw
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Witold Rohm | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Wrocławski: “Wyznaczanie i prognozowanie stanów wody w rzekach na wirtualnych stacjach satelitów altimetrycznych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Grzegorz Jóźków | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Politechnika Warszawska: “Wykorzystanie sztucznej inteligencji do wykrywania obiektów na danych fotogrametrycznych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Adam Iwaniak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Monitoring przemieszczeń poziomych z zastosowaniem uczenia maszynowego do analiz satelitarnych zobrazowań rada” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Piotr Gołuch | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Orientacja wieloczasowych zdjęć lotniczych metodami widzenia maszynowego” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Gdańska — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: gdansk
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Michał Szydłowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Warszawski: “Wykorzystanie danych z misji obrazowania satelitarnego Sentinel do analizy dynamiki form korytowych dolnej Wis” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Tomasz Berezowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Instytut Geofizyki Polskiej Akademii Nauk: “Satellite imagery to support flood risk modelling in large European rivers” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Tomasz Kolerski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Ocena wybranych elementów morfologicznych koryta Wisły Środkowej przy zastosowaniu metod teledetekcji” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Andrzej Stateczny | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego: “„Opracowanie metodyki podwyższenia rozdzielczości przestrzennej zobrazowań z małych satelitów z zastosowaniem ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Ochrony Środowiska - Państwowy Instytut Badawczy — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Joanna Strużewska-Krajewska | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Potencjał zastosowania danych satelitarnych Sentinel-5P, do wsparcia monitoringu zanieczyszczenia powietrza dw” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Agata Hościło | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Wykorzystanie ortofotomapy lotniczej RGB oraz splotowych sieci neuronowych w detekcji wybranych gatunków sukce” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: krakow
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Lucyna Samek | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Warszawski: “Integrated analysis of air quality dynamics combining satellite and ground-based retrievals” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Paweł Ćwiąkała | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Przyrodniczy we Wrocławiu: “Integration of InSAR with LiDAR and photogrammetric data to improve the quality of surface deformation estimat” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Tomasz Stoch | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Główny Instytut Górnictwa - Państwowy Instytut Badawczy: “Analiza obniżeń powierzchni na terenach górniczych i pogórniczych w aspekcie zasięgu i czasu z wykorzystaniem ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Ryszard Hejmanowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Politechnika Wrocławska: “Integracja metod satelitarnej interferometrii radarowej z geofizycznym opisem zjawiska wstrząsów indukowanych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Bogusław Cyganek | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Śląska: “Optimization of deep learning network architectures hyperspectral data classification.” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Geodezji i Kartografii — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Katarzyna Dąbrowska-Zielińska | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Warszawski: “Integrated analysis of air quality dynamics combining satellite and ground-based retrievals” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Jagielloński w Krakowie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: krakow
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Jacek Kozak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Centrum Badań Kosmicznych Polskiej Akademii Nauk: “Satelitarny monitoring bioróżnorodności dla Celów Zrównoważonego Rozwoju (SDG) jako jeden z kierunków rozwoju ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Badawczy Leśnictwa — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: sekocin
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Stereńczak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Wykorzystanie ortofotomapy lotniczej RGB oraz splotowych sieci neuronowych w detekcji wybranych gatunków sukce” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Uniwersytet Warmińsko-Mazurski w Olsztynie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: olsztyn
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Marek Mróz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 5 luận án viễn thám từ 2019; luận án bảo vệ tại Uniwersytet Przyrodniczy we Wrocławiu: “Integration of InSAR with LiDAR and photogrammetric data to improve the quality of surface deformation estimat” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Zofia Rzepecka | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Analiza możliwości synergii obserwacji teledetekcyjnych z grawimetrycznymi oraz istotności czynników wpływając” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Paweł Wielgosz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Morski w Gdyni: “Metoda monitoringu batymetrycznego strefy brzegowej na bazie fuzji wielomodalnych danych geoprzestrzennych poz” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Katarzyna Glińska-Lewczuk | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Szkoła Główna Gospodarstwa Wiejskiego w Warszawie: “Modelowanie emisji metanu ze źródeł rolniczych z wykorzystaniem zdjęć satelitarnych o średniej rozdzielczości ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Wojskowa Akademia Techniczna im. Jarosława Dąbrowskiego — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Damian Wierzbicki | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Badania nad optymalizacją pozyskania i przetworzenia danych z bezzałogowych statków latających do pomiaru obie” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Anna Kłos | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Analiza możliwości synergii obserwacji teledetekcyjnych z grawimetrycznymi oraz istotności czynników wpływając” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Michał Kędzierski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Badania nad wzmocnieniem rozdzielczości zdjęć satelitarnych Sentinel-2 metodami głębokich sieci neuronowych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Mieczysław Pawlisiak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2022, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Poznańska: “Analiza możliwości adaptacji w siłach zbrojnych metod optymalizacji zużycia energii cywilnej infrastruktury lo” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Akademia Marynarki Wojennej im. Bohaterów Westerplatte — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: gdynia
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Marek Przyborski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Badania nad optymalizacją pozyskania i przetworzenia danych z bezzałogowych statków latających do pomiaru obie” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Naus | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Morski w Gdyni: “Metoda monitoringu batymetrycznego strefy brzegowej na bazie fuzji wielomodalnych danych geoprzestrzennych poz” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Morska w Szczecinie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: szczecin
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Jacek Łubczonek | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; phản biện 2 luận án viễn thám từ 2019; luận án bảo vệ tại Federacja Akademii Wojskowych: “Metodyka opracowania danych pozyskanych z niskiego pułapu na potrzeby detekcji i klasyfikacji wybranej grupy p” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Janusz Uriasz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Morski w Gdyni: “Metoda monitoringu batymetrycznego strefy brzegowej na bazie fuzji wielomodalnych danych geoprzestrzennych poz” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Grzegorz Stępień | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Orientacja wieloczasowych zdjęć lotniczych metodami widzenia maszynowego” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Szkoła Główna Gospodarstwa Wiejskiego w Warszawie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Zbigniew Popek | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Ocena wybranych elementów morfologicznych koryta Wisły Środkowej przy zastosowaniu metod teledetekcji” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Michał Brach | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie: “Wykorzystanie danych z lotniczego skanowania laserowego i cyfrowej fotogrametrii lotniczej do kalibracji i akt” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Stanisław Miścicki | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Rolniczy im. Hugona Kołłątaja w Krakowie: “Wykorzystanie danych z lotniczego skanowania laserowego i cyfrowej fotogrametrii lotniczej do kalibracji i akt” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Budownictwa Wodnego Polskiej Akademii Nauk — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: gdansk
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Romuald Szymkiewicz | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Ocena wybranych elementów morfologicznych koryta Wisły Środkowej przy zastosowaniu metod teledetekcji” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Wrocławska — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: wroclaw
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Wojciech Milczarek | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie: “Monitoring przemieszczeń poziomych z zastosowaniem uczenia maszynowego do analiz satelitarnych zobrazowań rada” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Michał Woźniak | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Śląska: “„Unmixing of Hyperspectral Images: Where Artificial Intelligence Meets Earth Observation”” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Krakowska im. Tadeusza Kościuszki — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: krakow
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Paweł Ocłoń | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2022, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Poznańska: “Analiza możliwości adaptacji w siłach zbrojnych metod optymalizacji zużycia energii cywilnej infrastruktury lo” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Świętokrzyska — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: kielce
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Artur Maciąg | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2022, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Poznańska: “Analiza możliwości adaptacji w siłach zbrojnych metod optymalizacji zużycia energii cywilnej infrastruktury lo” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Śląska — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: gliwice
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Piotr Strzałkowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Główny Instytut Górnictwa - Państwowy Instytut Badawczy: “Analiza obniżeń powierzchni na terenach górniczych i pogórniczych w aspekcie zasięgu i czasu z wykorzystaniem ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Violetta Sokoła-Szewioła | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Wrocławska: “Displacement Forecasting in Mining Areas using Satellite SAR Interferometry and Machine Learning” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Michał Kawulok | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Poznańska: “Multispectral imaging utilising machine learning techniques for agricultural and environmental protection appl” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Główny Instytut Górnictwa - Państwowy Instytut Badawczy — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: katowice
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Grzegorz Mutke | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2025, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Wrocławska: “Integracja metod satelitarnej interferometrii radarowej z geofizycznym opisem zjawiska wstrząsów indukowanych” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Uprawy Nawożenia i Gleboznawstwa - Państwowy Instytut Badawczy — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: pulawy
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Rafał Pudełko | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Szkoła Główna Gospodarstwa Wiejskiego w Warszawie: “Modelowanie emisji metanu ze źródeł rolniczych z wykorzystaniem zdjęć satelitarnych o średniej rozdzielczości ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Hodowli i Aklimatyzacji Roślin - Państwowy Instytut Badawczy — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: radzikow
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Dariusz Mańkowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Szkoła Główna Gospodarstwa Wiejskiego w Warszawie: “Modelowanie emisji metanu ze źródeł rolniczych z wykorzystaniem zdjęć satelitarnych o średniej rozdzielczości ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Poznańska — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: poznan
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Dominik Belter | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Zwiększenie autonomii taktycznych bezzałogowych statków powietrznych w oparciu o radar z syntetyczną aperturą ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Krawiec | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Śląska: “„Unmixing of Hyperspectral Images: Where Artificial Intelligence Meets Earth Observation”” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Podstawowych Problemów Techniki Polskiej Akademii Nauk — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Janusz Będkowski | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Zwiększenie autonomii taktycznych bezzałogowych statków powietrznych w oparciu o radar z syntetyczną aperturą ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Instytut Techniczny Wojsk Lotniczych — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: warszawa
+type: institute
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Radosław Przysowa | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2024, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Warszawska: “Zwiększenie autonomii taktycznych bezzałogowych statków powietrznych w oparciu o radar z syntetyczną aperturą ” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Zachodniopomorski Uniwersytet Technologiczny w Szczecinie — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: szczecin
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Krzysztof Okarma | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2026, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Poznańska: “Multispectral imaging utilising machine learning techniques for agricultural and environmental protection appl” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Politechnika Białostocka — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: bialystok
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Khalid Saeed | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Politechnika Śląska: “Optimization of deep learning network architectures hyperspectral data classification.” | https://radon.nauka.gov.pl/dane/postepowania-awansowe
+
+@inst Akademia Techniczno-Humanistyczna w Bielsku-Białej — người phản biện luận án tiến sĩ về viễn thám (POL-on)
+city: bielsko
+type: university
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+research: Nhà khoa học đã phản biện luận án tiến sĩ có đề tài viễn thám (ảnh vệ tinh, ảnh máy bay và UAV, siêu phổ, InSAR, LiDAR) bảo vệ ở Ba Lan từ 2019.
+coverage: partial
+structure: 
+structureUrl: 
+scope: Lấy từ cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on), mục người phản biện kèm nơi công tác; cơ sở dữ liệu không công bố tên người hướng dẫn. Người phản biện không nhất thiết chuyên sâu về viễn thám.
+
+#unit Người phản biện luận án tiến sĩ
+kind: Nhóm nghiên cứu
+topics: Viễn thám
+url: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+src: https://radon.nauka.gov.pl/dane/postepowania-awansowe
+p: Damian Chmura | Người phản biện luận án tiến sĩ (recenzent) có đề tài viễn thám, năm 2023, theo cơ sở dữ liệu POL-on (RAD-on); ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư; luận án bảo vệ tại Uniwersytet Łódzki: “Analiza możliwości wykorzystania danych termalnych pozyskanych z pułapu lotniczego do określenia stanu zdrowot” | https://radon.nauka.gov.pl/dane/postepowania-awansowe

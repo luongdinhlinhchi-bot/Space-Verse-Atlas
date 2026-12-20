@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (2803 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1823 dòng là người hướng dẫn được.
-- Trung bình (894): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (2803 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1825 dòng là người hướng dẫn được.
+- Trung bình (989): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (180): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -126,3 +126,8 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 ## Đợt 16 ngày 20/12/2026 — Na Uy (bổ sung nhỏ)
 - UiO GeoHyd: thêm 3 nghiên cứu sinh và 2 nghiên cứu viên sau tiến sĩ có chủ đề viễn thám, theo danh sách nhân viên khoa. NTNU: thêm PGS Milica Orlandić (ảnh siêu phổ HYPSO).
 - Danh sách nhân sự trung tâm CIRFA (UiT) không lấy vì trung tâm đã kết thúc năm 2023, danh sách có thể đã cũ.
+
+## Đợt 17 ngày 20/12/2026 — Ba Lan, cơ sở dữ liệu thủ tục cấp học vị POL-on (RAD-on)
+- Lấy các thủ tục cấp bằng tiến sĩ từ 2019 trong 14 ngành (khoa học Trái Đất, trắc địa, môi trường, lâm nghiệp, nông nghiệp, điện tử và công nghệ vũ trụ, tin học…), rồi giữ luận án có đề tài viễn thám: 48 luận án, sau khi bỏ thủ công các đề tài chỉ trùng từ khóa (điều khiển drone, radar ô tô, quỹ đạo vệ tinh trắc địa, georadar…).
+- Cơ sở dữ liệu không công bố tên người hướng dẫn, chỉ có người phản biện kèm nơi công tác. Ở Ba Lan người phản biện phải có học vị dr hab. hoặc chức danh giáo sư, tức là đủ điều kiện hướng dẫn tiến sĩ. Thêm 95 người phản biện làm việc ở Ba Lan (bỏ người ở nước ngoài và 4 người đã có). Lưu ý: họ phản biện đề tài viễn thám nhưng không nhất thiết chuyên sâu về viễn thám.
+- Sửa thứ tự quy tắc phân loại vai trò: vai trò "người hướng dẫn/phản biện luận án" giờ được xét trước quy tắc nhận diện nghiên cứu viên sau tiến sĩ. Trước đó, 6 người ở Bồ Đào Nha và Hy Lạp bị xếp nhầm là sau tiến sĩ vì tên luận án có chuỗi ký tự trùng (ví dụ "water").
