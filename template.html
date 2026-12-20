@@ -64,6 +64,29 @@ svg{display:block;width:100%;height:auto;min-height:240px}
 .city-marker:hover .pin,.city-marker:focus-visible .pin,.city-marker[aria-pressed="true"] .pin{fill:var(--sel);stroke:var(--ink)}
 .city-marker line{stroke:var(--navy);stroke-width:1.2;stroke-dasharray:2 2;pointer-events:none}
 .city-marker .anchor{fill:var(--navy);stroke:none;pointer-events:none}
+.state-poly{fill:var(--land);stroke:var(--edge);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s}
+.state-poly.done{fill:var(--navy)}
+.state-poly.done:hover,.state-poly.done:focus-visible{fill:var(--navy2)}
+.state-poly.partial{fill:var(--partial)}
+.state-poly.partial:hover,.state-poly.partial:focus-visible{fill:var(--navy2)}
+.state-poly.todo{cursor:default;opacity:.75}
+.state-poly[aria-pressed="true"],.state-poly.hl{fill:var(--sel)!important;stroke:var(--ink);stroke-width:1.4}
+.state-poly:focus-visible{outline:none}
+.state-label{font:700 10px Arial,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}
+:root[data-theme=dark] .state-label{fill:#0b0f17}
+.state-label.on-light{fill:var(--ink)}
+:root[data-theme=dark] .state-label.on-light{fill:var(--ink)}
+.state-label.is-sel{fill:#111!important}
+.state-leader{stroke:var(--muted);stroke-width:1;pointer-events:none;opacity:.7}
+.state-callout{font:700 10px Arial,sans-serif;fill:var(--ink);cursor:pointer;text-anchor:start}
+.state-callout.done{fill:var(--navy)}
+.state-callout.partial{fill:var(--navy2)}
+.state-callout.todo{fill:var(--muted);cursor:default}
+.state-callout.is-sel,.state-callout:hover{fill:var(--sel)}
+.city-subhead{margin:18px 0 6px;padding:6px 10px;background:var(--soft);border-left:3px solid var(--navy);border-radius:6px;font-size:14px;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;align-items:center}
+.city-subhead:first-child{margin-top:4px}
+.city-subhead small{font-weight:400;color:var(--muted)}
+.state-meta{margin:0 0 12px;font-size:14px;color:var(--muted)}
 .legend-row{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;font-size:13px;color:var(--muted);margin:0}
 .legend-row[hidden]{display:none}
 .legend-row span,.map-legend span{display:inline-flex;align-items:center;gap:7px}
@@ -168,6 +191,7 @@ const FIELDS=/* COUNTRY DATA */;let FIELD='astro';try{const q=new URLSearchParam
 const NA_SET=new Set(['CAN','USA','MEX','GTM','BLZ','HND','SLV','NIC','CRI','PAN','CUB','JAM','HTI','DOM','BHS','PRI','GRL']);
 const REGIONS=['eu','na','world'];let REGION='eu';try{const q=new URLSearchParams(location.search).get('region'),s=localStorage.getItem('sva-region');REGION=REGIONS.includes(q)?q:(REGIONS.includes(s)?s:'eu')}catch(e){}
 const vietnamLabels=/* VIETNAM LABELS */;
+const USA_STATES=/* USA STATES */;
 const EN=/* I18N */;
 const UI={h1:['Bản đồ nghiên cứu thiên văn châu Âu','Map of astronomy research in Europe'],lead:['Các nước tô xanh đã có dữ liệu. Bấm vào một nước để xem thành phố, viện nghiên cứu, nhóm và danh sách nhà nghiên cứu kèm nguồn.','Countries shaded blue have data. Click a country to see its cities, research institutions, groups and researcher lists, with sources.'],
 stats:['Thống kê','Statistics'],stC:['quốc gia','countries'],stI:['cơ quan','institutions'],stP:['người (gồm NCS)','people (incl. PhD students)'],stS:['có thể hướng dẫn','can supervise'],
@@ -175,7 +199,7 @@ mapCard:['Bản đồ châu Âu tương tác','Interactive map of Europe'],zoomO
 lgFull:['Đủ danh sách nhà nghiên cứu','Full researcher lists'],lgPartial:['Có cơ quan chưa đủ danh sách / mới có trưởng nhóm','Some institutions incomplete / group leaders only'],cityList:['Danh sách thành phố','List of cities'],footer:['Dữ liệu lấy từ trang chính thức của từng cơ quan; nguồn ghi ở từng nhóm.','Data taken from each institution\'s official pages; sources are given for every group.'],
 langAria:['Đổi ngôn ngữ / Switch language','Switch language / Đổi ngôn ngữ'],themeAria:['Đổi giao diện sáng / tối','Switch light / dark theme'],light:['Sáng','Light'],dark:['Tối','Dark'],
 rgStaff:['Giảng viên & nghiên cứu viên chính thức — có thể hướng dẫn','Faculty & permanent researchers — can supervise'],rgPostdoc:['Nghiên cứu sau tiến sĩ — thường chỉ đồng hướng dẫn','Postdoctoral researchers — usually co-supervise only'],rgStudent:['Nghiên cứu sinh & sinh viên — không nhận hướng dẫn','PhD & other students — cannot supervise'],rgUnknown:['Chưa rõ vai trò — nguồn không ghi chức danh','Role unknown — the source gives no title'],rgTech:['Kỹ sư & nhân viên kỹ thuật','Engineers & technical staff'],rgGuest:['Thành viên liên kết / khách mời','Associates / visitors'],rgEmeritus:['Danh dự / đã nghỉ hưu','Emeritus / retired'],
-src:['nguồn','source'],srcTitle:['Danh sách chung có tên người này (chưa có trang cá nhân)','General list that names this person (no personal page yet)'],checked:['Kiểm tra ngày ','Checked on '],rosterSrc:['Nguồn danh sách','List source'],srcN:['Nguồn ','Source '],cities:[' thành phố',' cities'],
+src:['nguồn','source'],srcTitle:['Danh sách chung có tên người này (chưa có trang cá nhân)','General list that names this person (no personal page yet)'],checked:['Kiểm tra ngày ','Checked on '],rosterSrc:['Nguồn danh sách','List source'],srcN:['Nguồn ','Source '],cities:[' thành phố',' cities'],states:[' bang / đặc khu',' states & D.C.'],stateList:['Danh sách bang','List of states'],instCount:[' cơ quan',' institutions'],
 covPartial:[' · chưa đủ danh sách người',' · people list incomplete'],covLeaders:[' · mới có trưởng nhóm',' · group leaders only'],covLimited:[' · đã lấy hết nguồn công khai',' · all public sources used'],units:[' đơn vị / nhóm nghiên cứu',' units / research groups'],uni:['Đại học','University'],inst:['Viện ngoài đại học','Non-university institute'],noPeople:[' · chưa có danh sách người',' · no people list yet'],
 structSrc:['Nguồn cơ cấu','Structure source'],official:['Trang chính thức','Official page'],pageN:['Trang ','Page '],noUnits:['Chưa có danh sách đơn vị và nhà nghiên cứu.','No list of units and researchers yet.'],network:['Liên kết liên đại học','Inter-university networks'],title:['Bản đồ thế giới','World map'],fieldAria:['Chọn lĩnh vực','Choose a field'],fAstro:['Vật lý thiên văn và vũ trụ học','Astrophysics & cosmology'],fSat:['Công nghệ vệ tinh','Satellite technology'],h1astro:['Bản đồ nghiên cứu thiên văn châu Âu','Map of astronomy research in Europe'],h1sat:['Bản đồ nghiên cứu công nghệ vệ tinh châu Âu','Map of satellite technology research in Europe'],fRs:['Viễn thám','Remote sensing'],h1rs:['Bản đồ nghiên cứu viễn thám châu Âu','Map of remote sensing research in Europe'],
 regionAria:['Chọn khu vực','Choose a region'],rEu:['Châu Âu','Europe'],rNa:['Bắc Mỹ','North America'],rWorld:['Thế giới','World'],
@@ -221,25 +245,41 @@ function labelCities(country){
   if(!ok)t.remove();});
 }
 function listCities(country){
+ const isState=country.unitMode==='state';
  const box=document.querySelector('#city-list');box.replaceChildren();
- const gs=[...markers.querySelectorAll('.city-marker')];
+ box.setAttribute('aria-label',t(isState?'stateList':'cityList'));
+ const gs=isState?country.cities.map(city=>markers.querySelector('.state-poly[data-city="'+city.id+'"]')):[...markers.querySelectorAll('.city-marker')];
  const items=country.cities.map((city,i)=>({city,g:gs[i]})).sort((a,b)=>D(a.city.city).localeCompare(D(b.city.city),LANG));
- const h=document.createElement('p');h.className='city-list-title';h.textContent=items.length+t('cities');box.append(h);
+ const h=document.createElement('p');h.className='city-list-title';h.textContent=items.length+t(isState?'states':'cities');box.append(h);
  const wrap=document.createElement('div');wrap.className='city-chips';
- items.forEach(({city,g})=>{const b=document.createElement('button');b.type='button';b.className='city-chip '+(g.classList.contains('done')?'done':g.classList.contains('partial')?'partial':'todo');b.dataset.city=city.id;
-  const n=document.createElement('span');n.textContent=D(city.city);const k=document.createElement('small');k.textContent=city.institutions.length;b.append(n,k);b.title=city.institutions.map(x=>D(x.name)).join('\n');
-  b.addEventListener('mouseenter',()=>g.classList.add('hl'));b.addEventListener('mouseleave',()=>g.classList.remove('hl'));b.addEventListener('focus',()=>g.classList.add('hl'));b.addEventListener('blur',()=>g.classList.remove('hl'));b.addEventListener('click',()=>selectCity(city,g,country));wrap.append(b)});
+ items.forEach(({city,g})=>{const b=document.createElement('button');b.type='button';b.className='city-chip '+((g&&g.classList.contains('done'))?'done':(g&&g.classList.contains('partial'))?'partial':'todo');b.dataset.city=city.id;
+  const n=document.createElement('span');n.textContent=isState?(city.stateCode==='DC'?D(city.city)+' (DC)':city.city+' ('+city.stateCode+')'):D(city.city);const k=document.createElement('small');k.textContent=city.institutions.length;b.append(n,k);b.title=isState?(city.cityCount+t('cities')+' · '+city.institutions.length+t('instCount')):city.institutions.map(x=>D(x.name)).join('\n');
+  b.addEventListener('mouseenter',()=>{if(g)g.classList.add('hl')});b.addEventListener('mouseleave',()=>{if(g)g.classList.remove('hl')});b.addEventListener('focus',()=>{if(g)g.classList.add('hl')});b.addEventListener('blur',()=>{if(g)g.classList.remove('hl')});b.addEventListener('click',()=>selectCity(city,g,country));wrap.append(b)});
  box.append(wrap);
 }
 function selectCity(city,marker,country){
- markers.querySelectorAll('.city-marker').forEach(el=>el.setAttribute('aria-pressed',String(el===marker)));
+ const isState=country.unitMode==='state';
+ markers.querySelectorAll('.city-marker,.state-poly').forEach(el=>el.setAttribute('aria-pressed',String(el===marker)));
+ markers.querySelectorAll('.state-label,.state-callout').forEach(el=>el.classList.toggle('is-sel',el.dataset.city===city.id));
  markers.querySelectorAll('.city-label.tmp').forEach(t=>t.remove());
- if(marker&&!marker.querySelector('.city-label')){const c=marker.querySelector('.pin'),t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('class','city-label tmp');t.setAttribute('x',+c.getAttribute('cx')+(country.pin||6)+5);t.setAttribute('y',+c.getAttribute('cy')+4);t.textContent=D(city.city);marker.append(t)}
- if(marker)marker.parentNode.append(marker);
+ if(!isState){
+  if(marker&&!marker.querySelector('.city-label')){const c=marker.querySelector('.pin'),t=document.createElementNS('http://www.w3.org/2000/svg','text');t.setAttribute('class','city-label tmp');t.setAttribute('x',+c.getAttribute('cx')+(country.pin||6)+5);t.setAttribute('y',+c.getAttribute('cy')+4);t.textContent=D(city.city);marker.append(t)}
+  if(marker)marker.parentNode.append(marker);
+ }
  requestAnimationFrame(()=>document.querySelector('#city-panel').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'}));document.querySelectorAll('.city-chip').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.city===city.id)));{const chip=document.querySelector('.city-chip[aria-pressed="true"]'),box=chip&&chip.closest('.city-list');if(box&&box.scrollHeight>box.clientHeight){const r=chip.getBoundingClientRect(),q=box.getBoundingClientRect();box.scrollTop+=r.top-q.top-box.clientHeight/2+r.height/2}}
- curCity=city.id;document.querySelector('#city-name').textContent=D(city.city);
+ curCity=city.id;document.querySelector('#city-name').textContent=isState?(city.stateCode==='DC'?D(city.city)+' (DC)':city.city+' ('+city.stateCode+')'):D(city.city);
+ const oldMeta=cityPanel.querySelector('.state-meta');if(oldMeta)oldMeta.remove();
+ if(isState){const mp=makeText('p',city.cityCount+t('cities')+' · '+city.institutions.length+t('instCount'),'state-meta');document.querySelector('#city-name').after(mp);}
  const list=document.querySelector('#institutions');list.replaceChildren();
+ let lastCity=null;
  city.institutions.forEach(institution=>{
+  if(isState&&institution.cityLabel&&institution.cityLabel!==lastCity){
+   lastCity=institution.cityLabel;
+   const cnt=city.institutions.filter(x=>x.cityLabel===lastCity).length;
+   const sh=document.createElement('li');sh.className='city-subhead';
+   sh.append(makeText('span',D(lastCity)),makeText('small',cnt+t('instCount')));
+   list.append(sh);
+  }
   const li=document.createElement('li'),details=document.createElement('details'),summary=document.createElement('summary');
   details.className='institution';const hasUnits=institution.units.length>0;const cov={partial:t('covPartial'),leaders:t('covLeaders'),limited:t('covLimited')}[institution.coverage]||'';summary.append(document.createTextNode(D(institution.name)),makeText('span',hasUnits?institution.units.length+t('units')+cov:(institution.type==='university'?t('uni'):t('inst'))+t('noPeople'),'unit-count'));details.append(summary);
   const body=document.createElement('div');body.className='institution-body';
@@ -250,7 +290,64 @@ function selectCity(city,marker,country){
  });
  cityPanel.hidden=false;
 }
-function showCities(code){curCity=null;markers.replaceChildren();document.querySelector('#city-list').replaceChildren();cityPanel.hidden=true;document.querySelector('#city-name').textContent='';document.querySelector('#institutions').replaceChildren();const labels=document.querySelector('#detail-labels');labels.replaceChildren();if(code==='VNM')vietnamLabels.forEach(l=>{const text=document.createElementNS('http://www.w3.org/2000/svg','text');text.setAttribute('x',l.x);text.setAttribute('y',l.y);text.setAttribute('class','detail-label');text.textContent=D(l.name);labels.append(text)});const country=countryData[code];document.querySelector('#detail').classList.toggle('narrow',!!country?.viewBox);document.querySelector('#detail-map').setAttribute('viewBox',country?.viewBox||'0 0 760 460');document.querySelector('#city-legend').hidden=!country;if(!country)return;const pin=country.pin||6;const ns='http://www.w3.org/2000/svg';country.cities.forEach(city=>{const [x,y]=city.point,[dx,dy]=city.offset||[0,0];const g=document.createElementNS(ns,'g');const lv=city.institutions.map(i=>i.units.length?(i.coverage||'full'):'none');g.setAttribute('class','city-marker '+(lv.every(l=>l==='full'||l==='limited')?'done':lv.some(l=>l!=='none')?'partial':'todo'));g.setAttribute('data-city',city.id);g.setAttribute('role','button');g.setAttribute('tabindex','0');g.setAttribute('aria-label',D(city.city));g.setAttribute('aria-pressed','false');g.setAttribute('aria-controls','city-panel');if(dx||dy){const line=document.createElementNS(ns,'line');line.setAttribute('x1',x);line.setAttribute('y1',y);line.setAttribute('x2',x+dx);line.setAttribute('y2',y+dy);g.append(line);const an=document.createElementNS(ns,'circle');an.setAttribute('cx',x);an.setAttribute('cy',y);an.setAttribute('r',2.6);an.setAttribute('class','anchor');g.append(an)}const title=document.createElementNS(ns,'title');title.textContent=city.city;g.append(title);for(const [r,cls] of [[pin+6,'hit'],[pin,'pin']]){const circle=document.createElementNS(ns,'circle');circle.setAttribute('cx',x+dx);circle.setAttribute('cy',y+dy);circle.setAttribute('r',r);circle.setAttribute('class',cls);if(cls==='hit')circle.setAttribute('fill','transparent');g.append(circle)}g.addEventListener('click',()=>selectCity(city,g,country));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectCity(city,g,country)}});markers.append(g)});labelCities(country);listCities(country);}
+function showCities(code){curCity=null;markers.replaceChildren();document.querySelector('#city-list').replaceChildren();cityPanel.hidden=true;document.querySelector('#city-name').textContent='';const oldMeta=cityPanel.querySelector('.state-meta');if(oldMeta)oldMeta.remove();document.querySelector('#institutions').replaceChildren();const labels=document.querySelector('#detail-labels');labels.replaceChildren();const ds=document.querySelector('#detail-shape');if(code==='VNM')vietnamLabels.forEach(l=>{const text=document.createElementNS('http://www.w3.org/2000/svg','text');text.setAttribute('x',l.x);text.setAttribute('y',l.y);text.setAttribute('class','detail-label');text.textContent=D(l.name);labels.append(text)});const country=countryData[code];document.querySelector('#detail').classList.toggle('narrow',!!country?.viewBox);document.querySelector('#detail-map').setAttribute('viewBox',country?.viewBox||'0 0 760 460');document.querySelector('#city-legend').hidden=!country;if(!country){ds.style.display='';return;}const ns='http://www.w3.org/2000/svg';
+ if(country.unitMode==='state'&&USA_STATES.length){
+  ds.style.display='none';
+  const byCode=new Map(country.cities.map(c=>[c.id,c]));
+  const calloutOrder=['VT','NH','MA','RI','CT','NJ','DE','MD','DC'];
+  const calloutSet=new Set(calloutOrder);
+  const labelLayer=document.createElementNS(ns,'g');
+  const leaderLayer=document.createElementNS(ns,'g');
+  const polyMap=new Map();
+  USA_STATES.forEach(st=>{
+   const entry=byCode.get(st.code);
+   const cls=entry?(entry.institutions.every(i=>i.units.length&&(i.coverage||'full')==='full'||i.coverage==='limited')?'done':'partial'):'todo';
+   const p=document.createElementNS(ns,'path');
+   p.setAttribute('d',st.d);
+   p.setAttribute('class','state-poly '+cls);
+   p.setAttribute('data-city',st.code);
+   const tt=document.createElementNS(ns,'title');
+   tt.textContent=entry?(entry.city+' — '+entry.institutions.length+t('instCount')+' ('+entry.cityCount+t('cities')+')'):st.name;
+   p.append(tt);
+   if(entry){
+    p.setAttribute('role','button');p.setAttribute('tabindex','0');p.setAttribute('aria-label',entry.city);p.setAttribute('aria-pressed','false');p.setAttribute('aria-controls','city-panel');
+    p.addEventListener('click',()=>selectCity(entry,p,country));
+    p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectCity(entry,p,country)}});
+   }
+   markers.append(p);polyMap.set(st.code,{p,cls,entry,st});
+  });
+  USA_STATES.forEach(st=>{
+   const info=polyMap.get(st.code);
+   if(calloutSet.has(st.code)){
+    const idx=calloutOrder.indexOf(st.code);
+    const lx=708,ly=96+idx*24;
+    const ln=document.createElementNS(ns,'line');
+    ln.setAttribute('x1',st.lp[0]);ln.setAttribute('y1',st.lp[1]);ln.setAttribute('x2',lx-4);ln.setAttribute('y2',ly-3);ln.setAttribute('class','state-leader');
+    leaderLayer.append(ln);
+    const tx=document.createElementNS(ns,'text');
+    tx.setAttribute('x',lx);tx.setAttribute('y',ly);tx.setAttribute('class','state-callout '+info.cls);tx.setAttribute('data-city',st.code);
+    tx.textContent=st.code+(info.entry?' ('+info.entry.institutions.length+')':'');
+    if(info.entry){
+     tx.addEventListener('click',()=>selectCity(info.entry,info.p,country));
+     tx.addEventListener('mouseenter',()=>info.p.classList.add('hl'));
+     tx.addEventListener('mouseleave',()=>info.p.classList.remove('hl'));
+    }
+    labelLayer.append(tx);
+   }else{
+    const tx=document.createElementNS(ns,'text');
+    tx.setAttribute('x',st.lp[0]);tx.setAttribute('y',st.lp[1]+3.5);
+    tx.setAttribute('class','state-label'+(info.cls==='done'?'':' on-light'));
+    tx.setAttribute('data-city',st.code);
+    tx.textContent=st.code;
+    labelLayer.append(tx);
+   }
+  });
+  markers.append(leaderLayer,labelLayer);
+  listCities(country);
+  return;
+ }
+ ds.style.display='';
+ const pin=country.pin||6;country.cities.forEach(city=>{const [x,y]=city.point,[dx,dy]=city.offset||[0,0];const g=document.createElementNS(ns,'g');const lv=city.institutions.map(i=>i.units.length?(i.coverage||'full'):'none');g.setAttribute('class','city-marker '+(lv.every(l=>l==='full'||l==='limited')?'done':lv.some(l=>l!=='none')?'partial':'todo'));g.setAttribute('data-city',city.id);g.setAttribute('role','button');g.setAttribute('tabindex','0');g.setAttribute('aria-label',D(city.city));g.setAttribute('aria-pressed','false');g.setAttribute('aria-controls','city-panel');if(dx||dy){const line=document.createElementNS(ns,'line');line.setAttribute('x1',x);line.setAttribute('y1',y);line.setAttribute('x2',x+dx);line.setAttribute('y2',y+dy);g.append(line);const an=document.createElementNS(ns,'circle');an.setAttribute('cx',x);an.setAttribute('cy',y);an.setAttribute('r',2.6);an.setAttribute('class','anchor');g.append(an)}const title=document.createElementNS(ns,'title');title.textContent=city.city;g.append(title);for(const [r,cls] of [[pin+6,'hit'],[pin,'pin']]){const circle=document.createElementNS(ns,'circle');circle.setAttribute('cx',x+dx);circle.setAttribute('cy',y+dy);circle.setAttribute('r',r);circle.setAttribute('class',cls);if(cls==='hit')circle.setAttribute('fill','transparent');g.append(circle)}g.addEventListener('click',()=>selectCity(city,g,country));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectCity(city,g,country)}});markers.append(g)});labelCities(country);listCities(country);}
 let selected=null,curCity=null,zoom=1,cx=600,cy=380;
 function choose(el){if(selected){selected.classList.remove('selected');selected.setAttribute('aria-pressed','false')}selected=el;selected.classList.add('selected');selected.setAttribute('aria-pressed','true');nameBox.textContent=CN(el);document.querySelector('#detail-shape').setAttribute('d',el.dataset.detail);document.querySelector('#detail').hidden=false;showCities(el.dataset.code);}
 map.addEventListener('click',e=>{const el=e.target.closest('.country');if(el)choose(el)});
@@ -317,7 +414,7 @@ function applyLang(){
  map.querySelectorAll('.country').forEach(el=>{const n=CN(el);el.setAttribute('aria-label',n);const ti=el.querySelector('title');if(ti)ti.textContent=n});
  map.querySelectorAll('.country-label title').forEach(ti=>{const el=map.querySelector('.country[data-code="'+ti.dataset.code+'"]');if(el)ti.textContent=CN(el)});
  if(window.paintTheme)paintTheme();const h=document.querySelector('#h1');if(h)h.textContent=t(h1Key());const mc=document.querySelector('.map-card');if(mc)mc.setAttribute('aria-label',t(mapCardKey()));if(window.fmtStats)fmtStats();
- if(selected){const c=curCity;nameBox.textContent=CN(selected);showCities(selected.dataset.code);if(c){const country=countryData[selected.dataset.code],city=country&&country.cities.find(x=>x.id===c);if(city)selectCity(city,markers.querySelector('.city-marker[data-city="'+c+'"]'),country)}}
+ if(selected){const c=curCity;nameBox.textContent=CN(selected);showCities(selected.dataset.code);if(c){const country=countryData[selected.dataset.code],city=country&&country.cities.find(x=>x.id===c);if(city)selectCity(city,markers.querySelector('.city-marker[data-city="'+c+'"],.state-poly[data-city="'+c+'"]'),country)}}
 }
 function applyField(){countryData=FIELDS[FIELD];
  map.querySelectorAll('.country').forEach(el=>el.classList.toggle('has-data',!!countryData[el.dataset.code]));
