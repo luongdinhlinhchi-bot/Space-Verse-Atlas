@@ -335,7 +335,7 @@ function showCities(code){curCity=null;markers.replaceChildren();document.queryS
     labelLayer.append(tx);
    }else{
     const tx=document.createElementNS(ns,'text');
-    tx.setAttribute('x',st.lp[0]);tx.setAttribute('y',st.lp[1]+3.5);
+    tx.setAttribute('x',st.code==='HI'?st.lp[0]-20:st.lp[0]);tx.setAttribute('y',st.code==='HI'?st.lp[1]-6:st.lp[1]+3.5);
     tx.setAttribute('class','state-label'+(info.cls==='done'?'':' on-light'));
     tx.setAttribute('data-city',st.code);
     tx.textContent=st.code;
