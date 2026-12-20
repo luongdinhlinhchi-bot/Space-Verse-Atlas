@@ -1,4 +1,5 @@
 
+
 @inst NRC Herzberg Astronomy and Astrophysics Research Centre (DAO)
 city: victoria
 type: institute
@@ -77,7 +78,7 @@ research: Vũ trụ học thực nghiệm và lý thuyết (CMB, CHIME), sóng h
 coverage: partial
 structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý & Thiên văn (PHAS), Đại học British Columbia.
 structureUrl: https://phas.ubc.ca/
-scope: Đã ghi nhận 18 giáo sư/nghiên cứu viên chủ chốt, 3 nghiên cứu viên sau tiến sĩ, 4 nghiên cứu viên và 5 nghiên cứu sinh/học viên mảng thiên văn, vũ trụ học và sóng hấp dẫn tại UBC (12/2026).
+scope: Đã ghi nhận 18 giáo sư/nghiên cứu viên chủ chốt, 3 nghiên cứu viên sau tiến sĩ, 4 nghiên cứu viên và 6 nghiên cứu sinh/học viên mảng thiên văn, vũ trụ học và sóng hấp dẫn tại UBC (12/2026).
 
 #unit Astronomy & Astrophysics Group (PHAS)
 parent: University of British Columbia
@@ -85,19 +86,19 @@ topics: Vũ trụ học, CHIME, sóng hấp dẫn (LIGO), pulsar, hành tinh và
 url: https://phas.ubc.ca/
 src: https://phas.ubc.ca/
 p: Jeremy S. Heyl | Trưởng khoa; giáo sư | https://phas.ubc.ca/
-pp: GS | Allison Man; Brett Gladman; Douglas Scott; Gary Hinshaw; Harvey Richer; Ingrid Stairs; Jaymie Matthews; Jess McIver; Kris Sigurdson; Ludovic Van Waerbeke; Mark Halpern; Paul Hickson; Scott Oser; William Unruh
-p: Aaron Boley | PGS | https://phas.ubc.ca/
+pp: GS | Brett Gladman; Douglas Scott; Gary Hinshaw; Harvey Richer; Ingrid Stairs; Jaymie Matthews; Kris Sigurdson; Ludovic Van Waerbeke; Mark Halpern; Paul Hickson; Scott Oser; William Unruh
+pp: PGS | Aaron Boley; Allison Man; Jess McIver
 p: Michelle Kunimoto | TrGS | https://phas.ubc.ca/
 p: James Zibin | NCV | https://phas.ubc.ca/
 
 #unit UBC Postdocs, Research Associates & Graduate Students
 parent: University of British Columbia
-topics: Sóng hấp dẫn (LIGO), CHIME/FRB, pulsar, vũ trụ học 21cm.
+topics: Sóng hấp dẫn (LIGO), CHIME/FRB, pulsar, vũ trụ học 21cm, thiên hà dưới milimet.
 url: https://phas.ubc.ca/
 src: https://phas.ubc.ca/ ; https://chime-experiment.ca/ ; https://ananlu.github.io/ ; https://jrs65.github.io/
 pp: PD | Miriam Cabero Müller; Xunyu Liang; Anan Lu
 pp: NCV | Evan Goetz; Man Leong Chan; Roland Haas; Richard Shaw
-pp: Nghiên cứu sinh tiến sĩ | Adam Dong; Tristan Pinsonneault-Marotte; Fengqui Dong; Kathryn Crowter
+pp: Nghiên cứu sinh tiến sĩ | Adam Dong; Tristan Pinsonneault-Marotte; Fengqui Dong; Kathryn Crowter; Dazhi Zhou
 p: Alyssa Cassity | Học viên thạc sĩ | https://chime-experiment.ca/
 
 @inst TRIUMF – Nuclear Astrophysics Group
@@ -108,7 +109,7 @@ research: Vật lý hạt nhân thiên văn thực nghiệm và lý thuyết (m�
 coverage: partial
 structure: Phòng thí nghiệm máy gia tốc quốc gia Canada TRIUMF tại Vancouver; phối hợp chặt với các trường đại học Canada qua mạng lưới CaNPAN.
 structureUrl: https://canpan.ca/
-scope: Đã ghi nhận lãnh đạo Khối Khoa học Vật lý, 7 nhà khoa học/nghiên cứu viên, 1 danh dự và 8 giáo sư hợp tác mạng lưới CaNPAN (12/2026).
+scope: Đã ghi nhận lãnh đạo Khối Khoa học Vật lý, 9 nhà khoa học/nghiên cứu viên, 1 danh dự và 8 giáo sư hợp tác mạng lưới CaNPAN (12/2026).
 
 #unit Nuclear Astrophysics Group (TRIUMF / CaNPAN)
 parent: TRIUMF
@@ -116,7 +117,7 @@ topics: Vật lý hạt nhân thiên văn, DRAGON, TITAN, siêu tân tinh, quá 
 url: https://www.triumf.ca/
 src: https://www.triumf.ca/ ; https://canpan.ca/
 p: Rituparna Kanungo | Giám đốc Khối Khoa học Vật lý; giáo sư | https://www.triumf.ca/
-pp: NCV | Barry Davids; Iris Dillmann; Chris Ruiz; Annika Lennarz; Nicole Vassh; Christof Vockenhuber; Friedhelm Ames
+pp: NCV | Barry Davids; Iris Dillmann; Chris Ruiz; Annika Lennarz; Nicole Vassh; Christof Vockenhuber; Friedhelm Ames; Ania Kwiatkowski; Jason Holt
 p: John D'Auria | EM | https://www.triumf.ca/
 xx: LK | Alan Chen; Falk Herwig; Gregory Christian; Corina Andreoiu; Krzysztof Starosta; Rodrigo Fernández; Liliana Caballero; Thanassis Psaltis
 
@@ -275,18 +276,22 @@ research: Vật lý thiên văn năng lượng cao (tia X, tàn dư siêu tân t
 coverage: partial
 structure: Nhóm Thiên văn và Vật lý thiên văn thuộc Khoa Vật lý và Thiên văn, Đại học Manitoba.
 structureUrl: https://umanitoba.ca/
-scope: Đã ghi nhận 6 giáo sư nòng cốt cùng 1 nghiên cứu viên sau tiến sĩ, 1 nhà nghiên cứu và 8 nghiên cứu sinh/học viên nhóm Extreme Astrophysics tại Đại học Manitoba (12/2026).
+scope: Đã ghi nhận 5 giảng viên hoạt động, 2 học giả cao cấp (Senior Scholars), 1 giảng viên liên kết (WITP), 1 nghiên cứu viên sau tiến sĩ, 1 nhà nghiên cứu và 9 nghiên cứu sinh/học viên nhóm Extreme Astrophysics & Cosmology tại Đại học Manitoba (12/2026).
 
 #unit Astronomy & Astrophysics Group
 parent: University of Manitoba
-topics: Vật lý thiên văn năng lượng cao, tàn dư siêu tân tinh, thiên hà, nhiễu loạn vũ trụ.
+topics: Vật lý thiên văn năng lượng cao, tàn dư siêu tân tinh, thiên hà, nhiễu loạn vũ trụ, vũ trụ học.
 url: https://umanitoba.ca/
 src: https://umanitoba.ca/ ; https://samarsafi-harb.com/
 p: Samar Safi-Harb | Giáo sư (Canada Research Chair in Extreme Astrophysics) | https://umanitoba.ca/
-pp: GS | Jayanne English; Jason Fiege; Andreas Shalchi; Christopher O'Dea; Tyrone Woods
+pp: GS | Jayanne English; Andreas Shalchi
+p: Jason Fiege | PGS | https://umanitoba.ca/
+p: Tyrone Woods | TrGS | https://umanitoba.ca/
+pp: EM | Christopher O'Dea; Stefi Baum
+x: Evan McDonough | LK | https://umanitoba.ca/
 p: Cole Treyturik | PD | https://samarsafi-harb.com/
 p: Nathan Steinle | NCV | https://samarsafi-harb.com/
-pp: Nghiên cứu sinh tiến sĩ | Lucas Da Conceição; Brydyn Mac Intyre; Austin MacMaster; Janette Suherli; Isabel Sander
+pp: Nghiên cứu sinh tiến sĩ | Lucas Da Conceição; Brydyn Mac Intyre; Austin MacMaster; Janette Suherli; Isabel Sander; Dario Lorenzoni
 x: Lingxiao Dang | Nghiên cứu sinh tiến sĩ khách mời | https://samarsafi-harb.com/
 pp: Học viên thạc sĩ | Neil Doerksen; Tavlen Kainth
 
@@ -298,7 +303,7 @@ research: Vật lý không gian và khí quyển trên cao (Institute of Space a
 coverage: partial
 structure: Khoa Vật lý và Vật lý Kỹ thuật trực thuộc Đại học Saskatchewan, bao gồm Viện Nghiên cứu Không gian và Khí quyển (ISAS) và Đài quan sát USask.
 structureUrl: https://artsandscience.usask.ca/physics/people/index.php
-scope: Đã ghi nhận 9 giảng viên/nghiên cứu viên đang công tác, 3 nghiên cứu viên sau tiến sĩ, 5 kỹ sư/quản lý nghiên cứu và 1 nghiên cứu sinh tiêu biểu thuộc ISAS và Đài quan sát USask (12/2026).
+scope: Đã ghi nhận 11 giảng viên/nghiên cứu viên đang công tác, 4 nghiên cứu viên sau tiến sĩ, 5 kỹ sư/quản lý nghiên cứu và 1 nghiên cứu sinh tiêu biểu thuộc ISAS và Đài quan sát USask (12/2026).
 note: GS. Kathryn McWilliams (Giám đốc SuperDARN Canada) đã qua đời ngày 02/01/2025 (In Memoriam).
 
 #unit Institute of Space and Atmospheric Studies (ISAS) & Observatory
@@ -306,10 +311,10 @@ parent: University of Saskatchewan
 topics: Vật lý không gian, thời tiết không gian, SuperDARN, thiên văn quan sát.
 url: https://artsandscience.usask.ca/physics/people/index.php
 src: https://artsandscience.usask.ca/physics/people/index.php
-pp: NCV | Adam Bourassa; Doug Degenstein; Glenn Hussey; Matthew Toohey; Sasha Koustov; Susann Tegtmeier; Dieter Andre
+pp: NCV | Adam Bourassa; Doug Degenstein; Glenn Hussey; Matthew Toohey; Sasha Koustov; Susann Tegtmeier; Dieter Andre; Daniel Zawada; Nick Lloyd
 p: Daniel Billett | TrGS | https://artsandscience.usask.ca/physics/people/index.php
 p: Daryl Janzen | GV | https://artsandscience.usask.ca/physics/people/index.php
-pp: PD | Kimberlee Dube; Ceren Eyiguler; Magnus Ivarsen
+pp: PD | Kimberlee Dube; Ceren Eyiguler; Magnus Ivarsen; Mahith Madhanakumar
 p: Don Danskin | Kỹ sư nghiên cứu | https://artsandscience.usask.ca/physics/people/index.php
 p: Draven Galeschuk | Kỹ sư nghiên cứu | https://artsandscience.usask.ca/physics/people/index.php
 p: Lorne Jensen | Kỹ sư nghiên cứu | https://artsandscience.usask.ca/physics/people/index.php
@@ -322,3 +327,75 @@ topics: Thiết bị quang phổ vệ tinh (OSIRIS-3), vật lý khí quyển tr
 url: https://artsandscience.usask.ca/physics/people/index.php
 src: https://artsandscience.usask.ca/physics/people/index.php
 p: Isaac Nichols | NCS | https://artsandscience.usask.ca/physics/people/index.php
+
+@inst University of Winnipeg – Department of Physics
+city: winnipeg
+type: university
+url: https://www.uwinnipeg.ca/physics/
+research: Vũ trụ học sơ khai, lạm phát vũ trụ, năng lượng tối, vật chất tối (hố đen nguyên thủy, hạt nhẹ siêu nhẹ), sóng hấp dẫn nguyên thủy, thiên văn sao đôi và thiên hà.
+coverage: full
+structure: Khoa Vật lý, Đại học Winnipeg (phối hợp chặt chẽ cùng Viện Vật lý Lý thuyết Winnipeg — WITP).
+structureUrl: https://www.uwinnipeg.ca/physics/
+scope: Đủ 4 giảng viên cơ hữu và giảng viên giảng dạy mảng vũ trụ học, lý thuyết dây và thiên văn học tại Đại học Winnipeg (12/2026).
+
+#unit Cosmology, Theoretical Physics & Astronomy
+parent: University of Winnipeg
+topics: Vũ trụ học sơ khai, vật chất tối, năng lượng tối, sóng hấp dẫn nguyên thủy, sao đôi.
+url: https://www.uwinnipeg.ca/physics/
+src: https://www.uwinnipeg.ca/physics/ ; https://www.uwinnipeg.ca/physics/people/faculty/mcdonough-evan.html ; https://www.uwinnipeg.ca/physics/people/faculty/frey-andrew.html
+p: Andrew Frey | GS | https://www.uwinnipeg.ca/physics/people/faculty/frey-andrew.html
+p: Evan McDonough | Giám đốc WITP; phó giáo sư | https://www.uwinnipeg.ca/physics/people/faculty/mcdonough-evan.html
+pp: GV | Vesna Milosevic-Zdjelar; Murray Alexander
+
+@inst Mount Royal University – Department of Chemistry and Physics
+city: calgary
+type: university
+url: https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+research: Thiên văn học đại học, nền tảng vật lý thiên văn năng lượng cao (chớp tia gamma) và thiên văn vô tuyến.
+coverage: full
+structure: Khoa Hóa học và Vật lý, Đại học Mount Royal (Calgary, Alberta); cơ sở đào tạo chủ yếu bậc đại học.
+structureUrl: https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+scope: Đủ 2 giảng viên có nền tảng thiên văn/vật lý thiên văn và 1 kỹ thuật viên phòng thí nghiệm thiên văn tại Đại học Mount Royal (12/2026).
+
+#unit Physics & Astronomy Faculty
+parent: Mount Royal University
+topics: Thiên văn học đại học, chớp tia gamma, thiên văn vô tuyến.
+url: https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+src: https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+p: Raphael Slawinski | Trưởng khoa; phó giáo sư | https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+p: William Scott | GV | https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+p: Eric Scott | Kỹ thuật viên phòng thí nghiệm | https://www.mtroyal.ca/ProgramsCourses/FacultiesSchoolsCentres/ScienceTechnology/Departments/ChemistryPhysics/faculty.htm
+
+@inst MacEwan University – Department of Physical Sciences
+city: edmonton
+type: university
+url: https://www.macewan.ca/academics/academic-departments/physical-sciences/contact-us/
+research: Môi trường liên sao, hình thành sao và hành tinh, ngoại hành tinh và khoa học hành tinh (chuyên ngành phụ Planetary Physics).
+coverage: full
+structure: Khoa Khoa học Vật lý, Đại học MacEwan (Edmonton, Alberta); cơ sở đào tạo chủ yếu bậc đại học.
+structureUrl: https://www.macewan.ca/academics/academic-departments/physical-sciences/contact-us/
+scope: Đủ 1 giảng viên cơ hữu phụ trách hướng thiên văn học và vật lý thiên văn tại Đại học MacEwan (12/2026).
+
+#unit Astronomy & Planetary Physics
+parent: MacEwan University
+topics: Môi trường liên sao, hình thành sao/hành tinh, ngoại hành tinh.
+url: https://www.macewan.ca/academics/academic-departments/physical-sciences/contact-us/
+src: https://www.macewan.ca/academics/academic-departments/physical-sciences/contact-us/
+p: Stefan Cartledge | Trưởng khoa; phó giáo sư | https://www.macewan.ca/academics/academic-departments/physical-sciences/contact-us/
+
+@inst Thompson Rivers University – Department of Physical Sciences (Physics)
+city: kamloops
+type: university
+url: https://www.tru.ca/science/departments/physical-sciences.html
+research: Vật lý đại học và hướng nghiên cứu/giảng dạy liên quan đến vũ trụ học quan sát (CMB, cấu trúc quy mô lớn).
+coverage: full
+structure: Nhóm Vật lý thuộc Khoa Khoa học Vật lý, Đại học Thompson Rivers (Kamloops, British Columbia).
+structureUrl: https://www.tru.ca/science/departments/physical-sciences.html
+scope: Đủ 1 giảng viên giảng dạy có nền tảng vũ trụ học tại Thompson Rivers University (12/2026); không có nhóm thiên văn nghiên cứu sau đại học độc lập.
+
+#unit Physics & Cosmology
+parent: Thompson Rivers University
+topics: Vũ trụ học, nền vi sóng vũ trụ, cấu trúc quy mô lớn.
+url: https://www.tru.ca/science/departments/physical-sciences.html
+src: https://www.tru.ca/science/departments/physical-sciences.html
+p: Mateus Arantes Fandino | GV | https://www.tru.ca/science/departments/physical-sciences.html

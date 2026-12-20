@@ -147,7 +147,7 @@ research: Vật thể nhỏ hệ Mặt trời, sao chổi, thiên thể vành đ
 coverage: partial
 structure: Đài thiên văn nghiên cứu tư nhân độc lập tại Flagstaff, vận hành LDT và các chương trình khảo sát hệ Mặt trời/ngoài hệ Mặt trời; có sự chuyển giao điều hành tháng 11/2026 (Amanda Bosh rời vị trí Giám đốc Điều hành, Eric Lee tạm quyền).
 structureUrl: https://lowell.edu
-scope: Ghi nhận các nhà thiên văn nghiên cứu, cộng tác viên nghiên cứu và Percival Lowell Fellow đang hoạt động (Alex S. Polanski, từ 2024; đã loại Tyler Richey-Yowell chuyển sang McDonald Observatory); đã loại các thành viên đã nghỉ hưu, qua đời hoặc chuyển công tác (Edward Bowell, Jeffrey Hall, Michael West, Joe Llama, Matthew Knight, Kathryn Neugent, Theodore Kareta).
+scope: Ghi nhận các nhà thiên văn nghiên cứu, cộng tác viên nghiên cứu và Percival Lowell Fellow đang hoạt động (Alex S. Polanski, từ 2024; đã loại Tyler Richey-Yowell chuyển sang McDonald Observatory); đã loại các thành viên đã nghỉ hưu, qua đời hoặc chuyển công tác (Edward Bowell, Jeffrey Hall, Michael West, Joe Llama, Matthew Knight, Kathryn Neugent, Theodore Kareta). Đài hiện không công bố danh bạ nhân sự khoa học/sau tiến sĩ trực tuyến theo thời gian thực cho năm 2025–2026 nên giữ mức partial.
 
 #unit Research Astronomy Division
 kind: Đài thiên văn nghiên cứu
@@ -230,17 +230,19 @@ research: Vật lý neutrino, vật lý thiên văn hạt (NOvA, DUNE, T2K) và 
 coverage: partial
 structure: Nhóm vật lý hạt năng lượng cao, neutrino và vật lý thiên văn hạt thuộc Khoa Vật lý của Đại học Bang Colorado.
 structureUrl: https://www.physics.colostate.edu/people/
-scope: Chỉ lọc các giảng viên mảng vật lý neutrino, vật lý thiên văn hạt và thiên văn học trong Khoa Vật lý.
+scope: Chỉ lọc các giảng viên, kỹ sư nghiên cứu chính và giáo sư danh dự mảng vật lý neutrino, vật lý thiên văn hạt và thiên văn học trong Khoa Vật lý (bổ sung Michael Mooney, David Warner và Walter Toki); chưa ghi nhận công khai đầy đủ danh sách postdoc/nghiên cứu sinh nhóm neutrino.
 
 #unit Particle Astrophysics, Neutrino Physics, and Astronomy
 kind: Nhóm nghiên cứu
 parent: Department of Physics
-topics: Dao động neutrino, vật lý thiên văn hạt, đầu dò ngầm lớn (NOvA, DUNE, T2K), vật lý ngoài Mô hình Chuẩn và giáo dục thiên văn học
+topics: Dao động neutrino, vật lý thiên văn hạt, đầu dò ngầm lớn (NOvA, DUNE, T2K, MicroBooNE, SBN), vật lý ngoài Mô hình Chuẩn và giáo dục thiên văn học
 url: https://www.physics.colostate.edu/people/
 src: https://www.physics.colostate.edu/people/
 pp: GS | Norm Buchanan; Robert Wilson
-pp: PGS | Emily Hardegree-Ullman
+pp: PGS | Emily Hardegree-Ullman; Michael Mooney
 pp: TrGS | Julia Gehrlein
+pp: NCV | David Warner
+pp: EM | Walter Toki
 
 @inst Colorado School of Mines – Department of Physics
 city: golden
@@ -250,7 +252,7 @@ research: Tia vũ trụ năng lượng cực cao (Pierre Auger, POEMMA, EUSO-SPB
 coverage: partial
 structure: Nhóm Vật lý thiên văn hạt năng lượng cao và Vật lý hạt nhân/thiên văn hạt nhân trong Khoa Vật lý.
 structureUrl: https://physics.mines.edu/contact-us/
-scope: Chỉ chọn lọc các giảng viên nghiên cứu về vật lý thiên văn hạt, tia vũ trụ năng lượng cực cao, neutrino và vật lý thiên văn hạt nhân.
+scope: Chỉ chọn lọc các giảng viên nghiên cứu về vật lý thiên văn hạt, tia vũ trụ năng lượng cực cao, neutrino và vật lý thiên văn hạt nhân cùng 1 nghiên cứu sinh tiến sĩ đã xác minh tại CURIE (Dakota K. Keblbeck); đã loại Kyle G. Leach (chuyển sang Queen's University năm 2026); Fred Sarazin chuyển từ Trưởng khoa Vật lý sang Giám đốc Lượng tử của trường; danh sách postdoc và toàn bộ nghiên cứu sinh chưa công bố đầy đủ.
 
 #unit Astroparticle and Nuclear Astrophysics Group
 kind: Nhóm nghiên cứu
@@ -260,6 +262,14 @@ url: https://physics.mines.edu/contact-us/
 src: https://physics.mines.edu/contact-us/
 pp: GS | Uwe Greife; Frederic Sarazin; Lawrence Wiencke
 pp: TrGS | Eric Mayotte; Wouter Van De Pontseele
+
+#unit Nghiên cứu sinh
+kind: Nghiên cứu sinh (PhD/Grad)
+parent: Colorado School of Mines – Department of Physics
+topics: Phông bức xạ vũ trụ/muon và neutron tại phòng thí nghiệm ngầm CURIE
+url: https://physics.mines.edu/contact-us/
+src: https://physics.mines.edu/contact-us/ ; https://arxiv.org/
+pp: NCS | Dakota K. Keblbeck
 
 @inst University of Denver – Department of Physics and Astronomy
 city: denver
@@ -287,19 +297,28 @@ type: university
 url: https://www.usafa.edu/department/physics/physics-faculty/
 research: Thiên văn quan sát, theo dõi thiên thể, vật lý không gian và vận hành Đài thiên văn ARGO
 coverage: partial
-structure: Nhóm Nghiên cứu Thiên văn và Đài thiên văn (ARGO) cùng các giảng viên vật lý liên quan đến vật lý không gian và thiên văn trong Khoa Vật lý và Khí tượng.
+structure: Nhóm Nghiên cứu Thiên văn và Đài thiên văn (ARGO/CSSAR), Trung tâm Nghiên cứu Vật lý Không gian và Khí quyển (SPARC) cùng các giảng viên vật lý liên quan trong Khoa Vật lý và Khí tượng.
 structureUrl: https://www.usafa.edu/department/physics/physics-faculty/
-scope: Ghi nhận các giảng viên công khai liên quan đến ARGO và mảng vật lý thiên văn/không gian trên trang nhân sự chính thức của Học viện Không quân Hoa Kỳ.
+scope: Ghi nhận các giảng viên công khai liên quan đến ARGO/Falcon Telescope Network, SPARC và mảng vật lý thiên văn/không gian trên trang nhân sự chính thức của Học viện Không quân Hoa Kỳ (bổ sung Devin Della-Rose và Matthew G. [Geoff] McHarg); giữ mức partial do luân chuyển nhân sự quân đội và không công khai đầy đủ nhóm nghiên cứu/học viên.
 
 #unit Astronomical Research Group and Observatory (ARGO)
 kind: Nhóm nghiên cứu & Đài thiên văn
 parent: Department of Physics and Meteorology
-topics: Thiên văn quan sát, đo đạc quang học và theo dõi thiên thể, vật lý khí quyển và môi trường không gian
+topics: Thiên văn quan sát, đo đạc quang học và theo dõi thiên thể (Falcon Telescope Network), ngoại hành tinh, vật lý khí quyển và môi trường không gian
 url: https://www.usafa.edu/department/physics/physics-faculty/
 src: https://www.usafa.edu/department/physics/physics-faculty/
 pp: GD | Benjamin D. Roth
 pp: GS | Francis Chun; Kimberly de la Harpe; Alina Gearba-Sell
+pp: PGS | Devin Della-Rose
 pp: TrGS | Thienbao Carpency
+
+#unit Space Physics and Atmospheric Research Center (SPARC)
+kind: Trung tâm nghiên cứu
+parent: Department of Physics and Meteorology
+topics: Môi trường Mặt trời – Trái Đất, tầng điện ly, cực quang, thời tiết không gian và tải trọng cảm biến nhỏ trên ISS (Falcon Neuro, Falcon ODIN)
+url: https://www.usafa.edu/department/physics/physics-faculty/
+src: https://www.usafa.edu/department/physics/physics-faculty/
+pp: GD | Matthew G. McHarg
 
 @inst New Mexico State University – Department of Astronomy
 city: las_cruces
@@ -309,7 +328,7 @@ research: Vật lý Mặt trời, tiến hóa thiên hà, môi trường liên t
 coverage: partial
 structure: Khoa Thiên văn học độc lập trực thuộc Đại học Bang New Mexico, bao gồm giảng viên cơ hữu, giáo sư danh dự, thành viên liên kết, nhân sự hỗ trợ Đài thiên văn Apache Point (APO) và nghiên cứu sinh tiến sĩ.
 structureUrl: https://astro.nmsu.edu/
-scope: Bao phủ danh sách giảng viên cơ hữu, giáo sư danh dự, giảng viên liên kết, nhà thiên văn hỗ trợ chính (APO) và 13 nghiên cứu sinh tiến sĩ từ danh bạ chính thức và AGSO; chưa ghi nhận nghiên cứu sinh sau tiến sĩ đang đương nhiệm (Stephen Markham kết thúc học bổng Tombaugh năm 2025).
+scope: Bao phủ danh sách giảng viên cơ hữu, giáo sư danh dự, giảng viên liên kết, nhà thiên văn hỗ trợ chính (APO) và 13 nghiên cứu sinh tiến sĩ từ danh bạ chính thức và AGSO; chưa ghi nhận nghiên cứu sinh sau tiến sĩ đang đương nhiệm (Stephen Markham kết thúc học bổng Tombaugh năm 2025) và khoa có đợt tuyển trợ lý giáo sư cho khóa 2026 nên giữ mức partial.
 
 #unit Department of Astronomy
 kind: Khoa
@@ -423,7 +442,7 @@ research: Sao biến quang, lỗ đen siêu khối lượng, cấu trúc thiên 
 coverage: partial
 structure: Nhóm nghiên cứu Thiên văn học trong Khoa Vật lý và Thiên văn học, cùng các giảng viên vật lý hấp dẫn và quang học không gian liên quan.
 structureUrl: https://physics.byu.edu/directory
-scope: Bao phủ các giảng viên nhóm Thiên văn học cùng các giảng viên thuyết tương đối số và quang học thiên văn không gian liên quan; Jani Radebaugh thuộc Khoa Địa chất học tham gia liên kết; đã loại cựu giáo sư (Victor Migenes).
+scope: Bao phủ đầy đủ các giảng viên nhóm Thiên văn học cùng các giảng viên thuyết tương đối số và quang học thiên văn không gian liên quan; Jani Radebaugh thuộc Khoa Địa chất học tham gia liên kết; đã loại cựu giáo sư (Victor Migenes). Chưa công bố công khai danh sách nghiên cứu sinh tiến sĩ/sau đại học và postdoc nên giữ mức partial.
 
 #unit Astronomy and Astrophysics Research Group
 kind: Nhóm nghiên cứu
@@ -445,7 +464,7 @@ research: Thuyết tương đối rộng, hố đen, siêu trọng lực, vật 
 coverage: partial
 structure: Hai nhóm nghiên cứu liên quan đến không gian và hấp dẫn trong Khoa Vật lý: nhóm FAST (lý thuyết hố đen, thuyết tương đối và không-thời gian) và nhóm Vật lý Khí quyển và Không gian.
 structureUrl: https://artsci.usu.edu/physics/faculty
-scope: Chỉ lọc các giảng viên và giáo sư nghiên cứu thuộc nhóm FAST và nhóm Khoa học Khí quyển & Không gian trong Khoa Vật lý.
+scope: Chỉ lọc các giảng viên và giáo sư nghiên cứu thuộc nhóm FAST và nhóm Khoa học Khí quyển & Không gian trong Khoa Vật lý (không thêm Joshua Knobloch do thuộc hướng vật chất ngưng tụ/laser cực nhanh); chưa công bố danh sách postdoc và nghiên cứu sinh nên giữ mức partial.
 
 #unit Relativity, Black Holes, and Theoretical Spacetime (FAST Group)
 kind: Nhóm nghiên cứu
@@ -506,7 +525,7 @@ research: Hố đen bồi tụ, hệ sao đôi tia X, nhân thiên hà hoạt đ
 coverage: partial
 structure: Nhóm Thiên văn học và Vật lý thiên văn thuộc Khoa Vật lý của Đại học Nevada, Reno.
 structureUrl: https://www.unr.edu/physics/people
-scope: Chỉ lọc các giảng viên nghiên cứu và giảng dạy mảng thiên văn học, vật lý thiên văn và hóa học thiên văn trên danh bạ chính thức của khoa.
+scope: Chỉ lọc các giảng viên nghiên cứu và giảng dạy mảng thiên văn học, vật lý thiên văn và hóa học thiên văn trên danh bạ chính thức của khoa (cập nhật Samantha Scibelli lên Assistant Professor) cùng 1 nghiên cứu sinh đã xác minh (Audrey Lang); chưa công bố đầy đủ danh sách nghiên cứu sinh/postdoc thiên văn nên giữ mức partial.
 
 #unit Astronomy and Astrophysics Group
 kind: Nhóm nghiên cứu
@@ -515,8 +534,16 @@ topics: Hố đen bồi tụ, sao đôi tia X, AGN, thiên văn vô tuyến, hó
 url: https://www.unr.edu/physics/people
 src: https://www.unr.edu/physics/people
 pp: PGS | Richard Plotkin
-pp: NCV | Samantha Scibelli
+pp: TrGS | Samantha Scibelli
 pp: GV | Kelly Kosmo O'Neil; Melodi Rodrigue
+
+#unit Nghiên cứu sinh
+kind: Nghiên cứu sinh (PhD/Grad)
+parent: University of Nevada, Reno – Department of Physics
+topics: Thiên văn học quan sát, hố đen bồi tụ và vật lý thiên văn
+url: https://www.unr.edu/physics/people
+src: https://www.unr.edu/physics/people
+pp: NCS | Audrey Lang
 
 @inst University of Idaho – Department of Physics
 city: moscow_id
@@ -526,7 +553,7 @@ research: Khoa học hành tinh (Titan/Dragonfly, vành đai hành tinh), ngoạ
 coverage: partial
 structure: Nhóm Khoa học Hành tinh và Vật lý thiên văn tính toán trong Khoa Vật lý của Đại học Idaho.
 structureUrl: https://www.uidaho.edu/sci/physics
-scope: Chỉ lọc các giảng viên cơ hữu và giáo sư nghiên cứu thuộc mảng khoa học hành tinh, ngoại hành tinh và vật lý thiên văn tính toán.
+scope: Chỉ lọc các giảng viên cơ hữu và giáo sư nghiên cứu thuộc mảng khoa học hành tinh, ngoại hành tinh và vật lý thiên văn tính toán (Jason W. Barnes là Trưởng khoa Vật lý và Phó Chủ nhiệm sứ mệnh NASA Dragonfly; Zachariah Etienne phụ trách sau đại học); chưa công bố danh sách postdoc/nghiên cứu sinh nên giữ mức partial.
 
 #unit Planetary Science and Computational Astrophysics Group
 kind: Nhóm nghiên cứu
@@ -546,7 +573,7 @@ research: Ngoại hành tinh, địa khoa học Sao Hỏa, động lực học q
 coverage: partial
 structure: Nhóm Thiên văn học và Khoa học Hành tinh thuộc Khoa Vật lý của Đại học Bang Boise.
 structureUrl: https://www.boisestate.edu/physics/faculty/
-scope: Chỉ lọc các giảng viên cơ hữu và giáo sư danh dự mảng thiên văn học, vật lý thiên văn và khoa học hành tinh trong danh bạ chính thức của khoa.
+scope: Đã rà soát toàn bộ danh bạ Khoa Vật lý và xác nhận chỉ có 2 giảng viên cơ hữu cùng 1 giáo sư danh dự mảng thiên văn học, vật lý thiên văn và khoa học hành tinh (Brian Jackson, Daryl Macomb, John Allen); chưa công bố danh sách postdoc/nghiên cứu sinh nhóm thiên văn nên giữ mức partial.
 
 #unit Astronomy and Planetary Science Group
 kind: Nhóm nghiên cứu
@@ -566,7 +593,7 @@ research: Sóng hấp dẫn (LISA, LIGO), thuyết tương đối rộng, hố �
 coverage: partial
 structure: Hai mảng nghiên cứu không gian chủ lực trong Khoa Vật lý: Viện Trọng lực Cực hạn (eXtreme Gravity Institute) cùng nhóm Vật lý thiên văn, và nhóm Vật lý Mặt trời và Không gian.
 structureUrl: https://physics.montana.edu/gravity/
-scope: Ghi nhận giảng viên cơ hữu, giáo sư danh dự và 11 nghiên cứu sinh tiến sĩ mảng vật lý thiên văn, vật lý Mặt trời và không gian; chưa ghi nhận nghiên cứu sinh sau tiến sĩ đương nhiệm đã xác minh; đã loại thành viên đã chuyển công tác hoặc qua đời (Nico Yunes sang UIUC năm 2019; Bence Bécsy sang University of Birmingham năm 2024; Ron Hellings mất năm 2026).
+scope: Ghi nhận giảng viên cơ hữu, giáo sư danh dự, 3 nhà khoa học nghiên cứu vật lý Mặt trời (Chunming Zhu, Aki Takeda, Keiji Yoshimura), 4 nghiên cứu sinh sau tiến sĩ (Mesut Caliskan, Shu Yan Lau, Michael Bostick, Remya Nair) và 11 nghiên cứu sinh tiến sĩ mảng vật lý thiên văn, vật lý Mặt trời và không gian; đã loại thành viên đã chuyển công tác hoặc qua đời (Nico Yunes sang UIUC năm 2019; Bence Bécsy sang University of Birmingham năm 2024; Kenneth L. Nordtvedt mất tháng 10/2025; Ron Hellings mất năm 2026); giữ mức partial do danh sách nghiên cứu sinh 2025–2026 chưa đầy đủ.
 
 #unit eXtreme Gravity Institute and Astrophysics
 kind: Viện & Nhóm nghiên cứu
@@ -577,16 +604,19 @@ src: https://physics.montana.edu/gravity/people.html ; https://www.physics.monta
 pp: GS | Neil Cornish; Bennett Link; Amy Reines
 pp: PGS | Anne Lohfink; David Nidever
 pp: TrGS | Hang Yu
+pp: PD | Michael Bostick; Mesut Caliskan; Shu Yan Lau; Remya Nair
 pp: EM | Sachiko Tsuruta
 
 #unit Solar Physics and Space Physics
 kind: Nhóm nghiên cứu
 parent: Department of Physics
-topics: Nhật hoa Mặt trời, bùng phát Mặt trời, tái kết nối từ trường, thiết bị quang học EUV và hạt năng lượng cao từ Mặt trời
+topics: Nhật hoa Mặt trời, bùng phát Mặt trời, tái kết nối từ trường, thiết bị quang học EUV, vệ tinh CubeSat (SSEL) và hạt năng lượng cao từ Mặt trời
 url: https://physics.montana.edu/space-science-people.html
 src: https://physics.montana.edu/space-science-people.html ; https://physics.montana.edu/directory/faculty.html
-pp: GS | Charles Kankelborg; Dana Longcope; Jiong Qiu
+pp: GS | Charles Kankelborg; Dave Klumpar; Dana Longcope; Jiong Qiu
+pp: PGS | John Sample
 pp: TrGS | Rachael Filwett
+pp: NCV | Aki Takeda; Keiji Yoshimura; Chunming Zhu
 
 #unit Nghiên cứu sinh
 kind: Nghiên cứu sinh (PhD/Grad)
@@ -599,19 +629,19 @@ pp: NCS | Shane Atwood; Joe Bretz; Hans Courrier; Eric Davidson; John Eckberg; K
 @inst University of Wyoming – Department of Physics and Astronomy
 city: laramie
 type: university
-url: https://www.uwyo.edu/physics/people/faculty.html
+url: https://www.uwyo.edu/physics/directory/faculty-directory/index.html
 research: Quasar và nhân thiên hà hoạt động, khảo sát bầu trời lớn (SDSS, DESI), tiến hóa thiên hà, sao khối lượng lớn, vật lý thiên văn tính toán và chụp ảnh trực tiếp ngoại hành tinh
 coverage: partial
 structure: Nhóm Thiên văn học và Vật lý thiên văn trong Khoa Vật lý và Thiên văn học, vận hành Đài thiên văn Hồng ngoại Wyoming (WIRO).
-structureUrl: https://www.uwyo.edu/physics/people/faculty.html
+structureUrl: https://www.uwyo.edu/physics/directory/faculty-directory/index.html
 scope: Ghi nhận giáo sư, phó giáo sư, trợ lý giáo sư chính thức mảng thiên văn và vật lý thiên văn tính toán, cùng 29 nghiên cứu sinh/trợ giảng sau đại học từ danh bạ chung Khoa Vật lý và Thiên văn học (chưa tách riêng hướng vật lý thuần túy; chưa ghi nhận postdoc); đã loại thành viên đã chuyển sang công tác toàn thời gian tại NASA HQ.
 
 #unit Astronomy and Astrophysics Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy
 topics: Quasar và vũ trụ học khảo sát lớn (SDSS/DESI), thiên hà lân cận và hình thành sao, sao đôi và sao khối lượng lớn, thuyết tương đối số, quang học thích nghi và ngoại hành tinh
-url: https://www.uwyo.edu/physics/people/faculty.html
-src: https://www.uwyo.edu/physics/people/faculty.html
+url: https://www.uwyo.edu/physics/directory/faculty-directory/index.html
+src: https://www.uwyo.edu/physics/directory/faculty-directory/index.html
 pp: GS | Michael Brotherton; Daniel Dale; Chip Kobulnicky; Adam Myers; Ed Seidel
 pp: PGS | Michael Pierce
 pp: TrGS | Max Moe; Jordan Stone
@@ -624,3 +654,158 @@ topics: Vật lý và Thiên văn học (danh bạ nghiên cứu sinh/trợ gi�
 url: https://www.uwyo.edu/physics/directory/graduate-student-directory.html
 src: https://www.uwyo.edu/physics/directory/graduate-student-directory.html
 pp: NCS | Sami Alheeh; Sam Barber; Lexi Boone; Mauricio Corona; Srujan Dandu; Palash Dhali; John Drain; Joshua Ejeka; Aidan Ferguson; Megan Frank; Eliza Frankel; Sabin Gautam; Jarred Grant; Kiana Henny; Natwar Joshi; Taylor Juchau-Peraza; Khushboo; Sri Kodikara; Jeremy LaFollette; MJ Lindman; Yufeng Luo; Scott Orr; Nikhil Patten; Nawaraj Pokhrel; Raz Rivlis; Rakesh Sharma; Chase Smith; Adam Tedeschi; Tony Weinbeck
+
+@inst Colorado College – Department of Physics
+city: colorado_springs
+type: university
+url: https://www.coloradocollege.edu/academics/dept/physics/
+research: Sao đôi và tiến hóa sao, sao lạc xanh, tiến hóa thiên hà, môi trường liên sao (SDSS-V) và thời tiết không gian
+coverage: full
+structure: Nhóm giảng viên thiên văn học và vật lý thiên văn trong Khoa Vật lý (hệ đại học).
+structureUrl: https://www.coloradocollege.edu/academics/dept/physics/
+scope: Trường chỉ đào tạo bậc đại học; bao phủ đầy đủ giảng viên cơ hữu và giảng viên thỉnh giảng mảng thiên văn học, vật lý thiên văn và vật lý không gian trên danh bạ chính thức (đã loại Christopher Monahan thuộc hướng vật lý hạt nhân/lattice QCD).
+
+#unit Astronomy and Astrophysics Faculty
+kind: Khoa & Nhóm nghiên cứu
+parent: Colorado College
+topics: Sao đôi và sao đôi tia X, sao lạc xanh, tiến hóa thiên hà, khí ion hóa và môi trường liên sao (SDSS-V), động lực học quỹ đạo và thời tiết không gian
+url: https://www.coloradocollege.edu/academics/dept/physics/
+src: https://www.coloradocollege.edu/academics/dept/physics/
+pp: TN | Natalie Gosnell
+pp: TrGS | Dhanesh Krishnarao
+pp: GV | Evelyn Schumer; Charles Wetterer; Catherine Witherspoon
+
+@inst University of Northern Colorado – Department of Physics and Astronomy
+city: greeley_co
+type: university
+url: https://www.unco.edu/nhs/physics-astronomy/faculty-staff.aspx
+research: Sao biến quang (RR Lyrae), quần thể sao, tiến hóa thiên hà, nhân thiên hà hoạt động (AGN/quasar) và giáo dục thiên văn học
+coverage: full
+structure: Nhóm Thiên văn học và Vật lý thiên văn trong Khoa Vật lý và Thiên văn học (hệ đại học).
+structureUrl: https://www.unco.edu/nhs/physics-astronomy/faculty-staff.aspx
+scope: Khoa chủ yếu đào tạo bậc đại học; bao phủ đầy đủ giảng viên cơ hữu đang công tác mảng thiên văn học và vật lý thiên văn trên danh bạ chính thức (đã loại Troy Singletary thuộc hướng vật chất mềm và động lực học chất lỏng).
+
+#unit Astronomy and Astrophysics Group
+kind: Khoa & Nhóm nghiên cứu
+parent: University of Northern Colorado
+topics: Sao biến quang RR Lyrae, cấu trúc Ngân Hà và thiên hà lùn, quasar/AGN, phản hồi lỗ đen siêu khối lượng (HST) và giáo dục thiên văn học
+url: https://www.unco.edu/nhs/physics-astronomy/faculty-staff.aspx
+src: https://www.unco.edu/nhs/physics-astronomy/faculty-staff.aspx
+pp: TN | Charles Kuehn
+pp: PGS | Mariana Lazarova
+
+@inst University of Colorado Denver – Department of Physics
+city: denver
+type: university
+url: https://clas.ucdenver.edu/physics/faculty-and-staff-directory
+research: Vật lý thiên văn năng lượng cao, nhân thiên hà hoạt động (blazar, tia tương đối tính) và đa bước sóng (NuSTAR, VERITAS)
+coverage: full
+structure: Nhóm giảng dạy và nghiên cứu thiên văn học/vật lý thiên văn thuộc Khoa Vật lý (chương trình phụ bậc đại học Astrophysics Minor).
+structureUrl: https://clas.ucdenver.edu/physics/faculty-and-staff-directory
+scope: Bao phủ toàn bộ giảng viên cơ hữu mảng thiên văn học và vật lý thiên văn trong danh bạ chính thức Khoa Vật lý (CU Denver chỉ đào tạo phụ ngành Astrophysics bậc đại học).
+
+#unit Astrophysics Group
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Tia tương đối tính ngoài thiên hà, blazar, lỗ đen siêu khối lượng, siêu tân tinh và quan sát đa bước sóng (NuSTAR, VERITAS, WEBT)
+url: https://clas.ucdenver.edu/physics/faculty-and-staff-directory
+src: https://clas.ucdenver.edu/physics/faculty-and-staff-directory
+pp: GS | Alberto Sadun
+
+@inst Embry-Riddle Aeronautical University (Prescott) – Department of Physics and Astronomy
+city: prescott_az
+type: university
+url: https://erau.edu/degrees/prescott/physics-astronomy
+research: Sóng hấp dẫn và quang học LIGO/LVK, kiểm định thuyết tương đối rộng, vật lý thiên văn tia X, sao khối lượng lớn và vật lý neutrino/không gian
+coverage: full
+structure: Khoa Vật lý và Thiên văn học cơ sở Prescott, đào tạo cử nhân Thiên văn học (BSA) và Vật lý Không gian (BSSP) cùng phòng thí nghiệm quang học LIGO.
+structureUrl: https://prescott.erau.edu/faculty-directory
+scope: Cơ sở chỉ đào tạo bậc đại học; bao phủ đầy đủ giảng viên cơ hữu mảng thiên văn học, vật lý thiên văn, sóng hấp dẫn, thuyết tương đối và vật lý không gian từ danh bạ chính thức (đã loại Sunil Thapa thuộc hướng quang từ/bán dẫn).
+
+#unit Department of Physics and Astronomy
+kind: Khoa
+parent: Embry-Riddle Aeronautical University (Prescott)
+topics: Sóng hấp dẫn (LIGO-Virgo-KAGRA), lớp phủ quang học giao thoa kế, đối xứng Lorentz và thuyết tương đối rộng, thiên văn tia X (Chandra, NuSTAR, XRISM), sao đôi khối lượng lớn, môi trường liên sao và vật lý neutrino
+url: https://prescott.erau.edu/faculty-directory
+src: https://prescott.erau.edu/faculty-directory ; https://erau.edu/degrees/prescott/physics-astronomy
+pp: TN | Brennan John Hughey
+pp: GS | Quentin G. Bailey; Andri M. Gretarsson; Darrel Smith; Michele Zanolin
+pp: PGS | Preston Jones; Brian Lee Rachford; Noel Richardson
+pp: TrGS | Elizabeth Gretarsson; Pragati Pradhan
+
+@inst Weber State University – Department of Physics and Astronomy
+city: ogden_ut
+type: university
+url: https://www.weber.edu/physics/faculty.html
+research: Hình thành sao và hành tinh, đĩa tiền hành tinh, động lực học thiên hà (SDSS-V, Galaxy Zoo), vũ trụ học, hố đen và trọng lực lượng tử
+coverage: full
+structure: Khoa Vật lý và Thiên văn học (hệ đại học, hướng chuyên sâu Astrophysics) gắn với Nhà chiếu hình Ott Planetarium.
+structureUrl: https://www.weber.edu/physics/faculty.html
+scope: Trường chỉ đào tạo bậc đại học mảng vật lý thiên văn; bao phủ đầy đủ giảng viên cơ hữu và giáo sư danh dự mảng thiên văn học, vật lý thiên văn, vũ trụ học và trọng lực lượng tử trên danh bạ chính thức.
+
+#unit Astronomy, Astrophysics, and Cosmology Faculty
+kind: Khoa & Nhóm nghiên cứu
+parent: Weber State University
+topics: Hình thành sao và hành tinh, đĩa tiền hành tinh, động lực học Ngân Hà và thiên hà (SDSS-V, Galaxy Zoo), vũ trụ học hạt, hố đen và trọng lực lượng tử
+url: https://www.weber.edu/physics/faculty.html
+src: https://www.weber.edu/physics/faculty.html
+pp: PGS | Jonathan Cornell
+pp: TrGS | Annie Dickson-Vandervelde; Sebastian Fischetti; Rachel McClure
+pp: EM | Brad Carroll; Dale Ostlie
+
+@inst Utah Valley University – Department of Physics
+city: orem_ut
+type: university
+url: https://www.uvu.edu/physics/directory.html
+research: Thang khoảng cách ngoài thiên hà, biến thiên độ sáng bề mặt (SBF), hằng số Hubble (HST, JWST), quần thể sao và giáo dục thiên văn học
+coverage: full
+structure: Nhóm thiên văn học và giáo dục thiên văn trong Khoa Vật lý (hệ đại học).
+structureUrl: https://www.uvu.edu/physics/directory.html
+scope: Khoa đào tạo bậc đại học; bao phủ đầy đủ giảng viên nghiên cứu và giảng dạy chuyên mảng thiên văn học/vũ trụ học trên danh bạ chính thức (đã loại Brian Patchett — âm học, Kim Nielsen và Dustin Roten — vật lý khí quyển/khí hậu Trái Đất).
+
+#unit Astronomy and Cosmology Group
+kind: Nhóm nghiên cứu
+parent: Department of Physics
+topics: Thang khoảng cách ngoài thiên hà, dao động độ sáng bề mặt (SBF), hằng số Hubble (HST, JWST, DECam), quần thể sao và giáo dục thiên văn học
+url: https://www.uvu.edu/physics/directory.html
+src: https://www.uvu.edu/physics/directory.html
+pp: GS | Joe Jensen
+pp: GV | Maureen Hintz
+
+@inst Southern Utah University – Department of Chemistry and Physics
+city: cedar_city_ut
+type: university
+url: https://www.suu.edu/chem-physics/faculty.html
+research: Thiên văn quan sát bậc đại học, vận hành Đài thiên văn Ashcroft và hợp tác Đài thiên văn Great Basin
+coverage: full
+structure: Mảng thiên văn học trong Khoa Hóa học và Vật lý (hệ đại học), quản lý Đài thiên văn Ashcroft.
+structureUrl: https://www.suu.edu/chem-physics/faculty.html
+scope: Trường đào tạo bậc đại học; ghi nhận toàn bộ giảng viên phụ trách thiên văn học và đài thiên văn trên danh bạ chính thức.
+
+#unit Astronomy and Ashcroft Observatory
+kind: Nhóm nghiên cứu & Đài thiên văn
+parent: Department of Chemistry and Physics
+topics: Thiên văn quan sát, trắc quang, nghiên cứu thiên văn bậc đại học và vận hành Đài thiên văn Ashcroft/Great Basin
+url: https://www.suu.edu/chem-physics/faculty.html
+src: https://www.suu.edu/chem-physics/faculty.html
+pp: PGS | Cameron Pace
+
+@inst University of Montana – Department of Physics and Astronomy
+city: missoula_mt
+type: university
+url: https://www.umt.edu/physics-astronomy/people.php
+research: Ngoại hành tinh (mảng MINERVA), quần thể sao và cụm sao, vật lý không gian (IBEX, Cassini, Genesis) và Đài thiên văn Blue Mountain
+coverage: full
+structure: Nhóm Thiên văn học và Vật lý Không gian trong Khoa Vật lý và Thiên văn học, vận hành Đài thiên văn Blue Mountain.
+structureUrl: https://www.umt.edu/physics-astronomy/people.php
+scope: Khoa nhỏ tập trung bậc đại học và giảng dạy; bao phủ đầy đủ giảng viên cơ hữu, giáo sư nghiên cứu, giảng viên giảng dạy và phụ trách cung thiên văn mảng thiên văn học và vật lý không gian (đã loại Dave Friend mất năm 2008 và Andrew Ware thuộc hướng plasma nhiệt hạch).
+
+#unit Astronomy and Space Physics Group
+kind: Khoa & Nhóm nghiên cứu
+parent: University of Montana
+topics: Ngoại hành tinh (MINERVA), cụm sao và quần thể sao, vật lý không gian (IBEX, Genesis, Cassini), giáo dục thiên văn và Đài thiên văn Blue Mountain
+url: https://www.umt.edu/physics-astronomy/people.php
+src: https://www.umt.edu/physics-astronomy/people.php
+pp: GS | Nate McCrady
+pp: NCV | Paul Janzen
+pp: GV | Brianna Beller; Diane Friend

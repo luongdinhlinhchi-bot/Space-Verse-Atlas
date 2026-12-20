@@ -593,7 +593,7 @@
      "coverage": "partial",
      "structure": "Các nhóm nghiên cứu về Vũ trụ học (dẫn đầu tham gia DESI tại Mexico) và nhóm Vật lý thiên văn năng lượng cao (Laboratorio Nacional HAWC) thuộc Viện Vật lý, UNAM (Ciudad Universitaria).",
      "structureUrl": "https://www.fisica.unam.mx/",
-     "scopeNote": "Đã ghi nhận 9 nhà nghiên cứu chính thuộc nhóm Vũ trụ học/DESI và nhóm HAWC cùng 5 NCS/học viên sau đại học trong nhóm vũ trụ học của Mariana Vargas Magaña tại IFUNAM (12/2026); chưa gồm các bộ môn vật lý vật chất ngưng tụ hay posdoc.",
+     "scopeNote": "Đã ghi nhận 10 nhà nghiên cứu chính thuộc nhóm Vũ trụ học/DESI và nhóm HAWC cùng 5 NCS/học viên sau đại học trong nhóm vũ trụ học của Mariana Vargas Magaña tại IFUNAM (12/2026); chưa gồm các bộ môn vật lý vật chất ngưng tụ hay posdoc.",
      "units": [
       {
        "name": "Grupo de Cosmología y DESI",
@@ -610,6 +610,11 @@
          },
          {
           "name": "Jaime Besprosvany Fridzon",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.fisica.unam.mx/"
+         },
+         {
+          "name": "Marco Antonio Merchand Medina",
           "role": "Nghiên cứu viên",
           "url": "https://www.fisica.unam.mx/"
          },
@@ -901,21 +906,21 @@
      "networks": []
     },
     {
-     "name": "Instituto Politécnico Nacional (IPN) – ESFM & CIC",
+     "name": "Instituto Politécnico Nacional (IPN) – ESFM, CIC, UPIITA & CICATA",
      "type": "university",
-     "research": "Động lực học thiên hà, vật chất tối, thiên văn học vô tuyến, vũ trụ học và phát triển hệ thống giám sát/phân tích dữ liệu cho đài quan sát tia gamma HAWC.",
+     "research": "Động lực học thiên hà, vật lý thiên văn sao, vật chất tối, thiên văn học vô tuyến, vũ trụ học, hấp dẫn, tia vũ trụ và phát triển hệ thống giám sát/phân tích dữ liệu cho đài quan sát tia gamma HAWC.",
      "url": "https://esfm.ipn.mx/",
      "coverage": "partial",
-     "structure": "Hướng Astrofísica & Gravitación trong chương trình sau đại học SEPI-ESFM và nhóm nghiên cứu phối hợp dự án HAWC tại Centro de Investigación en Computación (CIC-IPN).",
+     "structure": "Hai hướng nghiên cứu Astrofísica và Gravitación y Física Matemática trong chương trình sau đại học SEPI-ESFM, cùng các nhóm phối hợp HAWC / tia vũ trụ tại CIC-IPN, UPIITA-IPN và vũ trụ học tại CICATA-IPN Unidad Legaria.",
      "structureUrl": "https://sepi.esfm.ipn.mx/",
-     "scopeNote": "Đã ghi nhận 3 giảng viên/nhà nghiên cứu tiêu biểu mảng vật lý thiên văn ngoài thiên hà, vũ trụ học và HAWC tại IPN (12/2026); chưa có danh bạ đầy đủ nhóm gravitación của ESFM.",
+     "scopeNote": "Đã mở rộng ghi nhận 19 nhân sự (15 giáo sư/nhà nghiên cứu tại ESFM, CIC, UPIITA và CICATA Legaria cùng 4 học viên thạc sĩ MCFM tại SEPI-ESFM) (12/2026); chưa gồm danh sách đầy đủ học viên tiến sĩ và posdoc.",
      "units": [
       {
-       "name": "Escuela Superior de Física y Matemáticas (ESFM)",
+       "name": "ESFM – Línea de Astrofísica",
        "kind": "Nhóm nghiên cứu",
        "parent": "IPN",
-       "topics": "Thiên hà, khí ion hóa, vật chất tối, vô tuyến thiên văn và vũ trụ học.",
-       "url": "https://esfm.ipn.mx/",
+       "topics": "Thiên hà, khí ion hóa, vật chất tối, sao biến quang, vô tuyến thiên văn và vật lý thiên văn sao.",
+       "url": "https://sepi.esfm.ipn.mx/",
        "researchers": {
         "people": [
          {
@@ -924,7 +929,27 @@
           "url": "https://esfm.ipn.mx/"
          },
          {
+          "name": "Ana María Hidalgo Gámez",
+          "role": "Giáo sư",
+          "url": "https://esfm.ipn.mx/"
+         },
+         {
           "name": "Gerardo Ortega Cervantes",
+          "role": "Giáo sư",
+          "url": "https://esfm.ipn.mx/"
+         },
+         {
+          "name": "Ignacio Vega Acevedo",
+          "role": "Giáo sư",
+          "url": "https://esfm.ipn.mx/"
+         },
+         {
+          "name": "Janos Zsargó",
+          "role": "Giáo sư",
+          "url": "https://esfm.ipn.mx/"
+         },
+         {
+          "name": "Markus Hareter",
           "role": "Giáo sư",
           "url": "https://esfm.ipn.mx/"
          }
@@ -932,6 +957,53 @@
         "external": [],
         "sources": [
          "https://esfm.ipn.mx/",
+         "https://sepi.esfm.ipn.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "ESFM – Línea de Gravitación y Física Matemática / Cosmología",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IPN",
+       "topics": "Vũ trụ học màng, năng lượng tối, hấp dẫn, lỗ đen, lý thuyết trường lượng tử và vật lý toán.",
+       "url": "https://sepi.esfm.ipn.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rubén Cordero Elizalde",
+          "role": "Trưởng hướng Cosmología y Gravitación (SEPI-ESFM); GS",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Alfredo López Ortega",
+          "role": "Giáo sư",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Erik Díaz Bautista",
+          "role": "Giáo sư",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Francisco Javier Turrubiates Saldívar",
+          "role": "Giáo sư",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Gonzalo Ares de Parga Álvarez",
+          "role": "Giáo sư",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Pablo Paniagua López",
+          "role": "Giáo sư",
+          "url": "https://sepi.esfm.ipn.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
          "https://sepi.esfm.ipn.mx/"
         ],
         "note": "",
@@ -959,6 +1031,71 @@
         "note": "",
         "checked": "2026-12-19"
        }
+      },
+      {
+       "name": "UPIITA-IPN & CICATA Legaria",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IPN",
+       "topics": "Tia vũ trụ, vật lý hạt (HAWC tại UPIITA) và vũ trụ học lý thuyết, hấp dẫn (CICATA Unidad Legaria).",
+       "url": "https://www.ipn.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rodrigo Pelayo Ramos",
+          "role": "UPIITA-IPN (tia vũ trụ, vật lý hạt, hợp tác HAWC); GS",
+          "url": "https://www.ipn.mx/"
+         },
+         {
+          "name": "Ricardo García Salcedo",
+          "role": "CICATA-IPN Unidad Legaria (vũ trụ học lý thuyết, hấp dẫn); GS",
+          "url": "https://www.ipn.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ipn.mx/",
+         "https://hawc-observatory.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Nghiên cứu sinh (SEPI-ESFM, MCFM)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IPN",
+       "topics": "Vật lý thiên văn và hấp dẫn – vật lý toán (Maestría en Ciencias Fisicomatemáticas).",
+       "url": "https://sepi.esfm.ipn.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alfredo José Stewart Almada",
+          "role": "Học viên thạc sĩ",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Luis Antonio Soto Ruiz",
+          "role": "Học viên thạc sĩ",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "Luis Enrique Tello Hernández",
+          "role": "Học viên thạc sĩ",
+          "url": "https://sepi.esfm.ipn.mx/"
+         },
+         {
+          "name": "María Fernanda Martínez Vázquez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://sepi.esfm.ipn.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://sepi.esfm.ipn.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
       }
      ],
      "networks": []
@@ -966,7 +1103,7 @@
    ],
    "offset": [
     2,
-    -1
+    -2
    ]
   },
   {
@@ -982,10 +1119,10 @@
      "type": "university",
      "research": "Vũ trụ học lý thuyết, hấp dẫn, sóng hấp dẫn, vũ trụ sơ khai, lý thuyết trường và vật lý hạt năng lượng cao (CA-56 Física Teórica).",
      "url": "https://www.ucol.mx/",
-     "coverage": "partial",
-     "structure": "Trung tâm Nghiên cứu Khoa học Cơ bản (CUICBAS) và Khoa Khoa học, Đại học Colima.",
+     "coverage": "full",
+     "structure": "Trung tâm Nghiên cứu Khoa học Cơ bản (CUICBAS) và Khoa Khoa học, Đại học Colima; Cuerpo Académico Consolidado UCOL-CA-56 (Física Teórica).",
      "structureUrl": "https://www.ucol.mx/",
-     "scopeNote": "Đã ghi nhận 7 giáo sư/nhà nghiên cứu thuộc nhóm CA-56 Física Teórica tại CUICBAS/Facultad de Ciencias (gồm cả chuyên gia vũ trụ học và các cộng tác viên lý thuyết trường/hạt năng lượng cao) (12/2026).",
+     "scopeNote": "Đủ 7 giáo sư/nhà nghiên cứu của nhóm chính thức UCOL-CA-56 Física Teórica tại Facultad de Ciencias / CUICBAS (gồm trưởng nhóm Paolo Amore Sarotti, chuyên gia vũ trụ học César Augusto Terrero Escalante và các thành viên lý thuyết trường/hạt năng lượng cao) (12/2026); chưa gồm sinh viên sau đại học.",
      "units": [
       {
        "name": "CA-56 Física Teórica (Cosmología, Gravitación y Partículas)",
@@ -995,6 +1132,11 @@
        "url": "https://www.ucol.mx/",
        "researchers": {
         "people": [
+         {
+          "name": "Paolo Amore Sarotti",
+          "role": "Trưởng nhóm (UCOL-CA-56); GS",
+          "url": "https://www.ucol.mx/"
+         },
          {
           "name": "César Augusto Terrero Escalante",
           "role": "Chuyên gia vũ trụ học và hấp dẫn; GS",
@@ -1019,11 +1161,6 @@
          },
          {
           "name": "María Elena Tejeda Yeomans",
-          "role": "Giáo sư",
-          "url": "https://www.ucol.mx/"
-         },
-         {
-          "name": "Paolo Amore Sarotti",
           "role": "Giáo sư",
           "url": "https://www.ucol.mx/"
          },
@@ -1147,8 +1284,8 @@
     }
    ],
    "offset": [
-    1,
-    1
+    3,
+    4
    ]
   },
   {
@@ -1165,7 +1302,7 @@
      "research": "Hấp dẫn, vật lý toán, năng lượng cao, thiên văn ngoài thiên hà, vũ trụ học, hình thành sao, môi trường liên sao và quang phổ học.",
      "url": "https://www.uas.edu.mx/",
      "coverage": "partial",
-     "structure": "Nhóm nghiên cứu UAS-CA-176 (Gravitación, Física-Matemática y Altas Energías) thuộc FCFM và bộ môn Thiên văn/Vật lý thiên văn thuộc FACITE (nay tích hợp sang FACINE), UAS.",
+     "structure": "Nhóm nghiên cứu UAS-CA-176 (Gravitación, Física-Matemática y Altas Energías) thuộc FCFM và bộ môn Thiên văn/Vật lý thiên văn thuộc FACITE (nay đã hợp nhất vào Facultad de Ciencias Naturales y Exactas – FACINE), UAS.",
      "structureUrl": "https://www.uas.edu.mx/",
      "scopeNote": "Đã ghi nhận 10 giáo sư/nhà nghiên cứu (5 tại FCFM và 5 tại FACITE/FACINE) (12/2026); chưa gồm sinh viên cao học.",
      "units": [
@@ -2030,7 +2167,7 @@
     {
      "name": "Universidad de Guanajuato – División de Ciencias e Ingenierías, Campus León (Cosmología y Gravitación)",
      "type": "university",
-     "research": "Vũ trụ học lý thuyết và quan sát, vật chất tối, năng lượng tối, hấp dẫn biến đổi, hấp dẫn lượng tử, lý thuyết dây, vật lý hạt năng lượng cao; đồng sáng lập LSST-MX và tham gia DESI.",
+     "research": "Vũ trụ học lý thuyết và quan sát, vật chất tối, năng lượng tối, hấp dẫn biến đổi, hấp dẫn lượng tử, lý thuyết dây, vật lý hạt năng lượng cao; dẫn đầu phân tích rừng Lyman-alpha trong DESI tại Mexico và đồng sáng lập LSST-MX.",
      "url": "https://www.ugto.mx/campusleon/dci",
      "coverage": "partial",
      "structure": "Khoa Vật lý (División de Ciencias e Ingenierías, cơ sở León), Đại học Guanajuato.",
@@ -2176,6 +2313,67 @@
    ]
   },
   {
+   "id": "merida",
+   "city": "Mérida",
+   "coordinates": [
+    -89.62,
+    20.97
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de Yucatán (UADY) – Facultad de Matemáticas (Relatividad Matemática y Astronomía)",
+     "type": "university",
+     "research": "Hình học Lorentz, tương đối tính toán học, cấu trúc không–thời gian, hình học vi phân ứng dụng và phổ biến/quan sát thiên văn học tại Yucatán.",
+     "url": "https://www.matematicas.uady.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm nghiên cứu về Hình học vi phân / Hình học Lorentz và mảng hoạt động thiên văn học thuộc Facultad de Matemáticas, UADY (Mérida).",
+     "structureUrl": "https://www.matematicas.uady.mx/",
+     "scopeNote": "Đã ghi nhận 4 giáo sư/nhà nghiên cứu (1 chuyên gia hình học Lorentz / tương đối tính toán học, 1 giáo sư phụ trách hoạt động thiên văn học, và 2 giáo sư cộng tác mảng hình học vi phân liên quan) (12/2026); UADY không có viện vật lý thiên văn chuyên biệt.",
+     "units": [
+      {
+       "name": "Relatividad Matemática, Geometría Lorentziana y Astronomía",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Facultad de Matemáticas – UADY",
+       "topics": "Hình học Lorentz, tương đối tính toán học, không–thời gian và quan sát/phổ biến thiên văn học.",
+       "url": "https://www.matematicas.uady.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Didier Adán Solís Gamboa",
+          "role": "Chuyên gia hình học Lorentz và tương đối tính toán học; GS",
+          "url": "https://www.matematicas.uady.mx/"
+         },
+         {
+          "name": "Jorge Carlos Lugo Jiménez",
+          "role": "Điều phối hoạt động quan sát và phổ biến thiên văn; GS",
+          "url": "https://www.matematicas.uady.mx/"
+         }
+        ],
+        "external": [
+         {
+          "name": "José Matías Navarro Soza",
+          "role": "Giáo sư",
+          "url": "https://www.matematicas.uady.mx/"
+         },
+         {
+          "name": "Waldemar del Jesús Barrera Vargas",
+          "role": "Giáo sư",
+          "url": "https://www.matematicas.uady.mx/"
+         }
+        ],
+        "sources": [
+         "https://www.matematicas.uady.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "monterrey",
    "city": "Monterrey",
    "coordinates": [
@@ -2246,6 +2444,56 @@
         ],
         "sources": [
          "https://www.fcfm.uanl.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Tecnológico de Monterrey (ITESM) – Escuela de Ingeniería y Ciencias",
+     "type": "university",
+     "research": "Thiên văn vô tuyến và hình thành sao khối lượng lớn (maser nước), vũ trụ học và năng lượng tối, nhân thiên hà hoạt động (AGN), phân cực học thiên văn và môi trường liên sao.",
+     "url": "https://tec.mx/",
+     "coverage": "partial",
+     "structure": "Các giáo sư/nhà nghiên cứu có chuyên môn vật lý thiên văn và vũ trụ học làm việc tại Escuela de Ingeniería y Ciencias trên 4 cơ sở: Monterrey, Estado de México, Guadalajara và Ciudad de México.",
+     "structureUrl": "https://tec.mx/",
+     "scopeNote": "Đã ghi nhận 4 giáo sư vật lý thiên văn / vũ trụ học đã xác minh của Tec de Monterrey (12/2026); không phải viện thiên văn chuyên biệt.",
+     "units": [
+      {
+       "name": "Astrofísica y Cosmología (Đa cơ sở: Monterrey, Estado de México, Guadalajara, CDMX)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Escuela de Ingeniería y Ciencias – Tecnológico de Monterrey",
+       "topics": "Thiên văn vô tuyến, hình thành sao, vũ trụ học, năng lượng tối, AGN và phân cực học thiên văn.",
+       "url": "https://tec.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Carolina Berenice Rodríguez Garza",
+          "role": "Campus Monterrey (thiên văn vô tuyến, hình thành sao); GS",
+          "url": "https://tec.mx/"
+         },
+         {
+          "name": "Ariadna Montiel Arenas",
+          "role": "Campus Estado de México (vũ trụ học, năng lượng tối, hấp dẫn màng); GS",
+          "url": "https://tec.mx/"
+         },
+         {
+          "name": "Edgar André Ramírez Alonso",
+          "role": "Campus Guadalajara (AGN, phân cực học thiên văn, môi trường liên sao); GS",
+          "url": "https://tec.mx/"
+         },
+         {
+          "name": "Víctor Francisco Robledo Rella",
+          "role": "Campus Ciudad de México (vật lý thiên văn, giáo dục vật lý); GS",
+          "url": "https://tec.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://tec.mx/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -2814,18 +3062,23 @@
      "research": "Tương đối tính số, vật lý lỗ đen, vật chất tối, hấp dẫn lượng tử, vũ trụ học, lý thuyết trường và tia vũ trụ (liên kết Auger/HAWC).",
      "url": "https://www.ifm.umich.mx/",
      "coverage": "partial",
-     "structure": "Các hướng nghiên cứu Física Estadística, Gravitación y Sistemas Complejos và Física Computacional thuộc Viện Vật lý và Toán học (IFM-UMSNH) tại Morelia.",
+     "structure": "Các hướng nghiên cứu Física Estadística, Gravitación y Sistemas Complejos (UMSNH-CA-223), Física Computacional (CA-22) và Aspectos Matemáticos de la Gravitación (CA-139) thuộc Viện Vật lý và Toán học (IFM-UMSNH) tại Morelia.",
      "structureUrl": "https://www.ifm.umich.mx/",
-     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu chủ chốt mảng hấp dẫn, tương đối tính số và vật lý tính toán/vũ trụ học tại IFM-UMSNH (12/2026); chưa gồm posdoc và NCS.",
+     "scopeNote": "Đã mở rộng ghi nhận 12 nhân sự (9 giáo sư/nhà nghiên cứu chủ chốt mảng hấp dẫn, tương đối tính số và vật lý tính toán/vũ trụ học, 2 nhà nghiên cứu liên kết toán–hấp dẫn CA-139, và 1 nghiên cứu viên posdoc/tiến sĩ mới tốt nghiệp 03/2025 mảng vật chất tối mờ) tại IFM-UMSNH (12/2026); chưa gồm danh sách đầy đủ posdoc và NCS.",
      "units": [
       {
        "name": "Gravitación, Relatividad Numérica y Astrofísica",
        "kind": "Nhóm nghiên cứu",
        "parent": "IFM-UMSNH",
-       "topics": "Tương đối tính số, lỗ đen, vật chất tối, vũ trụ học và lý thuyết trường.",
+       "topics": "Tương đối tính số, lỗ đen, vật chất tối, vũ trụ học và lý thuyết trường (UMSNH-CA-223 & CA-22).",
        "url": "https://www.ifm.umich.mx/",
        "researchers": {
         "people": [
+         {
+          "name": "Francisco Antonio Astorga Sáenz",
+          "role": "Trưởng nhóm UMSNH-CA-223 (Física Estadística, Gravitación y Sistemas Complejos); NCV",
+          "url": "https://www.ifm.umich.mx/"
+         },
          {
           "name": "Alfredo Raya Montaño",
           "role": "Nghiên cứu viên",
@@ -2864,6 +3117,55 @@
          {
           "name": "Umberto Cotti Gollini",
           "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ifm.umich.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "CA-139 Aspectos Matemáticos de la Gravitación (mảng liên quan)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFM-UMSNH",
+       "topics": "Phương diện toán học của hấp dẫn và tiệm cận trong vật lý toán.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [],
+        "external": [
+         {
+          "name": "Abdón Eddy Choque Rivero",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         },
+         {
+          "name": "Anatoli Merzon",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ifm.umich.mx/"
+         }
+        ],
+        "sources": [
+         "https://www.ifm.umich.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Nghiên cứu sau tiến sĩ",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFM-UMSNH",
+       "topics": "Vật chất tối mờ (FDM/BECDM), hệ Schrödinger–Poisson và tương đối tính số.",
+       "url": "https://www.ifm.umich.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Iván Margarito Álvarez Ríos",
+          "role": "Tiến sĩ IFM-UMSNH (03/2025), cộng tác viên nhóm Francisco Guzmán; PD",
           "url": "https://www.ifm.umich.mx/"
          }
         ],
@@ -2925,8 +3227,8 @@
     }
    ],
    "offset": [
-    -3,
-    0
+    0,
+    2
    ]
   },
   {
@@ -3051,7 +3353,7 @@
      "research": "Vật lý thiên văn hạt, tia gamma năng lượng cực cao (HAWC), tia vũ trụ (Pierre Auger), lý thuyết trường, hấp dẫn và vũ trụ học lý thuyết.",
      "url": "https://www.fcfm.buap.mx/",
      "coverage": "partial",
-     "structure": "Nhóm Vật lý thiên văn hạt thuộc Khoa Toán–Lý (FCFM) và nhóm nghiên cứu trọng điểm Teoría de Campos, Gravitación y Cosmología (BUAP-CA-345) thuộc Viện Vật lý IFUAP.",
+     "structure": "Nhóm Vật lý thiên văn hạt (kết nối Cuerpo Académico BUAP-CA-289 Nueva Física en Aceleradores y el Cosmos) thuộc Khoa Toán–Lý (FCFM) và nhóm nghiên cứu trọng điểm Teoría de Campos, Gravitación y Cosmología (BUAP-CA-345) thuộc Viện Vật lý IFUAP.",
      "structureUrl": "https://www.ifuap.buap.mx/",
      "scopeNote": "Đã tổng hợp 13 nhân sự (7 giáo sư FCFM mảng HAWC/Pierre Auger, 4 nhà nghiên cứu IFUAP mảng hấp dẫn, lý thuyết trường và vũ trụ học, cùng 2 nghiên cứu viên posdoc tham gia LSST-MX) (12/2026); chưa gồm sinh viên sau đại học.",
      "units": [
@@ -3177,7 +3479,7 @@
    ],
    "offset": [
     5,
-    -1
+    0
    ]
   },
   {
@@ -3189,15 +3491,42 @@
    ],
    "institutions": [
     {
-     "name": "Universidad Autónoma de San Luis Potosí (UASLP) – Khoa học dữ liệu Thiên văn (LSST/Roman)",
+     "name": "Universidad Autónoma de San Luis Potosí (UASLP) – Gravitación, Física Matemática & Astroinformática",
      "type": "university",
-     "research": "Phân tích dữ liệu thiên văn quy mô lớn, chuỗi thời gian đường cong ánh sáng, thấu kính hấp dẫn và vật chất tối (hợp tác Vera C. Rubin Observatory và Nancy Grace Roman Space Telescope).",
+     "research": "Hấp dẫn lý thuyết, tương đối tính rộng, vũ trụ học kiểu Regge–Teitelboim, hấp dẫn lượng tử vòng (LQG), lượng tử hóa biến dạng; cùng phân tích dữ liệu thiên văn quy mô lớn, thấu kính hấp dẫn và vật chất tối (hợp tác Vera C. Rubin Observatory và Nancy Grace Roman Space Telescope).",
      "url": "https://www.uaslp.mx/",
      "coverage": "partial",
-     "structure": "Nhóm liên ngành tại Khoa Kỹ thuật / CIEP phối hợp với IA-UNAM trong mạng lưới LSST-MX.",
+     "structure": "Cuerpo Académico de Matemática Aplicada y Física Teórica thuộc Facultad de Ciencias và nhóm liên ngành Astroinformática tại Khoa Kỹ thuật / CIEP phối hợp với IA-UNAM trong mạng lưới LSST-MX.",
      "structureUrl": "https://www.uaslp.mx/",
-     "scopeNote": "Đã ghi nhận 1 giáo sư chủ nhiệm hợp tác Vera C. Rubin và Roman Space Telescope tại UASLP (12/2026); không bao gồm các bộ môn kỹ thuật khác.",
+     "scopeNote": "Đã mở rộng ghi nhận 3 giáo sư/nhà nghiên cứu (2 giáo sư mảng hấp dẫn, hấp dẫn lượng tử và vật lý toán tại Facultad de Ciencias, cùng 1 giáo sư chủ nhiệm hợp tác Vera C. Rubin / Roman tại UASLP) (12/2026); chưa gồm toàn bộ thành viên và học viên của Cuerpo Académico.",
      "units": [
+      {
+       "name": "Facultad de Ciencias – CA Matemática Aplicada y Física Teórica",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Facultad de Ciencias – UASLP",
+       "topics": "Tương đối tính rộng, hấp dẫn, vũ trụ học Regge–Teitelboim, hấp dẫn lượng tử vòng (LQG) và lượng tử hóa biến dạng.",
+       "url": "https://www.uaslp.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alberto Molgado Ramos",
+          "role": "Trưởng nhóm (CA Matemática Aplicada y Física Teórica); GS",
+          "url": "https://www.uaslp.mx/"
+         },
+         {
+          "name": "Óscar Jasel Berra Montiel",
+          "role": "Lượng tử hấp dẫn vòng (LQG), lượng tử hóa biến dạng; GS",
+          "url": "https://www.uaslp.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uaslp.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
       {
        "name": "Astroinformática (Rubin / Roman)",
        "kind": "Nhóm nghiên cứu",
@@ -3224,6 +3553,100 @@
      ],
      "networks": []
     }
+   ]
+  },
+  {
+   "id": "tijuana",
+   "city": "Tijuana",
+   "coordinates": [
+    -117.04,
+    32.51
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma de Baja California (UABC) – FCQI Campus Tijuana",
+     "type": "university",
+     "research": "Quang học thiên văn, thu nhận và xử lý ảnh thiên văn bằng kính thiên văn Cassegrain phục vụ nghiên cứu tiểu hành tinh Hệ Mặt Trời (phối hợp IA-UNAM Ensenada và sứ mệnh NASA Lucy).",
+     "url": "https://www.uabc.mx/",
+     "coverage": "partial",
+     "structure": "Nhóm quang học–thiên văn tại Facultad de Ciencias Químicas e Ingeniería (FCQI), UABC cơ sở Tijuana; đào tạo cử nhân Vật lý tại Facultad de Ciencias (Ensenada) phối hợp chặt chẽ với IA-UNAM và CICESE.",
+     "structureUrl": "https://www.uabc.mx/",
+     "scopeNote": "Đã ghi nhận 1 giáo sư/nhà nghiên cứu (SNII) chủ trì dự án ảnh thiên văn tiểu hành tinh hợp tác với IA-UNAM và NASA Lucy (12/2026); UABC không có viện thiên văn/vũ trụ học riêng.",
+     "units": [
+      {
+       "name": "FCQI Tijuana – Proyecto de Imágenes Astronómicas",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UABC (Tijuana)",
+       "topics": "Quang học thiên văn, kính Cassegrain, tiểu hành tinh Trojan (NASA Lucy).",
+       "url": "https://www.uabc.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adriana Nava Vega",
+          "role": "Điều phối dự án ảnh thiên văn FCQI-UABC; GS",
+          "url": "https://www.uabc.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uabc.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "toluca",
+   "city": "Toluca",
+   "coordinates": [
+    -99.66,
+    19.29
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Autónoma del Estado de México (UAEMéx) – Facultad de Ciencias (UAEM-CA-14)",
+     "type": "university",
+     "research": "Vật lý toán, hấp dẫn, hệ phi tuyến, soliton và cơ sở lý thuyết vũ trụ học (Cuerpo Académico UAEM-CA-14 Física Matemática y Gravitación).",
+     "url": "https://ciencias.uaemex.mx/",
+     "coverage": "partial",
+     "structure": "Cuerpo Académico UAEM-CA-14 (Física Matemática y Gravitación) thuộc Facultad de Ciencias, UAEMéx (Toluca).",
+     "structureUrl": "https://ciencias.uaemex.mx/",
+     "scopeNote": "Đã ghi nhận 1 giáo sư/nhà nghiên cứu tiêu biểu thuộc UAEM-CA-14 tại Facultad de Ciencias, UAEMéx (12/2026); chưa có danh bạ đầy đủ toàn bộ thành viên UAEM-CA-14 (lưu ý Ricardo García Salcedo đã chuyển sang CICATA-IPN Unidad Legaria từ 2006).",
+     "units": [
+      {
+       "name": "UAEM-CA-14: Física Matemática y Gravitación",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Facultad de Ciencias – UAEMéx",
+       "topics": "Vật lý toán, hấp dẫn, phương trình tiến hóa phi tuyến và soliton.",
+       "url": "https://ciencias.uaemex.mx/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Máximo Augusto Agüero Granados",
+          "role": "Giáo sư",
+          "url": "https://ciencias.uaemex.mx/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ciencias.uaemex.mx/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -5,
+    -4
    ]
   },
   {
@@ -3780,7 +4203,7 @@
         "people": [
          {
           "name": "Sergio Noriega Nieblas",
-          "role": "Phụ trách cơ sở Cananea; kỹ sư trưởng",
+          "role": "Phụ trách cơ sở Cananea, kỹ sư trưởng; TN",
           "url": "https://astro.inaoep.mx/"
          },
          {
@@ -3864,7 +4287,7 @@
    ],
    "offset": [
     -5,
-    1
+    0
    ]
   },
   {
@@ -3883,7 +4306,7 @@
      "coverage": "partial",
      "structure": "Các nhóm nghiên cứu về Vật lý lý thuyết/Hấp dẫn và Vật lý thiên văn/Năng lượng cao tại FCFM-UNACH phối hợp chặt chẽ với Centro Mesoamericano de Física Teórica (MCTP, trụ sở liên kết ICTP).",
      "structureUrl": "https://mctp.mx/",
-     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu (7 thuộc FCFM-UNACH và 1 liên kết MCTP) (12/2026); chưa gồm học viên cao học và posdoc.",
+     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu (7 thuộc FCFM-UNACH và 1 liên kết MCTP; Karen Salomé Caballero Mora tham gia HAWC, Pierre Auger, IceCube, LAGO và Filiberto Hueyotl Zahuantitla là Cátedra SECIHTI/CONAHCYT tham gia HAWC) (12/2026); chưa gồm học viên cao học và posdoc.",
      "units": [
       {
        "name": "FCFM & MCTP – Gravitación, Cosmología y Astrofísica",
@@ -3950,6 +4373,56 @@
    ]
   },
   {
+   "id": "xalapa",
+   "city": "Xalapa",
+   "coordinates": [
+    -96.91,
+    19.54
+   ],
+   "institutions": [
+    {
+     "name": "Universidad Veracruzana (UV) – Facultad de Física (Gravitación y Cosmología)",
+     "type": "university",
+     "research": "Hấp dẫn lý thuyết, vũ trụ học, năng lượng tối, mô hình hấp dẫn màng (Regge–Teitelboim), lý thuyết Lovelock, lỗ đen và vật lý toán.",
+     "url": "https://www.uv.mx/fisica/",
+     "coverage": "partial",
+     "structure": "Nhóm nghiên cứu vật lý lý thuyết, hấp dẫn và vũ trụ học tại Facultad de Física, Universidad Veracruzana (khuôn viên Xalapa); phối hợp đào tạo qua Escuela Veracruzana de Astronomía y Astrofísica (EVAAS) với INAOE và UNAM.",
+     "structureUrl": "https://www.uv.mx/fisica/",
+     "scopeNote": "Đã ghi nhận 2 giáo sư/nhà nghiên cứu chủ chốt (đều là thành viên SNII) mảng hấp dẫn và vũ trụ học tại Facultad de Física, UV (12/2026); chưa có danh bạ đầy đủ sinh viên sau đại học và cộng tác viên lý thuyết.",
+     "units": [
+      {
+       "name": "Facultad de Física – Gravitación, Cosmología y Física Matemática",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UV (Xalapa)",
+       "topics": "Vũ trụ học, năng lượng tối, hấp dẫn màng (Regge–Teitelboim), lý thuyết Lovelock và lỗ đen.",
+       "url": "https://www.uv.mx/fisica/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Juan Efraín Rojas Marcial",
+          "role": "Giáo sư",
+          "url": "https://www.uv.mx/fisica/"
+         },
+         {
+          "name": "Miguel Ángel Cruz Becerra",
+          "role": "Giáo sư",
+          "url": "https://www.uv.mx/fisica/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uv.mx/fisica/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "zacatecas",
    "city": "Zacatecas",
    "coordinates": [
@@ -3965,18 +4438,23 @@
      "coverage": "partial",
      "structure": "Nhóm Grupo de Investigación en Cosmología y Gravitación và Đài quan sát Thiên văn thuộc Unidad Académica de Física (UAF-UAZ).",
      "structureUrl": "https://www.uaz.edu.mx/",
-     "scopeNote": "Đã ghi nhận 8 giáo sư/nhà nghiên cứu (gồm phụ trách đài quan sát), 8 nghiên cứu viên posdoc và 1 NCS tiến sĩ (tổng 17 người) (12/2026); chưa có danh bạ đầy đủ NCS.",
+     "scopeNote": "Đã mở rộng ghi nhận 25 nhân sự (9 giáo sư/nhà nghiên cứu gồm phụ trách đài quan sát và Benito Rodríguez Fraire, 8 nghiên cứu viên posdoc, 1 NCS tiến sĩ và 7 học viên/sinh viên nghiên cứu của Grupo de Cosmología y Gravitación) (12/2026); chưa phân tách rõ bậc học của một số thành viên trẻ.",
      "units": [
       {
        "name": "Grupo de Cosmología y Gravitación (Profesores)",
        "kind": "Nhóm nghiên cứu",
        "parent": "UAF-UAZ",
-       "topics": "Hấp dẫn biến đổi, vũ trụ học, vật lý toán và thiên văn quan sát.",
+       "topics": "Hấp dẫn biến đổi, vũ trụ học, tương đối tính rộng, vật lý toán và thiên văn quan sát.",
        "url": "https://www.uaz.edu.mx/",
        "researchers": {
         "people": [
          {
           "name": "Alejandro Birgilio Gutiérrez Rodríguez",
+          "role": "Giáo sư",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Benito Rodríguez Fraire",
           "role": "Giáo sư",
           "url": "https://www.uaz.edu.mx/"
          },
@@ -4085,13 +4563,48 @@
        "name": "Nghiên cứu sinh",
        "kind": "Nhóm nghiên cứu",
        "parent": "UAF-UAZ",
-       "topics": "Sóng hấp dẫn và mô hình hấp dẫn biến đổi.",
+       "topics": "Sóng hấp dẫn, mô hình hấp dẫn biến đổi, hấp dẫn bậc ba và đối tượng đặc.",
        "url": "https://www.uaz.edu.mx/",
        "researchers": {
         "people": [
          {
           "name": "Pablo Andrés Lizardo Romo",
           "role": "NCS tiến sĩ; NCS",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Flavio C. Sánchez",
+          "role": "Học viên cao học (gravedad cúbica); THS",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Alan J. Aguilar Gutiérrez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Ángel F. Cuevas",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Eduardo Cuevas Gómez",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Gemma Elizabeth Pérez Cuellar",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "Jassuri L. Sánchez Miranda",
+          "role": "Học viên thạc sĩ",
+          "url": "https://www.uaz.edu.mx/"
+         },
+         {
+          "name": "María Guadalupe Olmos Andrade",
+          "role": "Học viên thạc sĩ",
           "url": "https://www.uaz.edu.mx/"
          }
         ],

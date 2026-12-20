@@ -6,13 +6,13 @@ Last updated: **2026-12-20** · Branch: `north-america` (branched from `bilingua
 
 | Country | Cities | Institutions | Unique Researchers | Total Entries | Can Supervise (`staff`) | Coverage |
 |---|---:|---:|---:|---:|---:|---|
-| **United States (`USA`)** | 156 | 198 | **5,480** | 5,719 | **2,587** | 75 `full`, 123 `partial` |
-| **Canada (`CAN`)** | 28 | 42 | **743** | 803 | **346** | 9 `full`, 33 `partial` |
-| **Mexico (`MEX`)** | 18 | 25 | **530** | 530 | **321** | 7 `full`, 18 `partial` |
-| **North America Total** | **202** | **265** | **6,740** | **7,052** | **3,253** | **91 `full`, 174 `partial`** |
-| **World Total (`astro`)** | **471** | **665** | **19,718** | — | **8,758** | 47 countries |
+| **United States (`USA`)** | 257 | 322 | **6,376** | 6,649 | **3,235** | 181 `full`, 141 `partial` |
+| **Canada (`CAN`)** | 32 | 49 | **801** | 864 | **376** | 18 `full`, 31 `partial` |
+| **Mexico (`MEX`)** | 22 | 30 | **573** | 573 | **339** | 8 `full`, 22 `partial` |
+| **North America Total** | **311** | **401** | **7,736** | **8,086** | **3,948** | **207 `full`, 194 `partial`** |
+| **World Total (`astro`)** | **580** | **801** | **20,705** | — | **9,450** | 47 countries |
 
-> Role breakdown (North America `astro`): `staff=3,383` · `student=1,823` · `postdoc=1,155` · `emeritus=353` · `guest=307` · `tech=26` · `unknown=5`.
+> Role breakdown (North America `astro`): `staff=4,081` · `student=1,984` · `postdoc=1,217` · `emeritus=389` · `guest=373` · `tech=30` · `unknown=12`.
 
 ## Source Layout
 
@@ -25,6 +25,6 @@ Last updated: **2026-12-20** · Branch: `north-america` (branched from `bilingua
 
 - All names, roles, and official `https://` institution/directory URLs were verified against public web sources.
 - `0` `vertexaisearch.cloud.google.com` redirect URLs, `0` non-HTTP URLs, `0` empty units, `0` missing sources, `0` intra-unit duplicates.
-- City label separation: `USA` `minDist=10.51px`, `CAN` `minDist=10.40px`, `MEX` `minDist=11.38px` (`0` pairs `< 9.5px`).
+- City label separation: `USA` `minDist=10.27px`, `CAN` `minDist=10.97px`, `MEX` `minDist=10.94px` (`0` pairs `< 9.5px`).
 - `i18n/en.json`: `0` untranslated North America strings (`1,036` baseline European strings unchanged).
 - USA detail view uses `d3.geoAlbersUsa()` (contiguous US + Alaska & Hawaii insets).
