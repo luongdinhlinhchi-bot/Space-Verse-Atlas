@@ -1,8 +1,8 @@
 # Rà soát chất lượng dữ liệu Viễn thám (17/12/2026)
 
 Tổng: 1.633 người, 1.648 dòng (một người có thể ở 2 đơn vị). Bản xuất CSV có cột "Độ tin cậy":
-- Cao (2802 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1822 dòng là người hướng dẫn được.
-- Trung bình (889): chức danh rõ, chỉ có link trang chung của nhóm/viện.
+- Cao (2803 dòng): chức danh rõ và có trang cá nhân riêng. Trong đó 1823 dòng là người hướng dẫn được.
+- Trung bình (894): chức danh rõ, chỉ có link trang chung của nhóm/viện.
 - Thấp (180): chưa rõ chức danh, hoặc chỉ biết qua bài báo.
 
 ## Đã sửa trong đợt này
@@ -122,3 +122,7 @@ Chỉ lấy người có trên danh bạ hoặc trang nhân sự hiện tại, k
 - Bồ Đào Nha (RCAAP): lấy người hướng dẫn (orientador) của luận án tiến sĩ viễn thám bảo vệ từ 2016. Đã bỏ các luận án chỉ trùng từ khóa (LiDAR ô tô, y sinh, hội họa, tài chính…) và người hướng dẫn đang làm ở nước ngoài. Có 63 người ở 7 trường.
 - Hy Lạp (didaktorika.gr, EKT): lấy người hướng dẫn chính (uketdterms.advisor) của luận án viễn thám, chỉ người có luận án từ 2016. Đã bỏ đề tài viễn thông vệ tinh, thiết kế vệ tinh, động lực học rác vũ trụ và đề tài không liên quan. Tên giữ chữ Hy Lạp như nguồn. Bỏ 1 người trùng với tên Latin đã có (Karantzalos).
 - Các thành viên hội đồng chấm luận án (Hy Lạp) chưa thêm vì nguồn không ghi họ thuộc trường nào.
+
+## Đợt 16 ngày 20/12/2026 — Na Uy (bổ sung nhỏ)
+- UiO GeoHyd: thêm 3 nghiên cứu sinh và 2 nghiên cứu viên sau tiến sĩ có chủ đề viễn thám, theo danh sách nhân viên khoa. NTNU: thêm PGS Milica Orlandić (ảnh siêu phổ HYPSO).
+- Danh sách nhân sự trung tâm CIRFA (UiT) không lấy vì trung tâm đã kết thúc năm 2023, danh sách có thể đã cũ.
