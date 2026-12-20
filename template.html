@@ -320,7 +320,7 @@ function showCities(code){curCity=null;markers.replaceChildren();document.queryS
    const info=polyMap.get(st.code);
    if(calloutSet.has(st.code)){
     const idx=calloutOrder.indexOf(st.code);
-    const lx=708,ly=96+idx*24;
+    const lx=708,ly=126+idx*21;
     const ln=document.createElementNS(ns,'line');
     ln.setAttribute('x1',st.lp[0]);ln.setAttribute('y1',st.lp[1]);ln.setAttribute('x2',lx-4);ln.setAttribute('y2',ly-3);ln.setAttribute('class','state-leader');
     leaderLayer.append(ln);
