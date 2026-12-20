@@ -7,10 +7,10 @@ city: new_york
 type: university
 url: https://www.astro.columbia.edu/
 research: Vật lý thiên văn năng lượng cao, vũ trụ học, tiến hóa thiên hà, môi trường liên ngân hà, hành tinh ngoại hệ, sóng hấp dẫn và vật lý plasma thiên văn
-coverage: partial
+coverage: full
 structure: Khoa Thiên văn & Vật lý thiên văn (Pupin Hall), liên kết chặt chẽ với Columbia Astrophysics Laboratory (CAL), nhóm THEA và Barnard College
 structureUrl: https://www.astro.columbia.edu/content/astronomy-faculty
-scope: Gồm giảng viên chính thức, danh dự, nhà khoa học nghiên cứu (CAL), giảng viên liên kết từ các khoa Vật lý, Barnard College và AMNH, cùng một số nghiên cứu viên sau tiến sĩ NASA Hubble/Einstein (NHFP); chưa bao phủ hết postdoc và nghiên cứu sinh.
+scope: Bao gồm đầy đủ giảng viên chính thức, danh dự, nhà khoa học nghiên cứu (CAL), giảng viên liên kết (Vật lý, Barnard College, AMNH), nghiên cứu viên sau tiến sĩ và danh sách nghiên cứu sinh tiến sĩ trên danh bạ chính thức của khoa.
 #unit Department of Astronomy & Astrophysics
 kind: Khoa / đơn vị nghiên cứu
 parent: Columbia University
@@ -18,14 +18,15 @@ topics: Thiên hà và môi trường quanh thiên hà, vũ trụ học tính to
 url: https://www.astro.columbia.edu/content/astronomy-faculty
 location: Pupin Hall, New York, NY
 note: Mary Putman giữ vai trò Trưởng khoa (Chair); Zoltan Haiman giữ chức Giáo sư danh dự ngành Thiên văn đồng thời Giáo sư Vật lý; nhóm giảng viên liên kết liệt kê ở mục thành viên liên kết. Shi-Fan Chen (Einstein Fellow 2025) và Jared A. Goldberg (Hubble Fellow 2026) thuộc chương trình NHFP tại Columbia.
-src: https://www.astro.columbia.edu/content/astronomy-faculty ; https://www.astro.columbia.edu/content/associated-faculty ; https://www.astro.columbia.edu/content/research-scientists ; https://www.astro.columbia.edu/content/postdocs-postbacs
+src: https://www.astro.columbia.edu/content/astronomy-faculty ; https://www.astro.columbia.edu/content/associated-faculty ; https://www.astro.columbia.edu/content/research-scientists ; https://www.astro.columbia.edu/content/postdocs-postbacs ; https://www.astro.columbia.edu/content/grad-students
 p: Mary Putman | TN | https://www.astro.columbia.edu/content/astronomy-faculty
 pp: GS | Marcel Agüeros; James Applegate; Greg Bryan; David Helfand; Kathryn Johnston; Angela V. Olinto; Frederik Paerels; David Schiminovich
 pp: PGS | David Kipping; Lorenzo Sironi
 pp: TrGS | Kishalay De; Jane Huang; Maximiliano Isi
 pp: EM | Zoltan Haiman; Jules Halpern; Jacqueline van Gorkom
 pp: NCV | Slavko Bogdanov; Luca Comisso; Heling Deng; Johannes Eser; Shy Genel; Eric Gotthelf; Michael Hahn; Stefan Hofmeister; Kaya Mori; Alejandro Núñez
-pp: PD | Shi-Fan Chen; Jared A. Goldberg
+pp: PD | Shi-Fan Chen; Qi Feng; Joshua Benjamin Forer; Jared A. Goldberg; Minghao Guo
+pp: NCS | Noor Aftab; Andrea Bracamonte; Anthony Chow; Liam Colombo-Murphy; Stanislav DeLaurentiis; Aware Deshmukh; Marguerite Epstein-Martin; Austen Gabrielpillai; Fred Angelo Garcia; Ryan Golant; Soichiro Hattori; Sally Jiang; Hikaru Katie Kotake; Ana Lam; Max Lee; Marylin Loritsch; Amanda Lue; Ayanna Mann; Alexandra Masegian; Lauren Mendoza; Michael Messere; Abigail Moran; Lori Porter; Anaelle Roc; Valeriia Rohoza; Meghna Sitaram; James Sullivan; Joseph Tang; Kiyan Tavangar
 xx: LK | Michael Allison; Ruth Angus; Elena Aprile; Andrei M. Beloborodov; Jackie Faherty; Charles Hailey; Colin Hill; Lam Hui; Janna Levin; Mordecai-Mark Mac Low; Brian David Metzger
 
 @inst New York University – Center for Cosmology and Particle Physics (CCPP)
@@ -36,7 +37,7 @@ research: Vũ trụ học lý thuyết và quan sát, cấu trúc lớn của v�
 coverage: full
 structure: Trung tâm nghiên cứu thuộc Khoa Vật lý, Đại học New York (NYU), liên kết với cơ sở NYU Abu Dhabi và Flatiron Institute
 structureUrl: https://cosmo.nyu.edu/
-scope: Bao gồm đầy đủ giảng viên cốt lõi (Core Faculty), giảng viên liên kết/thỉnh giảng (Affiliate & Visiting Faculty) và danh sách nghiên cứu viên sau tiến sĩ (Postdoctoral Fellows & Associates) trên CCPP; chưa liệt kê toàn bộ nghiên cứu sinh.
+scope: Bao gồm đầy đủ giảng viên cốt lõi (Core Faculty), giảng viên liên kết/thỉnh giảng (Affiliate & Visiting Faculty), nghiên cứu viên sau tiến sĩ (Postdoctoral Fellows & Associates) và nghiên cứu sinh (Graduate Students) trên danh bạ CCPP.
 #unit Center for Cosmology and Particle Physics (CCPP)
 kind: Trung tâm nghiên cứu
 parent: Department of Physics, New York University
@@ -44,12 +45,13 @@ topics: Lạm phát vũ trụ, năng lượng tối, vật chất tối, khảo 
 url: https://cosmo.nyu.edu/
 location: New York, NY
 note: Joshua Ruderman giữ vai trò Giám đốc Trung tâm (Director of the CCPP).
-src: https://cosmo.nyu.edu/
+src: https://cosmo.nyu.edu/ ; https://cosmo.nyu.edu/index.php?option=com_content&view=article&id=52&Itemid=122
 p: Joshua Ruderman | GD | https://cosmo.nyu.edu/
 pp: GS | Michael Blanton; Sergei Dubovsky; Glennys Farrar; Gregory Gabadadze; Andrei Gruzinov; David Hogg; Matthew Kleban; Andrew MacFadyen; Massimo Porrati; Roman Scoccimarro; Neal Weiner
 pp: PGS | Yacine Ali-Haïmoud; Anthony Pullen; Jeremy Tinker
 pp: TrGS | Carolina Cuesta-Lazaro; Drummond Fielding; Monica Pate; Yifan Wang
 pp: PD | Hector Afonso Cruz; Hannah Banks; Angus Beane; Joshua Benabou; Arushi Bodas; Ethan Carragher; Jessica Chellino; Hitesh Das; Mudit Garg; Justin Kulp; Itai Linial; Qianshu Lu; Anubhav Mathur; Filippo Nardi; Wenzer Qin; Anirban Roy; Magdalena Siwek; Anna Suliga
+pp: NCS | Shadi Ali Ahmad; Anna Boye; Mathew Calkins; Ziheng Cao; Matthew David Daunt; Matteo Dell'acqua; Paul Demidov; Oleksandr Diatlyk; Connor Hainje; Marcus Hoskins; Jaewoo Lee; Weixin Lu; Maëlle Magnan; Manush Manju; Cameron Norton; Panos Oikonomou; Alex Pendris; Giacomo Recine; Noah Ringrose; Mihir Shetty; Aidan Subrahimovic; Arjun Suresh; Rakshitha Thaman; Quinten Weller; Ian Williams; Yu Xin; Shahrzad Zare; Tony Zilu
 xx: LK | Ahmed Almheiri; Joseph Gelfand; Gaston Giribet; Shirley Ho; Ingyin Zaw
 
 @inst Cornell University – Department of Astronomy
@@ -60,7 +62,7 @@ research: Vũ trụ học, sóng hấp dẫn, sao neutron và pulsar, ngoại h�
 coverage: full
 structure: Khoa Thiên văn thuộc Trường Nghệ thuật và Khoa học, liên kết với Cornell Center for Astrophysics and Planetary Science (CCAPS)
 structureUrl: https://astro.cornell.edu/
-scope: Bao gồm đầy đủ giảng viên đang công tác, giáo sư danh dự (emeritus), giáo sư phụ trợ (adjunct) và một số nghiên cứu viên sau tiến sĩ tiêu biểu (Jansky, NHFP) của Khoa Thiên văn; chưa bao phủ hết toàn bộ postdoc và nghiên cứu sinh.
+scope: Bao gồm đầy đủ giảng viên đang công tác, giáo sư danh dự (emeritus), giáo sư phụ trợ (adjunct), nhà khoa học/nghiên cứu viên (Research Associates & Senior Research Associates), nghiên cứu viên sau tiến sĩ (Postdoctoral Associates & Fellows) và nghiên cứu sinh tiến sĩ trên danh bạ chính thức của Khoa Thiên văn & CCAPS.
 #unit Department of Astronomy
 kind: Khoa / trung tâm nghiên cứu
 parent: Cornell University
@@ -68,13 +70,15 @@ topics: Thiên văn vô tuyến và xung vô tuyến nhanh (FRB), vũ trụ họ
 url: https://astro.cornell.edu/
 location: Ithaca, NY
 note: David F. Chernoff giữ vai trò Trưởng khoa (Department Chair). Một số giáo sư phụ trợ (James F. Bell, Rosaly M. C. Lopes) công tác chính tại cơ quan khác. Jacob Turner giữ học bổng Jansky (Cornell/NRAO); Keefe Mitman là NASA Einstein Fellow (SXS Collaboration).
-src: https://astro.cornell.edu/ ; https://astro.cornell.edu/people
+src: https://astro.cornell.edu/ ; https://astro.cornell.edu/people ; https://astro.cornell.edu/academic-and-research-staff ; https://astro.cornell.edu/graduate-students
 p: David F. Chernoff | TN | https://astro.cornell.edu/
 pp: GS | Rachel Bean; James M. Cordes; Eanna Flanagan; Alexander Hayes; Michael Niemack; Britney Schmidt; Gordon J. Stacey
 pp: PGS | Nicholas Battaglia; Shami Chatterjee; Nikole Lewis; Dmitry Savransky
 pp: TrGS | Dongwoo Chung; Abigail Crites; Nils Deppe; Anna Y.Q. Ho; Bonnie Teece
 pp: EM | Dong Lai; Richard V.E. Lovelace; Jonathan Lunine; Philip D. Nicholson; Steven W. Squyres; Saul Teukolsky; Joseph Veverka; Ira Wasserman
-pp: PD | Jacob Turner; Keefe Mitman
+pp: NCV | Michael Boyle; Frances Bryson; Ryan Challener; Sven Christer Herrmann; Lawrence Kidder; Daniel Lalich; Thomas Loredo; Thomas Nikola; Valerio Poggiali; Julie Rathbun; William Throwe; Peter Washam
+pp: PD | Lili Alderson; Joseph Balsells; Rui-Lin Cheng; Laura Cotter; Ankur Dev; Joshua Hedgepeth; Rahul Jayaraman; Yogesh Mehta; Keefe Mitman; Johnny Tsao; Jacob Turner
+pp: NCS | Baird Bankovic; Victoria (Abby) Boehm; Michael Camilo; Katie Chapman; Zihao Chen; Saanika Choudhary; Jorge Y. Coppin-Massanet; Nicholas Corso; Sage Crystian; Charlene (Charlie) Detelich; Rodrigo Freundt; Lydia Guertin; Veronica Hegelein; Isabela Huckabee; Andrii Koval; Alexia Kubas; Maura Lally; Skylar Larsen; Laiba Mahmood; Bianca Margara; Sara Miller; Elijah Mullens; Sashabaw Niedbalski; Nitya Nigam; Caitlin O'Brien; Madeline Pettine; Chad Popik; Alex Claire Rosenthal; Olive Ross; Megan Schultze; Cassie Macapagal Sevilla; Diana Solano-Oropeza; Leo Wang; Aiden Zelakiewicz
 xx: LK | James F. Bell; Rosaly M. C. Lopes
 
 @inst Stony Brook University – Department of Physics and Astronomy (Astronomy Group)
@@ -85,18 +89,20 @@ research: Vật lý thiên văn tính toán, siêu tân tinh, sao neutron, sóng
 coverage: full
 structure: Nhóm Thiên văn (Astronomy Group) trực thuộc Khoa Vật lý và Thiên văn, Đại học Stony Brook (tòa nhà Earth and Space Sciences)
 structureUrl: https://www.astro.sunysb.edu/astro/people.html
-scope: Gồm đầy đủ giảng viên cơ hữu, giáo sư nghiên cứu, giáo sư danh dự và thành viên phụ trợ từ Brookhaven National Laboratory (BNL).
+scope: Gồm đầy đủ giảng viên cơ hữu, giáo sư nghiên cứu, giáo sư danh dự, thành viên phụ trợ từ Brookhaven National Laboratory (BNL), cùng các nghiên cứu viên sau tiến sĩ và nghiên cứu sinh tiến sĩ thuộc nhóm Thiên văn.
 #unit Astronomy Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy, Stony Brook University
 topics: Siêu tân tinh loại Ia và suy sụp lõi, sao neutron, hợp nhất lỗ đen, thấu kính hấp dẫn, thiên hà, phông vi sóng vũ trụ và đĩa tiền hành tinh
 url: https://www.astro.sunysb.edu/astro/people.html
 location: Stony Brook, NY
-note: Anže Slosar là giảng viên phụ trợ (Adjunct Faculty) từ Brookhaven National Laboratory.
+note: Anže Slosar là giảng viên phụ trợ (Adjunct Faculty) từ Brookhaven National Laboratory. Tae-Hyeon Shin có liên kết cả Stony Brook và CMU nên được thống kê ở CMU McWilliams Center để tránh lặp tên.
 src: https://www.astro.sunysb.edu/astro/people.html
 pp: GS | Phil Armitage; Alan Calder; Jin Koda; Ken Lanzetta; James M. Lattimer; Rosalba Perna; Neelima Sehgal; Michael Zingale
 pp: PGS | Will Farr; F. Douglas Swesty; Anja von der Linden
 pp: TrGS | Simon Birrer; Vivian Miranda
+pp: PD | Narayan Khadka; Nathan Leigh; Sayan Mandal
+pp: NCS | Prakruth Adari; Krister Barclay; Payton Bartz; Khanak Bhargava; Brendan Boyd; Zhi Chen; Xiangyu Huang; Ben Levine; Amanda MacInnis; Josh Martin; Rugved Pund; Melissa Rasmussen; Paras Sharma; Charuhas-Waman Shiveshwarkar; Radhakrishnan Srinivasan; Boyang Sun; Jonathan Tekverk
 pp: EM | Deane Peterson; Michal Simon; Frederick M. Walter
 xx: LK | Anže Slosar
 
@@ -105,10 +111,10 @@ city: rochester
 type: university
 url: https://www.pas.rochester.edu/
 research: Vật lý thiên văn plasma, hình thành sao và hành tinh, động lực học đĩa tiền hành tinh, ngoại hành tinh, neutrino năng lượng cao và thiên văn hồng ngoại
-coverage: full
+coverage: partial
 structure: Nhóm Thiên văn & Vật lý thiên văn trong Khoa Vật lý và Thiên văn, Đại học Rochester
 structureUrl: https://www.pas.rochester.edu/
-scope: Bao gồm các giảng viên chuyên mảng thiên văn học và vật lý thiên văn (kèm giáo sư danh dự); không bao gồm các giảng viên vật lý chất rắn, quang học hay vật lý hạt thuần túy của khoa.
+scope: Bao gồm các giảng viên chuyên mảng thiên văn học và vật lý thiên văn (kèm giáo sư danh dự) và nghiên cứu viên sau tiến sĩ xác thực được; chưa tách riêng danh sách nghiên cứu sinh thiên văn từ danh bạ chung Khoa Vật lý và Thiên văn.
 #unit Astronomy and Astrophysics Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy, University of Rochester
@@ -116,10 +122,11 @@ topics: Từ trường thiên văn, hình thành sao và hành tinh, khí quyể
 url: https://www.pas.rochester.edu/
 location: Rochester, NY
 note: Segev BenZvi giữ vai trò Trưởng khoa Vật lý và Thiên văn (Department Chair).
-src: https://www.pas.rochester.edu/
+src: https://www.pas.rochester.edu/ ; https://www.sas.rochester.edu/pas/people/postdoctoral-associates.html
 p: Segev BenZvi | TN | https://www.pas.rochester.edu/
 pp: GS | Eric G. Blackman; Adam Frank; Alice C. Quillen; Dan M. Watson
 pp: TrGS | Zhoujian Zhang
+pp: PD | Cameron Bell
 pp: EM | William J. Forrest; Hugh M. Van Horn
 
 @inst Rochester Institute of Technology – Center for Computational Relativity and Gravitation (CCRG)
@@ -127,10 +134,10 @@ city: rochester
 type: university
 url: https://www.rit.edu/ccrg/
 research: Thuyết tương đối rộng số, sóng hấp dẫn, hợp nhất hố đen và sao neutron, vật lý thiên văn tính toán, tiến hóa thiên hà đa bước sóng và tinh vân hành tinh
-coverage: partial
+coverage: full
 structure: Gồm Trung tâm CCRG liên ngành và nhóm Vật lý thiên văn thuộc School of Physics and Astronomy / Laboratory for Multiwavelength Astrophysics (LAMA) tại RIT
 structureUrl: https://www.rit.edu/ccrg/people
-scope: Bao gồm danh sách giảng viên chính thức trên trang nhân sự CCRG và các giảng viên vật lý thiên văn nòng cốt ngoài CCRG thuộc chương trình tiến sĩ Astrophysical Sciences and Technology (AST); chưa liệt kê hết postdoc và nghiên cứu sinh.
+scope: Bao gồm danh sách giảng viên chính thức, nghiên cứu viên sau tiến sĩ và nghiên cứu sinh tiến sĩ thuộc CCRG và Laboratory for Multiwavelength Astrophysics (LAMA) / chương trình Astrophysical Sciences and Technology (AST).
 #unit Center for Computational Relativity and Gravitation (CCRG)
 kind: Trung tâm nghiên cứu
 parent: Rochester Institute of Technology
@@ -143,6 +150,8 @@ p: Manuela Campanelli | GD | https://www.rit.edu/ccrg/people
 pp: GS | Nathaniel Barlow; Joshua Faber; Carlos Lousto; Jason Nordhaus; Linwei Wang; Steven Weinstein; John Whelan; Yosef Zlochower
 pp: PGS | Richard O'Shaughnessy
 pp: TrGS | Weijie Zhao
+pp: PD | Trung Ha; James Healy; Liwei Ji; Zhenyu Zhu
+pp: NCS | Maria Chiara; Noelle Feist; Ziming Ji; Chloe Malinowski
 #unit School of Physics and Astronomy / LAMA
 kind: Khoa / phòng thí nghiệm
 parent: College of Science, Rochester Institute of Technology
@@ -153,6 +162,8 @@ note: Jeyhan Kartaltepe là Giám đốc LAMA; Andrew Robinson là Giám đốc 
 src: https://www.rit.edu/science/school-physics-and-astronomy
 p: Jeyhan Kartaltepe | GD | https://www.rit.edu/science/school-physics-and-astronomy
 pp: GS | Andrew Robinson
+pp: PD | Dary Ruiz-Rodriguez
+pp: NCS | Ekta Shah; Brittany Vanderhoof
 xx: LK | Joel Kastner
 
 @inst Syracuse University – Center for Gravitational Wave Astronomy and Astrophysics
@@ -163,7 +174,7 @@ research: Thiên văn sóng hấp dẫn, thiết bị giao thoa kế laser (Adva
 coverage: full
 structure: Trung tâm nghiên cứu trực thuộc Khoa Vật lý (phối hợp với Khoa Kỹ thuật Điện và Khoa học Máy tính, Khoa Thông tin) tại Đại học Syracuse
 structureUrl: https://gravitationalwaves.syracuse.edu/
-scope: Bao gồm đầy đủ giảng viên, nghiên cứu viên cấp cao trong danh bạ CGWAA và một số nghiên cứu viên sau tiến sĩ sóng hấp dẫn thuộc Khoa Vật lý; chưa liệt kê nghiên cứu sinh.
+scope: Bao gồm đầy đủ giảng viên, nghiên cứu viên sau tiến sĩ và nghiên cứu sinh tiến sĩ trên danh bạ chính thức của Trung tâm CGWAA.
 #unit Center for Gravitational Wave Astronomy and Astrophysics
 kind: Trung tâm nghiên cứu
 parent: Syracuse University
@@ -176,17 +187,18 @@ p: Stefan Ballmer | GD | https://gravitationalwaves.syracuse.edu/
 pp: GS | Duncan Brown; Steven Penn
 pp: PGS | Collin Capano; Alexander Nitz
 pp: TrGS | Craig Cahillane; Eric Coughlin; Pankaj K. Jha; Georgia Mansell; Ruslan Podviianiuk; Jason Pollack
-pp: PD | Mitchell Schiworski; Kanchan Soni; Bin Wu
+pp: PD | Benjamin Amend; Mitchell Schiworski; Kanchan Soni; Bin Wu
+pp: NCS | Ananya Bandopadhyay; Chance Jackson; Nico O'Neill; Jandrie Rodriguez; Labani Roy; Subham Vidyant
 
 @inst Princeton University – Department of Astrophysical Sciences
 city: princeton
 type: university
 url: https://web.astro.princeton.edu/
 research: Vũ trụ học quan sát và lý thuyết, thiên hà, ngoại hành tinh, vật lý thiên văn tính toán, plasma thiên văn, sóng hấp dẫn và thuyết tương đối rộng
-coverage: partial
+coverage: full
 structure: Khoa Khoa học Vật lý thiên văn (Peyton Hall) gồm Thiên văn/Vật lý thiên văn và Vật lý plasma (phối hợp với PPPL), kết nối với Princeton Gravity Initiative (Khoa Vật lý & Khoa Toán)
 structureUrl: https://web.astro.princeton.edu/people/faculty-and-research-scholars
-scope: Bao gồm đầy đủ giảng viên cơ hữu, giáo sư danh dự, nghiên cứu viên cao cấp (Senior Research Scholars) và các nghiên cứu viên sau tiến sĩ học bổng danh giá (Lyman Spitzer, Henry Norris Russell) của khoa, cùng nhóm giảng viên Hấp dẫn & Vũ trụ học thuộc Khoa Vật lý/Toán; chưa bao phủ hết postdoc và nghiên cứu sinh.
+scope: Bao gồm đầy đủ giảng viên cơ hữu, giáo sư danh dự, nhà khoa học/chuyên gia nghiên cứu (Senior/Associate Research Scholars & Professional Specialists), nghiên cứu viên sau tiến sĩ (Spitzer, Russell, Hubble Fellows & Postdoctoral Research Associates) và nghiên cứu sinh tiến sĩ trên danh bạ khoa, cùng nhóm giảng viên Hấp dẫn & Vũ trụ học thuộc Khoa Vật lý/Toán.
 #unit Department of Astrophysical Sciences
 kind: Khoa / viện nghiên cứu
 parent: Princeton University
@@ -194,13 +206,14 @@ topics: CMB, vật chất tối và năng lượng tối, mô phỏng tiến hó
 url: https://web.astro.princeton.edu/people/faculty-and-research-scholars
 location: Peyton Hall, Princeton, NJ
 note: Michael Strauss giữ vai trò Trưởng khoa (Department Chair). Robert Lupton giữ vị trí Senior Research Scholar. Nhóm học bổng gồm Lyman Spitzer Jr. Fellows (Marcus DuPont, Rostom Mbarek, Barak Rom) và Henry Norris Russell Fellows (Lauren Biddle, Justin Myles).
-src: https://web.astro.princeton.edu/people/faculty-and-research-scholars ; https://web.astro.princeton.edu/people/postdoctoral-research-staff
+src: https://web.astro.princeton.edu/people/faculty-and-research-scholars ; https://web.astro.princeton.edu/people/postdoctoral-research-staff ; https://web.astro.princeton.edu/people/graduate-students
 p: Michael Strauss | TN | https://web.astro.princeton.edu/people/faculty-and-research-scholars
 pp: GS | Neta A. Bahcall; Gaspar Bakos; Amitava Bhattacharjee; Adam Burrows; Christopher Chyba; Steven C. Cowley; Bruce Draine; Jo Dunkley; Nathaniel J. Fisch; Robert J. Goldston; Jeremy Goodman; Jenny Greene; Hantao Ji; Matthew W. Kunz; David McComas; Eve Ostriker; Felix Parra; Stewart Prager; Eliot Quataert; Anatoly Spitkovsky; Romain Teyssier; Joshua Winn
 pp: PGS | Peter Melchior
 pp: TrGS | Alexandra Amon
-pp: NCV | Robert Lupton
-pp: PD | Lauren Biddle; Marcus DuPont; Rostom Mbarek; Justin Myles; Barak Rom
+pp: NCV | Stefan Buller; Zoltán Csubry; Lee Kelvin; Craig Loomis; Robert Lupton; Nate Lust; Sophie Reed; Clare Saunders; Wrick Sengupta
+pp: PD | Hollis Akins; Devontae Baxter; Lauren Biddle; Ashley Bransgrove; Chris Carr; Sasha Chernoglazov; Manuel Cuesta; Marcus DuPont; Tyler Eddy; Juan Ignacio Espinoza Retamal; Hameed Farooki; Akash Gupta; Lia Hankla; Richa Jain; Spyros Kasapis; Anthony Keyes; Lengying Khoo; Eojin Kim; Arnaud Le Fur; Pierre-François Leget; Alexander Mayer; Rostom Mbarek; Jamie McCullough; Kristo Ment; Justin Myles; Erfan Nourbakhsh; Osase Omoruyi; Sungmin Pak; Sanket Patil; Lucia Perez; Barak Rom; Brandon Russell; Alexandre Sainterme; Lizhou Sha
+pp: NCS | Zachary Andalman; Vadim Bernshteyn; April Cheng; Isabelle Connor; Robel Geda; Eden Girma; Matthew Goodbred; William Groger; Zachary Hemler; Ronan Hix; Elizabeth Kozlov; Caleb Lammers; Jun-Young Lee; Hanpu Liu; Yurou (Nina) Liu; Nick Loudas; Yilun Ma; Abby Mintz; Miguel Montalvo; Olivia Mostow; Rana Osman; Caleb Painter; Yue Pan; Jasmine Parsons; Azana Queen; Menelaos Raptis; Joshua Roth; Aleksandr Rusakov; Matthew Wiemann Sampson; Kate Shavelle; Jeff Shen; Jared Siegel; Amir Siraj; James Sunseri; Sarah Thiele; Helena Treiber; Le-Chris Wang; Rachel Wang; Mila Winter; Eritas Yang; Fangyuan Yu
 pp: EM | J. Richard Gott III; James Gunn; Gillian Knapp; David Spergel; James Stone; Scott Tremaine; Edwin Turner
 #unit Princeton Gravity Initiative & Cosmology (Physics / Math)
 kind: Sáng kiến / nhóm nghiên cứu liên ngành
@@ -223,7 +236,7 @@ research: Tiến hóa thiên hà, vũ trụ học quan sát, thấu kính hấp 
 coverage: full
 structure: Nhóm Vật lý thiên văn (Astrophysics Group) thuộc Khoa Vật lý và Thiên văn, Đại học Rutgers (Piscataway, NJ)
 structureUrl: https://physics.rutgers.edu/people/faculty/astrophysics
-scope: Bao gồm đầy đủ giảng viên cơ hữu và giáo sư danh dự thuộc nhóm Vật lý thiên văn theo danh bạ chính thức của khoa.
+scope: Bao gồm đầy đủ giảng viên cơ hữu, giáo sư danh dự thuộc nhóm Vật lý thiên văn, cùng các nghiên cứu viên sau tiến sĩ hiện hành (Rutgers-Flatiron Fellows) và nghiên cứu sinh tiến sĩ xác thực từ nhóm nghiên cứu vật lý thiên văn của khoa; chưa bao phủ toàn bộ nghiên cứu sinh toàn khoa.
 #unit Astrophysics Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy, Rutgers University
@@ -235,6 +248,8 @@ src: https://physics.rutgers.edu/people/faculty/astrophysics ; https://physics.r
 p: John P. Hughes | TN | https://physics.rutgers.edu/people/faculty/astrophysics
 pp: GS | Andrew J. Baker; Alyson M. Brooks; Eric Gawiser; Renyu Hu; Saurabh W. Jha; Charles R. Keeton
 pp: PGS | Matthew Buckley; Blakesley Burkhart; Kristen B. W. McQuinn
+pp: PD | Alon Gurman; Shyam Menon
+pp: NCS | Diane Salim; Megan Tillman; Tori Williamson
 pp: EM | Terry Matilsky; Jerry A. Sellwood
 
 @inst Penn State University – Department of Astronomy and Astrophysics
@@ -242,10 +257,10 @@ city: state_college
 type: university
 url: https://science.psu.edu/astro
 research: Lỗ đen siêu khối lượng, tia X, ngoại hành tinh, thống kê thiên văn, vũ trụ học, chớp tia gamma và thiết bị quang phổ
-coverage: partial
+coverage: full
 structure: Khoa Thiên văn và Vật lý thiên văn thuộc Eberly College of Science, liên kết với Center for Exoplanets and Habitable Worlds và Institute for Gravitation and the Cosmos
 structureUrl: https://science.psu.edu/astro/people
-scope: Bao gồm phần lớn giảng viên chính thức, giáo sư nghiên cứu, giáo sư danh dự, thành viên liên kết từ Institute for Gravitation and the Cosmos (IGC) và một số nghiên cứu viên sau tiến sĩ xác thực được từ danh bạ khoa; chưa bao phủ hết toàn bộ giảng viên hợp đồng, trợ lý nghiên cứu và postdoc.
+scope: Bao gồm giảng viên chính thức, giáo sư nghiên cứu (Research Professors), giáo sư danh dự, thành viên liên kết từ Institute for Gravitation and the Cosmos (IGC), nghiên cứu viên sau tiến sĩ và nghiên cứu sinh tiến sĩ trên danh bạ chính thức của khoa.
 #unit Department of Astronomy and Astrophysics
 kind: Khoa / đơn vị nghiên cứu
 parent: Eberly College of Science, Penn State University
@@ -258,19 +273,21 @@ p: Donald P. Schneider | TN | https://science.psu.edu/astro/people
 pp: GS | W. Niel Brandt; Jane Camilla Charlton; Robin Ciardullo; Douglas Cowen; Rebekah Dawson; Michael Eracleous; Eric D. Feigelson; Eric B. Ford; Derek D. Fox; Caryl Gronwall; Chad Hanna; Donghui Jeong; Julia Kregenow; Kevin Luhman; Suvrath Mahadevan; Randall McEntaffer; Kohta Murase; B. S. Sathyaprakash; Steinn Sigurdsson; Jason Wright
 pp: PGS | Joel Leja; David Radice; Sarah Shandera
 pp: TrGS | Marta Bryan; Jimmy DeLaunay; Simone Dichiara; J.J. Zanazzi
-pp: PD | Olivia Curtis; Anne Dattilo; Laura Flagg; Ross McCurdy; Laurel ONeill; Brandon Radzom; Wei Leong Tee; Weixiang Yu
+pp: NCV | Konstantin Getman; Matthew Hasselfield; Jake McCoy; George Pavlov; Michael Siegel; James Tutt
+pp: PD | Olivia Curtis; Anne Dattilo; Laura Flagg; Jakob (Jake) Helton; Ross McCurdy; Laurel ONeill; Brandon Radzom; Wei Leong Tee; Weixiang Yu
+pp: NCS | Sydney Andrews; Michael Bartlett; Mary Beth Bedwell; Sophie Bergstrom; Lucas Brefka; Emilie Burnham; Cayla Dedrick; Cora DeFrancesco; Megan Delamer; Evan Fitzmaurice; Aditi Gangadharan; Thomas Gaudin; Elizabeth Gonzalez; Alex Higley; Pei-Jun Huang; Chloe Klare; Marta Laska; Victor Liu; Greg Lukens; Elijah Mathews; Gooderham McCormick; Nolan McPhaul; Niana Mohammed; Eduardo Munguia Gonzalez; Kyle Neumann; Kadri Nizam; Kanishk Pandey; Andrew Pellegrino; Ishan Rana; Phoebe Sandhaus; Tristen Sextro; Lukas Stone; Zhibo Yu; Bojun Zhang
 pp: EM | Abhay Ashtekar; Pat Broos; David N. Burrows; Gordon P. Garmire; Peter Mészáros; John A. Nousek; Lawrence W. Ramsey
-xx: LK | Howard Bond
+xx: LK | Howard Bond; Bettina Posselt
 
 @inst University of Pennsylvania – Department of Physics and Astronomy
 city: philadelphia
 type: university
 url: https://www.physics.upenn.edu/
 research: Vũ trụ học lý thuyết và quan sát, gia tốc vũ trụ, vật chất tối, năng lượng tối, CMB (Simons Observatory), tiến hóa thiên hà và ngoại hành tinh
-coverage: partial
+coverage: full
 structure: Nhóm Vật lý thiên văn & Vũ trụ học thuộc Khoa Vật lý và Thiên văn, liên kết với Penn Center for Particle Cosmology
 structureUrl: https://www.physics.upenn.edu/
-scope: Bao gồm đầy đủ 14/14 giảng viên cơ hữu toàn thời gian của nhóm Astrophysics and Cosmology và danh sách nghiên cứu viên sau tiến sĩ thuộc Center for Particle Cosmology; chưa liệt kê nghiên cứu sinh.
+scope: Bao gồm đầy đủ 14/14 giảng viên cơ hữu toàn thời gian của nhóm Astrophysics and Cosmology, nghiên cứu viên sau tiến sĩ và nghiên cứu sinh tiến sĩ mảng vật lý thiên văn/vũ trụ học thuộc Center for Particle Cosmology và Khoa Vật lý & Thiên văn.
 #unit Astrophysics and Cosmology Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy, University of Pennsylvania
@@ -283,6 +300,7 @@ pp: GS | Mariangela Bernardi; Gary M. Bernstein; Mark Devlin; Bhuvnesh Jain; Jus
 pp: PGS | James Aguirre; Cullen Blake; Adam Lidz; Robyn Sanderson
 pp: TrGS | Hayden Lee; Mathew Madhavacheril
 pp: PD | Zach Atkins; Shounak De; Rafael Heringer Gomes; Saianeesh Haridas; Monica Jinwoo Kang; Alex Lague; Madeline Lucey; Stephanie L. O'Neil; Raagini Patki; Michael Ryan; Sergio Sevillano Muñoz; Sunao Sugiyama; Kun Xu
+pp: NCS | Shubh Agrawal; Arpit Arora; Declan Baker; Tanay Bhandarkar; Mattie Denison; Mary Gerhardinger; David Amir Gonzalez; Kamryn Griffith; Aditya Inada Somasundaram; Brandon Khek; Jaejoon (Joshua) Kim; Zachary (Zach) Langford; Muyang Liu; Karen Perez Sarmiento; Kunhao Zhong
 
 @inst Carnegie Mellon University – McWilliams Center for Cosmology & Astrophysics
 city: pittsburgh
@@ -292,7 +310,7 @@ research: Vũ trụ học tính toán, thấu kính hấp dẫn, lỗ đen siêu
 coverage: full
 structure: Trung tâm nghiên cứu liên ngành kết nối Khoa Vật lý với Khoa Thống kê & Khoa học Dữ liệu và Khoa học Máy tính tại CMU
 structureUrl: https://www.cmu.edu/astro-cosmology/people/
-scope: Bao gồm đầy đủ giảng viên cốt lõi (Core Faculty), giảng viên liên kết từ Khoa Thống kê & Khoa học Dữ liệu và danh sách nghiên cứu viên sau tiến sĩ (McWilliams Fellows / Postdocs) xác thực được; chưa liệt kê nghiên cứu sinh.
+scope: Bao gồm đầy đủ giảng viên cốt lõi (Core Faculty), giảng viên liên kết từ Khoa Thống kê & Khoa học Dữ liệu, nghiên cứu viên sau tiến sĩ/chuyên viên dự án (McWilliams Fellows, LINCC Project Scientists, Postdocs) và nghiên cứu sinh tiến sĩ trên danh bạ McWilliams Center.
 #unit McWilliams Center for Cosmology & Astrophysics
 kind: Trung tâm nghiên cứu
 parent: Carnegie Mellon University
@@ -305,7 +323,8 @@ p: Tiziana Di Matteo | GD | https://www.cmu.edu/astro-cosmology/people/
 pp: GS | Rupert Croft; Scott Dodelson; Rachel Mandelbaum; Jeffrey Peterson; Hy Trac; Matthew Walker
 pp: TrGS | Katie Breivik; Antonella Palmese
 pp: NCV | Tina Kahniashvili
-pp: PD | Storm Colloms; Axel Guinot; Claire-Alice Hebert; Katarzyna Kruszynska; Ignacio Magana Hernandez; Konstantin Malanchev; Sabrina Marcelo; Anna O'Grady
+pp: PD | Storm Colloms; Axel Guinot; Claire-Alice Hebert; Katarzyna Kruszynska; Ignacio Magana Hernandez; Konstantin Malanchev; Sabrina Marcelo; Leonel Medina-Varela; Anna O'Grady; Paul Rogozenski; Theo Schutt; Tae-hyeon Shin; Emma Yu
+pp: NCS | Ann-Marsha Alexis; Abdulla Alhosani; Evelyn Allsup; Ariel Jacob Amsellem; Tomas Cabrera; Gina Chen; Chris Choi; Ekaterine Dadiani; Keenan Fiedler; Murman Gurgenidze; Fatemeh Hafezianzadeh; Xander Hall; Keerthi Kunnumkai; Shalini Kurinchi-Vendhan; Philip LaDuca; Sean Lewis; Zhennan Li; Shafaat Mahmud; Patrick Shaw; Hannah Skobe; Sofia Splawska; Eason Wang; Daryna Yushchenko; Xiaowen Zhang; Yihao Zhou; Yunton Joy Zhou
 pp: EM | Fred Gilman
 xx: LK | Peter Freeman; Christopher Genovese; Ann Lee; Chad Schafer; Larry Wasserman
 
@@ -317,7 +336,7 @@ research: Vũ trụ học quan sát và lý thuyết, tiến hóa thiên hà, n�
 coverage: partial
 structure: Trung tâm Vật lý hạt, Vật lý thiên văn và Vũ trụ học Pittsburgh (PITT PACC) trực thuộc Khoa Vật lý và Thiên văn, Đại học Pittsburgh
 structureUrl: https://www.physicsandastronomy.pitt.edu/pitt-pacc-members
-scope: Bao gồm giám đốc trung tâm, các giảng viên mảng Vật lý thiên văn & Vũ trụ học (astro) và các nghiên cứu viên sau tiến sĩ (Langley Fellows, Astro PITT-PACC Fellows, Postdoctoral Associates) trong danh bạ khoa; chưa bao phủ hết toàn bộ giảng viên vật lý hạt thuần túy của PITT PACC.
+scope: Bao gồm giám đốc trung tâm, các giảng viên mảng Vật lý thiên văn & Vũ trụ học (astro), nghiên cứu viên sau tiến sĩ (Langley Fellows, Astro PITT-PACC Fellows, Postdoctoral Associates) và một số nghiên cứu sinh thiên văn học xác thực được; chưa bao phủ toàn bộ 130+ nghiên cứu sinh đa chuyên ngành của Khoa Vật lý và Thiên văn.
 #unit PITT PACC (Astrophysics and Cosmology)
 kind: Trung tâm nghiên cứu
 parent: Department of Physics and Astronomy, University of Pittsburgh
@@ -325,12 +344,13 @@ topics: Cấu trúc lớn vũ trụ, siêu tân tinh, nhân thiên hà hoạt đ
 url: https://www.physicsandastronomy.pitt.edu/pitt-pacc-members
 location: Pittsburgh, PA
 note: Tao Han là Giám đốc PITT PACC (mảng vật lý năng lượng cao). Các thành viên khác thuộc nhóm Astrophysics and Cosmology và nghiên cứu viên sau tiến sĩ của khoa/trung tâm.
-src: https://www.physicsandastronomy.pitt.edu/pitt-pacc-members ; https://www.pittpacc.pitt.edu/ ; https://www.physicsandastronomy.pitt.edu/people/postdocs
+src: https://www.physicsandastronomy.pitt.edu/pitt-pacc-members ; https://www.pittpacc.pitt.edu/ ; https://www.physicsandastronomy.pitt.edu/people/postdocs ; https://www.physicsandastronomy.pitt.edu/people/graduate-students
 p: Tao Han | GD | https://www.physicsandastronomy.pitt.edu/pitt-pacc-members
 pp: GS | Carles Badenes; D. John Hillier; Arthur Kosowsky; Jeffrey A. Newman; Sandhya Rao; David Turnshek; Michael Wood-Vasey; Andrew R. Zentner
 pp: PGS | Brett Andrews; Evan Schneider
 pp: TrGS | Daniel Perrefort
 pp: PD | Matthew Abruzzo; Jonathan Beaumariage; Kun Cheng; London Cooper-Troendle; Carlos Henrique Costa Duarte de Lima; Duarte Fontes; Jiazila Hasaien; Shahriyar Jafarzade; Shuang Liang; Lining Mao; Shengkai Mao; Rachel Patton; Cagan Sengul; Vivek Sharma; Zaha Tabrizi; Jiawei Wang; Kang Wang
+pp: NCS | Cullen Abelson; Helena Richie
 pp: EM | Regina E. Schulte-Ladbeck; Jeffrey Winicour
 
 @inst Johns Hopkins University – Department of Physics and Astronomy
@@ -341,7 +361,7 @@ research: Vũ trụ học quan sát (CMB, giãn nở vũ trụ), sóng hấp d�
 coverage: partial
 structure: Khoa Vật lý và Thiên văn William H. Miller III, có Center for Astrophysical Sciences (CAS) và liên kết chặt chẽ với STScI và APL
 structureUrl: https://physics-astronomy.jhu.edu/
-scope: Bao gồm các giảng viên cơ hữu, giáo sư nghiên cứu, giáo sư danh dự, nhà khoa học nghiên cứu (Research Scientists) và các nghiên cứu viên sau tiến sĩ (Miller Fellows, NHFP, postdocs) xác thực được từ danh bạ khoa; chưa liệt kê đầy đủ thành viên liên kết từ STScI/APL và nghiên cứu sinh.
+scope: Bao gồm các giảng viên cơ hữu, giáo sư nghiên cứu, giáo sư danh dự, nhà khoa học nghiên cứu (Research Scientists), danh sách nghiên cứu viên sau tiến sĩ (Miller Fellows, NHFP, postdocs) từ danh bạ khoa và một số nghiên cứu sinh thiên văn/vũ trụ học xác thực được; chưa bao phủ đầy đủ thành viên liên kết STScI/APL và toàn bộ nghiên cứu sinh đa chuyên ngành.
 #unit Center for Astrophysical Sciences / Astrophysics Faculty
 kind: Khoa / trung tâm nghiên cứu
 parent: William H. Miller III Department of Physics and Astronomy, Johns Hopkins University
@@ -349,13 +369,14 @@ topics: Năng lượng tối, CMB (WMAP, CLASS), vật chất tối, sóng hấp
 url: https://physics-astronomy.jhu.edu/
 location: Baltimore, MD
 note: Stephan R. McCandliss giữ vai trò Giám đốc Center for Astrophysical Sciences (CAS). Henry Ferguson là giáo sư phụ trợ từ STScI. Nhóm nghiên cứu viên sau tiến sĩ gồm Miller Fellows (Bogdan Ganchev, Laura Herold, Francesco Iacovelli, Leah Jenks, Zhihui Li) và Konstantinos Kritos (2026 NASA Hubble Fellow).
-src: https://physics-astronomy.jhu.edu/ ; https://physics-astronomy.jhu.edu/people/postdoctoral-fellows/
+src: https://physics-astronomy.jhu.edu/ ; https://physics-astronomy.jhu.edu/people/postdoctoral-fellows/ ; https://physics-astronomy.jhu.edu/people/graduate-students/
 p: Stephan R. McCandliss | GD | https://physics-astronomy.jhu.edu/
 pp: GS | Charles L. Bennett; Emanuele Berti; William P. Blair; Julian H. Krolik; Tobias Marriage; Brice Ménard; Colin A. Norman; Adam Riess; Joseph Silk; David Sing; Sabine Stanley; Alexander S. Szalay; Ethan Vishniac; Rosemary F. G. Wyse; Nadia Zakamska
 pp: PGS | Ibrahima Bah; Meredith MacGregor; Kevin Schlaufman
 pp: TrGS | Yossef Zenati
 pp: NCV | Graeme Addison; Munazza Alam; John Appel; Rachael Beaton; Bryce Bullock; Christine Chen; Marco Chiaberge; Carol Christian; Dan Coe; David Coulter; Daniel D'Orazio; Leonardo Dos Santos; David Nataf
-pp: PD | Mauricio Cruz Reyes; Jeffrey Davis; Loris Del Grosso; Ana Maria Delgado; Bogdan Ganchev; Laura Herold; Francesco Iacovelli; Leah Jenks; Konstantinos Kritos; Zhihui Li
+pp: PD | Arsalan Adil; Louise Breuval; Yu-Ching (Tony) Chen; Chih-Chieh Chiang; Mauricio Cruz Reyes; Jeffrey Davis; Loris Del Grosso; Ana Maria Delgado; William Derocco; Darshil Doshi; Saakshi Dulani; Reza Ebadi; Bogdan Ganchev; Fabian Gittins; Xiaoyu Guo; Laura Herold; Chenyu Huang; Francesco Iacovelli; Leah Jenks; Bhavin Joshi; Konstantinos Kritos; Nanoom Lee; Zhihui Li; Heng Lin; Igor Lyalin; Sizheng Ma; Chris Nagele; Paul Neves; Justin Otter; Alessandro Pacco; Jennie Paine; David Pereniguez Rodriguez; Kate Rowlands
+pp: NCS | William Balmer; Annie Giman; Zoe Ko; Hayley Nofi; John D. Soltis
 pp: EM | Holland Ford; Timothy M. Heckman; David A. Neufeld
 xx: LK | Henry Ferguson
 
@@ -367,7 +388,7 @@ research: Vật lý thiên văn năng lượng cao (tia X), thiên hà và môi 
 coverage: partial
 structure: Khoa Thiên văn, Đại học Maryland (College Park), hợp tác chặt chẽ với NASA Goddard Space Flight Center qua Joint Space-Science Institute (JSSI)
 structureUrl: https://www.astro.umd.edu/
-scope: Bao gồm các giảng viên cơ hữu, nghiên cứu viên và giáo sư danh dự xác thực được của khoa; chưa liệt kê hết các nhà khoa học hợp tác từ NASA Goddard/CRESST và postdoc.
+scope: Bao gồm các giảng viên cơ hữu, nhà khoa học nghiên cứu, giáo sư danh dự, cùng một số nghiên cứu viên sau tiến sĩ (CTC/nhóm nghiên cứu) và nghiên cứu sinh tiến sĩ xác thực từ GRAD-MAP và các nhóm nghiên cứu UMD Astronomy; chưa bao phủ hết toàn bộ nhân sự hợp tác NASA Goddard/JSI/CRESST.
 #unit Department of Astronomy
 kind: Khoa / đơn vị nghiên cứu
 parent: University of Maryland, College Park
@@ -375,11 +396,13 @@ topics: Hố đen và AGN, sao neutron, gió thiên hà, môi trường liên sa
 url: https://www.astro.umd.edu/
 location: College Park, MD
 note: Andrew Harris giữ vai trò Trưởng khoa (Department Chair). Keith A. Gendreau thuộc NASA Goddard có hợp tác mật thiết với chương trình thiên văn UMD. Suvi Gezari đã chuyển sang STScI nên không đưa vào danh sách này.
-src: https://www.astro.umd.edu/
+src: https://www.astro.umd.edu/ ; https://jsi.umd.edu/ ; https://umdgradmap.org/
 p: Andrew Harris | TN | https://www.astro.umd.edu/
 pp: GS | Alberto D. Bolatto; L. Drake Deming; Douglas P. Hamilton; M. Coleman Miller; Lee G. Mundy; Richard F. Mushotzky; Christopher S. Reynolds; Massimo Ricotti; Jessica Sunshine; Sylvain Veilleux; Mark G. Wolfire
 pp: PGS | Benedikt Diemer
-pp: NCV | Cecilia Chirenti; Tony Farnham; Maximilian Loewenstein; Peter J. Teuben; Elizabeth Warner
+pp: NCV | Cecilia Chirenti; Tony Farnham; Michael S. P. Kelley; Maximilian Loewenstein; Marta Sewiło; Peter J. Teuben; Elizabeth Warner; Quanzhi Ye
+pp: PD | Ankita Bera; Ismael Mendoza; Robert Stein
+pp: NCS | Kylie Dan; Yash Gursahani; Jane Heathcote; Marshall Hobson-Ritz; Zuzanna Kocjan; Calvin Osinga; Johnny Seebeck; Mark Ugalino
 pp: EM | Derek Richardson; Stuart N. Vogel
 pp: LK | Melissa Hayes-Gehrke
 xx: LK | Keith A. Gendreau
@@ -392,7 +415,7 @@ research: Vật lý hạt thiên văn, tia vũ trụ, vật lý thiên văn năn
 coverage: full
 structure: Viện Nghiên cứu Bartol trực thuộc Khoa Vật lý và Thiên văn, Đại học Delaware
 structureUrl: https://www.bartol.udel.edu/
-scope: Bao gồm đầy đủ giảng viên đang công tác và giáo sư danh dự trên trang chủ Bartol Research Institute, cùng các giảng viên nhóm Thiên văn & Vật lý thiên văn ngoài Bartol; không bao gồm nhân sự đã mất (Thomas K. Gaisser, Todor Stanev).
+scope: Bao gồm đầy đủ giảng viên đang công tác và giáo sư danh dự trên trang chủ Bartol Research Institute, các giảng viên nhóm Thiên văn & Vật lý thiên văn ngoài Bartol, cùng một số nghiên cứu viên sau tiến sĩ và nghiên cứu sinh thiên văn tia gamma (VERITAS/Bartol) xác thực được; chưa bao phủ toàn bộ nghiên cứu sinh toàn viện.
 #unit Bartol Research Institute
 kind: Viện nghiên cứu
 parent: Department of Physics and Astronomy, University of Delaware
@@ -403,6 +426,8 @@ note: Jamie Holder giữ vai trò Giám đốc viện. Danh sách giảng viên 
 src: https://www.bartol.udel.edu/
 p: Jamie Holder | GD | https://www.bartol.udel.edu/
 pp: GS | Spencer Axani; Federica Bianco; Arijit Bose; John Clem; Sarah Dodson-Robinson; Bennett Maruca; William Matthaeus; Veronique Petit; Marianna Safronova; Frank G. Schroeder; Qaisar Shafi; Michael Shay
+pp: PD | Priyadarshini Bangale; Sajan Kumar
+pp: NCS | Gregory Foote; Tyler Williamson
 pp: EM | Stephen Barr; John W. Bieber; Paul A. Evenson; Dermott J. Mullan; Stanley P. Owocki; Stuart Pittel
 #unit Astronomy and Astrophysics Group
 kind: Nhóm nghiên cứu

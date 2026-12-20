@@ -8,7 +8,7 @@ research: Vật lý thiên văn quan sát và lý thuyết, ngoại hành tinh, 
 coverage: partial
 structure: Gồm Department of Astronomy, Trung tâm dữ liệu và khoa học IPAC, và Phòng thí nghiệm LIGO (đồng vận hành với MIT) thuộc Division of Physics, Mathematics and Astronomy.
 structureUrl: https://catalog.caltech.edu/current/divs/pma/
-scope: Liệt kê giảng viên chính thức, giáo sư danh dự, nhà khoa học chủ chốt tại IPAC và ban lãnh đạo/giảng viên LIGO Laboratory tại Pasadena xác thực từ danh bạ chính thức Caltech.
+scope: Liệt kê giảng viên chính thức, giáo sư danh dự, nhà khoa học chủ chốt tại IPAC, ban lãnh đạo/giảng viên LIGO Laboratory tại Pasadena, cùng các nghiên cứu sinh và hậu tiến sĩ công khai thuộc TAPIR và nhóm Observational Cosmology.
 note: Chương trình thực tập hè Caltech SURF mở cho sinh viên đại học quốc tế (đang theo học ngoài Hoa Kỳ hoặc tại trường đại học Mỹ khác) đối với các dự án tại khuôn viên Caltech, không áp dụng cho vị trí tại NASA JPL (thường yêu cầu công dân hoặc thường trú nhân Mỹ). Chương trình LIGO SURF chủ yếu dành cho sinh viên Mỹ, đồng thời có luồng tuyển riêng cho sinh viên tại Ấn Độ qua LIGO-India.
 
 #unit Department of Astronomy
@@ -32,11 +32,21 @@ kind: Nhóm nghiên cứu
 parent: Division of Physics, Mathematics and Astronomy
 topics: Vật lý thiên văn lý thuyết, thuyết tương đối rộng và sóng hấp dẫn, hố đen và sao neutron, mô phỏng hình thành thiên hà, sao và hành tinh, vũ trụ học lý thuyết.
 url: https://www.tapir.caltech.edu/
-src: https://www.tapir.caltech.edu/ ; https://www.pma.caltech.edu/resources/postdoctoral-scholars
+src: https://www.tapir.caltech.edu/ ; https://www.tapir.caltech.edu/postdocs.html ; https://www.pma.caltech.edu/resources/postdoctoral-scholars
 pp: GS | Katerina Chatziioannou; Yanbei Chen; Jim Fuller; Philip F. Hopkins; Elias R. Most; E. Sterl Phinney; Saul A. Teukolsky
 pp: NCV | Mark Scheel
 pp: PD | Kristen Schumacher Aloh; Amir Bagheri; Hyerin Cho; Nick Choksi; Lisa Drummond; Eliot Finch; Jose R. Fuentes; Giulia Fumagalli; Hila Glanz; Yue Hu; Aasim Jan; Jing-Ze Ma; Daisuke Miki; Peter James Nee; Harry Ho-yin Ng; Daiki Watarai; Nikolas Wittek
+pp: NCS | Jaeden Bardati; Iago Braz-Mendes; Himanshu Chaudhary; Guido Da Re; Annika Dugad; Yuan Feng; Nicolas Fernandes; Taylor Knapp; Andrew Laeuger; Yasmine Meziani; Isabella Pretto; Jake Summers; Vittoria Tommasini; Haiyang Wang; Xiyue (Emily) Wang; Colin Weller; Jiaxi Wu; Guangyi Zhang; Jiaxiang Zhu
 pp: EM | Peter M. Goldreich; Kip Thorne
+
+#unit Observational Cosmology Group
+kind: Nhóm nghiên cứu
+parent: Division of Physics, Mathematics and Astronomy
+topics: Vũ trụ học quan sát, phân cực nền vi sóng vũ trụ (BICEP), khảo sát phổ hồng ngoại toàn bầu trời (SPHEREx, CIBER) và thiết bị thiên văn.
+url: https://cosmology.caltech.edu/people/
+src: https://cosmology.caltech.edu/people/
+pp: PD | Chi Nguyen; Chris Anderson; Fei Ge; Grigory Heaton; Robin Xiong; Sean Bruton; Utkarsh Giri
+pp: NCS | Aaron Steiger; Adriana Gavidia; Ana Carolina Silva Oliveira; Anika Patel; Brandon Sandoval; Elijah Kane; Emily Silich; Emily Song; Fynn Janssen; Harshda Saxena; Robin Wen; Rohan Shenoy; Ryan Stephenson; Sarah Gates; Shilin Ray; Shuang-Shuang Chen; Silvia Zhang; Simon Hempel-Costello; Zane Blood; Zhaoyu (Gemma) Huai
 
 #unit IPAC
 kind: Trung tâm nghiên cứu
@@ -70,19 +80,20 @@ research: Vật lý thiên văn vùng thời gian, siêu tân tinh và đa tín 
 coverage: partial
 structure: Gồm Department of Astronomy liên kết chặt chẽ với Berkeley Center for Cosmological Physics (BCCP, hợp tác LBNL) và Space Sciences Laboratory (SSL).
 structureUrl: https://astro.berkeley.edu/people/
-scope: Ghi nhận giảng viên cơ hữu, giáo sư danh dự của khoa Thiên văn học, các lãnh đạo và thành viên liên kết chính thức tại BCCP, cùng ban lãnh đạo nghiên cứu tại SSL.
+scope: Ghi nhận giảng viên cơ hữu, giáo sư danh dự, hậu tiến sĩ và nghiên cứu sinh của khoa Thiên văn học, cùng các lãnh đạo, học giả hậu tiến sĩ và nghiên cứu sinh tại BCCP và ban lãnh đạo nghiên cứu tại SSL.
 
 #unit Department of Astronomy
 kind: Khoa
 parent: UC Berkeley
 topics: Siêu tân tinh, bùng nổ tia gamma và sóng vô tuyến nhanh, ngoại hành tinh và hình thành hành tinh, thiên văn vô tuyến (RAL/HERA), vũ trụ học CMB và cấu trúc lớn, tiến hóa thiên hà lân cận và quang học thích nghi.
 url: https://astro.berkeley.edu/people/faculty/
-src: https://astro.berkeley.edu/people/faculty/ ; https://astro.berkeley.edu/
+src: https://astro.berkeley.edu/people/faculty/ ; https://astro.berkeley.edu/people/postdocs/ ; https://astro.berkeley.edu/people/graduate-students
 pp: GS | Alexei V. Filippenko; Joshua Bloom; Eugene Chiang; Daniel Kasen; Chung-Pei Ma; Raffaella Margutti; Aaron Parsons; Daniel Weisz; Martin White; Uroš Seljak; James Graham
 pp: PGS | Jessica Lu; Courtney Dressing; Ryan Chornock
 pp: TrGS | Wenbin Lu; Michael Bottom
 pp: NCV | Joanne Cohn; Steve Croft; David DeBoer; Matt Dexter; Josh Dillon; Gaspard Duchêne; Meredith Durbin; Thomas Esposito; Vishal Gajjar; Wei Liu; David MacMahon
 pp: PD | Nayana A. J.; Yasmeen Asali; Grégoire Aufort; Charles-Antoine Claveau; Joseph R. Farah; Mohammad Farhat; Huazhi Ge; Erica Hammerstein; Jess Howell; Xiaoshan Huang; Mace Huston; Isaac Laseter; Abigail Lee; Calvin Leung; Siyang Li; Emily Liepold; Sofía Rojas-Ruiz; Dominick Rowan; Itai Sfaradi; Jean Somalwar; Yun Wang; Jack Warfield
+pp: NCS | Natasha Abrams; Olivia Aspegren; Daniel Brethauer; Savannah Cary; Ella Chevalier; Eliza Diggins; Emiko Gardiner; Hao-Tse (Howard) Huang; Ben Jacobson-Bell; Natalie LeBaron; Kenneth Lin; Peter Ma; Saahit Mogan; Riley Owens; Anna Pusack; Kecheng Qian; Tamojeet Roychowdhury; Katie Sharpe; Noah Stiegler; Aster Winkler; Eli Wiston; Zirui Zhang
 pp: EM | Jon Arons; Gibor Basri; Steven Beckwith; Marc Davis; Reinhard Genzel; Carl Heiles; Chris McKee; Imke de Pater
 xx: TrGS | Jenny Bergner
 
@@ -105,6 +116,8 @@ topics: Vũ trụ học quan sát và lý thuyết, năng lượng tối, vật 
 url: https://bccp.berkeley.edu/
 src: https://bccp.berkeley.edu/ ; https://www.lbl.gov/
 pp: GD | Saul Perlmutter; Uroš Seljak
+pp: PD | Anshuman Acharya; Natalí de Santi; Kangning Diao; Richard Feder; Alina Sabyr; Hugo Simon; Ryo Terasawa; Erik Zaborowski
+pp: NCS | Anna Coerver; Haruki Ebina; Jean Choppin de Janvry; R. Henry Liu; Liam H. Parker
 xx: LK | Greg Aldering; James Bartlett; Joanne Cohn; Jacques Delabrouille; Simone Ferraro; John Groh; Julien Guy; William Holzapfel; Taylor Hoyt; Alex Kim; Adrian Lee; Michael Levi; Eric Linder; Zarija Lukić; Pat McDonald; Peter Nugent; Nathalie Palanque-Delabrouille; David Schlegel; Toki Suzuki; Clara Vergès; Martin White
 
 #unit Space Sciences Laboratory
@@ -126,20 +139,21 @@ research: Vật lý thiên văn hạt, vũ trụ học quan sát và lý thuyế
 coverage: partial
 structure: Viện KIPAC (Kavli Institute for Particle Astrophysics and Cosmology) là viện liên kết giữa Stanford University (Dept. of Physics) và SLAC National Accelerator Laboratory.
 structureUrl: https://kipac.stanford.edu/people/faculty
-scope: Liệt kê giám đốc, giảng viên và nhà khoa học cấp cao chính thức thuộc mảng vật lý thiên văn và vũ trụ học tại Stanford Physics và KIPAC.
+scope: Liệt kê giám đốc, giảng viên, nhà khoa học cấp cao, học giả hậu tiến sĩ và nghiên cứu sinh xác thực thuộc Stanford Physics và KIPAC.
 
 #unit Department of Physics & KIPAC
 kind: Viện nghiên cứu
 parent: Stanford University & SLAC National Accelerator Laboratory
 topics: Vũ trụ học quan sát, vật chất tối và năng lượng tối, mô phỏng hình thành sao và thiên hà đầu tiên, thiên văn tia X cụm thiên hà, phân cực CMB, khảo sát bầu trời Rubin/LSST, từ trường liên sao và vật lý thiên văn năng lượng cao.
 url: https://kipac.stanford.edu/people/faculty
-src: https://kipac.stanford.edu/people/faculty ; https://physics.stanford.edu/people/faculty ; https://kipac.stanford.edu/
+src: https://kipac.stanford.edu/people/faculty ; https://kipac.stanford.edu/people/graduate-students ; https://physics.stanford.edu/people/faculty ; https://kipac.stanford.edu/
 pp: GD | Risa Wechsler
 pp: GS | Tom Abel; Steven Allen; Roger Blandford; Pat Burchat; Kent Irwin; Chao-Lin Kuo; Peter Michelson; Aaron Roodman; Roger Romani; Thomas Shutt
 pp: PGS | Lauren Tompkins
 pp: TrGS | Susan E. Clark; Emmanuel Schaan
 pp: NCV | Phil Marshall; Dan Wilkins; Zeeshan Ahmed; Ben Nachman
 pp: PD | John Franklin Crenshaw; Aya Keller; Noah Sailer; Beatriz Tucci; Weishuang (Linda) Xu; Sanskriti Das; Ari Cukierman; Yuuki Omori; Chris Stanford; Ashley King; Ioannis Liodakis; Gregory Green; Dmitry Prokhorov; Giuseppe Puglisi
+pp: NCS | Andrew Ames; Jadyn Anczarski; Tori Ankel; Jay Baptista; Maya Beleznay; Christina Bell; Diogo Braganca; Dylan Britt; Brianna Cantrall; Ruben Coronel; Tara Dacunha; Steven Dillmann; Boyang Ding; Jack Dinsmore; Benjamin Dodge; Taj Dyson; Nicolas Ferree; Anthony Flores; Hope Fu; George Halal; Abby Hartley; Bryen Irving; Sowmya Kamath; Kaitlyn Karpovich; Sean McLaughlin; Toby Satterthwaite; Delon Shen; Liam Sherman; Chloe Taylor
 pp: EM | Sarah Church
 xx: LK | Daniel Akerib; Josh Frieman; Peter Graham; Todd Hoeksema; Brian Lantz; Vahe Petrosian; Rafe Schindler; Eva Silverstein
 
@@ -151,20 +165,21 @@ research: Trung tâm Ngân Hà và hố đen siêu khối lượng, thấu kính
 coverage: partial
 structure: Mảng Thiên văn và Vật lý thiên văn nằm trong Department of Physics and Astronomy (Division of Astronomy & Astrophysics).
 structureUrl: https://www.pa.ucla.edu/
-scope: Liệt kê giảng viên cơ hữu và giáo sư danh dự chủ chốt mảng thiên văn học, vật lý thiên văn và vũ trụ học tại UCLA.
+scope: Liệt kê giảng viên cơ hữu, giáo sư danh dự, nhà nghiên cứu, hậu tiến sĩ và nghiên cứu sinh chủ chốt mảng thiên văn học, vật lý thiên văn và vũ trụ học tại UCLA.
 
 #unit Division of Astronomy & Astrophysics
 kind: Khoa
 parent: Department of Physics and Astronomy
 topics: Hố đen siêu khối lượng trung tâm Ngân Hà, thấu kính hấp dẫn, thiên hà xa và JWST, ngoại hành tinh và đĩa tiền hành tinh, động lực học Hệ Mặt Trời, vành đai Kuiper, môi trường liên sao và vật lý thiên văn hạt.
 url: https://www.pa.ucla.edu/
-src: https://www.pa.ucla.edu/
+src: https://www.pa.ucla.edu/ ; https://www.astro.ucla.edu/
 pp: TN | Steven Furlanetto
 pp: GS | Michael Fitzgerald; Andrea Ghez; Brad Hansen; James Larkin; Matthew Malkan; Smadar Naoz; Erik Petigura; Hilke Schlichting; Tommaso Treu; Alice E. Shapley; Michael Rich; Jean L. Turner; David C. Jewitt; Alexander Kusenko; Jean-Luc Margot
 pp: PGS | Tuan Do
 pp: TrGS | Pradip Gatkine
 pp: NCV | Anna Ciurlo; Eulalia Gallego Cano; Matthew William Hosek Jr.; Beth Klein; Gregory Martinez; Shoko Sakai; Jeffrey Zweerink
 pp: PD | Tatsuya Akiba; Rory Bentley; Justin Bracks; Mingyun Cao; James Tyler Carbin; Ricardo Castro Yarza; Yu Carl Chen; Diego Delmastro; Sydney Erickson; Emilio Xose Rodríguez Fernández; Tommy Garcia; Roman Geiko; Subham Ghosh; Aidan Gibbs; Weidong Jin; Jack Lubin; Erez Michaely; Pritom Mozumdar; Massimo Pascale; Alankrit Tomar; Christina Vides; Liangfeng Wei; Sam Yee
+pp: NCS | Kalvyn Adams; Hanna Adamski; Benjamin Agnew; Maria Almanza; Mishary Alrashed; J Anabi; Havyn Ancelin; Alexandros Androutsos; Peyton Benac; Leopold Bilder; Benjamin Calvin; Leonardo Clarke; Sannidhya Desai; Sydney Feldman; Nicholas Ferraro; Ben Gediman; Sean Granados; Zoe Haggard; Sahil Hegde; Morgan Himes; Liz Holzknecht; Jonathan Soriano de Jesus; Shreya Karthikeyan; Emily Kehoe; Shawn Knabel; Natalie Lam; Jacob Levine; Judah Luberto; Michael Wyatt; Tina Xie; Elm Zweig
 pp: EM | Eric Becklin; Ferdinand Coroniti; Edward L. Wright; Mark R. Morris; Ben Zuckerman
 
 @inst UC Santa Barbara – Department of Physics & KITP
@@ -175,18 +190,19 @@ research: Vật lý thiên văn lý thuyết và tính toán, vật thể đặc
 coverage: partial
 structure: Gồm nhóm Astrophysics & Cosmology thuộc Department of Physics và Kavli Institute for Theoretical Physics (KITP) đặt tại khuôn viên UCSB.
 structureUrl: https://www.physics.ucsb.edu/
-scope: Ghi nhận giảng viên cơ hữu và danh dự mảng Astrophysics & Cosmology cùng ban lãnh đạo và thành viên thường trực tại KITP.
+scope: Ghi nhận giảng viên cơ hữu, danh dự, hậu tiến sĩ và nghiên cứu sinh mảng Astrophysics & Cosmology cùng ban lãnh đạo, thành viên thường trực và hậu tiến sĩ tại KITP.
 
 #unit Astrophysics & Cosmology Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics
 topics: Vật lý thiên văn lý thuyết, sao lùn trắng bồi tụ và siêu tân tinh, gió thiên hà và tái ion hóa, quasar và môi trường liên thiên hà, CMB, thiết bị thiên văn MKIDs và chụp ảnh trực tiếp ngoại hành tinh.
 url: https://www.physics.ucsb.edu/
-src: https://www.physics.ucsb.edu/
+src: https://www.physics.ucsb.edu/ ; https://www.physics.ucsb.edu/people/graduate-students ; https://astro.physics.ucsb.edu/people
 pp: GS | Lars Bildsten; Joseph Hennawi; Philip Lubin; Crystal Martin; Benjamin Mazin; Siang Peng Oh; Caitlin Casey
 pp: PGS | Prateek Agrawal; Brendan Bowler
 pp: TrGS | Timothy Brandt
-pp: PD | Trevor Arp; Marco Costa
+pp: PD | Trevor Arp; Marco Costa; Samuel Boos; Ka Wai Ho; Linhao Ma
+pp: NCS | Aneesh Anandanatarajan; Isha Anantpurkar; Michael Arena; Shane Bechtel; Joaquin Becerra Espinoza; Naomi Carl; Zirui Chen; Lauren Dysarz; Claire Finley; Diego Gonzalez Hernandez; Ryan Hersey; Lillian Yushu Jiang; Skyler Palatnick; Zixuan Peng
 pp: EM | Omer Blaes
 xx: NCV | Andy Howell
 
@@ -199,7 +215,7 @@ src: https://www.kitp.ucsb.edu/
 pp: GD | Lars Bildsten
 pp: TN | Mark Bowick
 pp: GS | Leon Balents; Nathaniel Craig; David Gross; Boris Shraiman
-pp: PD | Neha Anil Kumar
+pp: PD | Neha Anil Kumar; Leonardo Almeida Lessa
 
 @inst Las Cumbres Observatory
 city: goleta
@@ -229,19 +245,21 @@ research: Ngoại hành tinh và khí quyển hành tinh, thiên văn năng lư�
 coverage: partial
 structure: Gồm Department of Astronomy & Astrophysics và trụ sở điều hành University of California Observatories (UCO/Lick Observatory).
 structureUrl: https://astronomy.ucsc.edu/
-scope: Liệt kê giảng viên cơ hữu, giáo sư danh dự của khoa Thiên văn & Vật lý thiên văn và ban lãnh đạo UCO/Lick xác thực từ nguồn chính thức.
+scope: Liệt kê giảng viên cơ hữu, giáo sư danh dự, nhà nghiên cứu, hậu tiến sĩ và nghiên cứu sinh của khoa Thiên văn & Vật lý thiên văn cùng ban lãnh đạo UCO/Lick xác thực từ nguồn chính thức.
 
 #unit Department of Astronomy & Astrophysics
 kind: Khoa
 parent: UC Santa Cruz
 topics: Ngoại hành tinh và sinh vật học vũ trụ, bùng nổ tia gamma và sóng hấp dẫn, môi trường liên sao/liên thiên hà, sóng vô tuyến nhanh, vũ trụ học lý thuyết, thấu kính yếu, tiến hóa thiên hà, quang học thích nghi và thiết bị cho Keck/TMT.
 url: https://astronomy.ucsc.edu/
-src: https://astronomy.ucsc.edu/
+src: https://astronomy.ucsc.edu/ ; https://astronomy.ucsc.edu/people/ ; https://campusdirectory.ucsc.edu/
 pp: TN | Puragra Guha Thakurta
 pp: GS | Natalie M. Batalha; Jonathan J. Fortney; Philip Hinz; Alexie Leauthaud; Piero Madau; Ruth Murray-Clay; Jason X. Prochaska; Enrico Ramirez-Ruiz; Brant E. Robertson; Constance Rockosi; Andrew Skemer
 pp: PGS | Kevin A. Bundy; Ryan J. Foley; Rebecca Jensen Clem
 pp: TrGS | Nia Imara
-pp: PD | Bridget Andersen; Yayaati Chachan; Benjamin Lionel Gerard; Tyler Alexander Gordon
+pp: NCV | Bradford P. Holden
+pp: PD | Bridget Andersen; Yayaati Chachan; Benjamin Lionel Gerard; Tyler Alexander Gordon; Artem Aguichine; Elizabeth Ann Bailey; Kishore Patra
+pp: NCS | Kyle Warren Davis; Jordan Diaz; Anna Katelyn Gagnebin; Diego Alberto Garza; Douglas Grion Filho; Isabel Justice Kain; Jenna Karcheski; Ravjit (Rav) Kaur; Camila Silva
 pp: EM | Sandra Faber; Garth Illingworth; Douglas N.C. Lin
 
 #unit Department of Physics & SCIPP – Astrophysics & Cosmology
@@ -272,19 +290,20 @@ research: Sao lùn nâu và ngoại hành tinh, môi trường liên sao và b�
 coverage: partial
 structure: Department of Astronomy and Astrophysics hoạt động độc lập và liên kết chặt chẽ với các giảng viên vũ trụ học/vật lý thiên văn thuộc Department of Physics.
 structureUrl: https://astro.ucsd.edu/
-scope: Liệt kê giảng viên cơ hữu, nhà nghiên cứu và giáo sư danh dự của khoa Thiên văn & Vật lý thiên văn cùng giảng viên liên kết từ khoa Vật lý.
+scope: Liệt kê giảng viên cơ hữu, nhà nghiên cứu, hậu tiến sĩ, nghiên cứu sinh và giáo sư danh dự của khoa Thiên văn & Vật lý thiên văn cùng giảng viên liên kết từ khoa Vật lý.
 
 #unit Department of Astronomy and Astrophysics
 kind: Khoa
 parent: UC San Diego
 topics: Ngoại hành tinh, sao khối lượng thấp và sao lùn nâu, môi trường liên sao, hình thành và tiến hóa thiên hà, mô phỏng vũ trụ học, thiết bị quang-hồng ngoại, CMB và vũ trụ học sớm.
 url: https://astro.ucsd.edu/
-src: https://astro.ucsd.edu/
+src: https://astro.ucsd.edu/ ; https://astro.ucsd.edu/people/grad-students
 pp: TN | Quinn Konopacky
 pp: GS | Adam Burgasser; Alison Coil; Dušan Kereš; Karin Sandstrom; Shelley Wright; Steven Boggs; Michael Norman
 pp: TrGS | Floor Broekgaarden; Griffin Hosseinzadeh; Kyle Kremer; Eve J. Lee; Ethan Nadler; Chris Theissen; Samantha Trumbo
 pp: NCV | Carl Melis; Andrew Buffington; Kevin Crowley; David Harker; Bernard Jackson; Rixin Li; Mikhail A. Malkov; Jérôme Maire; Jarred Roberts; Rameswar Singh; Jean-Baptiste Ruffio; Richard Rothschild
-pp: PD | Alexis Bidot; Gabriel Bridges; Lyra Cao; Ryleigh Davis; Fergus Donnan; Aidan Gibbs; Anto I. Lonappan; Jeniveve Pearson; Rayna Rampalli; Marko Ristić; Maximiliano Silva-Feaver; Sergiy Vasylyev
+pp: PD | Alexis Bidot; Gabriel Bridges; Lyra Cao; Ryleigh Davis; Fergus Donnan; Aidan Gibbs; Steffani Grondin; Anto I. Lonappan; Mansi Padave; Jeniveve Pearson; Rayna Rampalli; Marko Ristić; Maximiliano Silva-Feaver; Sergiy Vasylyev
+pp: NCS | Arthur Berberyan; Casey Carlile; Matthew Chu; Ilyse Clark; Beck Dacus; Lindsey Hands; Sarah Jiang; Alyssa Johnson; Rick Jones; Hannah Koziol; Leo Lee; Reagen Leimbach-Murray; Yen-Hsing "Julius" Lin; Yue "Samuel" Lu; Mia Mansfield; Kyla Mullaney; Jayke Nguyen; Emma Softich
 pp: EM | David Tytler
 xx: GS | Brian Keating; Patrick Diamond
 xx: PGS | Kam Arnold; Raphael Flauger
@@ -298,7 +317,7 @@ research: Vũ trụ học lý thuyết và quan sát, vật chất tối và nă
 coverage: partial
 structure: Các nhà nghiên cứu thiên văn và vũ trụ học trực thuộc Department of Physics and Astronomy và Center for Cosmology tại UC Irvine.
 structureUrl: https://cosmology.uci.edu/
-scope: Ghi nhận danh sách giảng viên chính thức mảng vật lý thiên văn, vũ trụ học và vật lý hạt thiên văn của khoa và trung tâm.
+scope: Ghi nhận danh sách giảng viên chính thức mảng vật lý thiên văn, vũ trụ học và vật lý hạt thiên văn của khoa và trung tâm (danh bạ nghiên cứu sinh yêu cầu đăng nhập nội bộ UCInetID).
 
 #unit Center for Cosmology & Astrophysics Faculty
 kind: Trung tâm nghiên cứu
@@ -320,18 +339,19 @@ research: Thấu kính hấp dẫn mạnh và yếu, cụm thiên hà và vật 
 coverage: partial
 structure: Nhóm Astrophysics & Cosmology thuộc Department of Physics and Astronomy của UC Davis.
 structureUrl: https://physics.ucdavis.edu/
-scope: Liệt kê toàn bộ giảng viên quan sát, lý thuyết và giáo sư danh dự mảng Vật lý thiên văn & Vũ trụ học xác thực từ trang chính thức của khoa.
+scope: Liệt kê toàn bộ giảng viên quan sát, lý thuyết, nhà nghiên cứu, hậu tiến sĩ, giáo sư danh dự và nghiên cứu sinh công khai mảng Vật lý thiên văn & Vũ trụ học xác thực từ trang chính thức của khoa và nhóm nghiên cứu.
 
 #unit Astrophysics and Cosmology Group
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy
 topics: Thấu kính hấp dẫn và hằng số Hubble, cụm thiên hà, vật chất tối, năng lượng tối, siêu tân tinh và sự kiện xé thủy triều, CMB, mô phỏng vũ trụ học và hình thành thiên hà.
 url: https://physics.ucdavis.edu/
-src: https://physics.ucdavis.edu/
+src: https://physics.ucdavis.edu/ ; https://wetzel.ucdavis.edu/group/
 pp: GS | Christopher Fassnacht; Tucker Jones; Nemanja Kaloper; Lloyd Knox; Lori Lubin; Stefano Valenti; Andrew Wetzel; David Wittman
 pp: TrGS | Brenna Mockler
 pp: NCV | Amin Aminaei Chatroudi; Michael Gregg; Craig Lage; Samuel Schmidt
 pp: PD | Ivana Barisic; Ethan Michael Cannaert; Nicholas Carrara; Ludovico Luzzi; Ejaaz Merali; Giovanni Mocellin; Aravind Pazhayath Ravi; Adam J. Snyder; Daniel Spiegel; Adam Tidball; Sridhar Tripathy
+pp: NCS | Heather Pearson; Cecilia Steel
 pp: EM | Andreas Albrecht; Robert Becker; Patricia Boeshaar; Tony Tyson
 
 @inst UC Riverside – Dept. of Physics and Astronomy
@@ -339,22 +359,23 @@ city: riverside
 type: university
 url: https://physics.ucr.edu/
 research: Tiến hóa thiên hà dịch chuyển đỏ cao, tái ion hóa và môi trường liên thiên hà, AGN và quasar, mô phỏng vật chất tối, vũ trụ học thực nghiệm và sóng hấp dẫn (LIGO), ngoại hành tinh và sinh vật học vũ trụ.
-coverage: partial
+coverage: full
 structure: Mảng Astronomy & Astrophysics và Experimental Gravity & Cosmology thuộc Department of Physics and Astronomy, liên kết với khoa Earth and Planetary Sciences.
 structureUrl: https://physics.ucr.edu/
-scope: Liệt kê giảng viên cơ hữu mảng thiên văn, vũ trụ học, hấp dẫn thực nghiệm và giảng viên liên kết mảng khoa học hành tinh/sinh học vũ trụ.
+scope: Liệt kê giảng viên cơ hữu, hậu tiến sĩ và nghiên cứu sinh mảng thiên văn, vũ trụ học, hấp dẫn thực nghiệm từ danh bạ chính thức UCR cùng giảng viên liên kết mảng khoa học hành tinh/sinh học vũ trụ.
 
 #unit Astronomy & Astrophysics and Experimental Gravity
 kind: Nhóm nghiên cứu
 parent: Department of Physics and Astronomy
 topics: Thiên hà dịch chuyển đỏ cao, môi trường liên thiên hà và kỷ nguyên tái ion hóa, quasar/AGN, mô phỏng cấu trúc tối, sóng hấp dẫn, vật chất tối và vũ trụ học thực nghiệm.
 url: https://physics.ucr.edu/
-src: https://physics.ucr.edu/
+src: https://physics.ucr.edu/ ; https://astro.ucr.edu/people
 pp: GS | Barry C. Barish; George Becker; Gabriela Canalizo; Bahram Mobasher; Naveen A. Reddy; Laura Sales; Brian D. Siana
 pp: PGS | Simeon Bird; Anson D'Aloisio; Jonathan Richardson
 pp: TrGS | Steve K. Choi; Shawn Westerdale
 pp: NCV | Marie Wingyee Lau
-pp: PD | Gabriel G. Cecchini; Benjamin Forrest; Jacky C. Wan; Alexander de la Vega; Iftikhar Ahmad
+pp: PD | Gabriel G. Cecchini; Benjamin Forrest; Jacky C. Wan; Alexander de la Vega; Iftikhar Ahmad; Jose Benavides; Maria Kathleen Rodriguez Wimberly
+pp: NCS | Yash Aggarwal; Niusha Ahvazi; Archana Aravindan; Justin Barber; Christopher Cain; Wenjun Chang; Holly Christenson; Jessica Doppel; Martin Fernandez; Elizabeth Finney; Nakul Gangolli; Jarred Gillette; Seyedazim Hashemi; Ming-Feng Ho; Ali Akbar Kavei; Negin Khosravaninezhad; Demao Kong; Issac Lin; Hsiang-Ku Lin; Siyu Li; Garett Lopez; Ian McConachie; Michael McDonald; Reza Monadi; Mahdieh Navabi; Mahdi Qezlou; Saeed Rezaee; Pradyumna Sadhu; Sogol Sanjaripour; Zahra Sattari; Veronika Shalamova; Niloofar Sharei; Christopher Snapp-Kolas
 xx: GS | Stephen Kane
 xx: PGS | Edward Schwieterman
 
@@ -366,20 +387,21 @@ research: Thiên văn học dữ liệu lớn và khảo sát bầu trời (Vera
 coverage: partial
 structure: Gồm Department of Astronomy và DiRAC Institute (Data Intensive Research in Astrophysics and Cosmology) tại Seattle.
 structureUrl: https://astro.washington.edu/people/faculty
-scope: Liệt kê giảng viên cơ hữu, giảng viên giảng dạy, giáo sư danh dự của khoa Thiên văn học, giảng viên liên kết từ khoa Vật lý và giám đốc DiRAC Institute.
+scope: Liệt kê giảng viên cơ hữu, giảng viên giảng dạy, nhà nghiên cứu, hậu tiến sĩ, nghiên cứu sinh và giáo sư danh dự của khoa Thiên văn học, giảng viên liên kết từ khoa Vật lý và giám đốc DiRAC Institute.
 
 #unit Department of Astronomy
 kind: Khoa
 parent: University of Washington
 topics: Khảo sát dữ liệu lớn (LSST/Rubin), tiến hóa thiên hà, môi trường quanh thiên hà, sao khối lượng lớn, ngoại hành tinh và khả năng sống, vũ trụ học tính toán, thiết bị thiên văn và thiên văn vô tuyến 21 cm.
 url: https://astro.washington.edu/people/faculty
-src: https://astro.washington.edu/people/faculty ; https://astro.washington.edu/people/full-directory
+src: https://astro.washington.edu/people/faculty ; https://astro.washington.edu/people/full-directory ; https://astro.washington.edu/people/graduate-students
 pp: TN | Jessica Werk
 pp: GS | Eric Agol; Scott Anderson; Andrew Connolly; Željko Ivezić; Mario Jurić; Emily Levesque; Matt McQuinn; Tom Quinn; Ben Williams
 pp: PGS | Rory Barnes; Sarah Tuttle; Oliver Fraser; Eric Bellm
 pp: TrGS | Nora Shipp
 pp: NCV | Christopher Laws; Wilson Beebe; Douglas Branton; Neven Caplar; Eleanor Gallay; Melissa L. Graham; Pramod Gupta; Aren Heinze; Dave Joswiak; Bryce Kalmbach; Taben Malik; Joachim Moeyens; Drew Oldag; Russell Owen; Colin Slater; Krzysztof Suberlak; Ian Sullivan; Peter Yoachim
 pp: PD | Colin Chandler; Zhuo Chen; Yingjie Cheng; Peter Ferguson; Aritra Ghosh; Carrie Holt; Gourav Khullar; Joseph Murtagh; Ryder Strauss; Chin Yi Tan; Nick Tusay; Anastasios Tzanidakis; Dmitrii Vavilov
+pp: NCS | Sydney Andersen; Tiara Anderson; Francisca Chabour Barra; Sam Charney; Ian Chow; Hector Delgado-Diaz; Sebastian Demasi; Lainey Gammon; Valeria Hurtado; Juliana Karp; Jack Kohm; Jake Kurlander; Billy Li; Bethlee Lindor; Ella Marin; Myles McKay; Binh Nguyen; Pip Petersen; Steven Stetzler; Gray Thoron; Guadalupe Tovar; Tom Wagg; Lauryn Williams
 pp: EM | Julianne Dalcanton; Suzanne Hawley; Victoria Meadows; Bruce Balick; Don Brownlee; Ana Larson; Woodruff Sullivan; Paula Szkody
 xx: GS | Miguel Morales
 
@@ -411,6 +433,7 @@ pp: TN | Ben Farr
 pp: GS | James Brau; Spencer Chang; Tim Cohen; Raymond Frey; Graham Kribs
 pp: PGS | Tien-Tien Yu
 pp: NCV | Robert Schofield; Scott Fisher
+pp: PD | Adrian Helmling-Cornell
 pp: EM | Gregory Bothun; James Schombert
 
 @inst University of Hawaiʻi at Mānoa – Institute for Astronomy
@@ -418,17 +441,17 @@ city: honolulu
 type: university
 url: https://people.ifa.hawaii.edu/
 research: Ngoại hành tinh và sao lùn nâu, khảo sát bầu trời diện rộng (Pan-STARRS, ATLAS), thiên hà xa và vũ trụ học địa phương, vật lý Mặt Trời, hình thành sao, tiểu hành tinh/sao chổi và quang học thích nghi.
-coverage: partial
+coverage: full
 structure: Viện nghiên cứu thiên văn thuộc Hệ thống Đại học Hawaiʻi, có cơ sở tại Mānoa (Honolulu), Hilo và Maui.
 structureUrl: https://people.ifa.hawaii.edu/faculty/
-scope: Liệt kê ban giám đốc, giảng viên/nhà thiên văn học chính thức, chuyên gia dự án Pan-STARRS/ATLAS và giáo sư danh dự xác thực từ danh bạ IfA.
+scope: Liệt kê ban giám đốc, giảng viên/nhà thiên văn học chính thức, chuyên gia dự án Pan-STARRS/ATLAS, hậu tiến sĩ, toàn bộ các khóa nghiên cứu sinh đang theo học (2018–2026) và giáo sư danh dự xác thực từ danh bạ IfA.
 
 #unit Institute for Astronomy
 kind: Viện nghiên cứu
 parent: University of Hawaiʻi at Mānoa
 topics: Ngoại hành tinh và chấn động học sao, siêu tân tinh và biến quang, khảo sát tiểu hành tinh và vật thể liên sao (Pan-STARRS, ATLAS), vũ trụ học quan sát, cấu trúc lớn vũ trụ, nhật hoa Mặt Trời, hình thành sao và quang học thích nghi.
 url: https://people.ifa.hawaii.edu/faculty/
-src: https://people.ifa.hawaii.edu/faculty/ ; https://people.ifa.hawaii.edu/
+src: https://people.ifa.hawaii.edu/faculty/ ; https://people.ifa.hawaii.edu/gradstudents/ ; https://people.ifa.hawaii.edu/
 pp: GD | Douglas Simons
 pp: TN | David Lonborg; Mark Chun; Kenneth Chambers
 pp: GS | Christoph Baranec; Len Cowie; Shadia Habbal; Nader Haghighipour; Esther M. Hu; Michael Liu; Karen Meech; David Sanders; Antoinette Songaila; John Tonry; Fabio Bresolin; Jennifer van Saders; Jonathan Williams
@@ -436,6 +459,7 @@ pp: PGS | Daniel Huber; Benjamin J. Shappee; Adwin Boogert; Michael Connelley; R
 pp: TrGS | Chris Ashall; Ruizhu Chen; Fei Dai; Neige Frankel
 pp: NCV | Larry Denneau; Branden Allen; Thomas de Boer; Mark Huber
 pp: PD | Pavan Bilgi; Benjamin Boe; Theron Carmichael; Anthony Carr; Charles-Antoine Claveau; Soumyaranjan Dash; Thomas de Jaeger; Mitchell Dixon; John Fairlamb; Hua Gao; Marc Hon; Chien-Cheng Lin; Sushant Mahajan
+pp: NCS | Sumitra (Sumi) Dhileepkumar; Nicole Imming; Isa Khan; Ailee Knauff; Grace Showerman; Allison Blum; Evan Carrasco; Joseph Hand; Maya Joyce; Emma McIntyre; Cameron Pfeffer; Luke Benavitz; Chase Urasaki; Aidan Walk; Lanxuan (Rita) Wang; Jingyi Zhang; Zac Bailey; Yihan (Miranda) Kong; Derek Sikorski; Yuchen (Elina) Zhang; Ian Berry; Cuc (Cookie) Dinh; Finn Giddings; Willem Hoogendam; Guillaume Huber; Leo Skaer; Isabella Valdes; Federica Chiti; Dhvanil Desai; Keyan Gootkin; Andrew Hoffman; Grey Murphree; Christopher Storfer; Sam Walker; Sage Constantinou; Kenji Emerson; Jonathan Lee; Michael Nassir; Bryan Yamashiro
 pp: EM | Robert Jedicke; R. Brent Tully; Bo Reipurth; Colin Aspin; Ann Boesgaard; Christ Ftaclas; Klaus Hodapp; Rolf-Peter Kudritzki; Jeffrey Kuhn; Alan Stockton; Alan Tokunaga; Gareth Wynn-Williams
 xx: GS | Eric Gaidos
 xx: LK | Duncan Farrah; David Rubin; Jeremy Sakstein
@@ -539,6 +563,7 @@ url: https://physics.ucmerced.edu/
 src: https://physics.ucmerced.edu/
 pp: GS | Gillian Wilson
 pp: TrGS | Sarah Loebman; Anna Nierenberg
+pp: PD | Megan Barry
 
 @inst San Francisco State University – Dept. of Physics and Astronomy
 city: san_francisco
@@ -570,7 +595,7 @@ research: Sao đôi và hố đen khối lượng sao, ngoại hành tinh quá c
 coverage: partial
 structure: Khoa Thiên văn độc lập thuộc San Diego State University, quản lý và vận hành Mount Laguna Observatory.
 structureUrl: https://astronomy.sdsu.edu/
-scope: Liệt kê toàn bộ giảng viên cơ hữu, giảng viên liên kết và giáo sư danh dự từ danh bạ chính thức của khoa.
+scope: Liệt kê toàn bộ giảng viên cơ hữu, giảng viên liên kết, giáo sư danh dự và các học viên cao học M.S. được công bố từ danh bạ chính thức của khoa.
 
 #unit Department of Astronomy
 kind: Khoa
@@ -582,6 +607,7 @@ pp: TN | Jerome Orosz
 pp: GS | Eric Sandquist; Robert Quimby; Douglas Leonard; William Welsh
 pp: PGS | Kate Rubin
 pp: GV | Sumangala Rao Sudhakar
+pp: NCS | Julia Francescutti; Nissia Indradjaja; Stephanie Stawinski; Ashley LeMasters; Josh Bardwell; Quentin Socia
 pp: LK | John Horst; Andrew Young
 pp: EM | Ronald Angione; Paul Etzel; Allen Shafter; Freddie Talbert
 

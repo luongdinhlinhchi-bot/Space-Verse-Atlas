@@ -59,6 +59,7 @@ src: https://science.gsfc.nasa.gov/
 pp: TN | Erin C. Smith; Sangeeta Malhotra
 pp: NCV | James E. Rhoads; Giuseppe Cataldo; William J. Fischer; Matthew A. Greenhouse; Edward J. Wollack; Maryam Rahmani; Matias Santiago Calderon
 p: Avrajit Bandyopadhyay | PD | https://science.gsfc.nasa.gov/
+x: Stephan R. McCandliss | LK | https://science.gsfc.nasa.gov/
 
 #unit Exoplanets and Stellar Astrophysics Laboratory (Code 667)
 kind: Phòng thí nghiệm
@@ -126,6 +127,14 @@ src: https://science.jpl.nasa.gov/
 p: Daniel Stern | TN | https://science.jpl.nasa.gov/
 p: Darren Dowell | NCV | https://science.jpl.nasa.gov/
 
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Astrophysics and Space Sciences Section
+topics: thiên văn học, tiến hóa thiên hà, khí quyển hành tinh, NPP, JPL Postdoctoral Program
+url: https://science.jpl.nasa.gov/people/
+src: https://science.jpl.nasa.gov/people/
+pp: PD | Maria Vincent; Javier Acevedo Barroso; Ashwin Braude
+
 @inst NASA Ames Research Center – Astrophysics Division
 city: mountain_view
 type: institute
@@ -145,7 +154,7 @@ src: https://www.nasa.gov/general/astrophysics-division-at-ames/ ; https://www.n
 p: Naseem Rangwala | GD | https://www.nasa.gov/general/astrophysics-division-at-ames/
 pp: TN | Christine Martinez; Thomas Roellig; Jessie Dotson
 pp: NCV | Rus Belikov; Eduardo Bendek; Partha P. Bera; Christiaan Boersma; Alejandro S. Borlaff; Sean Colgan; Amanda Cook; David Dubois; Kimberly Ennico-Smith; Kevin Fogarty; Thomas Greene; Douglas Hoffman; Steve B. Howell; Xinchuan Huang; Lora Jovanovich; Alexandros Maragkoudakis; Pamela Marcum; Maggie McAdam; Scott Sandford; Dan Sirbu
-p: Salma Bejaoui | PD | https://www.nasa.gov/general/astrophysics-division-at-ames/
+pp: PD | Salma Bejaoui; Nushkia Chamba
 
 @inst NASA Marshall Space Flight Center (MSFC) – Astrophysics Branch
 city: huntsville
@@ -183,7 +192,7 @@ research: Trung tâm vận hành khoa học cho Hubble (HST), James Webb (JWST) 
 coverage: partial
 structure: Gồm Ban Giám đốc, các phòng ban sứ mệnh/công cụ/chính sách khoa học và đội ngũ nhà thiên văn học biên chế (Distinguished, Full, Associate, Assistant Astronomers).
 structureUrl: https://www.stsci.edu/who-we-are/leadership
-scope: Tập trung vào ban lãnh đạo khoa học và các nhà thiên văn học tiêu biểu trong STScI Research Directory; chưa bao phủ toàn bộ hàng trăm nhân viên nghiên cứu và postdoc.
+scope: Tập trung vào ban lãnh đạo khoa học, các nhà thiên văn học tiêu biểu trong STScI Research Directory và các Giacconi/Lasker/Exoplanet Science/NHFP/Postdoctoral Fellows đã xác minh; chưa bao phủ toàn bộ hàng trăm nhân viên nghiên cứu và postdoc.
 note: Chương trình thực tập hè Space Astronomy Summer Program (SASP) tại STScI (khoảng 9 tuần, thường mở đơn vào tháng 1) mở cửa cho sinh viên quốc tế, có hỗ trợ xin visa lao động, trợ cấp hằng tuần, nhà ở và vé máy bay khứ hồi: https://www.stsci.edu/opportunities/space-astronomy-summer-program
 
 #unit Leadership & Divisions
@@ -202,7 +211,15 @@ parent: Space Telescope Science Institute
 topics: vũ trụ học, hằng số Hubble, ngoại hành tinh, khí quyển hành tinh, thiên hà, cụm sao, trắc lượng học, thấu kính vi mô, đĩa mảnh vỡ
 url: https://www.stsci.edu/stsci-research/research-directory
 src: https://www.stsci.edu/stsci-research/research-directory
-pp: NCV | Adam Riess; Marc Postman; John Debes; Julia Roman-Duval; Laurent Pueyo; Armin Rest; David Soderblom; Munazza Alam; Stacey Alberts; Leonardo dos Santos; John F. Wu; Joshua Peek; Molly Peeples; Marshall D. Perrin; Jeff Valenti; Claus Leitherer; Harry Ferguson; Roeland van der Marel; Jay Anderson; Andrea Bellini; Susan Mullally; Nestor Espinoza; Christine Chen; Dan Coe; Kailash Sahu; John MacKenty; Travis Fischer; Hannah Diamond-Lowe; Joshua Lothringer
+pp: NCV | Adam Riess; Marc Postman; John Debes; Julia Roman-Duval; Laurent Pueyo; Armin Rest; David Soderblom; Munazza Alam; Stacey Alberts; Leonardo dos Santos; John F. Wu; Joshua Peek; Molly Peeples; Marshall D. Perrin; Jeff Valenti; Claus Leitherer; Harry Ferguson; Roeland van der Marel; Jay Anderson; Andrea Bellini; Susan Mullally; Nestor Espinoza; Christine Chen; Dan Coe; Kailash Sahu; John MacKenty; Travis Fischer; Hannah Diamond-Lowe; Joshua Lothringer; Jonathan Aguilar; Tracy Beck; Taylor Bell; Rachael Beaton; Daniel D'Orazio; Suvi Gezari; David Law; Peter McCullough; Edward Schlafly
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Space Telescope Science Institute
+topics: ngoại hành tinh, thiên hà xa, khoa học dữ liệu thiên văn, Giacconi Fellow, Lasker Fellow, Exoplanet Science Fellow, NHFP Hubble Fellow
+url: https://www.stsci.edu/stsci-research/fellowships/current-and-past-fellows
+src: https://www.stsci.edu/stsci-research/fellowships/current-and-past-fellows ; https://www.stsci.edu/stsci-research/research-directory
+pp: PD | Aishwarya Iyer; Rebecca Larson; L. Y. Aaron Yung; Kielan Hoch; Alex Malz; John Soltis; Galen Bergsten; Jayashree Behera; Adam Smercina
 
 @inst Center for Astrophysics | Harvard & Smithsonian (CfA)
 city: cambridge_ma
@@ -230,7 +247,7 @@ topics: thiên văn tia X, Chandra, hố đen, cụm thiên hà, chuẩn tinh, n
 url: https://www.cfa.harvard.edu
 src: https://www.cfa.harvard.edu
 pp: TN | Laura Brenneman; Daniel Castro
-pp: NCV | Jonathan McDowell; Giuseppina Fabbiano; Belinda Wilkes; Martin Elvis; Christine Jones; William Forman; Alexey Vikhlinin
+pp: NCV | Jonathan McDowell; Giuseppina Fabbiano; Belinda Wilkes; Martin Elvis; Christine Jones; William Forman; Alexey Vikhlinin; Paul Plucinsky; Bradford Wargelin; Jeremy Drake
 
 #unit Optical & Infrared, Radio & Geoastronomy, AMP Divisions
 kind: Ban nghiên cứu
@@ -240,6 +257,7 @@ url: https://www.cfa.harvard.edu
 src: https://www.cfa.harvard.edu
 pp: TN | Daniel Fabricant; Qizhou Zhang; Iouli E. Gordon
 p: Shep Doeleman | NCV | https://www.cfa.harvard.edu
+pp: NCV | Raymond Blundell; Mark Gurwell; Andrew Burkhardt; Yue Cao; Robert Christensen
 
 #unit Institute for Theory and Computation (ITC) / Theoretical Astrophysics
 kind: Trung tâm lý thuyết
@@ -248,6 +266,14 @@ topics: vật lý thiên văn lý thuyết, mô phỏng vũ trụ học, hố đ
 url: https://www.cfa.harvard.edu
 src: https://www.cfa.harvard.edu
 pp: GS | Avi Loeb; Lars Hernquist; Ramesh Narayan
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Center for Astrophysics | Harvard & Smithsonian
+topics: vật lý thiên văn năng lượng cao, vũ trụ học, NHFP Einstein Fellow (SAO)
+url: https://www.cfa.harvard.edu
+src: https://www.cfa.harvard.edu ; https://www.stsci.edu/stsci-research/fellowships
+p: Martijn Oei | PD | https://www.cfa.harvard.edu
 
 @inst NSF NOIRLab
 city: tucson
@@ -267,7 +293,7 @@ url: https://noirlab.edu/science/staff
 src: https://noirlab.edu/science/staff ; https://noirlab.edu/science
 pp: GD | Beth Willman; Stuartt Corder
 pp: TN | Dara Norman; Vinicius Placco; John Blakeslee
-pp: NCV | Lori Allen; Jennifer E. Andrews; Mark Everett; Joan Najita; Arjun Dey; Knut Olsen; Stephanie Juneau; Adam Bolton
+pp: NCV | Lori Allen; Jennifer E. Andrews; Mark Everett; Joan Najita; Arjun Dey; Knut Olsen; Stephanie Juneau; Adam Bolton; Aaron Meisner
 p: Gloria Fonseca Alvarez | PD | https://noirlab.edu/science/staff
 
 @inst NSF NOIRLab – International Gemini Observatory (Gemini North)
@@ -287,7 +313,9 @@ topics: Gemini North, quang học – hồng ngoại, sao lùn trắng, sao lùn
 url: https://noirlab.edu/science/staff/gemini
 src: https://noirlab.edu/science/staff/gemini ; https://noirlab.edu/science/staff
 p: Scott Dahm | GD | https://noirlab.edu/science/staff/gemini
-pp: NCV | Emanuele Farina; André-Nicolas Chené; Siyi Xu; Kathy Roth; Tom Geballe; Sandy Leggett
+p: Andrew Adamson | TN | https://noirlab.edu/science/staff/gemini
+pp: NCV | Emanuele Farina; André-Nicolas Chené; Siyi Xu; Kathy Roth; Tom Geballe; Sandy Leggett; Monika Soraisam; Daniel Berke
+p: Anniek Gloudemans | PD | https://noirlab.edu/science/staff/gemini
 
 @inst National Radio Astronomy Observatory (NRAO) – Headquarters
 city: charlottesville
@@ -309,6 +337,14 @@ p: Anthony J. Beasley | GD | https://science.nrao.edu/science/staff
 pp: NCV | Crystal Brogan; Todd Hunter; Brian Mason; Eric Murphy; Mark Lacy; Arielle Moullet; Scott Ransom; John Hibbard; James Braatz; Amy Kimball
 p: Alwyn Wootten | EM | https://science.nrao.edu/science/staff
 
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: National Radio Astronomy Observatory
+topics: thiên văn vô tuyến, ALMA, ngVLA, Jansky Fellow, CosmicAI Fellow, NANOGrav
+url: https://science.nrao.edu/science/postdocs/past-and-present
+src: https://science.nrao.edu/science/postdocs/past-and-present ; https://science.nrao.edu/science/postdocs
+pp: PD | Ryan Boyden; Zhe-Yu Daniel Lin; Michael P. Busch; Cosima Eibensteiner; Samantha Scibelli; Priyanka Mondal; David Monasterio; Omkar Bait; Alex Saffer
+
 @inst National Radio Astronomy Observatory (NRAO) – Socorro / VLA
 city: socorro
 type: institute
@@ -325,8 +361,16 @@ parent: NRAO New Mexico Operations
 topics: VLA, VLBA, giao thoa kế vô tuyến, VLBI, tổng hợp ảnh, CASA, đĩa tiền hành tinh
 url: https://science.nrao.edu/science/scientific-staff
 src: https://science.nrao.edu/science/scientific-staff ; https://science.nrao.edu/about/socorro/people ; https://science.nrao.edu/facilities/vla/getting-started/key-personnel
-pp: NCV | Claire Chandler; Chris Carilli; Amy Mioduszewski; Gustaaf van Moorsel; Emmanuel Momjian; Lorant Sjouwerman; Walter Brisken; Urvashi Rau; Juergen Ott; Preshanth Jagannathan; Drew Medlin
+pp: NCV | Claire Chandler; Chris Carilli; Amy Mioduszewski; Gustaaf van Moorsel; Emmanuel Momjian; Lorant Sjouwerman; Walter Brisken; Urvashi Rau; Juergen Ott; Preshanth Jagannathan; Drew Medlin; Anna Kapinska; Hendrik Müller
 pp: EM | Rick Perley; Miller Goss
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: NRAO New Mexico Operations
+topics: VLA, VLBA, giao thoa kế vô tuyến, Jansky Fellow
+url: https://science.nrao.edu/science/postdocs/past-and-present
+src: https://science.nrao.edu/science/postdocs/past-and-present ; https://science.nrao.edu/science/postdocs
+pp: PD | Alexandr Plavin; Kathryn Plant; Kyle Massingill
 
 @inst Green Bank Observatory (GBO)
 city: green_bank
@@ -346,7 +390,7 @@ url: https://greenbankobservatory.org/science/green-bank-scientific-staff/
 src: https://greenbankobservatory.org/science/green-bank-scientific-staff/ ; https://science.nrao.edu/facilities/gbt/people/Science_Staff
 p: Anthony Remijan | GD | https://greenbankobservatory.org/science/green-bank-scientific-staff/
 pp: NCV | Felix J. Lockman; Karen O'Neil; Toney Minter; David Frayer; Ryan Lynch; Will Armentrout; Larry Morgan; Pedro Salas; Andrew Seymour; Amber Bonsall; Frank Ghigo; Ron Maddalena; Richard Prestage
-p: Nichol Cunningham | PD | https://greenbankobservatory.org/science/green-bank-scientific-staff/
+pp: PD | Nichol Cunningham; Adam Dong
 xx: LK | Steve Croft; Vishal Gajjar; Hanna Sizemore
 
 @inst National Solar Observatory (NSO) – Boulder HQ
@@ -397,7 +441,7 @@ research: Phát triển công cụ tính toán, mô phỏng lý thuyết và ph�
 coverage: partial
 structure: Một viện trực thuộc Flatiron Institute (Simons Foundation), tổ chức theo các nhóm nghiên cứu: Cosmology X Data Science, Galaxy Formation, Dynamics, Compact Objects, Planet Formation, Gravitational Wave Astronomy và Astronomical Data.
 structureUrl: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
-scope: Tập trung vào Giám đốc, trưởng các nhóm nghiên cứu và nhà nghiên cứu cao cấp; chưa gồm toàn bộ Flatiron Research Fellows và kỹ sư phần mềm.
+scope: Tập trung vào Giám đốc, trưởng các nhóm nghiên cứu, Research Scientists/Associate Research Scientists, Flatiron Research Fellows và nhóm Pre-Doctoral Program/Research Analysts đã xác minh (2025–2026); chưa bao phủ toàn bộ kỹ sư phần mềm và cộng tác viên.
 
 #unit Leadership, Group Leaders & Senior Research Scientists
 kind: Trung tâm nghiên cứu tính toán
@@ -407,7 +451,23 @@ url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophy
 src: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
 p: Julianne Dalcanton | GD | https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
 pp: TN | Shirley Ho; Phil Armitage; Kathryn Johnston; Yuri Levin; Rachel Somerville
-pp: NCV | Will Farr; Matteo Cantiello; Jo Dunkley; Simone Aiola; David Spergel; David Hogg; Greg Bryan; Yan-Fei Jiang; Adrian Price-Whelan
+pp: NCV | Will Farr; Matteo Cantiello; Jo Dunkley; Simone Aiola; David Spergel; David Hogg; Greg Bryan; Yan-Fei Jiang; Adrian Price-Whelan; Andrew Casey; Megan Bedell; Daniel Lecoanet; Lorenzo Sironi; Carolina Cuesta-Lazaro; Ana Maria Delgado; Shy Genel; Mike Grudić; Maximiliano Isi; Robyn Sanderson
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Flatiron Institute (Simons Foundation)
+topics: vũ trụ học tính toán, tiến hóa thiên hà, ngoại hành tinh, sóng hấp dẫn, vật thể đặc, sao, Flatiron Research Fellow
+url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+src: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/ ; https://www.simonsfoundation.org/people/
+pp: PD | Kunyang (Lily) Li; Shivan Khullar; Asad Hussain; Lachlan Lancaster; Tiger C. Lu; Helen Qu; Carrie Filion; Aida Behmard; Shyam H. Menon; Kaze Wong; Yilun Guan; Alexandre Adam; Tom Wagg
+
+#unit Nghiên cứu sinh
+kind: Nhóm nghiên cứu
+parent: Flatiron Institute (Simons Foundation)
+topics: chương trình Pre-Doctoral CCA (2025–2026), Research Analysts, vật lý thiên văn tính toán
+url: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/
+src: https://www.simonsfoundation.org/flatiron/center-for-computational-astrophysics/ ; https://www.simonsfoundation.org/people/
+pp: NCS | Andrea Sante; Kate Hobbs; Sophie Newman; Ho Sang Chan; Eric Ludwig; Oge Okoronkwo; Ludvig Doeser; Kai Lehman; Zoe Hackshaw; Niamh O'Sullivan; Minyong Jung; Ish Kaul; Santhiya P S; Leah Bigwood; Thibault Lechien; Zuzanna Kocjan
 
 @inst Carnegie Science – Carnegie Observatories
 city: pasadena
@@ -430,6 +490,14 @@ pp: NCV | John Mulchaey; Josh Simon; Gwen Rudie; Andrew Benson; Drew Newman; Jun
 p: Johanna Teske | LK | https://carnegiescience.edu/our-people
 pp: EM | Alan Dressler; Mark Phillips
 
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Carnegie Science Observatories
+topics: hố đen, thiên hà, tiến hóa sao, CTAC Fellow, NHFP Einstein/Hubble Fellow
+url: https://carnegiescience.edu/observatories
+src: https://carnegiescience.edu/observatories ; https://carnegiescience.edu/our-people
+pp: PD | Casey Lam; Aliza Beverage; Brenna Mockler; Michael Delos; Newlin Weatherford; Sunny Wong; Samantha C. Wu
+
 @inst Carnegie Science – Earth and Planets Laboratory (EPL)
 city: washington_dc
 type: institute
@@ -451,15 +519,23 @@ p: Alycia Weinberger | TN | https://carnegiescience.edu/our-people
 pp: NCV | Scott Sheppard; Paul Butler; John Chambers; Peter Gao; Johanna Teske
 p: Alan Boss | EM | https://carnegiescience.edu/our-people
 
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Earth and Planets Laboratory
+topics: ngoại hành tinh, khí quyển hành tinh, đĩa tiền hành tinh, 51 Pegasi b Fellow, NHFP Sagan Fellow, Carnegie Postdoctoral Fellow
+url: https://carnegiescience.edu/our-people
+src: https://carnegiescience.edu/our-people ; https://carnegiescience.edu/
+pp: PD | Marbely Micolta; Kiersten Boley; Shubham Kanodia; Nicole Wallack; Cijin Zhou
+
 @inst Institute for Advanced Study (IAS) – School of Natural Sciences
 city: princeton
 type: institute
 url: https://www.ias.edu/sns/astrophysics
 research: Vật lý thiên văn lý thuyết và tính toán đỉnh cao: động lực học khí, từ thủy động lực học (MHD), hình thành sao/hành tinh, đĩa bồi tụ và vũ trụ học sơ khai (CMB, năng lượng tối, vật chất tối).
-coverage: full
+coverage: partial
 structure: Chương trình Vật lý thiên văn thuộc School of Natural Sciences tại IAS gồm các giáo sư thường trực, giáo sư danh dự và các thành viên nghiên cứu (Members) luân phiên.
 structureUrl: https://www.ias.edu/sns/astrophysics/people
-scope: Đầy đủ giáo sư thường trực và giáo sư danh dự của mảng Astrophysics; chưa liệt kê các Members/Postdoc ngắn hạn.
+scope: Đầy đủ giáo sư thường trực và giáo sư danh dự của mảng Astrophysics cùng các Members/Postdoc/NHFP Fellows giai đoạn 2024–2030 đã xác minh; chưa liệt kê đầy đủ toàn bộ danh sách Members ngắn hạn.
 
 #unit Astrophysics Faculty
 kind: Khoa / Nhóm giáo sư
@@ -469,6 +545,14 @@ url: https://www.ias.edu/sns/astrophysics/people
 src: https://www.ias.edu/sns/astrophysics/people ; https://www.ias.edu/sns/astrophysics
 pp: GS | James Stone; Matias Zaldarriaga
 pp: EM | Peter Goldreich; Scott Tremaine
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: School of Natural Sciences
+topics: vật lý thiên văn lý thuyết, vũ trụ học, hố đen, sóng hấp dẫn, plasma, NHFP Hubble/Einstein/Sagan Fellows, IAS Members
+url: https://www.ias.edu/sns/astrophysics/people
+src: https://www.ias.edu/sns/astrophysics/people ; https://www.ias.edu/sns/astrophysics
+pp: PD | James Beattie; Andrea Caputo; Nianyi Chen; Mark Ho-Yeuk Cheung; Biwei Dai; Alexander J. Dittmann; Job Feldbrugge; Jacob Fields; Muryel Guolo; Matthew Ho; Ygal Klein; Min-Kai Lin; Keming Zhang; Itai Linial; Nadine Soliman; Giovanni Maria Tomaselli; Andrew Mummery; Sihao Cheng; Yue Hu
 
 @inst SETI Institute
 city: mountain_view
@@ -488,8 +572,16 @@ url: https://www.seti.org/our-experts
 src: https://www.seti.org/ ; https://www.seti.org/our-people/leadership ; https://www.seti.org/our-experts
 pp: GD | Bill Diamond; Nathalie Cabrol; Simon Steel
 p: Andrew Siemion | TN | https://www.seti.org/our-people/leadership
-pp: NCV | Seth Shostak; Franck Marchis; Mark Showalter; Matthew Tiscareno; Peter Jenniskens; Laurance Doyle; Janice Bishop; Douglas Caldwell; Virginia Claire Gulick; Victoria Meadows; Pablo Sobron; Sofia Sheikh; Veselin B. Kostov; Andrew Lincowski
+pp: NCV | Seth Shostak; Franck Marchis; Mark Showalter; Matthew Tiscareno; Peter Jenniskens; Laurance Doyle; Janice Bishop; Douglas Caldwell; Virginia Claire Gulick; Victoria Meadows; Pablo Sobron; Sofia Sheikh; Veselin B. Kostov; Andrew Lincowski; Chenoa Tremblay; Paul Dalba
 p: Jill Tarter | EM | https://www.seti.org/our-experts
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: SETI Institute
+topics: SETI, sinh học vũ trụ, ngoại hành tinh, đĩa tiền hành tinh, Frank Drake Fellow, Mino Fellow, Davie Fellow
+url: https://www.seti.org/our-experts
+src: https://www.seti.org/ ; https://www.seti.org/our-experts
+pp: PD | L. Felipe Benites; Genesis Berlanga; Dshang Deng; Isabel Angelo; Anastasia Yanchilina; Wael Farah
 
 @inst American Museum of Natural History (AMNH) – Dept. of Astrophysics
 city: new_york
@@ -531,7 +623,15 @@ topics: khoa học hành tinh, tiểu hành tinh, sao chổi, bề mặt Mặt T
 url: https://www.psi.edu/staff
 src: https://www.psi.edu/ ; https://www.psi.edu/staff
 p: Amanda Hendrix | GD | https://www.psi.edu/staff
-pp: NCV | Mark Sykes; Thomas Prettyman; David O'Brien; Darby Dyar; Jamie Molaro; James Richardson; Bob Gaskell; Kirby Runyon; Peter Buhler; Erica Jawin; Ben Boatwright; Dan Berman; David Crown; Lucille Le Corre; Nalin Samarasinha
+pp: NCV | Mark Sykes; Thomas Prettyman; David O'Brien; Darby Dyar; Jamie Molaro; James Richardson; Bob Gaskell; Kirby Runyon; Peter Buhler; Erica Jawin; Ben Boatwright; Dan Berman; David Crown; Lucille Le Corre; Nalin Samarasinha; Natasha Artemieva; Roger Clark; R. Aileen Yingst; Michael Bramble; Alexander Morgan
+
+#unit Nghiên cứu sau tiến sĩ
+kind: Nhóm nghiên cứu
+parent: Planetary Science Institute
+topics: khoa học hành tinh, địa chất Sao Hỏa, Mặt Trăng, khoáng vật học
+url: https://www.psi.edu/staff
+src: https://www.psi.edu/staff
+pp: PD | Ashley Murphy; Matthew Richardson; Patricia Craig; Aster Cowart
 
 @inst Southwest Research Institute (SwRI) – Solar System Science & Exploration Division
 city: boulder

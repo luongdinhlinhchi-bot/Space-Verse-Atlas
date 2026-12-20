@@ -25,10 +25,10 @@ city: victoria
 type: university
 url: https://www.uvic.ca/science/physics/
 research: Tiến hóa thiên hà và mô phỏng vũ trụ học, sao nghèo kim loại, thiên văn đa thông tin, vật lý hạt nhân thiên văn và thiết bị thiên văn (liên kết chặt với NRC Herzberg).
-coverage: partial
+coverage: full
 structure: Nhóm Thiên văn & Vật lý thiên văn và Trung tâm Nghiên cứu Thiên văn (ARC) thuộc Khoa Vật lý & Thiên văn, Đại học Victoria.
 structureUrl: https://www.uvic.ca/science/physics/
-scope: Đã ghi nhận 10 giảng viên/danh dự, 11 cộng tác viên kiêm nhiệm từ NRC Herzberg, 4 nghiên cứu viên sau tiến sĩ/nghiên cứu viên và 9 nghiên cứu sinh/học viên tại UVic ARC (12/2026).
+scope: Đã ghi nhận 10 giảng viên/danh dự, 11 cộng tác viên kiêm nhiệm từ NRC Herzberg, 3 nghiên cứu viên sau tiến sĩ, 1 nhà nghiên cứu và 13 nghiên cứu sinh/học viên (9 tiến sĩ, 4 thạc sĩ) tại UVic ARC (12/2026).
 
 #unit Astronomy Research Centre (ARC)
 parent: University of Victoria
@@ -47,8 +47,8 @@ url: https://www.uvic.ca/science/physics/
 src: https://www.uvic.ca/science/physics/
 pp: PD | Blake Ledger; Laura Buchanan; Indrani Das
 p: Pavel Denisenkov | NCV | https://www.uvic.ca/science/physics/
-pp: Nghiên cứu sinh tiến sĩ | Rodrigo Albornoz; Breanna Crompvoets; Marielle Eduardo; Samuel Fielder; Andre Fogal; Atharva Bagul
-pp: Học viên thạc sĩ | Ruxin Barre; Alexander Fleming; Maria Lourdes Balane
+pp: Nghiên cứu sinh tiến sĩ | Rodrigo Albornoz; Breanna Crompvoets; Marielle Eduardo; Samuel Fielder; Andre Fogal; Atharva Bagul; Kaj Grimstrup; Theodore Grosson; Dori Blakely
+pp: Học viên thạc sĩ | Ruxin Barre; Alexander Fleming; Maria Lourdes Balane; Triana Cornejo Gonzalez
 
 @inst NRC Herzberg – Dominion Radio Astrophysical Observatory (DRAO)
 city: penticton
@@ -77,7 +77,7 @@ research: Vũ trụ học thực nghiệm và lý thuyết (CMB, CHIME), sóng h
 coverage: partial
 structure: Nhóm Thiên văn & Vật lý thiên văn thuộc Khoa Vật lý & Thiên văn (PHAS), Đại học British Columbia.
 structureUrl: https://phas.ubc.ca/
-scope: Đã ghi nhận 18 giáo sư/nghiên cứu viên chủ chốt, 5 nghiên cứu viên sau tiến sĩ/nghiên cứu viên và 5 nghiên cứu sinh/học viên mảng thiên văn, vũ trụ học và sóng hấp dẫn tại UBC (12/2026).
+scope: Đã ghi nhận 18 giáo sư/nghiên cứu viên chủ chốt, 3 nghiên cứu viên sau tiến sĩ, 4 nghiên cứu viên và 5 nghiên cứu sinh/học viên mảng thiên văn, vũ trụ học và sóng hấp dẫn tại UBC (12/2026).
 
 #unit Astronomy & Astrophysics Group (PHAS)
 parent: University of British Columbia
@@ -94,9 +94,9 @@ p: James Zibin | NCV | https://phas.ubc.ca/
 parent: University of British Columbia
 topics: Sóng hấp dẫn (LIGO), CHIME/FRB, pulsar, vũ trụ học 21cm.
 url: https://phas.ubc.ca/
-src: https://phas.ubc.ca/ ; https://chime-experiment.ca/
-pp: PD | Miriam Cabero Müller; Xunyu Liang
-pp: NCV | Evan Goetz; Man Leong Chan; Roland Haas
+src: https://phas.ubc.ca/ ; https://chime-experiment.ca/ ; https://ananlu.github.io/ ; https://jrs65.github.io/
+pp: PD | Miriam Cabero Müller; Xunyu Liang; Anan Lu
+pp: NCV | Evan Goetz; Man Leong Chan; Roland Haas; Richard Shaw
 pp: Nghiên cứu sinh tiến sĩ | Adam Dong; Tristan Pinsonneault-Marotte; Fengqui Dong; Kathryn Crowter
 p: Alyssa Cassity | Học viên thạc sĩ | https://chime-experiment.ca/
 
@@ -125,10 +125,10 @@ city: burnaby
 type: university
 url: https://www.sfu.ca/physics/cosmology/
 research: Vũ trụ học lý thuyết và quan sát, năng lượng tối, lạm phát vũ trụ, nền vi sóng vũ trụ (CMB-S4), hấp dẫn, vật chất tối và vật lý hạt nhân thiên văn.
-coverage: partial
+coverage: full
 structure: Nhóm Vũ trụ học và Vật lý thiên văn thuộc Khoa Vật lý, Đại học Simon Fraser (Burnaby).
 structureUrl: https://www.sfu.ca/physics/cosmology/
-scope: Đã ghi nhận 4 giảng viên nòng cốt, 1 nghiên cứu viên sau tiến sĩ và 3 thành viên liên kết mảng vật lý hạt nhân thiên văn tại SFU (12/2026); chưa gồm toàn bộ NCS.
+scope: Đã ghi nhận 4 giảng viên nòng cốt, 1 nghiên cứu viên sau tiến sĩ, 3 thành viên liên kết và 3 nghiên cứu sinh/học viên (2 tiến sĩ, 1 thạc sĩ) mảng vũ trụ học và vật lý hạt nhân thiên văn tại SFU (12/2026).
 
 #unit Cosmology and Astrophysics Group
 parent: Simon Fraser University
@@ -140,6 +140,14 @@ p: Andrei Frolov | PGS | https://www.sfu.ca/physics/cosmology/
 pp: TrGS | Gopolang Mohlabeng; Joanna Woo
 p: Muhammad Asjad | PD | https://www.sfu.ca/physics/
 xx: LK | Corina Andreoiu; Krzysztof Starosta; Barry Davids
+
+#unit Nghiên cứu sinh
+parent: Simon Fraser University
+topics: Vũ trụ học sơ khai, lạm phát, CMB, tương đối tính số.
+url: https://www.sfu.ca/physics/cosmology/
+src: https://www.sfu.ca/physics/cosmology/
+pp: NCS | Jonathan Barenboim; Guillermo Quispe Pena
+p: Romel Vargas | Học viên thạc sĩ | https://www.sfu.ca/physics/cosmology/
 
 @inst UBC Okanagan – Dept. of Mathematics, Physics & Statistics
 city: kelowna
@@ -164,21 +172,35 @@ city: edmonton
 type: university
 url: https://www.ualberta.ca/en/physics/index.html
 research: Vật lý sao đặc và sao đôi tia X, hình thành sao và môi trường liên sao, vật lý thiên văn hạt nhân, lỗ đen và thuyết tương đối rộng.
-coverage: partial
+coverage: full
 structure: Nhóm Vật lý thiên văn và Vật lý hấp dẫn thuộc Khoa Vật lý, Đại học Alberta.
 structureUrl: https://www.ualberta.ca/en/physics/index.html
-scope: Đã ghi nhận 11 giáo sư, nghiên cứu viên và cộng tác viên kiêm nhiệm cùng 5 nghiên cứu sinh/học viên mảng vật lý thiên văn và hấp dẫn tại Đại học Alberta (12/2026).
+scope: Đã ghi nhận 12 giảng viên/nghiên cứu viên/kiêm nhiệm, 3 nghiên cứu viên sau tiến sĩ và 10 nghiên cứu sinh/học viên mảng vật lý thiên văn, vật lý không gian và hấp dẫn tại Đại học Alberta (12/2026).
 
 #unit Astrophysics and Gravitational Physics
 parent: University of Alberta
-topics: Sao đặc, tia X, hình thành sao, lỗ đen, hấp dẫn.
+topics: Sao đặc, tia X, hình thành sao, lỗ đen, hấp dẫn, vật lý không gian–hành tinh.
 url: https://www.ualberta.ca/en/physics/index.html
-src: https://www.ualberta.ca/en/physics/index.html
+src: https://www.ualberta.ca/en/physics/index.html ; https://abbyazari.github.io/
 pp: GS | Craig Heinke; Dmitri Pogosyan; Don N. Page; Erik Rosolowsky; Natalia Ivanova; Rodrigo Fernández; Sharon Morsink; Valeri Frolov
 p: Gregory Sivakoff | PGS | https://www.ualberta.ca/en/physics/index.html
+p: Abby Azari | TrGS | https://www.ualberta.ca/en/physics/index.html
 p: Saeed Rastgoo | NCV | https://www.ualberta.ca/en/physics/index.html
 x: Roland Kothes | LK | https://www.ualberta.ca/en/physics/index.html
-pp: NCS | Aysan Hemmatiortakand; Brianna Ball; Hannah Christie; Harrisen Corbould; Nicolas Concha Marroquin
+
+#unit Nghiên cứu sau tiến sĩ
+parent: University of Alberta
+topics: Vật lý không gian, khoa học hành tinh, học máy xác suất.
+url: https://www.ualberta.ca/en/physics/index.html
+src: https://abbyazari.github.io/
+pp: PD | Matthew Rutala; Erin Hanna-West; Sneha Babu
+
+#unit Nghiên cứu sinh
+parent: University of Alberta
+topics: Cụm sao và JWST, vật lý không gian, vật lý hành tinh, sao đặc.
+url: https://www.ualberta.ca/en/physics/index.html
+src: https://www.ualberta.ca/en/physics/index.html ; https://hamidnpc.github.io/ ; https://abbyazari.github.io/
+pp: NCS | Aysan Hemmatiortakand; Brianna Ball; Hannah Christie; Harrisen Corbould; Nicolas Concha Marroquin; Hamid Hassani; Andrew Cates; Emma Guinan; Nathan Teo; Lorryn McKaig
 
 @inst University of Calgary – Department of Physics and Astronomy
 city: calgary
@@ -188,7 +210,7 @@ research: Thiên văn vô tuyến và từ trường thiên hà, thiên văn tia
 coverage: partial
 structure: Khoa Vật lý và Thiên văn (PHAS), Đại học Calgary; quản lý Đài quan sát Vật lý thiên văn Rothney.
 structureUrl: https://profiles.ucalgary.ca/department-of-physics-and-astronomy
-scope: Đã ghi nhận 6 giảng viên nòng cốt mảng Thiên văn & Vật lý thiên văn, 6 giảng viên vật lý không gian liên kết và 8 nghiên cứu viên/nghiên cứu sinh theo danh bạ UCalgary (12/2026).
+scope: Đã ghi nhận 7 giảng viên nòng cốt mảng Thiên văn & Vật lý thiên văn, 6 giảng viên vật lý không gian liên kết và 8 nghiên cứu viên/nghiên cứu sinh theo danh bạ UCalgary (12/2026).
 
 #unit Astronomy & Astrophysics Group
 parent: University of Calgary
@@ -197,6 +219,7 @@ url: https://profiles.ucalgary.ca/department-of-physics-and-astronomy
 src: https://profiles.ucalgary.ca/department-of-physics-and-astronomy ; https://swarm-aurora.com/
 pp: GS | Jo-Anne Brown; Denis Alan Leahy; Rachid Ouyed; Rene Plume
 p: Jeroen Stil | PGS | https://profiles.ucalgary.ca/department-of-physics-and-astronomy
+p: Matt Taylor | TrGS | https://profiles.ucalgary.ca/department-of-physics-and-astronomy
 p: Phil Langill | Phó giáo sư giảng dạy; Giám đốc Đài quan sát Rothney | https://profiles.ucalgary.ca/department-of-physics-and-astronomy
 xx: LK | Emma Spanswick; Eric Donovan; David Knudsen; Christopher Cully; Johnathan Burchill; Brian Jackel
 pp: Nghiên cứu sinh tiến sĩ | Pamela Freeman; Solveig Thompson; Russell Shanahan; Bill Archer
@@ -275,14 +298,15 @@ research: Vật lý không gian và khí quyển trên cao (Institute of Space a
 coverage: partial
 structure: Khoa Vật lý và Vật lý Kỹ thuật trực thuộc Đại học Saskatchewan, bao gồm Viện Nghiên cứu Không gian và Khí quyển (ISAS) và Đài quan sát USask.
 structureUrl: https://artsandscience.usask.ca/physics/people/index.php
-scope: Đã ghi nhận 10 giảng viên/nghiên cứu viên, 3 nghiên cứu viên sau tiến sĩ và 5 kỹ sư/quản lý nghiên cứu thuộc ISAS và Đài quan sát USask (12/2026).
+scope: Đã ghi nhận 9 giảng viên/nghiên cứu viên đang công tác, 3 nghiên cứu viên sau tiến sĩ, 5 kỹ sư/quản lý nghiên cứu và 1 nghiên cứu sinh tiêu biểu thuộc ISAS và Đài quan sát USask (12/2026).
+note: GS. Kathryn McWilliams (Giám đốc SuperDARN Canada) đã qua đời ngày 02/01/2025 (In Memoriam).
 
 #unit Institute of Space and Atmospheric Studies (ISAS) & Observatory
 parent: University of Saskatchewan
 topics: Vật lý không gian, thời tiết không gian, SuperDARN, thiên văn quan sát.
 url: https://artsandscience.usask.ca/physics/people/index.php
 src: https://artsandscience.usask.ca/physics/people/index.php
-pp: NCV | Adam Bourassa; Doug Degenstein; Glenn Hussey; Kathryn McWilliams; Matthew Toohey; Sasha Koustov; Susann Tegtmeier; Dieter Andre
+pp: NCV | Adam Bourassa; Doug Degenstein; Glenn Hussey; Matthew Toohey; Sasha Koustov; Susann Tegtmeier; Dieter Andre
 p: Daniel Billett | TrGS | https://artsandscience.usask.ca/physics/people/index.php
 p: Daryl Janzen | GV | https://artsandscience.usask.ca/physics/people/index.php
 pp: PD | Kimberlee Dube; Ceren Eyiguler; Magnus Ivarsen
@@ -291,3 +315,10 @@ p: Draven Galeschuk | Kỹ sư nghiên cứu | https://artsandscience.usask.ca/p
 p: Lorne Jensen | Kỹ sư nghiên cứu | https://artsandscience.usask.ca/physics/people/index.php
 p: Alexis Bourassa | Quản lý dự án | https://artsandscience.usask.ca/physics/people/index.php
 p: Marissa Alarcon | Điều phối viên chương trình | https://artsandscience.usask.ca/physics/people/index.php
+
+#unit Nghiên cứu sinh
+parent: University of Saskatchewan
+topics: Thiết bị quang phổ vệ tinh (OSIRIS-3), vật lý khí quyển trên cao.
+url: https://artsandscience.usask.ca/physics/people/index.php
+src: https://artsandscience.usask.ca/physics/people/index.php
+p: Isaac Nichols | NCS | https://artsandscience.usask.ca/physics/people/index.php
