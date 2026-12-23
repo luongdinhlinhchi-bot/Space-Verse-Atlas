@@ -12,7 +12,7 @@ function roleClass(role){
  if(t(/^trợ lý nghiên cứu(?! cao cấp)|research assistant/,s)&&!t(/giáo sư|nghiên cứu viên|nhà nghiên cứu|tiến sĩ|giảng viên/,s)) return 'tech';
  if(t(/^trợ lý hành chính|hành chính/,s)&&!t(/giáo sư|nghiên cứu viên|nhà nghiên cứu/,s)) return 'tech';
  if(t(/bằng cao nhất m\.sc/,s)&&!t(/giáo sư|trưởng nhóm|quản lý|điều phối/,s)) return 'postdoc';
- if(t(/^người hướng dẫn luận án tiến sĩ \((directeur de thèse|orientador|επιβλέπων)\)/,s)) return 'staff';
+ if(t(/^người hướng dẫn luận án tiến sĩ \((directeur de thèse|orientador|επιβλέπων|akademischer betreuer)\)/,s)) return 'staff';
  if(t(/^người phản biện luận án tiến sĩ \(recenzent\)/,s)) return 'staff';
  if(t(/sau tiến sĩ|postdoc|post-doc|^pd( |$|;|\/)(?!\(privat)|^pd \/|\(pd\)|fellow|assegnist|borsist|grant holder|ater|junior scientist|chargé de recherches fnrs|hợp đồng có thời hạn|nghiên cứu viên hợp đồng|nghiên cứu viên trẻ|humboldt/,s)&&!t(/trưởng nhóm|max planck fellow|academy research fellow|giáo sư|^gs/,s)) return 'postdoc';
  if(t(/^(tiến sĩ|giảng viên pd|nhà khoa học|nhà nghiên cứu|giáo sư)[^]*(chủ nhiệm|trưởng tiểu) dự án (dfg|snsf)/,s)||t(/^chủ nhiệm (dự án (nerc|esrc|epsrc|ukri)|phía)/,s)) return 'staff';
