@@ -45,3 +45,14 @@ Mỗi đơn vị trên bản đồ được đặt tên theo nhánh ("<khoa> —
 Sửa: 7 người ở Viện Niels Bohr đã có chức danh, lấy từ danh bạ nhân sự NBI (6 Professor, 1 Associate Professor).
 
 Đã bỏ ra: Bremen bỏ người đã nghỉ hưu (i.R.), cựu giáo sư, người không ghi học vị, hành chính, các khoa FB1–FB4, MPI Vi sinh biển, Fraunhofer IWES, PANGAEA, ZMT (trừ Địa chất nhiệt đới), Constructor University và Sở Địa chất Bremen. Potsdam bỏ giáo sư danh dự, kỹ thuật viên và hành chính. Göttingen bỏ người đã nghỉ hưu và người không ghi học vị. Stockholm bỏ giáo sư danh dự, khách mời và trợ lý nghiên cứu. Người chỉ ghi M.Sc. có chức danh "Chưa rõ".
+
+## Đợt 4 (27/12/2026) — vượt mốc 500 người có link cá nhân (543)
+
+| Nước | Viện / đơn vị | Số người | Link |
+|---|---|---|---|
+| DEU | LMU München — Department für Geo- und Umweltwissenschaften | 175 | trang cá nhân |
+| DEU | Universität Bonn — Institut für Geowissenschaften | 68 | trang cá nhân |
+| AUT | Universität Wien — Institut für Geologie | 43 | trang cá nhân |
+
+Đã bỏ ra: LMU bỏ kỹ thuật viên, hành chính, IT, quản lý khoa học, người đã nghỉ hưu, người ghi "former", khách mời, giảng viên ngoài và người không ghi vai trò. Bonn bỏ kỹ thuật/hành chính, người đã nghỉ hưu và quản lý chương trình đào tạo; trang danh bạ Bonn hiển thị không hết nên còn khoảng 15 người chưa đọc được. Wien bỏ Kurt Decker và Michael Wagreich vì trang ghi sắp nghỉ hưu.
+Ghi chú: "Adjunct Professor" ở LMU (tương đương apl. Prof.) đang được bộ phân loại xếp vào nhóm khách/liên kết, nên không tính là người hướng dẫn.
