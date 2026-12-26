@@ -66,3 +66,16 @@ Ghi chú: "Adjunct Professor" ở LMU (tương đương apl. Prof.) đang đư�
 
 Bộ phân loại: 10 người ghi "Adjunct Professor" ở LMU (apl. Prof.) nay được tính là người hướng dẫn được (đã hỏi và được đồng ý). Thay đổi chỉ áp dụng cho nhãn "Giáo sư ngoài biên chế (Adjunct Professor…)", không ảnh hưởng các ngành khác.
 Manchester bỏ: giảng viên mảng sinh thái, di truyền, bảo tồn, vi sinh môi trường, bền vững; giám đốc chương trình đào tạo; cán bộ kỹ thuật/thực nghiệm/máy tính/dự án; giáo sư danh dự và đã nghỉ hưu.
+
+## Đợt 6 (27/12/2026) — vượt mốc 2.000 người (2.038)
+
+| Nước | Viện / đơn vị | Số người thêm | Link |
+|---|---|---|---|
+| GBR | Durham University — Department of Earth Sciences | 63 | trang cá nhân |
+| GBR | University of Bristol — School of Earth Sciences (6 nhóm) | 139 | phần lớn trang cá nhân |
+| GBR | University of Liverpool — Earth, Ocean and Ecological Sciences | 77 | trang danh sách |
+| GBR | University of St Andrews — School of Earth and Environmental Sciences | 81 | phần lớn trang cá nhân |
+| GBR | University of Aberdeen — nhóm Tectonics & Geophysics | 17 | trang nhóm |
+
+Đã bỏ ra: Durham bỏ kỹ sư, cán bộ GIS, cán bộ thực nghiệm trưởng; Bristol bỏ thành viên danh dự, kỹ thuật viên và học viên MScR; Liverpool bỏ mảng Sinh thái & Sinh học biển và lập trình viên; St Andrews bỏ danh dự, đã nghỉ hưu, khách mời. 30 người cuối trang St Andrews không ghi chức danh nên để Chưa rõ.
+Sửa trùng: Matthew Varnam (Bristol) xuất hiện ở 2 trang nhóm với 2 vai trò, giữ vai trò postdoc theo trang Volcanology; chèn lại Lottie Robinson bị gộp nhầm với Laura Robinson.

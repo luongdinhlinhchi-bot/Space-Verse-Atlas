@@ -1,3 +1,7 @@
+@city standrews | St Andrews | -2.80, 56.34
+@city liverpool | Liverpool | -2.98, 53.41
+@city bristol | Bristol | -2.60, 51.45
+@city durham | Durham | -1.58, 54.77
 @city manchester | Manchester | -2.24, 53.48
 @city glasgow | Glasgow | -4.25, 55.86
 @city aberdeen | Aberdeen | -2.10, 57.15
@@ -273,7 +277,7 @@ research: Địa chất trầm tích và dầu khí, địa chất cấu trúc, 
 coverage: partial
 structure: 
 structureUrl: https://abdn.ac.uk/geosciences/departments/geology/people/
-scope: Giảng viên theo trang danh sách của bộ môn; bỏ giáo sư và giảng viên danh dự (emeritus).
+scope: Giảng viên theo trang danh sách của bộ môn, cộng nghiên cứu viên và nghiên cứu sinh của nhóm Tectonics & Geophysics; bỏ giáo sư và giảng viên danh dự (emeritus). Tên nghiên cứu sinh viết hoa họ trên trang nguồn được đổi sang chữ thường.
 
 #unit Geology & Geophysics — Địa chất học, khoáng vật & kiến tạo mảng
 kind: Nhóm nghiên cứu
@@ -315,6 +319,29 @@ topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
 url: https://abdn.ac.uk/geosciences/departments/geology/people/
 src: https://abdn.ac.uk/geosciences/departments/geology/people/
 p: Chris Soulsby | Giáo sư (Chair in Hydrology (Professor)) | https://abdn.ac.uk/geosciences/departments/geology/people/
+
+#unit Tectonics & Geophysics Group — Địa vật lý & cấu trúc sâu Trái Đất
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+src: https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Antonio Grippa | Nhà nghiên cứu (Dr; Research Staff) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Giuseppe Palladino | Nhà nghiên cứu (Dr; Research Staff) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Ramy Abdullah | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Azam Amirshakaram | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Kingsley Chiadikobi | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Zhihua Cui | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Maria Di Martino Perez | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Henry Eves | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Elliot Humphrey | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Lukman Inuwa | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Ali Jihad | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Lauren Kedar | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Raisya Pertiwi | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Francisca Robledo Carvajal | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Panayiota Sketaiou | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Pheobe Sleath | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
+p: Olusoji Taiwo | Nghiên cứu sinh (PhD student) | https://www.abdn.ac.uk/geosciences/departments/geology/research/tectonics-and-geophysics-group/group-members/
 
 @inst University of Glasgow — School of Geographical & Earth Sciences
 city: glasgow
@@ -525,3 +552,500 @@ topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
 url: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
 src: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
 p: Neil Mitchell | Phó giáo sư (Reader in Marine Geophysics) | https://research.manchester.ac.uk/en/persons/neil.mitchell
+
+@inst Durham University — Department of Earth Sciences
+city: durham
+type: university
+url: https://dur.ac.uk/departments/academic/earth-sciences/
+research: Địa hóa và đồng vị, núi lửa, địa chất cấu trúc và cơ học đá, địa vật lý biển, tai biến dưới biển, cổ sinh vật, địa động lực.
+coverage: full
+structure: 
+structureUrl: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+scope: Trang nhân sự của khoa: giảng viên, nghiên cứu viên và nghiên cứu sinh. Bỏ: kỹ sư nền tảng tính toán, cán bộ GIS, cán bộ thực nghiệm trưởng, hành chính/kỹ thuật, khách mời, danh dự. Mỗi người có link trang cá nhân.
+
+#unit Earth Sciences — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+src: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+p: Billy Andrews | Trợ lý giáo sư (Assistant Professor) | https://dur.ac.uk/staff/billy-andrews/
+p: Mark Allen | Giáo sư (Professor, Director of EDI) | https://dur.ac.uk/staff/m-b-allen/
+p: James Baldini | Giáo sư (Professor, Chair of Board of Examiners) | https://dur.ac.uk/staff/james-baldini/
+p: Jotis Baronas | Trợ lý giáo sư (Assistant Professor) | https://dur.ac.uk/staff/jotis-baronas/
+p: Richard Brown | Phó giáo sư (Associate Professor, Undergraduate Admissions Director) | https://dur.ac.uk/staff/richard-brown3/
+p: Daniel Green | Phó giáo sư (Associate Professor) | https://dur.ac.uk/staff/daniel-green/
+p: Catherine Hirst | Trợ lý giáo sư (Assistant Professor) | https://dur.ac.uk/staff/catherine-hirst/
+p: Madeleine Humphreys | Giáo sư (Professor) | https://dur.ac.uk/staff/madeleine-humphreys/
+p: Jenny Jenkins | Trợ lý giáo sư (Assistant Professor) | https://dur.ac.uk/staff/jennifer-jenkins/
+p: Stuart Jones | Giáo sư (Professor) | https://dur.ac.uk/staff/stuart-jones/
+p: Colin Macpherson | Giáo sư (Professor) | https://dur.ac.uk/staff/colin-macpherson/
+p: Kenneth Mccaffrey | Giáo sư (Professor; Head of Department) | https://dur.ac.uk/staff/k-j-w-mccaffrey/
+p: Catriona Menzies | Phó giáo sư (Associate Professor) | https://dur.ac.uk/staff/catriona-d-menzies/
+p: Stefan Nielsen | Giáo sư (Professor, Director of Postgraduate Studies) | https://dur.ac.uk/staff/stefan-nielsen/
+p: Christopher Saville | Nghiên cứu viên (Assistant Professor (Teaching Fellow)) | https://dur.ac.uk/staff/christopher-saville/
+p: David Selby | Giáo sư (Professor) | https://dur.ac.uk/staff/d65d2f66/
+p: Andrew Valentine | Phó giáo sư (Associate Professor) | https://dur.ac.uk/staff/andrew-valentine/
+p: Jeroen Van Hunen | Giáo sư (Professor) | https://dur.ac.uk/staff/jeroen-van-hunen/
+p: Lingli Zhou | Phó giáo sư (Associate Professor) | https://dur.ac.uk/staff/lingli-zhou/
+p: Matthieu Cartigny | Nghiên cứu viên (Independent Research Fellow) | https://dur.ac.uk/staff/matthieu-j-cartigny/
+p: Kilian Eichenseer | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://dur.ac.uk/staff/kilian-eichenseer/
+p: Catrina Gore | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://dur.ac.uk/staff/catrina-gore/
+p: Geoffrey Nowell | Phó giáo sư (Associate Professor (Research); Senior Research Officer) | https://dur.ac.uk/staff/g-m-nowell/
+p: Kristijan Rajic | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://dur.ac.uk/staff/kristijan-rajic/
+p: Anna Theurel | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://dur.ac.uk/staff/anna-theurel/
+p: Isaac Abbott | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/isaac-l-abbott/
+p: Sultan Alhasawi | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/sultan-m-alhasawi/
+p: Hanna-Riia Allas | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/hanna-riia-allas/
+p: Freya Alldred | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/freya-alldred/
+p: Susannah Atkinson | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/susannah-a-atkinson/
+p: Gemma Brown | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/gemma-brown/
+p: Joe Brown | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/joe-w-brown/
+p: Ugurcan Cetiner | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/ugurcan-cetiner/
+p: Arijit Chakraborty | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/arijit-chakraborty/
+p: Emily Fearns-Nicol | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/emily-e-fearns-nicol/
+p: Luke Franks | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/luke-d-franks/
+p: Flora Gray | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/flora-l-gray/
+p: Josephine Grzeskowiak-Shipp | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/josephine-l-grzeskowiak-shipp/
+p: Sirui Huang | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/sirui-huang/
+p: Jorge Jacobo Davila | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/jorge-jacobo-davila/
+p: Joel Lozano | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/joel-e-lozano-perez/
+p: Mahmud Mahmud | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/mukthar-o-mahmud/
+p: Zak Milner | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/zak-milner2/
+p: Rhiannon Morgan | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/rhiannon-j-morgan/
+p: Laksmi Rachmawati | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/laksmi-rachmawati/
+p: Poppy Reilly | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/poppy-f-reilly/
+p: Ella Richmond | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/ella-e-richmond/
+p: Lewis Robinson | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/lewis-w-robinson/
+p: Eve Rose | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/eve-rose/
+p: Katie Schofield | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/katherine-e-schofield/
+p: Callum Thomas | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/callum-thomas/
+p: Adam Welsh | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/adam-e-welsh/
+p: Khonsa Zulfa | Nghiên cứu sinh (PhD student (Research Student)) | https://dur.ac.uk/staff/khonsa-zulfa/
+
+#unit Earth Sciences — Địa hóa học, chu trình sinh địa hóa & địa môi trường
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường
+url: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+src: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+p: Kevin Burton | Giáo sư (Professor of Geochemistry) | https://dur.ac.uk/staff/kevin-burton/
+p: Chris Greenwell | Giáo sư (Professor of Geochemistry) | https://dur.ac.uk/staff/chris-greenwell/
+p: Darren Grocke | Giáo sư (Professor of Stable Isotope Geochemistry) | https://dur.ac.uk/staff/d-r-grocke/
+p: Fred Worrall | Giáo sư (Professor of Environmental Chemistry) | https://dur.ac.uk/staff/fred-worrall/
+
+#unit Earth Sciences — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+src: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+p: Nicola De Paola | Giáo sư (Professor of Structural Geology and Rock Mechanics) | https://dur.ac.uk/staff/nicola-de-paola/
+p: Claire Horwell | Giáo sư (Professor of Geohealth) | https://dur.ac.uk/staff/claire-horwell/
+p: Edward Llewellin | Giáo sư (Professor of Volcanology and Director of Research) | https://dur.ac.uk/staff/ed-llewellin/
+p: Martin Smith | Giáo sư (Professor in Palaeontology and Director of Education) | https://dur.ac.uk/staff/martin-smith/
+p: Peter Talling | Giáo sư (Professor in Submarine Geohazards) | https://dur.ac.uk/staff/peter-j-talling/
+
+#unit Earth Sciences — Địa vật lý & cấu trúc sâu Trái Đất
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+src: https://dur.ac.uk/departments/academic/earth-sciences/about-us/staff/
+p: Christine Peirce | Giáo sư (Professor of Marine Geophysics) | https://dur.ac.uk/staff/christine-peirce/
+
+@inst University of Bristol — School of Earth Sciences
+city: bristol
+type: university
+url: https://www.bristol.ac.uk/earthsciences/
+research: Địa vật lý (địa chấn, biến dạng vỏ, hành tinh), cổ sinh vật học và tiến hóa, núi lửa, địa hóa.
+coverage: partial
+structure: 
+structureUrl: https://www.bristol.ac.uk/earthsciences/
+scope: Theo trang thành viên của từng nhóm nghiên cứu (Geophysics, Palaeobiology, Geochemistry, Volcanology, Petrology, Marine & Terrestrial Environments). Bỏ thành viên danh dự (honorary), nhân viên kỹ thuật, học viên MScR và nghiên cứu sinh cũ. Trang nhóm Palaeobiology chỉ ghi "Staff" nên người có học vị Dr để chức danh Chưa rõ; trang nhóm không ghi chức danh cụ thể của giảng viên Geophysics nên người có học vị Dr ghi là Giảng viên theo mục "academic staff".
+
+#unit Geophysics — Địa vật lý & cấu trúc sâu Trái Đất
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://www.bristol.ac.uk/earthsciences/research/geophysics/people
+src: https://www.bristol.ac.uk/earthsciences/research/geophysics/people
+p: Juliet Biggs | Giáo sư (Professor; current academic staff) | https://www.bristol.ac.uk/people/person/Juliet-Biggs-57455bd8-0db3-4a58-a4e0-e89885fd5466/
+p: Jessica Irving | Giảng viên (Dr; current academic staff) | https://www.bristol.ac.uk/people/person/Jessica-Irving-0829501d-d4ab-4f6d-9629-fe6fdd52ad49/
+p: Nick Teanby | Giáo sư (Professor; current academic staff) | https://www.bristol.ac.uk/people/person/Nick-Teanby-4ec18a96-fd2e-4311-a6fa-7ec65696a4e9/
+p: James Verdon | Giảng viên (Dr; current academic staff) | https://www.bristol.ac.uk/people/person/James-Verdon-0ada1c90-09f9-4de2-8a0e-88f8e9cb08ce/
+p: Max Werner | Giảng viên (Dr; current academic staff) | https://www.bristol.ac.uk/people/person/Maximilian-Werner-970eb60d-2504-4a88-8ac9-ac973f4fe7be/
+p: Sam Wimpenny | Giảng viên (Dr; current academic staff) | https://www1.gly.bris.ac.uk/geophysics/people/swimpenny.html
+p: James Wookey | Giáo sư (Professor; Research Group Leader) | https://www.bristol.ac.uk/people/person/James-Wookey-4feefd63-0757-4382-a9fa-aa7e1a322303/
+p: Simon Lock | Nghiên cứu viên (Dr; current Fellow) | https://www.bristol.ac.uk/people/person/Simon-Lock-9fc527c3-d0d2-4e5e-aa4f-d6a810f5258b/
+p: Tobermory MacKay-Champion | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Tobermory-Mackay-Champion-848c6d55-171a-4d14-acda-dbb53a68edd3/
+p: Timothy Davis | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Timothy-Davis-5b8abc1a-a3c3-4873-837f-5c42e0d9a43b/
+p: Cindy Lim | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Cindy-Lim-410ae880-3e0d-4c7f-8b0d-5f222b6ba5f2/
+p: Lucy Wright | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Lucy-Wright-2307c3e4-d3da-4abf-a7d5-f7cb46190444/
+p: Alexander Harris | Nghiên cứu sinh (current postgraduate researcher) | https://research-information.bris.ac.uk/en/persons/alexander-harris
+p: Simon Orrego | Nghiên cứu sinh (current postgraduate researcher) | https://research-information.bris.ac.uk/en/persons/simon-orrego-astudillo
+p: Leane Peng | Nghiên cứu sinh (current postgraduate researcher) | https://research-information.bris.ac.uk/en/persons/leane-y-peng
+p: Beth Scrivens | Nghiên cứu sinh (current postgraduate researcher) | https://www.bristol.ac.uk/people/person/Beth-Scrivens-963a6730-9223-41a1-a2d1-5c1cfcddb702/
+p: Lin Way | Nghiên cứu sinh (current postgraduate researcher) | https://research-information.bris.ac.uk/en/persons/lin-way
+
+#unit Palaeobiology — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+src: https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Michael Benton | Giáo sư (Professor; staff) | https://www.bristol.ac.uk/people/person/Mike-Benton-e41eaef1-135d-40db-9b7f-e81f7d290f72/
+p: Tim Caro | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Tim-Caro-d795dfe6-b3f7-4d2f-9d6c-506da26408f2/
+p: John Cunningham | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/John-Cunningham-7c45434b-90dc-49ef-b8ca-1cc9480d90fd
+p: Philip Donoghue | Giáo sư (Professor; staff) | https://www.bristol.ac.uk/people/person/Philip-Donoghue-4fd2d6ef-3986-4566-97e4-7ae7db296525
+p: Erica Hendy | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Erica-Hendy-cb26a7a9-0d97-4b19-9f9f-7d295682af62
+p: Michael Henehan | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Michael-Henehan-1967307b-d58e-4977-b033-7926f12124df/
+p: Christine Janis | Giáo sư (Professor; staff) | https://www.bristol.ac.uk/people/person/Christine-Janis-450fb945-9d7d-4004-a540-2524be359b3e
+p: Katrina Jones | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Katrina-Jones-9062e4b5-2573-4da4-992d-307835cb3715/
+p: Stuart Kearns | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Stuart-Kearns-beb5029d-6221-4ca3-8562-134a23407ea7
+p: Jordi Paps Montserrat | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Jordi-Paps%20Montserrat-e0bb1160-8cbb-4b9b-abc0-e639f61353bc
+p: Emily Rayfield | Giáo sư (Professor; staff) | https://www.bristol.ac.uk/people/person/Emily-Rayfield-940480df-c468-4e85-b0ba-1473e6b9f540
+p: Daniela Schmidt | Giáo sư (Professor; staff) | https://www.bristol.ac.uk/people/person/Daniela-Schmidt-e95bf145-fe50-43e6-8bce-1337480be06f
+p: Jakob Vinther | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Jakob-Vinther-c20784b6-d4a2-4d48-849b-57f899bddaef
+p: Tom Williams | Chưa rõ — trang nhóm chỉ ghi "Staff" (Dr) | https://www.bristol.ac.uk/people/person/Tom-Williams-09520f33-b160-4776-a3fc-e375215ae687
+p: Sandra Alvarez-Carretero | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Alexander Bowles | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://www.bristol.ac.uk/people/person/Alexander-Bowles-7de0b556-e86d-4b2a-a02f-1ee1894d30a5/
+p: Ben Griffin | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Lucas Freitas | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Amandine Gillet | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://www.bristol.ac.uk/people/person/Amandine-Gillet-8589d2d2-8c97-4da8-95be-7bfe8b3cced6/
+p: Christopher Kay | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Yiming Liu | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Xiumei Lu | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Anna Nenarokova | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Carlos Rivera Rivera | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://research-information.bris.ac.uk/en/persons/carlos-j-rivera-rivera
+p: Romain Sabroux | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Catherine Sheard | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://www.bristol.ac.uk/people/person/Catherine-Sheard-566545d4-8b3b-49b4-ae26-65bfed039a15/
+p: Tom Stubbs | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Yan Zhao | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Zhicai Zhu | Nghiên cứu sau tiến sĩ (Postdoctoral Researchers and Research Fellows) | https://www.researchgate.net/profile/Zhicai-Zhu-2
+p: Isaura Aguilar Pedrayes | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/isaura-aguilar-pedrayes
+p: Harry Berks | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/harry-o-berks/
+p: Felix Bowers | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Sidney Davies | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Gengyu Fang | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/gengyu-fang
+p: Thomas Farrell | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/thomas-farrell
+p: Wenqian Feng | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/wenqian-feng
+p: Kirsten Flett | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Hady George | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Zhiqing Guo | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/zhiqing-guo/
+p: Damiano Landi | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/damiano-landi
+p: YanDa Li | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Zhiyi Li | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Qiling Liu | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/qiling-liu
+p: Xinyuan Meng | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Benton Walters | Nghiên cứu sinh (Current Postgraduate Research Students) | https://bristol.ac.uk/earthsciences/research/palaeobiology/people
+p: Wei Wang | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/wei-wang-2/
+p: Annabel Worth | Nghiên cứu sinh (Current Postgraduate Research Students) | https://research-information.bris.ac.uk/en/persons/annabel-worth/
+p: Linjun Zou | Nghiên cứu sinh (Current Postgraduate Research Students) | https://www.bristol.ac.uk/people/person/Linjun-Zou-5adacc6b-eb4d-452a-b6d1-16c1bf1b877b/
+
+#unit Geochemistry — Địa hóa học, chu trình sinh địa hóa & địa môi trường
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường
+url: https://www.bristol.ac.uk/earthsciences/research/geochemistry/people/
+src: https://www.bristol.ac.uk/earthsciences/research/geochemistry/people/
+p: Lewis Alcott | Giảng viên (Dr; current academic staff) | https://www.bristol.ac.uk/people/person/Lewis-Alcott-f5dcbba5-8729-4f74-99db-6ea515e4316d/
+p: Chris Coath | Giảng viên (Dr; current academic staff) | https://www.bristol.ac.uk/people/person/Christopher-Coath-dae97ec9-975e-4d93-bff7-3b48908ea763/
+p: Tim Elliott | Giáo sư (Professor; current academic staff) | https://www.bristol.ac.uk/people/person/Tim-Elliott-ad26f789-1017-4015-8c5b-471f728220c6/
+p: Chris Hawkesworth | Giáo sư (Professor; current academic staff) | https://www.bristol.ac.uk/people/person/Chris-Hawkesworth-ae3acc28-a12c-4e42-ba7d-273ea83f98df/
+p: Ian Parkinson | Giảng viên (Dr; current academic staff) | https://www.bristol.ac.uk/people/person/Ian-Parkinson-5aadf4bf-d687-4422-bf73-558838b5f2b4/
+p: Laura Robinson | Giáo sư (Professor; current academic staff) | https://www.bristol.ac.uk/people/person/Laura-Robinson-8666f5c1-a1ae-4e00-a1ec-c1e8748bf41c/
+p: Joe Stewart | Giảng viên (Dr; current academic staff) | https://research-information.bris.ac.uk/en/persons/joseph-stewart
+p: Caitlyn Witkowski | Nghiên cứu viên (Dr; current Fellow) | https://www.bristol.ac.uk/people/person/Caitlyn-Witkowski-d5e25fa0-0c48-41fd-b1bb-a62e01aca2f7/
+p: Markus Adloff | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Markus-Adloff-e5906bdd-7166-4bb3-841e-058b99ce76e1/
+p: Nidha Eriyattukuzhiyil | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Nidha-Eriyattukuzhiyil-302542dc-84c7-49e0-bd2b-74deffe8a69c/
+p: Toby Halamka | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Toby-Halamka-343cdcb0-2c58-4a0d-90a7-c376f458e52a/
+p: Jamie Lewis | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://research-information.bris.ac.uk/en/persons/jamie-lewis
+p: Isaac Onyett | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Isaac-Onyett-4f8d9a1b-43d5-43cb-a971-918a47bc1aee/
+p: Bryony Rogers | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Bryony-Rogers-96adc7ec-3b6a-4cd8-ad8b-6b0bd0ecedf7/
+p: Kathryn Shaw | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Kathryn-Shaw-52a52a9a-eadd-46c5-9f00-101c63c41b1a/
+p: Jinia Sikdar | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Jinia-Sikdar-e6618994-f9cf-48d4-a7d5-58d3f7fd30fa/
+p: Yan Song | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Yan-Song-148c7a80-e7d3-4d0e-9a6f-fc4c4b55715c/
+p: Zoe van Kemenade | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Zoe-van%20Kemenade-3f63211e-98a2-47c1-a933-7feee39dd6ea/
+p: Sophie Westacott | Nghiên cứu sau tiến sĩ (current postdoctoral researcher) | https://www.bristol.ac.uk/people/person/Sophie-Westacott-088f3d8b-fb7d-4337-b732-14999527e290/
+p: Hero Bain | Nghiên cứu sinh (current postgraduate research student) | https://www.bristol.ac.uk/people/person/Hero-Bain-c4fb82fd-694f-44a6-9175-1e6f67265f83/
+p: Bernát Heszler | Nghiên cứu sinh (current postgraduate research student) | https://research-information.bris.ac.uk/en/persons/bern%C3%A1t-heszler
+p: Gowtham Sekar | Nghiên cứu sinh (current postgraduate research student) | https://www.bristol.ac.uk/people/person/Gowtham-Sekar-e04f3371-f655-4bd2-a7dc-c3b3a1c92b65/
+p: Jackson Vaughn | Nghiên cứu sinh (current postgraduate research student) | https://research-information.bris.ac.uk/en/persons/jackson-r-vaughn
+p: Judy Wang | Nghiên cứu sinh (current postgraduate research student) | https://research-information.bris.ac.uk/en/persons/judy-wang
+p: Matt Wincott | Nghiên cứu sinh (current postgraduate research student) | https://research-information.bris.ac.uk/en/persons/matthew-m-wincott
+
+#unit Volcanology — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.bristol.ac.uk/earthsciences/research/volcanology/people
+src: https://www.bristol.ac.uk/earthsciences/research/volcanology/people
+p: Jenni Barclay | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Jenni-Barclay-251603f7-bef1-4ebe-9adf-6b4906f3fc55/
+p: Richard Brooker | Giảng viên (Dr; academic staff) | https://www.bristol.ac.uk/people/person/Richard-Brooker-a595d893-df0b-4179-8264-06502bf2e39c/
+p: Jeremy Phillips | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Jeremy-Phillips-233fb840-91e0-443c-842b-0136bddbc3a3/
+p: Peter Rowley | Giảng viên (Dr; academic staff) | https://www.bristol.ac.uk/people/person/Peter-Rowley-cf759b7b-a310-45d8-9230-8ff16955444a/
+p: Alison Rust | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Alison-Rust-c9232e7c-c5e8-49d6-872d-8484f34093e7/
+p: Matt Watson | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Matthew-Watson-41f9c67d-43b5-454d-9bd2-495bd9dd6ba6/
+p: Eric Newland | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Eric-Newland-d703ea80-10b0-410c-afe2-40b8284001e5/
+p: Edna Warsame Dualeh | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Edna%20Warsame-Dualeh-d1fc89a3-425f-4f04-a373-1c735bd6d96b/
+p: Abigail Metcalfe | Nghiên cứu viên (Senior research associate) | https://www.bristol.ac.uk/people/person/Abigail-Metcalfe-eae9165c-e388-4d51-bfd3-cde4888962ec/
+p: Alexandra Morand | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Alexandra-Morand-e105d6b7-7509-43b5-95ed-a55510fa9ecf/
+p: Matthew Varnam | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Matthew-Varnam-125c446e-adb8-4305-83c5-f422d3df1413/
+p: Ben Ireland | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Ben-Ireland-2dedd097-5e62-4e1c-bc43-617b43ff870a/
+p: Hannah Ellis | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/hannah-r-ellis/
+p: Frankie Haywood | Nghiên cứu sinh (PhD research student) | https://www.bristol.ac.uk/people/person/Frankie-Haywood-4240dbe3-c160-4a09-9cc0-906164b0734c/
+p: Ryan Hill | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/ryan-j-j-hill/
+p: Amy Benaim | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/amy-e-benaim/
+p: Tianyuan Zhu | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/tianyuan-zhu/
+p: Kate Wale | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/kate-r-wale/
+p: Zinzi Horne | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/zinzi-z-horne/
+p: Lottie Robinson | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/lottie-robinson/
+
+#unit Petrology — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.bristol.ac.uk/earthsciences/research/petrology/people/
+src: https://www.bristol.ac.uk/earthsciences/research/petrology/people/
+p: Claire Corkhill | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Claire-Corkhill-ce891d61-80ba-45b4-a0d7-e1f394392841/
+p: Freya George | Giảng viên (Dr; academic staff) | https://scholar.google.com/citations?user=liz1bioAAAAJ
+p: Simon Kohn | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Simon-Kohn-79c9fb77-30d4-471d-9554-ab6eff69800c/
+p: Oliver Lord | Giảng viên (Dr; academic staff) | https://www.bristol.ac.uk/people/person/Oliver-Lord-adbee63f-b384-4773-a916-421b8e581d13/
+p: Robert Myhill | Giảng viên (Dr; academic staff) | https://www.bristol.ac.uk/people/person/Robert-Myhill-84e53b7e-ff4d-4378-9f43-4d796538a832
+p: Ben Williamson | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Ben-Williamson-9c2bb88b-377e-4a91-afa2-79891e8db57e/
+p: Amelia Bain | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Amelia-Bain-6cc149a6-8516-4fec-8d6d-edd4372a0508/
+p: Lena Chen | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Lena-Chen-472759ba-ba7c-4d0d-95f2-7bc507c2d021/
+p: Benedict Heinen | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Benedict-Heinen-c8c35ddd-69d9-4cc5-a71c-f18f3f790b6f/
+p: Emanuel Fanesi | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/emanuele-fanesi
+p: Elena-Marie Rogmann | Nghiên cứu sinh (PhD research student) | https://www.bristol.ac.uk/people/person/Elena-Rogmann-9f252cad-4999-4caf-8b42-b3c1dc9c3123/
+p: Patrick Painter | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/patrick-r-w-painter
+p: Samuel Varga | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/sam-k-varga
+
+#unit Marine & Terrestrial Environments — Địa hóa học, chu trình sinh địa hóa & địa môi trường
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường
+url: https://bristol.ac.uk/earthsciences/research/marine-and-terrestrial-environments/people
+src: https://bristol.ac.uk/earthsciences/research/marine-and-terrestrial-environments/people
+p: Casey Bryce | Chưa rõ — trang nhóm chỉ ghi "current group member" (Dr) | https://www.bristol.ac.uk/people/person/Casey-Bryce-44ca1b2c-9727-4cc5-868b-647fad07a69e/
+p: Heather Buss | Chưa rõ — trang nhóm chỉ ghi "current group member" (Dr) | https://www.bristol.ac.uk/people/person/Heather-Buss-a954046e-ffc2-4622-aaa1-737ee0fe8d0f/
+p: James Byrne | Chưa rõ — trang nhóm chỉ ghi "current group member" (Dr) | https://www.bristol.ac.uk/people/person/James-Byrne-68bec5c1-9f51-4e8a-b4c6-c31dc8b41b65/
+p: David Naafs | Chưa rõ — trang nhóm chỉ ghi "current group member" (Dr) | https://www.bristol.ac.uk/people/person/David-Naafs-3945d08c-695f-4de6-925f-3610845e8b5f/
+p: Rich Pancost | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Rich-Pancost-d864ffbd-cd25-4dd6-90c2-677c3581fa13/
+p: Fiona Whitaker | Giáo sư (Professor; academic staff) | https://www.bristol.ac.uk/people/person/Fiona-Whitaker-7a9f4aeb-04f7-48a9-8ac1-d58c26c56c02/
+p: Simon Cheung | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Simon-Cheung-226da07a-f854-47e1-a7b6-12ac4bfe9d08/
+p: Tom Kibblewhite | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Tom-Kibblewhite-84ab1baf-caab-4a3d-a6b9-0cc4ee966e7c/
+p: Hannah Koepnick | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Hannah-Koepnick-e765278f-ea84-48ca-9cb9-1303730a7c83/
+p: Hongye Pei | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Hongye-Pei-3695026f-e1bd-4132-ae01-b443c21fbe2e/
+p: Fin Ring-Hrubesh | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Fin-Ring-Hrubesh-4b21d3cb-538f-472e-9f78-9333cb9efd98/
+p: Mike Vreeken | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Mike-Vreeken-ccd0dbb6-feaf-4d0e-8820-ebd6bf640d92/
+p: Yiming Zhang | Nghiên cứu sau tiến sĩ (postdoctoral research staff) | https://www.bristol.ac.uk/people/person/Yiming-Zhang-1d459eb1-ed55-49c1-8427-5b02bf6e3357/
+p: Deicy Paola Alarcon Prado | Nghiên cứu sinh (PhD research student) | https://bristol.ac.uk/earthsciences/research/marine-and-terrestrial-environments/people
+p: Sara Attfield | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/sara-s-attfield
+p: Amy Oakeshott | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/amy-c-s-oakeshott
+p: Nea Sneddon-Jenkins | Nghiên cứu sinh (PhD research student) | https://research-information.bris.ac.uk/en/persons/nea-sneddon-jenkins
+
+@inst University of Liverpool — Department of Earth, Ocean and Ecological Sciences
+city: liverpool
+type: university
+url: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/
+research: Biến dạng và vi cấu trúc đá, địa chấn và địa động lực, địa từ, địa chất trầm tích, núi lửa, đại dương và khí hậu.
+coverage: full
+structure: 
+structureUrl: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+scope: Danh sách nhân sự học thuật và nghiên cứu sinh của khoa. Bỏ: giảng viên và nghiên cứu sinh mảng Sinh thái & Sinh học biển, lập trình viên phân tích dữ liệu, nhân viên phục vụ chuyên môn. Trang không có link hồ sơ cá nhân nên dẫn về trang danh sách.
+
+#unit EOES — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+src: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Leonardo Bertini | Nghiên cứu sinh (Post-doctoral Research Associate) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Andy Biggin | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Peter Burgess | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Katy Chamberlain | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Leo Clarke | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Silvio De Angelis | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Anna-Lena Deppenmeier | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Ritabrata Dobe | Nghiên cứu sinh (Post-doctoral Research Associate) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Rob Duller | Phó giáo sư (Senior Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Kennedy Edeye | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Ben Edwards | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Daniel Faulkner | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Chris Follett | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Emma Michie | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Chris Hughes | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Charlotte Jeffery | Giảng viên (Lecturer & Discipline lead for Earth Sciences) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Farnaz Kamranzad | Nghiên cứu sinh (Post-doctoral Research Associate) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Janine Kavanagh | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Buchanan Kerswell | Nghiên cứu sinh (Post-doctoral Research Associate) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Elisabetta Mariani | Phó giáo sư (Reader) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: David McNamara | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Lesleis Nagy | Nghiên cứu viên (Research Fellow) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Amarachi Onyena | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Greig Paterson | Phó giáo sư (Senior Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Antony Payne | Giáo sư (Professor and Head of Department) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Graham Potts | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Louise Roberts | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Vassil Roussenov | Nghiên cứu viên (Senior Research Fellow) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Pascal Salaun | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Jonathan Sharples | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Christopher Stevenson | Phó giáo sư (Senior Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Alessandro Tagliabue | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Hannah Whitby | Phó giáo sư (Senior Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: John Wheeler | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Ric Williams | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Jamie Wilson | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Richard Worden | Giáo sư (Professor) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Joseph Wynn | Giảng viên (Lecturer) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+
+#unit EOES — Hải dương học, băng quyển & thủy văn lục địa
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+src: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Claire Mahaffey | Giáo sư (Professor of Oceanography) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Dave Byrne | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Eugenio Ruiz Castillo | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Nealy Carr | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Anastasiia Domina | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Arthus Gourain | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Jenny Jardine | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Valérie Le Guennec | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Kieran Newman | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Charlotte Smith | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: David Williams | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Anthony Wise | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+
+#unit EOES — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+src: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Isabel Ashman | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Joseph Aslin | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Steve Beynon | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Louisa Brotherson | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Laura Scott | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Elliot Rice-Birchall | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Dinfa Barshep | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Muhammed Dahiru | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Isabella Masiero | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Naboth Simon | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Stephan Toby | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: James Utley | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Peter Wooldridge | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Guðjón Helgi Eggertsson | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Suraya Hilmi Hazim | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Amy Hughes | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Oliver Lamb | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Josh Weaver | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Jenny Schauroth | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+
+#unit EOES — Địa vật lý & cấu trúc sâu Trái Đất
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+src: https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/
+p: Minxuan Feng | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: James Holt | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Júlia Gómez Romeu | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Yael Engbers | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Joseph Grappone | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Louise Hawkins | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Daniele Thallner | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+p: Simon Lloyd | Nghiên cứu sinh (PhD student (postgraduate)) | https://www.liverpool.ac.uk/earth-ocean-and-ecological-sciences/staff/postgraduates
+
+@inst University of St Andrews — School of Earth and Environmental Sciences
+city: standrews
+type: university
+url: https://www.st-andrews.ac.uk/earth-sciences/
+research: Địa hóa đồng vị và cổ đại dương, khí hậu và khí quyển, núi lửa, thạch học, khoáng vật và tài nguyên khoáng sản, địa sinh học sơ khai, loại bỏ carbon.
+coverage: full
+structure: 
+structureUrl: https://st-andrews.ac.uk/earth-sciences/people
+scope: Trang nhân sự của khoa. Bỏ: giáo sư danh dự, nghiên cứu viên danh dự, giáo sư đã nghỉ hưu, khách mời và nhân viên phục vụ chuyên môn. Nhóm người cuối trang không ghi chức danh (có thể là nghiên cứu sinh) nên để Chưa rõ. Người có trang cá nhân/hồ sơ thì dẫn link đó.
+
+#unit Earth & Env. Sciences — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://st-andrews.ac.uk/earth-sciences/people
+src: https://st-andrews.ac.uk/earth-sciences/people
+p: Nicola Allison | Phó giáo sư (Reader) | https://www.st-andrews.ac.uk/earth-sciences/people/na9/
+p: Luthfi Aryani | Nghiên cứu viên (UKRI Research Fellow) | https://st-andrews.ac.uk/earth-sciences/people
+p: Abu Baidya | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/asb27/
+p: Hero Bain | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/hrb9/
+p: James Barnet | Giảng viên (Associate Lecturer) | https://www.st-andrews.ac.uk/earth-sciences/people/jsb24/
+p: C. Richard Bates | Giáo sư (Professor) | https://www.st-andrews.ac.uk/earth-sciences/people/crb/
+p: Luke Bridgestock | Giảng viên (Lecturer in Terrestrial Environmental Earth Science) | https://www.st-andrews.ac.uk/earth-sciences/people/ljb35/
+p: Andrea Burke | Giáo sư (Professor) | https://www.st-andrews.ac.uk/earth-sciences/people/ab276/
+p: Mike Byrne | Phó giáo sư (Reader; Deputy Head of School) | https://www.st-andrews.ac.uk/earth-sciences/people/mpb20/
+p: James Campbell | Nghiên cứu viên (Senior Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/jc543/
+p: Claire Cousins | Phó giáo sư (Reader in Earth Sciences; Director of Impact) | https://www.st-andrews.ac.uk/earth-sciences/people/crc9/
+p: Adrian Finch | Giáo sư (Professor) | https://www.st-andrews.ac.uk/earth-sciences/people/aaf1/
+p: Nicholas Gardiner | Phó giáo sư (Reader) | https://www.st-andrews.ac.uk/earth-sciences/people/njg7/
+p: Derek Hamilton | Giáo sư (Professor) | https://www.st-andrews.ac.uk/earth-sciences/people/wdh2/
+p: William Hutchison | Phó giáo sư (Reader) | https://www.st-andrews.ac.uk/earth-sciences/people/wh39/
+p: Rhodri Jerrett | Giảng viên (Lecturer) | https://www.st-andrews.ac.uk/earth-sciences/people/rmj9/
+p: Roshan Jha | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/rj90/
+p: Hana Jurikova | Nghiên cứu viên (Senior Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/hj43/
+p: Tim Kinnaird | Nghiên cứu viên (Principal Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/tk17/
+p: Ben Latimer | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/bl64/
+p: Chen Lu | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/cl366/
+p: Lucie Luecke | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/ljul1/
+p: Graeme MacGilchrist | Chưa rõ — UKRI Future Leaders Fellow | https://www.st-andrews.ac.uk/earth-sciences/people/gam24/
+p: Anna Mackie | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/arm33/
+p: Georgy Makhatadze | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/gvm2/
+p: Lauren Marshall | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/lrm27/
+p: William McCarthy | Phó giáo sư (Senior Lecturer) | https://www.st-andrews.ac.uk/earth-sciences/people/wm37/
+p: Sami Mikhail | Giáo sư (Professor; Director of Research) | https://www.st-andrews.ac.uk/earth-sciences/people/sm342/
+p: Elisa Oliveira da Costa | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/eodc1/
+p: Matthew Patterson | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/mrp23/
+p: Malou Pelletier | Nghiên cứu viên (UKRI Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/mp370/
+p: Nelson Poumaere | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/nvjp1/
+p: Priyesh Prabhat | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/pp91/
+p: James Rae | Giáo sư (Professor) | https://www.st-andrews.ac.uk/earth-sciences/people/jwbr/
+p: Phil Renforth | Giáo sư (Chair in Earth Sciences) | https://www.st-andrews.ac.uk/earth-sciences/people/pr218/
+p: Egor Riemer | Nghiên cứu viên (UKRI Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/er277/
+p: Simon Ring | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/sjr31/
+p: Seokhyun Ro | Nghiên cứu viên (Marie Curie Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/sr331/
+p: Catherine Rose | Phó giáo sư (Senior Lecturer; Director of Teaching) | https://www.st-andrews.ac.uk/earth-sciences/people/cvr/
+p: Paul Savage | Phó giáo sư (Senior Lecturer in Earth Sciences) | https://www.st-andrews.ac.uk/earth-sciences/people/pss3/
+p: Luca Schmidt | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/lms47/
+p: Maddie Shankle | Nhà nghiên cứu (Researcher) | https://www.st-andrews.ac.uk/earth-sciences/people/mgs23/
+p: Aayush Srivastava | Chưa rõ — Leverhulme Trust Early Career Fellow | https://www.st-andrews.ac.uk/earth-sciences/people/as537/
+p: Leanne Staddon | Giảng viên (Associate Lecturer in Environmental Earth Science) | https://www.st-andrews.ac.uk/earth-sciences/people/lgs9/
+p: Robert Steele | Chưa rõ — Independent Research Officer | https://www.st-andrews.ac.uk/earth-sciences/people/rcjs/
+p: Eva Stueeken | Giáo sư (Professor) | https://www.st-andrews.ac.uk/earth-sciences/people/ees4/
+p: Richard White | Giáo sư (Professor of Earth Sciences) | https://www.st-andrews.ac.uk/earth-sciences/people/rww3/
+p: Rob Wilson | Giáo sư (Professor; Head of School of Earth and Environmental Sciences) | https://www.st-andrews.ac.uk/earth-sciences/people/rjsw/
+p: Yang Yu | Nghiên cứu viên (Research Fellow) | https://www.st-andrews.ac.uk/earth-sciences/people/yy81/
+p: Finley Amner | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Joseph Benson | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/c836106f-0e7c-48ef-8d70-7d0e1f2c5784
+p: Thomas Breitburd | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/45c4f002-6dda-4855-baa5-82ba03d44070
+p: Andrew Chingos | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/f1ed681b-4c9d-4f54-b4b1-511b56affa09
+p: Khushi Dani | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/2f31a83c-96f6-496d-9923-d386408321a3
+p: Freya Gibbon | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/f4ee0982-5028-4abf-b677-ab9a1ba690d0
+p: Jago Goodband | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Harvey Green | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Saskia Hagan-Fellowes | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/bafaeb49-7036-4f10-ac42-5025ce90afe4
+p: Fawn Holland | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/f4601c28-ce67-4958-a8ec-4281e81d45a6
+p: Maxwell Jackson | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/f5fadf77-b6b7-4b0a-b6da-ae2a53395599
+p: Kayleigh Letherbarrow | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/3303d093-8808-4772-ab6f-3ebe5d30aa7c
+p: Matthew Lewis | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Xintong Iris Liang | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/fed27767-1148-448c-82a5-82cc7a2fb8cc
+p: Emma Ling | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Enza Magnier | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Joseph Metcalfe | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/7ec7359c-20cc-4f7b-b5be-7d5841be4d8c
+p: Frederik Märker | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/a1ce594f-4992-422a-b27f-e817d48b4af3
+p: Jose Nava de la Peña | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/4c8ba83b-2740-4556-be3e-d5cccdba8b5f
+p: Grace Nielson | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/c8e48cfe-eadf-4165-a6e0-f9ff9ce7fd2d
+p: Lucinda Palmer | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/1b08d4b4-3968-4115-9c74-245a8788c74f
+p: Molly Peek | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/83e14078-7f37-4341-81b0-34bd5e6a6ef1
+p: Alexander Rain | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/85bc75a9-ae90-464e-8dac-5946df8bf543
+p: Mauricio Santos-Andrade | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/1db16f24-f16f-4d78-9b33-f4a8baaccc15
+p: Brogan Smith | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Zhekai Tang | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/749651d8-1d5a-4170-a052-8576929ee92b
+p: Moritz Wellisch | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/1fb32b2b-95f6-4b8c-88ee-6f0d7c5c3fe8
+p: Abby Wilding-Lucas | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Amanda Woods | Chưa rõ — trang nhân sự không ghi chức danh | https://st-andrews.ac.uk/earth-sciences/people
+p: Mengwen Yang | Chưa rõ — trang nhân sự không ghi chức danh | https://research-portal.st-andrews.ac.uk/en/persons/6a22c3ef-202c-4d6c-b883-dcedfadfe65a
+
+#unit Earth & Env. Sciences — Khí quyển, khí tượng & khoa học khí hậu
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://st-andrews.ac.uk/earth-sciences/people
+src: https://st-andrews.ac.uk/earth-sciences/people
+p: Ioana Colfescu | Nghiên cứu viên (Principal Research Fellow in Climate and Machine Learning) | https://www.st-andrews.ac.uk/earth-sciences/people/ic98/
+p: Simon Lee | Giảng viên (Lecturer in Atmospheric Science) | https://www.st-andrews.ac.uk/earth-sciences/people/shl21/
