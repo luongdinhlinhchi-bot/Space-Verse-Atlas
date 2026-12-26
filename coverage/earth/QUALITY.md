@@ -56,3 +56,13 @@ Sửa: 7 người ở Viện Niels Bohr đã có chức danh, lấy từ danh b�
 
 Đã bỏ ra: LMU bỏ kỹ thuật viên, hành chính, IT, quản lý khoa học, người đã nghỉ hưu, người ghi "former", khách mời, giảng viên ngoài và người không ghi vai trò. Bonn bỏ kỹ thuật/hành chính, người đã nghỉ hưu và quản lý chương trình đào tạo; trang danh bạ Bonn hiển thị không hết nên còn khoảng 15 người chưa đọc được. Wien bỏ Kurt Decker và Michael Wagreich vì trang ghi sắp nghỉ hưu.
 Ghi chú: "Adjunct Professor" ở LMU (tương đương apl. Prof.) đang được bộ phân loại xếp vào nhóm khách/liên kết, nên không tính là người hướng dẫn.
+
+## Đợt 5 (27/12/2026)
+
+| Nước | Viện / đơn vị | Thay đổi |
+|---|---|---|
+| GBR | University of Manchester — Department of Earth and Environmental Sciences | +100 người (đa số có link hồ sơ cá nhân) |
+| GBR | University of Cambridge — Department of Earth Sciences | +31 người (28 nghiên cứu viên, 3 giảng viên); 27 giảng viên đã có chuyển sang link trang cá nhân |
+
+Bộ phân loại: 10 người ghi "Adjunct Professor" ở LMU (apl. Prof.) nay được tính là người hướng dẫn được (đã hỏi và được đồng ý). Thay đổi chỉ áp dụng cho nhãn "Giáo sư ngoài biên chế (Adjunct Professor…)", không ảnh hưởng các ngành khác.
+Manchester bỏ: giảng viên mảng sinh thái, di truyền, bảo tồn, vi sinh môi trường, bền vững; giám đốc chương trình đào tạo; cán bộ kỹ thuật/thực nghiệm/máy tính/dự án; giáo sư danh dự và đã nghỉ hưu.

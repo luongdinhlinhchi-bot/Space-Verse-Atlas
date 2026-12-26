@@ -1,6 +1,614 @@
 {
  "cities": [
   {
+   "id": "manchester",
+   "city": "Manchester",
+   "coordinates": [
+    -2.24,
+    53.48
+   ],
+   "institutions": [
+    {
+     "name": "The University of Manchester — Department of Earth and Environmental Sciences",
+     "type": "university",
+     "research": "Khí quyển và chất lượng không khí, địa hóa đồng vị và khí hiếm, núi lửa, trầm tích và địa tầng, địa chất cấu trúc, khoáng vật môi trường, địa vi sinh, khoa học hành tinh.",
+     "url": "https://www.ees.manchester.ac.uk",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/",
+     "scopeNote": "Danh sách giảng viên và nghiên cứu viên của khoa. Bỏ: các giảng viên mảng sinh thái, di truyền, bảo tồn, vi sinh môi trường và bền vững (không thuộc khoa học Trái Đất), giám đốc chương trình đào tạo, giám đốc Viện Dalton, cán bộ thực nghiệm/kỹ thuật/máy tính/dự án, nhà khoa học thiết bị, giáo sư danh dự và đã nghỉ hưu. Người có trang hồ sơ thì dẫn link hồ sơ.",
+     "units": [
+      {
+       "name": "EES — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "James Allan",
+          "role": "Giáo sư (Professor of Air Pollution Measurement and NCAS Scientist)",
+          "url": "https://www.research.manchester.ac.uk/portal/james.allan.html"
+         },
+         {
+          "name": "Tom Bannan",
+          "role": "Phó giáo sư (Senior Lecturer in Atmospheric Sciences)",
+          "url": "https://research.manchester.ac.uk/en/persons/thomas-bannan"
+         },
+         {
+          "name": "Thomas Choularton",
+          "role": "Giáo sư (Professor of Atmospheric Physics)",
+          "url": "https://www.research.manchester.ac.uk/portal/choularton.html"
+         },
+         {
+          "name": "Hugh Coe",
+          "role": "Giáo sư (Professor of Atmospheric Composition)",
+          "url": "https://www.research.manchester.ac.uk/portal/hugh.coe.html"
+         },
+         {
+          "name": "Paul Connolly",
+          "role": "Giáo sư (Professor of Atmospheric Physics)",
+          "url": "https://www.research.manchester.ac.uk/portal/paul.connolly.html"
+         },
+         {
+          "name": "Martin Gallagher",
+          "role": "Giáo sư (Professor of Surface Atmosphere Exchange)",
+          "url": "https://www.research.manchester.ac.uk/portal/martin.gallagher.html"
+         },
+         {
+          "name": "Gary Lloyd",
+          "role": "Nghiên cứu viên (Research Fellow and NCAS Scientist)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Gordon McFiggans",
+          "role": "Giáo sư (Professor of Atmospheric Multiphase Processes)",
+          "url": "https://www.research.manchester.ac.uk/portal/g.mcfiggans.html"
+         },
+         {
+          "name": "Hugo Ricketts",
+          "role": "Nghiên cứu viên (Research Fellow and NCAS Scientist)",
+          "url": "https://research.manchester.ac.uk/en/persons/h.ricketts"
+         },
+         {
+          "name": "David Schultz",
+          "role": "Giáo sư (Professor of Synoptic Meteorology)",
+          "url": "https://www.research.manchester.ac.uk/portal/david.schultz.html"
+         },
+         {
+          "name": "Ann Webb",
+          "role": "Trưởng nhóm (Head of Department and Professor of Atmospheric Radiation)",
+          "url": "https://www.research.manchester.ac.uk/portal/ann.webb.html"
+         },
+         {
+          "name": "Simon O'Meara",
+          "role": "Nghiên cứu viên (Research Fellow and NCAS Scientist)",
+          "url": "https://www.research.manchester.ac.uk/portal/simon.omeara.html"
+         },
+         {
+          "name": "Congbo Song",
+          "role": "Nhà nghiên cứu (NCAS Senior Research Scientist)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "EES — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Grant Allen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://research.manchester.ac.uk/en/persons/grant.allen"
+         },
+         {
+          "name": "Keith Bower",
+          "role": "Nghiên cứu viên (Senior Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/k.bower"
+         },
+         {
+          "name": "Rufus Brunt",
+          "role": "Giảng viên (Lecturer (Teaching Focused))",
+          "url": "https://www.research.manchester.ac.uk/portal/rufus.brunt.html"
+         },
+         {
+          "name": "Michael Buckley",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.research.manchester.ac.uk/portal/en/researchers/michael-buckley(d2a924da-7426-4f03-a7b3-fb22bfe90927).html"
+         },
+         {
+          "name": "Steven Campbell",
+          "role": "Phó giáo sư (Senior Lecturer and Royal Society University Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/steven-campbell/"
+         },
+         {
+          "name": "Stephen Covey-Crump",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://research.manchester.ac.uk/en/persons/stephen.j.covey-crump"
+         },
+         {
+          "name": "Filipa Cox",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://research.manchester.ac.uk/en/persons/filipa.cox"
+         },
+         {
+          "name": "Ian Crawford",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Jonathan Crosier",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://research.manchester.ac.uk/en/persons/jonathan.crosier"
+         },
+         {
+          "name": "Amanda Edwards",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Natalie Farrell",
+          "role": "Nghiên cứu viên (Leverhulme Early Career Fellow and Dame Kathleen Ollerenshaw Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/natalie-farrell"
+         },
+         {
+          "name": "Russell Garwood",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.research.manchester.ac.uk/portal/russell.garwood.html"
+         },
+         {
+          "name": "Katherine Harrison",
+          "role": "Giảng viên (Teaching Focussed Lecturer in Environmental Science)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Mads Huuse",
+          "role": "Giáo sư (Professor)",
+          "url": "https://research.manchester.ac.uk/en/persons/mads.huuse"
+         },
+         {
+          "name": "Giles Johnson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.research.manchester.ac.uk/portal/giles.johnson.html"
+         },
+         {
+          "name": "Rhian Jones",
+          "role": "Phó giáo sư (Reader in Isotope Geo- and Cosmochemistry)",
+          "url": "https://www.research.manchester.ac.uk/portal/rhian.jones-2.html"
+         },
+         {
+          "name": "Katherine Joy",
+          "role": "Nghiên cứu viên (Royal Society University Research Fellow / Professor)",
+          "url": "https://www.research.manchester.ac.uk/portal/katherine.joy.html"
+         },
+         {
+          "name": "Chris Knight",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://research.manchester.ac.uk/en/persons/chris.knight"
+         },
+         {
+          "name": "Jonathan Lloyd",
+          "role": "Giáo sư (Professor of Geomicrobiology)",
+          "url": "https://www.research.manchester.ac.uk/portal/jon.lloyd.html"
+         },
+         {
+          "name": "Andrew Lowe",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Phillip Manning",
+          "role": "Giáo sư (Professor of Natural History)",
+          "url": "https://www.research.manchester.ac.uk/portal/en/researchers/phillip-manning(39cf2072-68d5-4763-b78e-5e099f20e8c6).html"
+         },
+         {
+          "name": "Cecilia Medupin",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.research.manchester.ac.uk/portal/en/researchers/cecilia-medupin(5937d294-1b33-4d5e-ac94-85eba3abdf85).html"
+         },
+         {
+          "name": "David Neave",
+          "role": "Phó giáo sư (Senior Lecturer (Research))",
+          "url": "https://research.manchester.ac.uk/en/persons/david.neave"
+         },
+         {
+          "name": "Laura Richards",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.research.manchester.ac.uk/portal/laura.richards.html"
+         },
+         {
+          "name": "Clare Robinson",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.research.manchester.ac.uk/portal/clare.robinson.html"
+         },
+         {
+          "name": "Robert Sansom",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.research.manchester.ac.uk/portal/robert.sansom.html"
+         },
+         {
+          "name": "Stefan Schröder",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.research.manchester.ac.uk/portal/stefan.schroeder.html"
+         },
+         {
+          "name": "William Sellers",
+          "role": "Giáo sư (Professor of Natural Science)",
+          "url": "https://research.manchester.ac.uk/en/persons/william.sellers"
+         },
+         {
+          "name": "Andrew Smedley",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/andrew.smedley"
+         },
+         {
+          "name": "Lucie Stetten",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://research.manchester.ac.uk/en/persons/lucie-stetten/"
+         },
+         {
+          "name": "Romain Tartese",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://www.research.manchester.ac.uk/portal/romain.tartese.html"
+         },
+         {
+          "name": "Matthew Thomas",
+          "role": "Giảng viên (Lecturer in Data Science & Analytics)",
+          "url": "https://research.manchester.ac.uk/en/persons/matthew-thomas"
+         },
+         {
+          "name": "David Topping",
+          "role": "Giáo sư (Professor of Digital Environment)",
+          "url": "https://www.research.manchester.ac.uk/portal/david.topping.html"
+         },
+         {
+          "name": "Paul Williams",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://research.manchester.ac.uk/en/persons/paul.i.williams"
+         },
+         {
+          "name": "Aristiedis Voliotis",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/aristeidis-voliotis/"
+         },
+         {
+          "name": "Zhonghua Zheng",
+          "role": "Phó giáo sư (Senior Lecturer in Data Science and Environmental Analytics)",
+          "url": "https://www.research.manchester.ac.uk/portal/zhonghua.zheng.html"
+         },
+         {
+          "name": "Richard Bassett",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://research.manchester.ac.uk/en/persons/richard.bassett"
+         },
+         {
+          "name": "Naji Bassil",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.research.manchester.ac.uk/portal/naji.bassil.html"
+         },
+         {
+          "name": "Elisa Biagioli",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://research.manchester.ac.uk/en/persons/elisa.biagioli"
+         },
+         {
+          "name": "Michael Biggart",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA))",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Henry Birt",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://research.manchester.ac.uk/en/persons/henry.birt"
+         },
+         {
+          "name": "Barbara Bonechi",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/barbara.bonechi"
+         },
+         {
+          "name": "Arthur Broadbent",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Mike Broadley",
+          "role": "Nghiên cứu viên (NERC Independent Research Fellow)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Joshua Brown",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Paul Coffey",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Sarah Crowther",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://www.research.manchester.ac.uk/portal/sarah.crowther.html"
+         },
+         {
+          "name": "James Dorsey",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Patrick Dowey",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Ben Esse",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/benjamin.esse"
+         },
+         {
+          "name": "Dawei Hu",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Hazel Jones",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Richard Kift",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.research.manchester.ac.uk/portal/richard.kift.html"
+         },
+         {
+          "name": "Dogushan Kilic",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA))",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Dantong Liu",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Nicholas Marsden",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://research.manchester.ac.uk/en/persons/nicholas.marsden"
+         },
+         {
+          "name": "Brendan Mccormick Kilbride",
+          "role": "Chưa rõ — Presidential Fellow",
+          "url": "https://research.manchester.ac.uk/en/persons/brendan.mccormickkilbride"
+         },
+         {
+          "name": "John Pernet-Fisher",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://research.manchester.ac.uk/en/persons/john.pernet-fisher"
+         },
+         {
+          "name": "Joseph Pitt",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Yunqui (Rikki) Shao",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA))",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Joshua Snape",
+          "role": "Nghiên cứu viên (Royal Society University Research Fellow)",
+          "url": "https://research.manchester.ac.uk/en/persons/joshua.snape"
+         },
+         {
+          "name": "Jonathan Taylor",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.research.manchester.ac.uk/portal/jonathan.taylor.html"
+         },
+         {
+          "name": "Navaneeth Thamban",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA))",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Rebecca Tyne",
+          "role": "Chưa rõ — Dame Kathleen Ollerenshaw Fellow",
+          "url": "https://research.manchester.ac.uk/en/persons/rebecca-tyne"
+         },
+         {
+          "name": "Nathan Watson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA))",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "HuiHui Wu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA))",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "EES — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ray Burgess",
+          "role": "Giáo sư (Professor of Isotope Geochemistry)",
+          "url": "https://www.research.manchester.ac.uk/portal/ray.burgess.html"
+         },
+         {
+          "name": "Victoria Coker",
+          "role": "Giảng viên (Lecturer in Environmental Mineralogy)",
+          "url": "https://www.research.manchester.ac.uk/portal/vicky.coker.html"
+         },
+         {
+          "name": "Greg Holland",
+          "role": "Phó giáo sư (Senior Lecturer in Terrestrial Noble Gas Geochemistry)",
+          "url": "https://www.research.manchester.ac.uk/portal/g.holland.html"
+         },
+         {
+          "name": "David Polya",
+          "role": "Giáo sư (Professor of Environmental Geochemistry)",
+          "url": "https://www.research.manchester.ac.uk/portal/david.polya.html"
+         },
+         {
+          "name": "Sam Shaw",
+          "role": "Giáo sư (Professor of Environmental Mineralogy)",
+          "url": "https://www.research.manchester.ac.uk/portal/sam.shaw.html"
+         },
+         {
+          "name": "Bart van Dongen",
+          "role": "Giáo sư (Professor in Organic Geochemistry)",
+          "url": "https://research.manchester.ac.uk/en/persons/bart.vandongen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "EES — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mike Burton",
+          "role": "Giáo sư (Chair in Volcanology)",
+          "url": "https://www.research.manchester.ac.uk/portal/mike.burton.html"
+         },
+         {
+          "name": "Stephen Flint",
+          "role": "Giáo sư (Professor of Stratigraphy)",
+          "url": "https://www.research.manchester.ac.uk/portal/stephen.flint.html"
+         },
+         {
+          "name": "Jamie Gilmour",
+          "role": "Giáo sư (Professor of Planetary Science)",
+          "url": "https://www.research.manchester.ac.uk/portal/jamie.gilmour.html"
+         },
+         {
+          "name": "Margaret Hartley",
+          "role": "Phó giáo sư (Reader in Earth Sciences)",
+          "url": "https://www.research.manchester.ac.uk/portal/margaret.hartley.html"
+         },
+         {
+          "name": "Cathy Hollis",
+          "role": "Giáo sư (Professor in Carbonate Geoscience)",
+          "url": "https://research.manchester.ac.uk/en/persons/cathy.hollis"
+         },
+         {
+          "name": "Merren Jones",
+          "role": "Giáo sư (Professor of Geology)",
+          "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+         },
+         {
+          "name": "Ian Kane",
+          "role": "Giáo sư (Professor of Sedimentology)",
+          "url": "https://www.research.manchester.ac.uk/portal/ian.kane.html"
+         },
+         {
+          "name": "Julian Mecklenburgh",
+          "role": "Phó giáo sư (Senior Lecturer in Structural Geology)",
+          "url": "https://www.research.manchester.ac.uk/portal/en/researchers/julian-mecklenburgh(cc52a50e-e043-45f3-b222-ec3920d419d2).html"
+         },
+         {
+          "name": "Katherine Morris",
+          "role": "Giáo sư (BNFL Research Chair in Geological Disposal)",
+          "url": "https://www.research.manchester.ac.uk/portal/katherine.morris.html"
+         },
+         {
+          "name": "Alison Pawley",
+          "role": "Phó giáo sư (Senior Lecturer In Earth Sciences)",
+          "url": "https://www.research.manchester.ac.uk/portal/alison.pawley.html"
+         },
+         {
+          "name": "Margherita Polacci",
+          "role": "Phó giáo sư (Senior Lecturer in Volcanology)",
+          "url": "https://www.research.manchester.ac.uk/portal/margherita.polacci.html"
+         },
+         {
+          "name": "Jonathan Redfern",
+          "role": "Giáo sư (Chair of Petroleum Geoscience)",
+          "url": "https://www.research.manchester.ac.uk/portal/jonathan.redfern.html"
+         },
+         {
+          "name": "Carson Richardson",
+          "role": "Giảng viên (Lecturer in Critical Minerals)",
+          "url": "https://research.manchester.ac.uk/en/persons/ca-richardson/"
+         },
+         {
+          "name": "Kevin Taylor",
+          "role": "Giáo sư (Professor of Sedimentary Geoscience)",
+          "url": "https://www.research.manchester.ac.uk/portal/kevin.taylor.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "EES — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Neil Mitchell",
+          "role": "Phó giáo sư (Reader in Marine Geophysics)",
+          "url": "https://research.manchester.ac.uk/en/persons/neil.mitchell"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "glasgow",
    "city": "Glasgow",
    "coordinates": [
@@ -997,7 +1605,7 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.esc.cam.ac.uk/people/academic-staff",
-     "scopeNote": "Giảng viên (academic staff) theo trang danh sách của khoa; nhánh được gán theo chức danh chuyên môn ghi trên trang. Chưa có nghiên cứu viên.",
+     "scopeNote": "Giảng viên (academic staff) và nghiên cứu viên (research staff) theo trang danh sách của khoa; nhánh của giảng viên gán theo chức danh chuyên môn ghi trên trang, nghiên cứu viên chưa phân nhánh. Người có trang cá nhân trên trang danh sách thì dẫn link trang đó; trang 3 của danh sách giảng viên chưa đọc được.",
      "units": [
       {
        "name": "Academic staff — Địa vật lý & cấu trúc sâu Trái Đất",
@@ -1249,6 +1857,21 @@
           "name": "Nicole Shibley",
           "role": "Phó giáo sư (Associate Professor)",
           "url": "https://www.esc.cam.ac.uk/people/nicole-shibley"
+         },
+         {
+          "name": "Ian Farnan",
+          "role": "Giáo sư (Professor in Earth and nuclear materials)",
+          "url": "https://www.esc.cam.ac.uk/people/ian-farnan"
+         },
+         {
+          "name": "Anamul (Inam) Haq Mir",
+          "role": "Nghiên cứu viên (Nuclear Teaching and Research Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/anamul-inam-haq-mir"
+         },
+         {
+          "name": "Emilie Ringe",
+          "role": "Giảng viên (University Lecturer (jointly appointed with Materials Science and Metallurgy))",
+          "url": "https://www.esc.cam.ac.uk/people/emilie-ringe"
          }
         ],
         "external": [],
@@ -1276,6 +1899,163 @@
         "external": [],
         "sources": [
          "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Research staff — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.esc.cam.ac.uk/people/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Raffaele Bonadio",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/raffaele-bonadio"
+         },
+         {
+          "name": "Sukalpa Chatterjee",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://www.esc.cam.ac.uk/people/sukalpa-chatterjee"
+         },
+         {
+          "name": "Bram de Winter",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/bram-de-winter"
+         },
+         {
+          "name": "Oliver Demuth",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/oliver-demuth"
+         },
+         {
+          "name": "Richard Fallon",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/richard-fallon"
+         },
+         {
+          "name": "Wei-Ning Fang",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/wei-ning-fang"
+         },
+         {
+          "name": "Justin Hu",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/justin-hu"
+         },
+         {
+          "name": "Satya Ilindra",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/satya-ilindra"
+         },
+         {
+          "name": "Clancy Zhijian Jiang",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/clancy-zhijian-jiang"
+         },
+         {
+          "name": "ChuanChuan Lü",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/chuanchuan-lu"
+         },
+         {
+          "name": "Rayssa Martins",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/rayssa-martins"
+         },
+         {
+          "name": "William McMahon",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/william-mcmahon"
+         },
+         {
+          "name": "Tom Merry",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/tom-merry"
+         },
+         {
+          "name": "Nicola Mingotti",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/nicola-mingotti"
+         },
+         {
+          "name": "Freya Morris",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/freya-morris"
+         },
+         {
+          "name": "Brennan O'Connell",
+          "role": "Nghiên cứu sau tiến sĩ (Leverhulme Early Career Postdoctoral Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/brennan-oconnell"
+         },
+         {
+          "name": "Helena Pryer",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/helena-pryer"
+         },
+         {
+          "name": "Ségolène Rabin",
+          "role": "Nghiên cứu sau tiến sĩ (Marie Skłodowska-Curie Actions Postdoctoral Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/segolene-rabin"
+         },
+         {
+          "name": "Svetlana Radionovskaya",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/svetlana-radionovskaya"
+         },
+         {
+          "name": "Duygu Sevilgen",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/duygu-sevilgen"
+         },
+         {
+          "name": "Joshua Shea",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/joshua-shea"
+         },
+         {
+          "name": "Carrie Soderman",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://www.esc.cam.ac.uk/people/carrie-soderman"
+         },
+         {
+          "name": "Zachary Sudholz",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/zachary-sudholz"
+         },
+         {
+          "name": "Pepen Supendi",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/pepen-supendi"
+         },
+         {
+          "name": "Zoltán Taracsák",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/zoltan-taracsak"
+         },
+         {
+          "name": "Lucy Tweed",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/lucy-tweed"
+         },
+         {
+          "name": "Xiaopeng Wang",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/xiaopeng-wang"
+         },
+         {
+          "name": "Yihe Xu",
+          "role": "Nhà nghiên cứu (Research Associate)",
+          "url": "https://www.esc.cam.ac.uk/people/yihe-xu"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/research-staff"
         ],
         "note": "",
         "checked": "2026-12-27"

@@ -1,3 +1,4 @@
+@city manchester | Manchester | -2.24, 53.48
 @city glasgow | Glasgow | -4.25, 55.86
 @city aberdeen | Aberdeen | -2.10, 57.15
 @city london | London | -0.13, 51.51
@@ -12,7 +13,7 @@ research: Địa chất, núi lửa và thạch học, kiến tạo, địa ch�
 coverage: partial
 structure: 
 structureUrl: https://www.esc.cam.ac.uk/people/academic-staff
-scope: Giảng viên (academic staff) theo trang danh sách của khoa; nhánh được gán theo chức danh chuyên môn ghi trên trang. Chưa có nghiên cứu viên.
+scope: Giảng viên (academic staff) và nghiên cứu viên (research staff) theo trang danh sách của khoa; nhánh của giảng viên gán theo chức danh chuyên môn ghi trên trang, nghiên cứu viên chưa phân nhánh. Người có trang cá nhân trên trang danh sách thì dẫn link trang đó; trang 3 của danh sách giảng viên chưa đọc được.
 
 #unit Academic staff — Địa vật lý & cấu trúc sâu Trái Đất
 kind: Nhóm nghiên cứu
@@ -78,6 +79,9 @@ url: https://www.esc.cam.ac.uk/people/academic-staff
 src: https://www.esc.cam.ac.uk/people/academic-staff
 p: Quentin Kriaa | Phó giáo sư (Associate Professor) | https://www.esc.cam.ac.uk/people/quentin-kriaa
 p: Nicole Shibley | Phó giáo sư (Associate Professor) | https://www.esc.cam.ac.uk/people/nicole-shibley
+p: Ian Farnan | Giáo sư (Professor in Earth and nuclear materials) | https://www.esc.cam.ac.uk/people/ian-farnan
+p: Anamul (Inam) Haq Mir | Nghiên cứu viên (Nuclear Teaching and Research Fellow) | https://www.esc.cam.ac.uk/people/anamul-inam-haq-mir
+p: Emilie Ringe | Giảng viên (University Lecturer (jointly appointed with Materials Science and Metallurgy)) | https://www.esc.cam.ac.uk/people/emilie-ringe
 
 #unit Academic staff — Hải dương học, băng quyển & thủy văn lục địa
 kind: Nhóm nghiên cứu
@@ -85,6 +89,40 @@ topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
 url: https://www.esc.cam.ac.uk/people/academic-staff
 src: https://www.esc.cam.ac.uk/people/academic-staff
 p: Rachael Rhodes | Trợ lý giáo sư (Assistant Professor; Honorary Researcher, British Antarctic Survey) | https://www.esc.cam.ac.uk/people/rachael-rhodes
+
+#unit Research staff — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://www.esc.cam.ac.uk/people/research-staff
+src: https://www.esc.cam.ac.uk/people/research-staff
+p: Raffaele Bonadio | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/raffaele-bonadio
+p: Sukalpa Chatterjee | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.esc.cam.ac.uk/people/sukalpa-chatterjee
+p: Bram de Winter | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/bram-de-winter
+p: Oliver Demuth | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/oliver-demuth
+p: Richard Fallon | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/richard-fallon
+p: Wei-Ning Fang | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/wei-ning-fang
+p: Justin Hu | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/justin-hu
+p: Satya Ilindra | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/satya-ilindra
+p: Clancy Zhijian Jiang | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/clancy-zhijian-jiang
+p: ChuanChuan Lü | Nghiên cứu viên (Research Fellow) | https://www.esc.cam.ac.uk/people/chuanchuan-lu
+p: Rayssa Martins | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://www.esc.cam.ac.uk/people/rayssa-martins
+p: William McMahon | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://www.esc.cam.ac.uk/people/william-mcmahon
+p: Tom Merry | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/tom-merry
+p: Nicola Mingotti | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/nicola-mingotti
+p: Freya Morris | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate) | https://www.esc.cam.ac.uk/people/freya-morris
+p: Brennan O'Connell | Nghiên cứu sau tiến sĩ (Leverhulme Early Career Postdoctoral Fellow) | https://www.esc.cam.ac.uk/people/brennan-oconnell
+p: Helena Pryer | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/helena-pryer
+p: Ségolène Rabin | Nghiên cứu sau tiến sĩ (Marie Skłodowska-Curie Actions Postdoctoral Fellow) | https://www.esc.cam.ac.uk/people/segolene-rabin
+p: Svetlana Radionovskaya | Nghiên cứu viên (Research Fellow) | https://www.esc.cam.ac.uk/people/svetlana-radionovskaya
+p: Duygu Sevilgen | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/duygu-sevilgen
+p: Joshua Shea | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/joshua-shea
+p: Carrie Soderman | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.esc.cam.ac.uk/people/carrie-soderman
+p: Zachary Sudholz | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/zachary-sudholz
+p: Pepen Supendi | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/pepen-supendi
+p: Zoltán Taracsák | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/zoltan-taracsak
+p: Lucy Tweed | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/lucy-tweed
+p: Xiaopeng Wang | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/xiaopeng-wang
+p: Yihe Xu | Nhà nghiên cứu (Research Associate) | https://www.esc.cam.ac.uk/people/yihe-xu
 
 @inst University of Leeds — School of Earth, Environment and Sustainability
 city: leeds
@@ -347,3 +385,143 @@ url: https://www.gla.ac.uk/schools/ges/staff/
 src: https://www.gla.ac.uk/schools/ges/staff/
 p: Sebastian Mutz | Phó giáo sư (Senior Lecturer in Paleoclimate Modelling) | https://www.gla.ac.uk/schools/ges/staff/
 p: Jaime Toney | Giáo sư (Professor in Environmental and Climate Science) | https://www.gla.ac.uk/schools/ges/staff/
+
+@inst The University of Manchester — Department of Earth and Environmental Sciences
+city: manchester
+type: university
+url: https://www.ees.manchester.ac.uk
+research: Khí quyển và chất lượng không khí, địa hóa đồng vị và khí hiếm, núi lửa, trầm tích và địa tầng, địa chất cấu trúc, khoáng vật môi trường, địa vi sinh, khoa học hành tinh.
+coverage: full
+structure: 
+structureUrl: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+scope: Danh sách giảng viên và nghiên cứu viên của khoa. Bỏ: các giảng viên mảng sinh thái, di truyền, bảo tồn, vi sinh môi trường và bền vững (không thuộc khoa học Trái Đất), giám đốc chương trình đào tạo, giám đốc Viện Dalton, cán bộ thực nghiệm/kỹ thuật/máy tính/dự án, nhà khoa học thiết bị, giáo sư danh dự và đã nghỉ hưu. Người có trang hồ sơ thì dẫn link hồ sơ.
+
+#unit EES — Khí quyển, khí tượng & khoa học khí hậu
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+src: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: James Allan | Giáo sư (Professor of Air Pollution Measurement and NCAS Scientist) | https://www.research.manchester.ac.uk/portal/james.allan.html
+p: Tom Bannan | Phó giáo sư (Senior Lecturer in Atmospheric Sciences) | https://research.manchester.ac.uk/en/persons/thomas-bannan
+p: Thomas Choularton | Giáo sư (Professor of Atmospheric Physics) | https://www.research.manchester.ac.uk/portal/choularton.html
+p: Hugh Coe | Giáo sư (Professor of Atmospheric Composition) | https://www.research.manchester.ac.uk/portal/hugh.coe.html
+p: Paul Connolly | Giáo sư (Professor of Atmospheric Physics) | https://www.research.manchester.ac.uk/portal/paul.connolly.html
+p: Martin Gallagher | Giáo sư (Professor of Surface Atmosphere Exchange) | https://www.research.manchester.ac.uk/portal/martin.gallagher.html
+p: Gary Lloyd | Nghiên cứu viên (Research Fellow and NCAS Scientist) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Gordon McFiggans | Giáo sư (Professor of Atmospheric Multiphase Processes) | https://www.research.manchester.ac.uk/portal/g.mcfiggans.html
+p: Hugo Ricketts | Nghiên cứu viên (Research Fellow and NCAS Scientist) | https://research.manchester.ac.uk/en/persons/h.ricketts
+p: David Schultz | Giáo sư (Professor of Synoptic Meteorology) | https://www.research.manchester.ac.uk/portal/david.schultz.html
+p: Ann Webb | Trưởng nhóm (Head of Department and Professor of Atmospheric Radiation) | https://www.research.manchester.ac.uk/portal/ann.webb.html
+p: Simon O'Meara | Nghiên cứu viên (Research Fellow and NCAS Scientist) | https://www.research.manchester.ac.uk/portal/simon.omeara.html
+p: Congbo Song | Nhà nghiên cứu (NCAS Senior Research Scientist) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+
+#unit EES — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+src: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Grant Allen | Giáo sư (Professor) | https://research.manchester.ac.uk/en/persons/grant.allen
+p: Keith Bower | Nghiên cứu viên (Senior Research Fellow) | https://research.manchester.ac.uk/en/persons/k.bower
+p: Rufus Brunt | Giảng viên (Lecturer (Teaching Focused)) | https://www.research.manchester.ac.uk/portal/rufus.brunt.html
+p: Michael Buckley | Phó giáo sư (Reader) | https://www.research.manchester.ac.uk/portal/en/researchers/michael-buckley(d2a924da-7426-4f03-a7b3-fb22bfe90927).html
+p: Steven Campbell | Phó giáo sư (Senior Lecturer and Royal Society University Research Fellow) | https://research.manchester.ac.uk/en/persons/steven-campbell/
+p: Stephen Covey-Crump | Phó giáo sư (Senior Lecturer) | https://research.manchester.ac.uk/en/persons/stephen.j.covey-crump
+p: Filipa Cox | Phó giáo sư (Senior Lecturer) | https://research.manchester.ac.uk/en/persons/filipa.cox
+p: Ian Crawford | Nghiên cứu viên (Research Fellow) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Jonathan Crosier | Phó giáo sư (Reader) | https://research.manchester.ac.uk/en/persons/jonathan.crosier
+p: Amanda Edwards | Phó giáo sư (Senior Lecturer) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Natalie Farrell | Nghiên cứu viên (Leverhulme Early Career Fellow and Dame Kathleen Ollerenshaw Research Fellow) | https://research.manchester.ac.uk/en/persons/natalie-farrell
+p: Russell Garwood | Phó giáo sư (Reader) | https://www.research.manchester.ac.uk/portal/russell.garwood.html
+p: Katherine Harrison | Giảng viên (Teaching Focussed Lecturer in Environmental Science) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Mads Huuse | Giáo sư (Professor) | https://research.manchester.ac.uk/en/persons/mads.huuse
+p: Giles Johnson | Giáo sư (Professor) | https://www.research.manchester.ac.uk/portal/giles.johnson.html
+p: Rhian Jones | Phó giáo sư (Reader in Isotope Geo- and Cosmochemistry) | https://www.research.manchester.ac.uk/portal/rhian.jones-2.html
+p: Katherine Joy | Nghiên cứu viên (Royal Society University Research Fellow / Professor) | https://www.research.manchester.ac.uk/portal/katherine.joy.html
+p: Chris Knight | Phó giáo sư (Reader) | https://research.manchester.ac.uk/en/persons/chris.knight
+p: Jonathan Lloyd | Giáo sư (Professor of Geomicrobiology) | https://www.research.manchester.ac.uk/portal/jon.lloyd.html
+p: Andrew Lowe | Phó giáo sư (Senior Lecturer) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Phillip Manning | Giáo sư (Professor of Natural History) | https://www.research.manchester.ac.uk/portal/en/researchers/phillip-manning(39cf2072-68d5-4763-b78e-5e099f20e8c6).html
+p: Cecilia Medupin | Phó giáo sư (Reader) | https://www.research.manchester.ac.uk/portal/en/researchers/cecilia-medupin(5937d294-1b33-4d5e-ac94-85eba3abdf85).html
+p: David Neave | Phó giáo sư (Senior Lecturer (Research)) | https://research.manchester.ac.uk/en/persons/david.neave
+p: Laura Richards | Giáo sư (Professor) | https://www.research.manchester.ac.uk/portal/laura.richards.html
+p: Clare Robinson | Phó giáo sư (Senior Lecturer) | https://www.research.manchester.ac.uk/portal/clare.robinson.html
+p: Robert Sansom | Phó giáo sư (Senior Lecturer) | https://www.research.manchester.ac.uk/portal/robert.sansom.html
+p: Stefan Schröder | Phó giáo sư (Senior Lecturer) | https://www.research.manchester.ac.uk/portal/stefan.schroeder.html
+p: William Sellers | Giáo sư (Professor of Natural Science) | https://research.manchester.ac.uk/en/persons/william.sellers
+p: Andrew Smedley | Nghiên cứu viên (Research Fellow) | https://research.manchester.ac.uk/en/persons/andrew.smedley
+p: Lucie Stetten | Giảng viên (Lecturer) | https://research.manchester.ac.uk/en/persons/lucie-stetten/
+p: Romain Tartese | Phó giáo sư (Reader) | https://www.research.manchester.ac.uk/portal/romain.tartese.html
+p: Matthew Thomas | Giảng viên (Lecturer in Data Science & Analytics) | https://research.manchester.ac.uk/en/persons/matthew-thomas
+p: David Topping | Giáo sư (Professor of Digital Environment) | https://www.research.manchester.ac.uk/portal/david.topping.html
+p: Paul Williams | Phó giáo sư (Reader) | https://research.manchester.ac.uk/en/persons/paul.i.williams
+p: Aristiedis Voliotis | Nghiên cứu viên (Research Fellow) | https://research.manchester.ac.uk/en/persons/aristeidis-voliotis/
+p: Zhonghua Zheng | Phó giáo sư (Senior Lecturer in Data Science and Environmental Analytics) | https://www.research.manchester.ac.uk/portal/zhonghua.zheng.html
+p: Richard Bassett | Nhà nghiên cứu (Research Associate) | https://research.manchester.ac.uk/en/persons/richard.bassett
+p: Naji Bassil | Nhà nghiên cứu (Research Associate) | https://www.research.manchester.ac.uk/portal/naji.bassil.html
+p: Elisa Biagioli | Nhà nghiên cứu (Research Associate) | https://research.manchester.ac.uk/en/persons/elisa.biagioli
+p: Michael Biggart | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA)) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Henry Birt | Nhà nghiên cứu (Research Associate) | https://research.manchester.ac.uk/en/persons/henry.birt
+p: Barbara Bonechi | Nghiên cứu viên (Research Fellow) | https://research.manchester.ac.uk/en/persons/barbara.bonechi
+p: Arthur Broadbent | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Mike Broadley | Nghiên cứu viên (NERC Independent Research Fellow) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Joshua Brown | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Paul Coffey | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Sarah Crowther | Nghiên cứu viên (Research Fellow) | https://www.research.manchester.ac.uk/portal/sarah.crowther.html
+p: James Dorsey | Nghiên cứu viên (Research Fellow) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Patrick Dowey | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Ben Esse | Nghiên cứu viên (Research Fellow) | https://research.manchester.ac.uk/en/persons/benjamin.esse
+p: Dawei Hu | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Hazel Jones | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Richard Kift | Nhà nghiên cứu (Research Associate) | https://www.research.manchester.ac.uk/portal/richard.kift.html
+p: Dogushan Kilic | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA)) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Dantong Liu | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Nicholas Marsden | Nhà nghiên cứu (Research Associate) | https://research.manchester.ac.uk/en/persons/nicholas.marsden
+p: Brendan Mccormick Kilbride | Chưa rõ — Presidential Fellow | https://research.manchester.ac.uk/en/persons/brendan.mccormickkilbride
+p: John Pernet-Fisher | Nhà nghiên cứu (Research Associate) | https://research.manchester.ac.uk/en/persons/john.pernet-fisher
+p: Joseph Pitt | Nhà nghiên cứu (Research Associate) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Yunqui (Rikki) Shao | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA)) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Joshua Snape | Nghiên cứu viên (Royal Society University Research Fellow) | https://research.manchester.ac.uk/en/persons/joshua.snape
+p: Jonathan Taylor | Nhà nghiên cứu (Research Associate) | https://www.research.manchester.ac.uk/portal/jonathan.taylor.html
+p: Navaneeth Thamban | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA)) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Rebecca Tyne | Chưa rõ — Dame Kathleen Ollerenshaw Fellow | https://research.manchester.ac.uk/en/persons/rebecca-tyne
+p: Nathan Watson | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA)) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: HuiHui Wu | Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate (PDRA)) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+
+#unit EES — Địa hóa học, chu trình sinh địa hóa & địa môi trường
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường
+url: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+src: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Ray Burgess | Giáo sư (Professor of Isotope Geochemistry) | https://www.research.manchester.ac.uk/portal/ray.burgess.html
+p: Victoria Coker | Giảng viên (Lecturer in Environmental Mineralogy) | https://www.research.manchester.ac.uk/portal/vicky.coker.html
+p: Greg Holland | Phó giáo sư (Senior Lecturer in Terrestrial Noble Gas Geochemistry) | https://www.research.manchester.ac.uk/portal/g.holland.html
+p: David Polya | Giáo sư (Professor of Environmental Geochemistry) | https://www.research.manchester.ac.uk/portal/david.polya.html
+p: Sam Shaw | Giáo sư (Professor of Environmental Mineralogy) | https://www.research.manchester.ac.uk/portal/sam.shaw.html
+p: Bart van Dongen | Giáo sư (Professor in Organic Geochemistry) | https://research.manchester.ac.uk/en/persons/bart.vandongen
+
+#unit EES — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+src: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Mike Burton | Giáo sư (Chair in Volcanology) | https://www.research.manchester.ac.uk/portal/mike.burton.html
+p: Stephen Flint | Giáo sư (Professor of Stratigraphy) | https://www.research.manchester.ac.uk/portal/stephen.flint.html
+p: Jamie Gilmour | Giáo sư (Professor of Planetary Science) | https://www.research.manchester.ac.uk/portal/jamie.gilmour.html
+p: Margaret Hartley | Phó giáo sư (Reader in Earth Sciences) | https://www.research.manchester.ac.uk/portal/margaret.hartley.html
+p: Cathy Hollis | Giáo sư (Professor in Carbonate Geoscience) | https://research.manchester.ac.uk/en/persons/cathy.hollis
+p: Merren Jones | Giáo sư (Professor of Geology) | https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Ian Kane | Giáo sư (Professor of Sedimentology) | https://www.research.manchester.ac.uk/portal/ian.kane.html
+p: Julian Mecklenburgh | Phó giáo sư (Senior Lecturer in Structural Geology) | https://www.research.manchester.ac.uk/portal/en/researchers/julian-mecklenburgh(cc52a50e-e043-45f3-b222-ec3920d419d2).html
+p: Katherine Morris | Giáo sư (BNFL Research Chair in Geological Disposal) | https://www.research.manchester.ac.uk/portal/katherine.morris.html
+p: Alison Pawley | Phó giáo sư (Senior Lecturer In Earth Sciences) | https://www.research.manchester.ac.uk/portal/alison.pawley.html
+p: Margherita Polacci | Phó giáo sư (Senior Lecturer in Volcanology) | https://www.research.manchester.ac.uk/portal/margherita.polacci.html
+p: Jonathan Redfern | Giáo sư (Chair of Petroleum Geoscience) | https://www.research.manchester.ac.uk/portal/jonathan.redfern.html
+p: Carson Richardson | Giảng viên (Lecturer in Critical Minerals) | https://research.manchester.ac.uk/en/persons/ca-richardson/
+p: Kevin Taylor | Giáo sư (Professor of Sedimentary Geoscience) | https://www.research.manchester.ac.uk/portal/kevin.taylor.html
+
+#unit EES — Địa vật lý & cấu trúc sâu Trái Đất
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+src: https://www.ees.manchester.ac.uk/about/people/academic-and-research-staff/
+p: Neil Mitchell | Phó giáo sư (Reader in Marine Geophysics) | https://research.manchester.ac.uk/en/persons/neil.mitchell

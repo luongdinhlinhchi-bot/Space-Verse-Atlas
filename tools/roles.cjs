@@ -8,6 +8,7 @@ function roleClass(role){
  if(t(/postdoc\s*\/\s*ncs|pd\s*\/\s*ncs|ncs\s*\/\s*nhân sự|biên chế, pd, ncs|postdoc\/ncs|nghiên cứu viên\s*\/\s*nghiên cứu sinh|nhà khoa học\s*\/\s*nghiên cứu sinh|không phân loại|chưa tách|ncs\s*\/\s*nghiên cứu viên|nghiên cứu viên trẻ\s*\/\s*ncs|nghiên cứu sinh\s*\/\s*trợ lý nghiên cứu|trợ giảng \/ trợ lý nghiên cứu \(assistant/,s)&&!t(/^nghiên cứu sinh;/,s)) return 'unknown';
  if(t(/emerit|émérite|danh dự|nghỉ hưu|đã mất|cựu |nguyên giám đốc/,s)) return 'emeritus';
  if(t(/nghiên cứu sinh|doctorant|doktorand|(^|[^a-zà-ỹ])ncs([^a-zà-ỹ]|$)|phd student|học viên|thạc sĩ|cử nhân|sinh viên|thực tập|doctorandus|aspirant(e)? fnrs|boursi.re de doctorat/,s)&&(!t(/^(giáo sư|gs|giảng viên|trưởng|nghiên cứu viên|phó|nhà khoa học|nhà nghiên cứu|nhà thiên văn)|hướng dẫn nghiên cứu sinh/,s)||t(/^nghiên cứu viên trẻ/,s))) return 'student';
+ if(t(/^giáo sư ngoài biên chế \(adjunct professor/,s)) return 'staff';
  if(t(/khách|thỉnh giảng|visiting|bên ngoài|ngoài trường|ngoài viện|auswärtig|liên kết|cộng tác|associato|biệt phái|adjunct|kiêm nhiệm|học giả/,s)&&!t(/phó giáo sư|professore associato|professoressa associata|associate professor|professor associat/,s)) return 'guest';
  if(t(/^trợ lý nghiên cứu(?! cao cấp)|research assistant/,s)&&!t(/giáo sư|nghiên cứu viên|nhà nghiên cứu|tiến sĩ|giảng viên/,s)) return 'tech';
  if(t(/^trợ lý hành chính|hành chính/,s)&&!t(/giáo sư|nghiên cứu viên|nhà nghiên cứu/,s)) return 'tech';
