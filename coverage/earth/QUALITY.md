@@ -32,3 +32,16 @@ Mỗi đơn vị trên bản đồ được đặt tên theo nhánh ("<khoa> —
 | DEU | Universität Hamburg — Institut für Geologie | 62 | geo.uni-hamburg.de/en/geologie/personen.html |
 
 Đã bỏ ra: giáo sư danh dự/đã nghỉ hưu, khách mời, kỹ sư, kỹ thuật viên, hành chính, điều phối dự án, trợ lý, sinh viên thạc sĩ, nhóm GIS của Lund, Sofia Feltzing (nhà thiên văn). Ở LMU, nhân viên không ghi học vị Dr. bị bỏ vì có thể là kỹ thuật viên. Trang Geologie Hamburg ghi "Scientist" cho cả giáo sư lẫn nghiên cứu viên, nên chức danh giữ nguyên như nguồn.
+
+## Đợt 3 (27/12/2026)
+
+| Nước | Viện / đơn vị | Số người | Link |
+|---|---|---|---|
+| DEU | Universität Bremen — FB5 Geowissenschaften & MARUM | 221 | trang cá nhân từng người trong danh bạ FB5 |
+| DEU | Universität Potsdam — Institut für Geowissenschaften | 87 | trang danh sách thành viên |
+| DEU | Universität Göttingen — Geowissenschaftliches Zentrum | 33 | trang danh bạ |
+| SWE | Stockholms universitet — IGV, Geology group | 12 | trang nhóm |
+
+Sửa: 7 người ở Viện Niels Bohr đã có chức danh, lấy từ danh bạ nhân sự NBI (6 Professor, 1 Associate Professor).
+
+Đã bỏ ra: Bremen bỏ người đã nghỉ hưu (i.R.), cựu giáo sư, người không ghi học vị, hành chính, các khoa FB1–FB4, MPI Vi sinh biển, Fraunhofer IWES, PANGAEA, ZMT (trừ Địa chất nhiệt đới), Constructor University và Sở Địa chất Bremen. Potsdam bỏ giáo sư danh dự, kỹ thuật viên và hành chính. Göttingen bỏ người đã nghỉ hưu và người không ghi học vị. Stockholm bỏ giáo sư danh dự, khách mời và trợ lý nghiên cứu. Người chỉ ghi M.Sc. có chức danh "Chưa rõ".

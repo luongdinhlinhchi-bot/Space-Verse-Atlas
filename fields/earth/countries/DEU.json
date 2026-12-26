@@ -1,6 +1,1984 @@
 {
  "cities": [
   {
+   "id": "goettingen",
+   "city": "Göttingen",
+   "coordinates": [
+    9.93,
+    51.54
+   ],
+   "institutions": [
+    {
+     "name": "Georg-August-Universität Göttingen — Geowissenschaftliches Zentrum",
+     "type": "university",
+     "research": "Địa chất, địa hóa đồng vị, khoáng vật học, sinh địa học, thủy địa chất, địa chất cấu trúc.",
+     "url": "https://www.uni-goettingen.de/de/125589.html",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uni-goettingen.de/en/staff/125589.html",
+     "scopeNote": "Danh bạ nhân sự chỉ ghi học vị, không ghi nhóm: giữ người có Prof. Dr., J. Prof. Dr. hoặc Dr.; bỏ người đã nghỉ hưu (i.R.) và người không ghi học vị (thường là kỹ thuật/hành chính). Chưa phân nhánh.",
+     "units": [
+      {
+       "name": "GZG — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.uni-goettingen.de/en/staff/125589.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gernot Arp",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "David Bajnai",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Tommaso Di Rocco",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Jan-Peter Duda",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "István Dunkl",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Hilmar von Eynatten",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Vanessa Fichtner",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Humaad Ghani",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Alexander Gehler",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Julia Ghergut",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "David Andrew Hindle",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Dirk Hoffmann",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Daniel Jackson",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Volker Karius",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Johanna Kerch",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Alfons M. van den Kerkhof",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Jonas Kley",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Andreas Kronz",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Bernd Leiss",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Inga Moeck",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Thomas Müller",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Andreas Pack",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Martin Sauter",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Alexander Schmidt",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Burkhard Schmidt",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Michael Tatzel",
+          "role": "Giáo sư trẻ (Juniorprofessor, J. Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Kirsten Techmer",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Volker Thiel",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Jens Walter",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Klaus Wemmer",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Bettina Wiegand",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Frank Wilhelms",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         },
+         {
+          "name": "Matthias Willbold",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.uni-goettingen.de/en/staff/125589.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uni-goettingen.de/en/staff/125589.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "potsdam",
+   "city": "Potsdam",
+   "coordinates": [
+    13.06,
+    52.4
+   ],
+   "institutions": [
+    {
+     "name": "Universität Potsdam — Institut für Geowissenschaften",
+     "type": "university",
+     "research": "Địa chất đại cương, trầm tích học, thạch học, khoáng vật học, nhiệt niên đại, địa vật lý ứng dụng và đại cương, viễn thám địa chất, động lực cổ khí hậu; nhiều giáo sư bổ nhiệm chung với GFZ, AWI, PIK.",
+     "url": "https://www.uni-potsdam.de/de/geo",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://uni-potsdam.de/en/geo/institute/members",
+     "scopeNote": "Toàn bộ danh sách thành viên: giảng viên, giáo sư bổ nhiệm chung và nhân sự khoa học. Bỏ giáo sư danh dự (Honorarprof.), nhân viên kỹ thuật và hành chính.",
+     "units": [
+      {
+       "name": "Geowissenschaften — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://uni-potsdam.de/en/geo/institute/members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bodo Bookhagen",
+          "role": "Giáo sư (Prof. Dr.; Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Maria Mutti",
+          "role": "Giáo sư (Prof. Dr.; Sedimentary Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Patrick O’Brien",
+          "role": "Giáo sư (Prof. Dr.; Petrology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Ed Sobel",
+          "role": "Giáo sư (Prof., PhD; Thermochronology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Manfred Strecker",
+          "role": "Giáo sư (Prof., PhD; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Peter van der Beek",
+          "role": "Giáo sư (Prof. Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Max Wilke",
+          "role": "Giáo sư (Prof. Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Gabriele Arnold",
+          "role": "Giáo sư (Prof. Dr.; Planetare Fernerkundung)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Jean Braun",
+          "role": "Giáo sư (Prof. Dr.; Modelling of Earth Surface Processes [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Sascha Brune",
+          "role": "Giáo sư (Prof. Dr.; Geodynamic Modelling (GFZ))",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Bernhard Diekmann",
+          "role": "Giáo sư (Prof. Dr.; Quaternary Geology [AWI])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Niels Hovius",
+          "role": "Giáo sư (Prof. Dr.; Geopedologie)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Michael Kühn",
+          "role": "Giáo sư (Prof. Dr.; Fluid Systems Modelling [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Hugues Lantuit",
+          "role": "Giáo sư (Prof. Dr.; Geomorphology of Polar Coasts)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Sabrina Metzger",
+          "role": "Privatdozent (PD Dr.; Geology [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Taylor Schildgen",
+          "role": "Giáo sư (Prof., PhD; Landscape Evolution and Climate Interaction [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Nowrad Ali",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Thermochronology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Wafaa Altyeb",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Sedimentary Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Sohini Bhattacharjee",
+          "role": "Nhà nghiên cứu (Dr.; Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Hugues Bitault",
+          "role": "Nhà nghiên cứu (PhD; Sedimentary Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Laura Bührig",
+          "role": "Nhà nghiên cứu (Dr.; Sedimentary Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Vicente Delgado Montecinos",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Zoltán Erdős",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Daniela Espinoza Tapia",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị Geol. (General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Ana Fonseca",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Victor Garcia",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Adar Glazer",
+          "role": "Nhà nghiên cứu (PhD; Thermochronology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Hongcheng Guo",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Zhiyuan He",
+          "role": "Nhà nghiên cứu (Dr.; Thermochronology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Rocío Jaimes Gutiérrez",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Maria Kokh",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Maximilian Korges",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Georgii Kovalskii",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Florian Leder",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Enrico Marzotto",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Fergus McNab",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Gabriela Menezes Almeida",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Wolfgang Morgenroth",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Carlos Raul Peña Hormazabal",
+          "role": "Nhà nghiên cứu (Dr.; Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Lea Pennacchioni",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Daniel E. Pérez Marin",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị Lic. Geól. (Sedimentary Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Sushma Prasad",
+          "role": "Nhà nghiên cứu (Dr. habil.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "John Kent Remolador",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Aljoscha Rheinwalt",
+          "role": "Nhà nghiên cứu (Dr.; Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Anna Rosner",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Kartik Sakkarwal",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Christian R. Singer",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Taylor Smith",
+          "role": "Nhà nghiên cứu (Dr.; Geological Remote Sensing)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Artur Sobczyk",
+          "role": "Nhà nghiên cứu (Dr.; Thermochronology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Dirk Spengler",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Masafumi Sudo",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogy)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Martin J. Timmerman",
+          "role": "Nhà nghiên cứu (Dr.; Petrology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Violeta Veliz-Borel",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Fujun Wang",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Stefania Wagenaar",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Isabel Wapenhans",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Gerold Zeilinger",
+          "role": "Nhà nghiên cứu (Dr.; General Geology)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uni-potsdam.de/en/geo/institute/members"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://uni-potsdam.de/en/geo/institute/members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eva Eibl",
+          "role": "Giáo sư (Prof. Dr.; General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Jens Tronicke",
+          "role": "Giáo sư (Prof. Dr.; Applied Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Fabrice Cotton",
+          "role": "Giáo sư (Prof. Dr.; Engineering Seismology and Seismic Hazard [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Torsten Dahm",
+          "role": "Giáo sư (Prof. Dr.; Earthquake Risk and Early Warning [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Arno Zang",
+          "role": "Giáo sư (Prof. Dr.; Geophysik und Felsmechanik)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Daniel Binder",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Thoralf Dietrich",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Julien Guillemoteau",
+          "role": "Nhà nghiên cứu (Dr.; Applied Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Alea Joachim",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Philipp Koyan",
+          "role": "Nhà nghiên cứu (Dr.; Applied Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Behnam Maleki Asayesh",
+          "role": "Nhà nghiên cứu (Dr.; General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Matthias Ohrnberger",
+          "role": "Nhà nghiên cứu (Dr.; General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Félix Rodríguez-Cardozo",
+          "role": "Nhà nghiên cứu (PhD; General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Giacomo Roncoroni",
+          "role": "Nhà nghiên cứu (Dr.; Applied Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Frank Scherbaum",
+          "role": "Giáo sư (Prof. Dr.; General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Sophie Stephan",
+          "role": "Nhà nghiên cứu (Dr.; Applied Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Nele Vesely",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Tom Viry",
+          "role": "Chưa rõ — danh sách chỉ ghi học vị M.Sc. (General Geophysics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uni-potsdam.de/en/geo/institute/members"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://uni-potsdam.de/en/geo/institute/members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martin Trauth",
+          "role": "Giáo sư (Prof. Dr.; Paleoclimate Dynamics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Guido Grosse",
+          "role": "Giáo sư (Prof. Dr.; Permafrost Research (AWI))",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Norbert Marwan",
+          "role": "Giáo sư (Prof. Dr.; PIK)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Markus Fischer",
+          "role": "Nhà nghiên cứu (Dr.; Paleoclimate Dynamics)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uni-potsdam.de/en/geo/institute/members"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://uni-potsdam.de/en/geo/institute/members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sebastian Hainzl",
+          "role": "Privatdozent (PD Dr.; GFZ Potsdam)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Hendrik Paasche",
+          "role": "Privatdozent (PD Dr.; UFZ Leipzig)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Thomas Walter",
+          "role": "Giáo sư (Prof. Dr.; GFZ)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Ute Weckmann",
+          "role": "Privatdozent (PD Dr.; GFZ)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Philipp Weis",
+          "role": "Giáo sư (Prof. Dr.; GFZ)",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uni-potsdam.de/en/geo/institute/members"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://uni-potsdam.de/en/geo/institute/members",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Hallmann",
+          "role": "Giáo sư (Prof. Dr.; Organic Geochemistry [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Rolf Romer",
+          "role": "Giáo sư (Prof. Dr.; Isotopengeologie [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         },
+         {
+          "name": "Dirk Wagner",
+          "role": "Giáo sư (Prof. Dr.; Geomicrobiology [GFZ])",
+          "url": "https://uni-potsdam.de/en/geo/institute/members"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://uni-potsdam.de/en/geo/institute/members"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bremen",
+   "city": "Bremen",
+   "coordinates": [
+    8.81,
+    53.08
+   ],
+   "institutions": [
+    {
+     "name": "Universität Bremen — Fachbereich Geowissenschaften (FB5) & MARUM",
+     "type": "university",
+     "research": "Địa chất biển, cổ hải dương học, địa hóa hữu cơ và đồng vị, thạch học vỏ đại dương, địa vật lý biển, băng học, mô hình hệ Trái Đất (cùng MARUM và AWI).",
+     "url": "https://www.geo.uni-bremen.de",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+     "scopeNote": "Danh bạ nhân sự FB5 (A–Z). Giữ người có học vị Prof. Dr., PD Dr., Dr., M.Sc. thuộc các nhóm khoa học Trái Đất (kể cả AWI, MARUM, IODP, Senckenberg liên kết với FB5). Bỏ: người đã nghỉ hưu (i.R.), cựu giáo sư, người không ghi học vị, hành chính, các khoa Vật lý/Hóa/Toán/Kỹ thuật (FB1–FB4), MPI Vi sinh biển, Fraunhofer, PANGAEA, ZMT (trừ nhóm Địa chất nhiệt đới), Constructor University, Sở Địa chất Bremen. Mỗi người có link trang cá nhân trong danh bạ.",
+     "units": [
+      {
+       "name": "FB5 — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ayobami Abegunrin",
+          "role": "Nhà nghiên cứu (Dr.; Geotechnik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SnduRkgxdFpBMkN5VUV3dlY4cXFHZz09"
+         },
+         {
+          "name": "Elmar Albers",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=OW1LSWVwZmt4SFRMSENML2FwZU9uUT09"
+         },
+         {
+          "name": "Alexander Alfano",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dTljTVY5Y1ZaR2FGTnpCb2NwUEVuQT09"
+         },
+         {
+          "name": "Eirini Anagnostou",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=YXhhWjJERnl3MXdoNnBoMXhhOEFQUT09"
+         },
+         {
+          "name": "Wolfgang Bach",
+          "role": "Giáo sư (Prof. Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aDB3YVhENkJSS2xWbFZUYTVPUDNkQT09"
+         },
+         {
+          "name": "Alexander Bartholomä",
+          "role": "Nhà nghiên cứu (Dr.; Senckenberg am Meer)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=R2NhTE9Db2k2OWFNRU5tUUFnb21OQT09"
+         },
+         {
+          "name": "Vera Barbara Bender",
+          "role": "Nhà nghiên cứu (Dr.; IODP Kernlager)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MGFiRmJjNlVXb2FoanVXalBvN3ZTUT09"
+         },
+         {
+          "name": "Paul Berndt",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NDVHekpFU3MvZ2ZNK3g4ZllUQVh0dz09"
+         },
+         {
+          "name": "Johannes Birkenstock",
+          "role": "Nhà nghiên cứu (Dr.; Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RlBKL0o4N00zWDZLc1QzY0lWODdmUT09"
+         },
+         {
+          "name": "Solveig Bühring",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VUsyN0lPVlVoamMyWUw5RENQN3FTdz09"
+         },
+         {
+          "name": "Pauline Cornard",
+          "role": "Nhà nghiên cứu (Dr.; Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=N216YUVrTVJVaG1aTFdvcVBKaUZxUT09"
+         },
+         {
+          "name": "Alexander Diehl",
+          "role": "Nhà nghiên cứu (Dr.; Geotechnik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dUxvU2FOeWQ1NlBMb2pjNHFjUDNsdz09"
+         },
+         {
+          "name": "Lisa Eberhard",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZHhvcDcwTlhtS1U0ZDlMRlY2ZDQvQT09"
+         },
+         {
+          "name": "Bénédicte Ferré",
+          "role": "Giáo sư (Prof. Dr.; Allg. u. Mar. Geologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=anFGTTlWeG1mbVdaZXFidUREVjJZQT09"
+         },
+         {
+          "name": "Michael Fischer",
+          "role": "Privatdozent (PD Dr.; Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NnFzSnM4b3R3WGZ0MFFqZDFxTExHQT09"
+         },
+         {
+          "name": "André Freiwald",
+          "role": "Giáo sư (Prof. Dr.; SaM Meeresgeologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TkJ5VUJWVmZHdER2ZGIzM2ZkRzhjdz09"
+         },
+         {
+          "name": "Nike Fuchs",
+          "role": "Nhà nghiên cứu (Dr.; Geotechnik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Mm1tWGhkcEVDekJiMk5rbE9vNWdndz09"
+         },
+         {
+          "name": "Franz Theodor Fürsich",
+          "role": "Giáo sư (Prof. Dr.; Histor. Geol. Paläont.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=M3FkdHlwS284aFNmclRmWnd6NGM0QT09"
+         },
+         {
+          "name": "Christophe Galerne",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UHFPQzR2S1BiUkxSQWN2S2JFbGhGUT09"
+         },
+         {
+          "name": "Alessa Geiger",
+          "role": "Nhà nghiên cứu (Dr.; Geodynamik Polargeb.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WURvMUtYU05kNklFN2RkTXlhUWM1dz09"
+         },
+         {
+          "name": "Patrizia Geprägs",
+          "role": "Nhà nghiên cứu (Dr.; IODP Kernlager)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=N1BudlBkU0g2VGhESHlmcVcwWE5zUT09"
+         },
+         {
+          "name": "Luis Greiffenhagen",
+          "role": "Nhà nghiên cứu (Dr.; Marine Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TEMyYVA0OE4xNmdDT2EwMTY3aWV1QT09"
+         },
+         {
+          "name": "Dierk Hebbeln",
+          "role": "Giáo sư (Prof. Dr.; Marine Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=blo5OVVEWTRVaFNQZ0dxci9pU29wdz09"
+         },
+         {
+          "name": "Matt Jitsuo Ikari",
+          "role": "Nhà nghiên cứu (Dr.; Geotechnik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SjFGc2xjRnBnTHFkYUJmOXhKWHdGUT09"
+         },
+         {
+          "name": "Romain Jattiot",
+          "role": "Nhà nghiên cứu (Dr.; Paläontologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cDNYYnJqWTh3YzJZQ20vUUZmMklWUT09"
+         },
+         {
+          "name": "Wolf-Achim Kahl",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=L2E5Q1hJN0JyclpIcTRBN3g1Ym05Zz09"
+         },
+         {
+          "name": "Paul Benjamin Klar",
+          "role": "Nhà nghiên cứu (Dr.; Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RjFpUjB0Uis0dldOeFVSVzY2MXBnZz09"
+         },
+         {
+          "name": "Charlotte Kleint",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=c0xnMndRQXF0Y0s2NlJOVHVkMS9FQT09"
+         },
+         {
+          "name": "Christina Klose",
+          "role": "Nhà nghiên cứu (Dr.; Marine Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aXJVNEJLa3BRdXZkTm52MmZXZGxXZz09"
+         },
+         {
+          "name": "Andreas Klügel",
+          "role": "Privatdozent (PD Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cW5jcUdsS0dlclB4aGsxZWZTcWJDdz09"
+         },
+         {
+          "name": "Achim Kopf",
+          "role": "Giáo sư (Prof. Dr.; Geotechnik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MUlTdHJHSzBZZXB6akZqQ29yY0NsZz09"
+         },
+         {
+          "name": "Stefan Kreiter",
+          "role": "Nhà nghiên cứu (Dr.; Geotechnik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TE0wSG9uRmZSUFVyUlg5dEs4QXk1QT09"
+         },
+         {
+          "name": "Gastón Kreps",
+          "role": "Nhà nghiên cứu (Dr.; Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TWx0KzVsZzBTN1NNSi9VTDhFL0pmdz09"
+         },
+         {
+          "name": "Holger Kuhlmann",
+          "role": "Nhà nghiên cứu (Dr.; IODP Kernlager)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cGtyclpFOTZkekpNMDJPMDZ4STkrZz09"
+         },
+         {
+          "name": "Palash Kumawat",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aVJHMkEyckRmME80d1FGSW5ZSUJMdz09"
+         },
+         {
+          "name": "Inna Kurganskaya",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Mmh1M1VlZVhucnk0WDNFbXVkeC92UT09"
+         },
+         {
+          "name": "Peter LaFemina",
+          "role": "Giáo sư (Prof. Dr.; Aktive Tektonik und Vulkanismus)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TVRSOGZuVC9ZNEJrMUlLQStVb0VnUT09"
+         },
+         {
+          "name": "Nadezhda Lagunova",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=V0tValNVTG9IMldWTVpQRjJ0T0RtZz09"
+         },
+         {
+          "name": "Isabel Lange",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZzFxSVExYmsvYnFuM2dVeGpoQ3Vkdz09"
+         },
+         {
+          "name": "Alice Lefebvre",
+          "role": "Nhà nghiên cứu (Dr.; Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NlZERVFuRGlMMHdOYU0yYTl2N3UyQT09"
+         },
+         {
+          "name": "Jens Lehmann",
+          "role": "Giáo sư (Prof. Dr.; Geowiss. Sammlung)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SjJ6V011VVI0S3pxdk55S0EwL2MxUT09"
+         },
+         {
+          "name": "Frank Lisker",
+          "role": "Giáo sư (Prof. Dr.; Tekton. Geomorphologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=b0Rkb21EdFplc2lRTGxkS2tRQXIwUT09"
+         },
+         {
+          "name": "Joely Marie Maak",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bWRSczVudnBydk1yaisydGhhdHFLUT09"
+         },
+         {
+          "name": "Manuel Menzel",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MlhoQStxNG5XYXBDbWFZNEo2NUlXdz09"
+         },
+         {
+          "name": "Elda Miramontes García",
+          "role": "Giáo sư (Prof. Dr.; Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=R0lXMmY5QUNhR2d1N2x6VGIvd1dFQT09"
+         },
+         {
+          "name": "Sujon Kumar Mitro",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UTJnVHFCYlJZTktFS3FpOHduMEFSdz09"
+         },
+         {
+          "name": "Patrick Monien",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UE9DSGs3QWlYY2o0NnpHRlhMaHFQdz09"
+         },
+         {
+          "name": "Tobias Mörz",
+          "role": "Giáo sư (Prof. Dr.; Marine Ingenieurgeol.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=YnRUNG8rU1J4aWoveGhIUi83NzNYQT09"
+         },
+         {
+          "name": "Umar Muhammad",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WE5SWUNzc0ZXcVNlaFoxMGhVaklvUT09"
+         },
+         {
+          "name": "Jun Seok Oh",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentäre Systeme)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ckFsZ0EvSHpJSFMraHAvSHQzNEJvUT09"
+         },
+         {
+          "name": "Sophia Otterpohl",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=azh2WjZuRDl5OVFEMW1qdlVjbTJsUT09"
+         },
+         {
+          "name": "Thomas Pape",
+          "role": "Nhà nghiên cứu (Dr.; Marine Geologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SWk3THZ4QVIySC93eGc0MFdzWlhwdz09"
+         },
+         {
+          "name": "Oliver Plümper",
+          "role": "Giáo sư (Prof. Dr.; Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bVl2a3ppYll3L240NGxld2cwaldSdz09"
+         },
+         {
+          "name": "Rebecca Rendle-Bühring",
+          "role": "Nhà nghiên cứu (Dr.; Marine Geologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ckQ5dytPa2xLMHp6dlF5aTVFUEdGUT09"
+         },
+         {
+          "name": "Ursula Röhl",
+          "role": "Nhà nghiên cứu (Dr.; IODP Kernlager)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dmgyT2NsWUdnT2ExamYxcVZDM2hTUT09"
+         },
+         {
+          "name": "Aaron Röhler",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VlpDN01pOVpadGRMRG4zVXEraS9sUT09"
+         },
+         {
+          "name": "Miriam Römer",
+          "role": "Nhà nghiên cứu (Dr.; Marine Geologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z1l0bDVhbHpiMnZMNTRIMGhhdGk0dz09"
+         },
+         {
+          "name": "Nikolas Römer-Stange",
+          "role": "Nhà nghiên cứu (Dr.; Allg. u. Mar. Geologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=clpJZ3NoTjZpcklVSnN0allWaGtlQT09"
+         },
+         {
+          "name": "Smruti Rourav Rout",
+          "role": "Nhà nghiên cứu (Dr.; Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dUpnMU0rZTZwMEZ5eUluNmZFU3R2dz09"
+         },
+         {
+          "name": "Ella Schmidt",
+          "role": "Giáo sư (Prof. Dr.; Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aG5aUmhzc1o5S0tzVjMxdHRSdzAxQT09"
+         },
+         {
+          "name": "Dennis Jasper Schreiber",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentäre Systeme)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MXFSZ0hBaXJIanN2TVdDRHY1VmlOZz09"
+         },
+         {
+          "name": "Danial Sheini Dashtgoli",
+          "role": "Nhà nghiên cứu (Dr.; Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z3dpM2Y5N3NzQ0VOZjdsSDE5NGpsdz09"
+         },
+         {
+          "name": "Cornelia Spiegel-Behnke",
+          "role": "Giáo sư (Prof. Dr.; Geodynamik Polargeb.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ME9LQmd1TmdKVUc4NmJmSmp5WGc0QT09"
+         },
+         {
+          "name": "Iris Spieß",
+          "role": "Nhà nghiên cứu (Dr.; Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZTdLZU90M1JuVlZmcFFiSGR0Y3Ztdz09"
+         },
+         {
+          "name": "Juergen Titschack",
+          "role": "Nhà nghiên cứu (Dr.; Marine Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VHZKeXV6eFhFYlB6NjVwZGJlNVBVdz09"
+         },
+         {
+          "name": "Masako Tominaga",
+          "role": "Giáo sư (Prof. Dr.; Marine Geologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Y044cWZTWUF2emV2K2hFdWczdUw5dz09"
+         },
+         {
+          "name": "Nikolai Trofimov",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Petrol. Ozeankruste)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=T1FNcWVEUTg0OUFrSVNJbXYvZTkrQT09"
+         },
+         {
+          "name": "Christoph Vogt",
+          "role": "Nhà nghiên cứu (Dr.; Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cFo1bTlRTE9lS0xCSHlmZW42OFJHdz09"
+         },
+         {
+          "name": "Tino Wallrath",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Mineralogie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZStwSXBwMTA3b2FIT2taVStybDFpQT09"
+         },
+         {
+          "name": "Ling Wang",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=eE9KZTJlUDFObFcxL3dmUDhhWkY1QT09"
+         },
+         {
+          "name": "Victoria Wegner",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MWppSmh0dlQ5L0JtQjhhU0ZPVnNjUT09"
+         },
+         {
+          "name": "Thomas Westerhold",
+          "role": "Nhà nghiên cứu (Dr.; Meeresgeologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UlRqTEp2LzlxV2xvcmxlNzNFcldtQT09"
+         },
+         {
+          "name": "Claudia Wienberg",
+          "role": "Nhà nghiên cứu (Dr.; Marine Sedimentologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZzhTRC9YcnI3MWpjSC92Y3RlWElEZz09"
+         },
+         {
+          "name": "Christin Wiggers",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Kristall. u. Geomat.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ME5MMWhiM1lZdWNzSU91V2diai96Zz09"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-bremen.de/page.php?pageid=922"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "FB5 — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+       "researchers": {
+        "people": [
+         {
+          "name": "Florian Adolphi",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=QVpFZVplWDdmTytXSjkzekt5MnUydz09"
+         },
+         {
+          "name": "Gerhard Bartzke",
+          "role": "Nhà nghiên cứu (Dr.; Modell. Sedim. Proz.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Y3BzNk44RjRvakdTZ2U4S1lSejh6UT09"
+         },
+         {
+          "name": "Dayana Behrens",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Modell. Sedim. Proz.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Ylh6Y3RIekw4ZHRNKzhEc3dBZE1GUT09"
+         },
+         {
+          "name": "Torsten Bickert",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=K3JXdWpvS29aMFowR2JiM3FWV0c0dz09"
+         },
+         {
+          "name": "Jelle Bijma",
+          "role": "Giáo sư (Prof. Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=L3hGNzVyVEVrVCtKdHUwSE9OYUdlUT09"
+         },
+         {
+          "name": "Kai Bischof",
+          "role": "Giáo sư (Prof. Dr.; MARUM Direktorium)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Y1hTUHJxdHJ3a0pEamx4Z2sya3N0dz09"
+         },
+         {
+          "name": "Lina Büschler",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Modell. Sedim. Proz.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SWFTZnNkdnJsS0dvcjZOY3llOG0vQT09"
+         },
+         {
+          "name": "Colin Devey",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=QThGMERiVCtyMThUYjFYQjNsYVpndz09"
+         },
+         {
+          "name": "Boris Dorschel-Herr",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RThWUE0wdVpRMUNsd3RubXJmMEVHUT09"
+         },
+         {
+          "name": "Graeme Eagles",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=M1Y0THhGYXpjTEZQZWM4R2NjRXZJQT09"
+         },
+         {
+          "name": "Oliver Esper",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WDBZdDB3MEhVMDliOFVMVmozeEZlZz09"
+         },
+         {
+          "name": "Kirsten Fahl",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=am1DOGM0OThJUjNMTWkwa0d5U2tVdz09"
+         },
+         {
+          "name": "Thomas Felis",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=OFJ5RyszMzg0RVJqcjg5eTg1cjgyUT09"
+         },
+         {
+          "name": "Steven Franke",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VXQ2dVg0K1dwby9FbW9CWm1IN2tZQT09"
+         },
+         {
+          "name": "Thomas Frederichs",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=U1NKQmxvTHJTQlRsSUljNnNFZ0RaZz09"
+         },
+         {
+          "name": "Catalina Gebhardt",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=elRHbVhEdFRBbktPenVOWm9PcEdHZz09"
+         },
+         {
+          "name": "Walter Geibert",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cmVHbUxCZWRGOHFBb0pBOG9yZThmZz09"
+         },
+         {
+          "name": "Wolfram Geissler",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VUlmTWtZaitoMDdjK0NhVUQzY0tXdz09"
+         },
+         {
+          "name": "Daniel Gregorek",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=S3BVclduamxYMkZIaVV1QXo5NU9mdz09"
+         },
+         {
+          "name": "Sira Groscurth",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=L3pVeVpQckw3MEpsb1dkeGUzZjVwZz09"
+         },
+         {
+          "name": "Antonie Haas",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TDZkcFV2S1gvL0g4K1QrbnlZajdjQT09"
+         },
+         {
+          "name": "Kay Hamer",
+          "role": "Nhà nghiên cứu (Dr.; MARUM Mar. Umwelt.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Vk5ZS0JYVUFzb21sSGZjNW9FQTJFQT09"
+         },
+         {
+          "name": "Claudia Hanfland",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=blY1WGswVXBDYTBCUnNHbUpQNHpVdz09"
+         },
+         {
+          "name": "Sven Harig",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Rld5Y05US1hxeWpTSFg2R1lsUXJ3QT09"
+         },
+         {
+          "name": "Wolfgang Hiller",
+          "role": "Giáo sư (Prof. Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TWtvMUExdFRsUXBGaXN0OVNPVVpoZz09"
+         },
+         {
+          "name": "Kai-Uwe Hinrichs",
+          "role": "Giáo sư (Prof. Dr.; MARUM Direktorium)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bFhzTEwrYVZCbEJVSVl1cVFnRWdCZz09"
+         },
+         {
+          "name": "Moritz Holtappels",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MGgxYVRuRDQwOWxsUStVRDU4N0J3UT09"
+         },
+         {
+          "name": "Katrin Huhn-Frehers",
+          "role": "Giáo sư (Prof. Dr.; FB5 Dekanat)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MW9VZHdQeGlmM3o2WVNlc2VHVDZLZz09"
+         },
+         {
+          "name": "Andre Hüpers",
+          "role": "Nhà nghiên cứu (Dr.; FB5 Geowissenschaften)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NE9Xa3BjZTQrUngxUjJtNEZTcWtVQT09"
+         },
+         {
+          "name": "Rebecca Jackson",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=V1NnakJvZWlDV3dCdC9uenllS2Z6UT09"
+         },
+         {
+          "name": "Simone Kasemann",
+          "role": "Giáo sư (Prof. Dr.; FB5 Dekanat)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bm5wejNQTExUVXZ3WXZWbGZ5UUljdz09"
+         },
+         {
+          "name": "Johann Philipp Klages",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NUxhSG9LbWRXU3g2clYyMllSMWpnZz09"
+         },
+         {
+          "name": "Martin Kölling",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=c3dBMXV2ZmZhNWxuV0JUSlVUQlhIQT09"
+         },
+         {
+          "name": "Michal Kucera",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WGEzQXNTaGNLbUZIbXprbFVoYkowdz09"
+         },
+         {
+          "name": "Henning Kuhnert",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Q2xvM2YrVmVNejdySHlZLzRzZk5VZz09"
+         },
+         {
+          "name": "Frank Lamy",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bEdySWdJVCtZTXUreDhEZ0dZT0hYQT09"
+         },
+         {
+          "name": "Gerrit Lohmann",
+          "role": "Giáo sư (Prof. Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z21ueUJsRytxeGFoanpqY2o1WGsrZz09"
+         },
+         {
+          "name": "Yann Marcon",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z2paTGR6ZUlKVUdFcUxkV1JmZHorQT09"
+         },
+         {
+          "name": "Jens Matthiessen",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=QW8zWlVwV2dTdVVZVlQyVHR6OFlqdz09"
+         },
+         {
+          "name": "Juliane Müller",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NVoxVU5BemtzcEhFZll0UGFIVzZ2dz09"
+         },
+         {
+          "name": "Florian Neumann",
+          "role": "Nhà nghiên cứu (Dr.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UFpLSm04NnF2MEoxN1doRlJHWWJEQT09"
+         },
+         {
+          "name": "Frank Niessen",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RXk1YUVjUmRHV2o4WWU2MGRUWFVyQT09"
+         },
+         {
+          "name": "Martina Pätzold",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bUl1VXZ6OHFPbjdsdldKMFQwaFZBdz09"
+         },
+         {
+          "name": "Jörn Peckmann",
+          "role": "Giáo sư (Prof. Dr.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MnZhWVZMUWNkbXI4MEE2T29ib3p0UT09"
+         },
+         {
+          "name": "Kerstin Pfeifer-Nöthen",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ek43UDZ3MEdsaGhpNTVjbWxqbkgxQT09"
+         },
+         {
+          "name": "Thomas Pichler",
+          "role": "Giáo sư (Prof. Dr.; FB5 Dekanat)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WVBJbjQ2dVFvYkpxMmx6TTBxQnNRUT09"
+         },
+         {
+          "name": "Michiel Rutgers van der Loeff",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=eFNBZXlnOUJjdGI3Mm5wU1dBVnFzQT09"
+         },
+         {
+          "name": "Henrik Sadatzki",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=V0lDcGcwTER3cUZEVGltNThYKzdGQT09"
+         },
+         {
+          "name": "Enno Schefuß",
+          "role": "Nhà nghiên cứu (Dr.; MARUM Mar. Umwelt.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UjFldnlYQWNKSjdZcWFpVFR2L0dDQT09"
+         },
+         {
+          "name": "Frank Schmieder",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=djhNcFVZQ25IemE2OTJ6QkdRR0hTZz09"
+         },
+         {
+          "name": "Lennart Siemann",
+          "role": "Nhà nghiên cứu (Dr.; FB5 Geowissenschaften)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MjNPRTZRUmFwVmo5anpCM1JXa1NDZz09"
+         },
+         {
+          "name": "Victor Smetacek",
+          "role": "Giáo sư (Prof. Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=d1REMEhGM0o5Qlhlb2s4ZiswYi9aZz09"
+         },
+         {
+          "name": "Sylvia Stegmann",
+          "role": "Nhà nghiên cứu (Dr.; MARUM)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MTBBSG9rTndtSUo1V3lzaEJmd0MvZz09"
+         },
+         {
+          "name": "Nicolas Stoll",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bDIyNHJoN28vQU1wZE1wWmNBUWZNQT09"
+         },
+         {
+          "name": "Jörn Thiede",
+          "role": "Giáo sư (Prof. Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MkZHZU83Zk1PVjVGYlRKT3ZWTzFMQT09"
+         },
+         {
+          "name": "Gabriele Uenzelmann-Neben",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NFZqaHZ4NHROemFmYmg3eFVFMmZQZz09"
+         },
+         {
+          "name": "Hildegard Westphal",
+          "role": "Giáo sư (Prof. Dr.; ZMT Geol. der Tropen)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bFI3cTBESFdUSDliZnFKVDNxYklIdz09"
+         },
+         {
+          "name": "Jutta Wollenburg",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=T1BXWXhNaFh0Zm5pV0JpSmhMQk5QQT09"
+         },
+         {
+          "name": "Michael Wolovick",
+          "role": "Nhà nghiên cứu (Dr.; AWI Polar-/ Meeresf.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MW5tWGZsYlFMcUhvaVIxUFZ2UzUzdz09"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-bremen.de/page.php?pageid=922"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "FB5 — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+       "researchers": {
+        "people": [
+         {
+          "name": "Aike-Elias Albers",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Marine Seismik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZGswZTF1R3ZyMWNHOUF0alNhU2d0Zz09"
+         },
+         {
+          "name": "Anna Katharina Baltz",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Marine Seismik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UzVVOUJ3Sjcxdkcvelc4WENITlV5QT09"
+         },
+         {
+          "name": "Noémi Fekete",
+          "role": "Nhà nghiên cứu (Dr.; Marine Seismik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cVAzbmFSRG9wRjNmY2pkMmtmdlRWQT09"
+         },
+         {
+          "name": "Karsten Gohl",
+          "role": "Giáo sư (Prof. Dr.; AWI Geophysik Polargebiete)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MmQ0L1I1RTFKR3VMWW40Q3FmVFc0Zz09"
+         },
+         {
+          "name": "Raghu Ram Gudipati",
+          "role": "Nhà nghiên cứu (Dr.; Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=OHhvdDlsbzg4V01ncmVkR1ZibC9hQT09"
+         },
+         {
+          "name": "Hanno Keil",
+          "role": "Nhà nghiên cứu (Dr.; Marine Seismik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZzdGRE9sUVZCV0p0YXgzZmRiQ3VsUT09"
+         },
+         {
+          "name": "Yuhan Li",
+          "role": "Nhà nghiên cứu (Dr.; Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aDY5YkNLUXVJK1pBMmpnTU5zYXlyUT09"
+         },
+         {
+          "name": "Josefina Maceiro",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Umweltgeophysik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SXVHWmlZRFdCVTlBZ0doTFZHYndpdz09"
+         },
+         {
+          "name": "Maximilian Merl",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Marine Seismik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MzYyeDM4MnBJNGsxWFM4NFJsZ0JpUT09"
+         },
+         {
+          "name": "Henry Moore",
+          "role": "Nhà nghiên cứu (Dr.; Umweltgeophysik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=LzdBM3M0VEdpRXJxdU83N2hYNmltZz09"
+         },
+         {
+          "name": "Ameha Muluneh",
+          "role": "Nhà nghiên cứu (Dr.; Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ME1rRGx1MkxzRzQ5em54cG9PSEswdz09"
+         },
+         {
+          "name": "Karim Norouzi Moghanjoghi",
+          "role": "Nhà nghiên cứu (Dr.; Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aEx3b0VQbURVNmVpV1R0eWh2bXQ3dz09"
+         },
+         {
+          "name": "Marta Pérez Gussinyé",
+          "role": "Giáo sư (Prof. Dr.; Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bTdtMThIaCticUNpMGhDaFhBZE45QT09"
+         },
+         {
+          "name": "Vera Schlindwein",
+          "role": "Giáo sư (Prof. Dr.; Polare Marine Seismologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=R3V4Qzl0YmtYTHY1QkRTcVVWYzVKZz09"
+         },
+         {
+          "name": "Tilmann Schwenk",
+          "role": "Nhà nghiên cứu (Dr.; Marine Seismik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=OEFpTS9qeld0dWdaL2N5M0IwS1dKQT09"
+         },
+         {
+          "name": "Sebastian Uhlemann",
+          "role": "Giáo sư (Prof. Dr.; Umweltgeophysik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UnlsbER2V2xCUGpQNThSaHZaNU5FQT09"
+         },
+         {
+          "name": "Nhat-Le Vo",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=S00rK1NpTTVWSnF0UHFNQmdwV2tHZz09"
+         },
+         {
+          "name": "Peng Yang",
+          "role": "Nhà nghiên cứu (Dr.; Geophysik-Geodynamik)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bTdZa3BrUkpyUVRHZGU0NENMWWxXQT09"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-bremen.de/page.php?pageid=922"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "FB5 — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emma Bavoux",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=a1pvckpoUzZnSWRkSlpuYTUrQVo4UT09"
+         },
+         {
+          "name": "Flavia Boscolo Galazzo",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=d1BjKzVsRi9WSEQrblBjeHNXTERQQT09"
+         },
+         {
+          "name": "Laurie Charrieau",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=U3hOQzJrN2lwVzBBd0RsbVlCU3NCdz09"
+         },
+         {
+          "name": "David De Vleeschouwer",
+          "role": "Giáo sư (Prof. Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=OHl6NUhJRTI0ZzRZbWkzWWI3WUU1Zz09"
+         },
+         {
+          "name": "Olaf Eisen",
+          "role": "Giáo sư (Prof. Dr.; AWI Glaziologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=c3ZtbEdpUDh0RHhHRjVHZC9lM2xSZz09"
+         },
+         {
+          "name": "Antonio Fernandez Guerra",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ZEtxZlNKa2ZjT0ZUZ0x6QVB3NHZyQT09"
+         },
+         {
+          "name": "Hubertus Fischer",
+          "role": "Giáo sư (Prof. Dr.; Glaziologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MTExa3F4WjZraGcyMk9qWjhjbVlBZz09"
+         },
+         {
+          "name": "Luisa Gräf",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dVFvZElGbnhpcm1lbGJVR0FSekNvQT09"
+         },
+         {
+          "name": "Martina Hollstein",
+          "role": "Nhà nghiên cứu (Dr.; Klimavar. niedrigen Breiten)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Y1pTWjVOWEMyUnpXdW9IdVN5UXVDUT09"
+         },
+         {
+          "name": "Dominik Hülse",
+          "role": "Nhà nghiên cứu (Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ekpwMlgwNVlidzZicmJJMEJiSWs0dz09"
+         },
+         {
+          "name": "Angelika Humbert",
+          "role": "Giáo sư (Prof. Dr.; AWI Glaz. Eism.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=U0ZtcGVKYSsrcFBDa24wZEhvQUQ3UT09"
+         },
+         {
+          "name": "Morten Iversen",
+          "role": "Giáo sư (Prof. Dr.; AWI Partikelsedimentation)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UU9xY29jWTJSNDBkOVA3SG1GaUZlQT09"
+         },
+         {
+          "name": "Heather Johnstone",
+          "role": "Nhà nghiên cứu (Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TE9ZTVVodlRjOWY3UTluN0RoSDQzZz09"
+         },
+         {
+          "name": "Heather L. Jones",
+          "role": "Nhà nghiên cứu (Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dzUyS3JJcVFrQ3dpWGJ1clFBRitjZz09"
+         },
+         {
+          "name": "Lukas Jonkers",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Y2gvZnFnclAvcXhmKzdMV1k4NUJDdz09"
+         },
+         {
+          "name": "Ziye Li",
+          "role": "Nhà nghiên cứu (Dr.; Klimavar. niedrigen Breiten)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aFJjZ0VVcWgvRlZDSHRoaG83TlBqdz09"
+         },
+         {
+          "name": "Max Marklein",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=QzJHSE1OTWl1SGsrNWVVU1RucHBtZz09"
+         },
+         {
+          "name": "Luz Maria Mejia Ramirez",
+          "role": "Nhà nghiên cứu (Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=djlJWWorUnlqblRtZU1wQm1MZmw4Zz09"
+         },
+         {
+          "name": "Mahyar Mohtadi",
+          "role": "Privatdozent (PD Dr.; Klimavar. niedrigen Breiten)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VzFrWkllR3QxM3YwSkhpbGQzRXljUT09"
+         },
+         {
+          "name": "Raphaël Morard",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=d0Z4YXQzaExZRjRMdFh2ZTlrQXBEZz09"
+         },
+         {
+          "name": "Stefan Mulitza",
+          "role": "Nhà nghiên cứu (Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=V1JWL2l5MVQ0enVXck4xQUduTEs3Zz09"
+         },
+         {
+          "name": "Heiko Pälike",
+          "role": "Giáo sư (Prof. Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=bEZYUDZSK1kyWWJYNzk5Qk52Q2FSQT09"
+         },
+         {
+          "name": "Carl Reddin",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SU5QeDlpbE9KeU9BZDNTSDlDbGFoQT09"
+         },
+         {
+          "name": "Runa Reuter",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (AWI Partikelsedimentation)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cDdNcll6YlJoc21IbG4yLy82c0tLdz09"
+         },
+         {
+          "name": "Alessio Rovere",
+          "role": "Giáo sư (Prof. Dr.; Meeresspiegel- und Küstenveränderungen)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MGp4ZjFUNk9aU1J5elIwaHQ2RW5TZz09"
+         },
+         {
+          "name": "Karla Rubio Sandoval",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Meeresspiegel- und Küstenveränderungen)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cVMzNGtxa2Zzb1pvbjJLcGJrUFdKdz09"
+         },
+         {
+          "name": "Michael Siccha",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SzhmdUVSRTc2bHl6R1ZYenNDbVIyQT09"
+         },
+         {
+          "name": "Tonke Strack",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=S25GZXd2cm9VQ3JGN0JTcFB4ek5aQT09"
+         },
+         {
+          "name": "María Toyos Simón",
+          "role": "Nhà nghiên cứu (Dr.; Paläozeanographie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=c0dQNjZ4U3V5RGlNekN0bUVqZElPQT09"
+         },
+         {
+          "name": "Chiara Vanni",
+          "role": "Nhà nghiên cứu (Dr.; Mikropal. Paläozean.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=YzIzVnNJV2dlTDhTQmZMa291cmJHUT09"
+         },
+         {
+          "name": "Karin Zonneveld",
+          "role": "Giáo sư (Prof. Dr.; Marine Palynologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z1d2cGtRSmhtbVN3L1FYaWhrZWplQT09"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-bremen.de/page.php?pageid=922"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "FB5 — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+       "researchers": {
+        "people": [
+         {
+          "name": "Swastika Bhaumik",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Rjh5bS9EVHNSaEZ1bnNpbHZ0ZEVLUT09"
+         },
+         {
+          "name": "Antje Boetius",
+          "role": "Giáo sư (Prof. Dr.; Geomikrobiologie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UXNRQmlQeGZDRFluQnZ3ZGVXV2dTUT09"
+         },
+         {
+          "name": "Ewa Burwicz-Galerne",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=cnFGUXpYTk9pWS83YU9JdkEvdEt2QT09"
+         },
+         {
+          "name": "Eric Elias",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=SHJjTFlHZ0JzSmFjL1JpWDZlNHMxUT09"
+         },
+         {
+          "name": "Juan Camilo Gómez Gutiérrez",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=aGxWY3JaSitnNW9ZNXZmZTlxMUEwQT09"
+         },
+         {
+          "name": "Janina Groninga",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VDFITWFCMlc0SmhkaEF4QnBVY1BZUT09"
+         },
+         {
+          "name": "Christian Hansen",
+          "role": "Nhà nghiên cứu (Dr.; Geochem. Hydrogeol.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NHNXQlRaVGFGTk91UUZWYml2VU56dz09"
+         },
+         {
+          "name": "Susann Henkel",
+          "role": "Nhà nghiên cứu (Dr.; Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RmluU3ZpQ3VlWGJ1Y3VoQzFzdUNFUT09"
+         },
+         {
+          "name": "Verena Heuer",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=QnFtK25hMHpKMkV6aE5mSkltMHk4dz09"
+         },
+         {
+          "name": "Emily Johns",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z0ZWT0ZLemFoUU9rdi9yZU1nZGUzdz09"
+         },
+         {
+          "name": "Sabine Kasten",
+          "role": "Giáo sư (Prof. Dr.; AWI Sedimentdiagenese)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=R2R2ZFJ6dzVhR29OVkpYTm44RGpUdz09"
+         },
+         {
+          "name": "Helen King",
+          "role": "Nhà nghiên cứu (Dr.; Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=K2hjeUkwbEdRRFNoTks5TFI0eEJ4UT09"
+         },
+         {
+          "name": "Jan Kleint",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NHJ6Z243aUQxU0hvUUtTOERYcXRLUT09"
+         },
+         {
+          "name": "Jule Melina Sophie Krohn",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=b0Q5dnRFK1F6U0lUSk9ibFI4bmUxQT09"
+         },
+         {
+          "name": "Julius Lipp",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=TGJxcm5mTEZ0UEV4emYyNDhqay9TZz09"
+         },
+         {
+          "name": "Weimin Samuel Liu",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WUJaMU85SHNCUUJoRHdUMnhVMWZXUT09"
+         },
+         {
+          "name": "Gustavo Macedo de Paula Santos",
+          "role": "Nhà nghiên cứu (Dr.; Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=QmVMQzBGbm56andnRXowN0pwQTQvdz09"
+         },
+         {
+          "name": "Johanna Menges",
+          "role": "Nhà nghiên cứu (Dr.; Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=c2YzRmJCbW14QWlBTEs2NnZzZ0lKdz09"
+         },
+         {
+          "name": "Gesine Mollenhauer",
+          "role": "Giáo sư (Prof. Dr.; AWI Organ. Sediment.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=ckhqQ0JBUk55RU5vL2dDT2tFaVZoQT09"
+         },
+         {
+          "name": "Isabela Moreno Cordeiro de Sousa",
+          "role": "Nhà nghiên cứu (Dr.; Isotopengeochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Slh4cXhJdTBBL2djRUxlUGxXVUNsQT09"
+         },
+         {
+          "name": "Igor Obreht",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=OERqWlhUbWc5U24waUNCdnBibFc1Zz09"
+         },
+         {
+          "name": "Julia Pamphile dos Santos",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=WFd4dWl4cUNCa1dwL0wxL3ZReGhiZz09"
+         },
+         {
+          "name": "Yanming Ruan",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dERGZFQ1M2thWVI3dDdIZW55d2lGZz09"
+         },
+         {
+          "name": "Florence Schubotz",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=V1kvcDRZTzdoY2k4dFBKdm90eEVYZz09"
+         },
+         {
+          "name": "Heidi Taubner",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=VkxkVDhWQUZMclAxTTA3dmVxODF1UT09"
+         },
+         {
+          "name": "Jannis Viola",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dHhpMGpxQW04aHF5QmVQWHp3OEMzdz09"
+         },
+         {
+          "name": "Gunter Wegener",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=U1hFZFA5dnJCQmF3ZHhXV3hweEgzdz09"
+         },
+         {
+          "name": "Leonie Wittig",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=MHZNSUxGeGpsQ3hIYzllSFVCd3BUUT09"
+         },
+         {
+          "name": "Lars-Peter Wörmer",
+          "role": "Nhà nghiên cứu (Dr.; Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=d290R3FiQ1BFYW9LU24zZjgrc0RHZz09"
+         },
+         {
+          "name": "Matthias Zabel",
+          "role": "Privatdozent (PD Dr.; Sedimentgeochem.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RlNzT2hScjhhMXBiMkFmUmhMbW5UUT09"
+         },
+         {
+          "name": "Yannick Zander",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Organ. Geochemie)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=c0tVeTlrTXRjWnJwUVNmQU1TbkJGUT09"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-bremen.de/page.php?pageid=922"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "FB5 — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.geo.uni-bremen.de/page.php?pageid=922",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrés Daniel Castillo Llarena",
+          "role": "Nhà nghiên cứu (Dr.; Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Ym1YRG5OZW9DUTVlazNmY2JsZndmUT09"
+         },
+         {
+          "name": "Hannah Kleppin",
+          "role": "Nhà nghiên cứu (Dr.; Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=NzVnR2M1WEVPd3gvNlFvaWdRMkcrZz09"
+         },
+         {
+          "name": "Tamás Kovács",
+          "role": "Nhà nghiên cứu (Dr.; Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=Z1B6S3Nib3JUWU8rUmVNWGI4aHhBdz09"
+         },
+         {
+          "name": "Thomas Laepple",
+          "role": "Giáo sư (Prof. Dr.; AWI Erdsystemdiagnose)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dXVZZVlWdmN4aHNJbW53dURYYVQ2dz09"
+         },
+         {
+          "name": "Donghao Li",
+          "role": "Chưa rõ — danh bạ FB5 chỉ ghi học vị M.Sc. (Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=dE5RSzAyYUtWcHBRbXRIZW0reGdrQT09"
+         },
+         {
+          "name": "Ute Merkel",
+          "role": "Nhà nghiên cứu (Dr.; Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=N2hscUozTnJmNk9wVTVjdTBBR2FhQT09"
+         },
+         {
+          "name": "Matthias Prange",
+          "role": "Nhà nghiên cứu (Dr.; Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=UHZLQk1kalROdGU0Wm5xTG43WHUxdz09"
+         },
+         {
+          "name": "Michael Schulz",
+          "role": "Giáo sư (Prof. Dr.; Geosystem-Modell.)",
+          "url": "https://www.geo.uni-bremen.de/page.php?pageid=922&p_reg=1&bi=RlZYQlBxUXZBZXNtK2ZZV3NHYVZwZz09"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.uni-bremen.de/page.php?pageid=922"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "hamburg",
    "city": "Hamburg",
    "coordinates": [

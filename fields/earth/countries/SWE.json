@@ -1,6 +1,123 @@
 {
  "cities": [
   {
+   "id": "stockholm",
+   "city": "Stockholm",
+   "coordinates": [
+    18.07,
+    59.33
+   ],
+   "institutions": [
+    {
+     "name": "Stockholms universitet — Institutionen för geologiska vetenskaper (IGV), Geology group",
+     "type": "university",
+     "research": "Kiến tạo và magma, địa hóa và thạch học, địa thời học, địa chất quặng, địa chất cấu trúc.",
+     "url": "https://www.su.se/department-of-geological-sciences",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.su.se/english/research/research-groups/igv-s-geology-group",
+     "scopeNote": "Chỉ nhóm Geology của IGV; bỏ giáo sư danh dự, khách mời và trợ lý nghiên cứu.",
+     "units": [
+      {
+       "name": "Geology group — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alasdair Skelton",
+          "role": "Giáo sư (Professor of Geochemistry and petrology)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology group — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group",
+       "researchers": {
+        "people": [
+         {
+          "name": "Robert Dunst",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Yangbaihe Hong",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Joakim Mansfeld",
+          "role": "Chưa rõ — trang nhóm chỉ ghi \"PhD\"",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Paola Manzotti",
+          "role": "Phó giáo sư (Associate Professor of Geochronology and tectonics)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Paulina Nordfeldt",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Victoria Pease",
+          "role": "Giáo sư (Professor of Tectonics and magmatism)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Iain Pitcairn",
+          "role": "Phó giáo sư (Associate professor of Ore geology)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Bogdana Radu",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Uwe Ring",
+          "role": "Giáo sư (Professor of Structural geology)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Simone Seminara",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         },
+         {
+          "name": "Laurentius Jacobus Jozef Tromp",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.su.se/english/research/research-groups/igv-s-geology-group"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "lund",
    "city": "Lund",
    "coordinates": [
