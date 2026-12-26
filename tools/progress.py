@@ -20,12 +20,12 @@ def stats(path):
         P={key(x) for x in rows}; L={key(x) for x in rows if x.get('url') and cnt[x['url']]==1}; S={key(x) for x in rows if x.get('k')=='staff'}
         out[f]=(len(P),len(L),len(S))
     return out
-NAMES={'astro':'Vật lý thiên văn','sat':'Công nghệ vệ tinh','rs':'Viễn thám'}
+NAMES={'astro':'Vật lý thiên văn','sat':'Công nghệ vệ tinh','rs':'Viễn thám','earth':'Khoa học Trái Đất'}
 cur=stats(sys.argv[1] if len(sys.argv)>1 else '/tmp/f.json')
 base=stats(sys.argv[2]) if len(sys.argv)>2 else None
 fmt=lambda n:f'{n:,}'.replace(',','.')
 print('| Lĩnh vực | Số người | Có link cá nhân | Hướng dẫn được |\n|---|---|---|---|')
-for f in ['astro','sat','rs']:
+for f in ['astro','sat','rs','earth']:
     if f not in cur: continue
     v=cur[f]; b=base.get(f,(0,0,0)) if base else None
     cells=[fmt(a)+(f' ⬆️ {fmt(a-c)}' if b else '') for a,c in zip(v,b or v)]

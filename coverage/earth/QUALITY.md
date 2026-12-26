@@ -1,0 +1,19 @@
+# Khoa học Trái Đất — ghi chú chất lượng dữ liệu
+
+Lĩnh vực mới, chia theo 5 nhánh của trang Hub for Exploration Opportunities (Khoa học Trái Đất):
+1. Địa chất học, khoáng vật & kiến tạo mảng
+2. Địa vật lý & cấu trúc sâu Trái Đất
+3. Khí quyển, khí tượng & khoa học khí hậu
+4. Hải dương học, băng quyển & thủy văn lục địa
+5. Địa hóa học, chu trình sinh địa hóa & địa môi trường
+
+Mỗi đơn vị trên bản đồ được đặt tên theo nhánh ("<khoa> — <nhánh>"). Người mà trang nguồn không ghi chuyên ngành được xếp vào "Chưa phân nhánh".
+
+## Đợt 1 ngày 27/12/2026 — 504 người, 5 nước, 9 cơ sở
+- Nguồn là trang danh sách nhân sự chính thức của từng khoa/viện: Cambridge (Earth Sciences), Leeds (SEES), Imperial (ESE, một phần), Aberdeen (Geology & Geophysics), Glasgow (GES), Utrecht (Earth Sciences), Zürich (GIUZ, mảng địa lý tự nhiên), Oslo (MetOs và GeoHyd), Bergen (Khí tượng), Helsinki (INAR).
+- Chức danh lấy đúng theo trang nguồn, kèm bản dịch. Nhánh được gán theo chức danh chuyên môn hoặc từ khóa nghiên cứu ghi trên trang. Với Utrecht, Zürich và INAR, trang không ghi chuyên ngành từng người; nhánh được gán theo chuyên môn đã biết của nhóm, người không chắc thì để "Chưa phân nhánh".
+- Đã bỏ: nhân viên hành chính và kỹ thuật, giáo sư danh dự, thành viên liên kết/danh dự, và người chỉ ghi chức danh chung không rõ chuyên ngành ở các trường có nhiều ngành khác (Leeds, Glasgow, Zürich).
+- Hạn chế:
+  - Chỉ 36 người (Cambridge) có link trang cá nhân; những người còn lại dẫn tới trang danh sách nhân sự của khoa.
+  - Ở INAR, nhiều tên được trang nguồn hiển thị qua địa chỉ email, nên tên có thể thiếu dấu (ví dụ Back thay vì Bäck); vai trò của những người này có ghi chú.
+  - Một số trang danh sách là bản lưu (stored copy) không rõ ngày.

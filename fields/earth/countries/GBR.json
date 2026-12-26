@@ -1,0 +1,1296 @@
+{
+ "cities": [
+  {
+   "id": "glasgow",
+   "city": "Glasgow",
+   "coordinates": [
+    -4.25,
+    55.86
+   ],
+   "institutions": [
+    {
+     "name": "University of Glasgow — School of Geographical & Earth Sciences",
+     "type": "university",
+     "research": "Núi lửa và trầm tích, địa mạo, khoa học hành tinh, nhiệt niên đại học, địa hóa bề mặt, cổ khí hậu, thủy văn.",
+     "url": "https://www.gla.ac.uk/schools/ges/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.gla.ac.uk/schools/ges/staff/",
+     "scopeNote": "Theo danh sách nhân sự nghiên cứu và giảng dạy; chỉ lấy người có chức danh hoặc chuyên ngành khoa học Trái Đất, bỏ địa lý nhân văn, khoa học dữ liệu không gian, trợ giảng, nhân viên kỹ thuật, thành viên liên kết và danh dự.",
+     "units": [
+      {
+       "name": "GES — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.gla.ac.uk/schools/ges/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Brown",
+          "role": "Phó giáo sư (Senior Lecturer in Volcanology and Sedimentology)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Luke Daly",
+          "role": "Giáo sư (Professor of Planetary Geoscience)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Todd A. Ehlers",
+          "role": "Giáo sư (Professor, Head of School, Geographical & Earth Sciences)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Sarah Falkowski",
+          "role": "Nhà nghiên cứu (Research Scientist - Low-temperature Thermochronology)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Martin Hurst",
+          "role": "Phó giáo sư (Senior Lecturer in Landscape Dynamics)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Martin Lee",
+          "role": "Giáo sư (Professor of Planetary Science)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Larissa Naylor",
+          "role": "Giáo sư (Professor of Geomorphology and Environmental Geography)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Iain Neill",
+          "role": "Giảng viên (Lecturer in Magmatic Processes)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Cristina Persano",
+          "role": "Giáo sư (Professor of Geosciences)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/schools/ges/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "GES — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.gla.ac.uk/schools/ges/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marc-Andre Cormier",
+          "role": "Giảng viên (Lecturer in Biogeomorphic Systems)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "John MacDonald",
+          "role": "Phó giáo sư (Senior Lecturer in Anthropogenic Geomaterials)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "John Moreau",
+          "role": "Phó giáo sư (Reader in Geomicrobiology & Environmental Geoscience)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Mirjam Schaller",
+          "role": "Nhà nghiên cứu (Senior Research Scientist – Earth Surface Geochemistry)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Wenxin Zhang",
+          "role": "Phó giáo sư (Reader in Ecosystem-Geosphere Modelling)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/schools/ges/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "GES — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.gla.ac.uk/schools/ges/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Joshua Franz Einsle",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Paul Eizenhoefer",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Lydia Hallis",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Adam Smith",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate in Numerical Modelling)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/schools/ges/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "GES — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.gla.ac.uk/schools/ges/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antoniette Grima",
+          "role": "Giảng viên (Lecturer in Computational Geoscience)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Tobias Keller",
+          "role": "Phó giáo sư (Reader in Computational Geosciences)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/schools/ges/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "GES — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.gla.ac.uk/schools/ges/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Xander Huggins",
+          "role": "Giảng viên (Lecturer in Global Terrestrial Water)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Rhian Thomas",
+          "role": "Phó giáo sư (Senior Lecturer in Physical Geography and Freshwater Science)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/schools/ges/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "GES — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.gla.ac.uk/schools/ges/staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sebastian Mutz",
+          "role": "Phó giáo sư (Senior Lecturer in Paleoclimate Modelling)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         },
+         {
+          "name": "Jaime Toney",
+          "role": "Giáo sư (Professor in Environmental and Climate Science)",
+          "url": "https://www.gla.ac.uk/schools/ges/staff/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gla.ac.uk/schools/ges/staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "aberdeen",
+   "city": "Aberdeen",
+   "coordinates": [
+    -2.1,
+    57.15
+   ],
+   "institutions": [
+    {
+     "name": "University of Aberdeen — School of Geosciences, Department of Geology and Geophysics",
+     "type": "university",
+     "research": "Địa chất trầm tích và dầu khí, địa chất cấu trúc, địa vật lý, núi lửa, thủy văn.",
+     "url": "https://www.abdn.ac.uk/geosciences/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://abdn.ac.uk/geosciences/departments/geology/people/",
+     "scopeNote": "Giảng viên theo trang danh sách của bộ môn; bỏ giáo sư và giảng viên danh dự (emeritus).",
+     "units": [
+      {
+       "name": "Geology & Geophysics — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://abdn.ac.uk/geosciences/departments/geology/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Clare Bond",
+          "role": "Giáo sư (Head of Department & Personal Chair (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Rachel Brackenridge",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Alex Brasier",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Adrian J. Hartley",
+          "role": "Giáo sư (Chair in Geology & Petroleum Geology (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Malcolm J. Hole",
+          "role": "Giáo sư (Personal Chair (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "John Howell",
+          "role": "Giáo sư (Chair in Geology & Petroleum Geology (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Andrew R. Hurst",
+          "role": "Giáo sư (Professor of Production Geoscience)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "David Jolley",
+          "role": "Giáo sư (Chair in Geology (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Bartosz Kurjanski",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "David Muirhead",
+          "role": "Giáo sư (Personal Chair and Head of School of Geosciences (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Nick Schofield",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "John Underhill",
+          "role": "Giáo sư (Director of the Centre for Energy Transition (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://abdn.ac.uk/geosciences/departments/geology/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology & Geophysics — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://abdn.ac.uk/geosciences/departments/geology/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stephen Bowden",
+          "role": "Phó giáo sư (Reader)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "John Parnell",
+          "role": "Giáo sư (Chair in Geology & Petroleum Geology (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://abdn.ac.uk/geosciences/departments/geology/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology & Geophysics — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://abdn.ac.uk/geosciences/departments/geology/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Cornwell",
+          "role": "Phó giáo sư (Senior Lecturer)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         },
+         {
+          "name": "Amy Gilligan",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://abdn.ac.uk/geosciences/departments/geology/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology & Geophysics — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://abdn.ac.uk/geosciences/departments/geology/people/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chris Soulsby",
+          "role": "Giáo sư (Chair in Hydrology (Professor))",
+          "url": "https://abdn.ac.uk/geosciences/departments/geology/people/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://abdn.ac.uk/geosciences/departments/geology/people/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "london",
+   "city": "London",
+   "coordinates": [
+    -0.13,
+    51.51
+   ],
+   "institutions": [
+    {
+     "name": "Imperial College London — Department of Earth Science and Engineering",
+     "type": "university",
+     "research": "Địa chấn, địa vật lý biển, kiến tạo, địa chất cấu trúc và trầm tích, khoa học hành tinh.",
+     "url": "https://www.imperial.ac.uk/earth-science",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.imperial.ac.uk/earth-science/people/academic/",
+     "scopeNote": "Một phần danh sách giảng viên (trang chỉ hiển thị đến chữ H); chỉ lấy người có chức danh thuộc khoa học Trái Đất, bỏ mảng kỹ thuật khai khoáng, dòng chảy trong đá xốp, tính toán và AI.",
+     "units": [
+      {
+       "name": "ESE — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.imperial.ac.uk/earth-science/people/academic/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian D Bastow",
+          "role": "Phó giáo sư (Associate Professor in Earthquake Seismology)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "Jenny Collier",
+          "role": "Giáo sư (Professor of Marine Geophysics)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "Saskia Goes",
+          "role": "Giáo sư (Professor of Geophysics)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.imperial.ac.uk/earth-science/people/academic/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "ESE — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.imperial.ac.uk/earth-science/people/academic/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rebecca E Bell",
+          "role": "Phó giáo sư (Associate Professor in Tectonics)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "Gareth S Collins",
+          "role": "Giáo sư (Professor of Planetary Science)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "John W Cosgrove",
+          "role": "Giáo sư (Professor of Structural Geology)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "Matthew J Genge",
+          "role": "Phó giáo sư (Associate Professor in Earth and Planetary Science)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "Sanjeev Gupta",
+          "role": "Giáo sư (Professor of Earth Science)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         },
+         {
+          "name": "Gary J Hampson",
+          "role": "Giáo sư (Professor of Sedimentary Geology)",
+          "url": "https://www.imperial.ac.uk/earth-science/people/academic/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.imperial.ac.uk/earth-science/people/academic/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "leeds",
+   "city": "Leeds",
+   "coordinates": [
+    -1.55,
+    53.8
+   ],
+   "institutions": [
+    {
+     "name": "University of Leeds — School of Earth, Environment and Sustainability",
+     "type": "university",
+     "research": "Khoa học khí quyển và khí hậu (gồm NCAS), địa vật lý và trắc địa vệ tinh (COMET), trầm tích học, địa hóa, cổ khí hậu, băng quyển.",
+     "url": "https://environment.leeds.ac.uk/see",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://environment.leeds.ac.uk/see/stafflist",
+     "scopeNote": "Theo danh sách nhân viên của trường; chỉ lấy người có chức danh ghi rõ chuyên ngành khoa học Trái Đất hoặc khí quyển. Bỏ mảng kinh tế, chính sách, bền vững, nhân viên hành chính và kỹ thuật, và người chỉ ghi \"Research Fellow\" không rõ chuyên ngành.",
+     "units": [
+      {
+       "name": "SEES — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://environment.leeds.ac.uk/see/stafflist",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gbotemi Adediran",
+          "role": "Giảng viên (Lecturer in Earth Surface Geochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Liane Benning",
+          "role": "Giáo sư (Professor in Experimental Biogeochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Simon Bottrell",
+          "role": "Giáo sư (Professor of Environmental Isotope Geochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Fiona Gill",
+          "role": "Giáo sư (Professor of Earth Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Jason Harvey",
+          "role": "Phó giáo sư (Associate Professor of Geochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Will Homoky",
+          "role": "Phó giáo sư (Associate Professor of Marine Geochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Robert Newton",
+          "role": "Giáo sư (Professor of Earth Surface Geochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Simon Poulton",
+          "role": "Giáo sư (Chair in Biogeochemistry and Earth History)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Achyuth Venugopal",
+          "role": "Nghiên cứu viên (Research Fellow in Cambrian Biogeochemistry)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://environment.leeds.ac.uk/see/stafflist"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SEES — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://environment.leeds.ac.uk/see/stafflist",
+       "researchers": {
+        "people": [
+         {
+          "name": "Timothy Andrews",
+          "role": "Phó giáo sư (Associate Professor of Atmospheric Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Stephen Arnold",
+          "role": "Giáo sư (Professor of Atmospheric Composition)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Ashar Aslam",
+          "role": "Nghiên cứu viên (Research Fellow in Atmospheric Convection and Scale Interactions)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Cathryn Birch",
+          "role": "Giáo sư (Professor in Meteorology and Climate)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Alan Blyth",
+          "role": "Giáo sư (Professor of Atmospheric Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Charles Chemel",
+          "role": "Nhà nghiên cứu (Senior Research Scientist in Atmospheric Boundary-Layer Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Martin Daily",
+          "role": "Nghiên cứu viên (Research Fellow in Atmospheric Ice Nucleation)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Chetan Deva",
+          "role": "Giảng viên (Lecturer in Machine Learning for Climate and Atmospheric Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Steven Dobbie",
+          "role": "Giáo sư (Professor of Atmospheric Science and Climate Impacts)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "David Dufton",
+          "role": "Nghiên cứu viên (Research Fellow in Radar Hydrometeorology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Paul Field",
+          "role": "Giáo sư (Professor of Climate Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Declan Finney",
+          "role": "Nghiên cứu viên (Senior Research Fellow in Cloud Physics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Piers Forster",
+          "role": "Giáo sư (Professor of Physical Climate Change)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Kunal Ghosh",
+          "role": "Nhà nghiên cứu (Aerosol Research Scientist)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Heather Guy",
+          "role": "Nghiên cứu viên (Research fellow in Polar Observational Meteorology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Owain Harris",
+          "role": "Nghiên cứu viên (Research Fellow in Machine Learning for Weather Prediction)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Alan Haywood",
+          "role": "Giáo sư (Professor of Palaeoclimate Modelling)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Kilian Hermes",
+          "role": "Nghiên cứu viên (Research Fellow in Machine Learning for African Weather Prediction)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Graham Mann",
+          "role": "Giảng viên (Lecturer in Atmospheric Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "John Marsham",
+          "role": "Giáo sư (Professor of Atmospheric Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Ben Maybee",
+          "role": "Nghiên cứu viên (Research Fellow in Tropical Meteorology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Amanda Maycock",
+          "role": "Giáo sư (Professor in Climate Dynamics; Joint Chair of the Met Office Academic Partnership)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Jim McQuaid",
+          "role": "Phó giáo sư (Associate Professor of Atmospheric Composition)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Ryan Neely III",
+          "role": "Phó giáo sư (Associate Professor of Observational Atmospheric Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Andrew Ross",
+          "role": "Phó giáo sư (Associate Professor in Dynamical Meteorology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Juliane Schwendike",
+          "role": "Phó giáo sư (Associate Professor in Meteorology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Cat Scott",
+          "role": "Phó giáo sư (Associate Professor of Biosphere-Climate Interactions)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Caroline Wainwright",
+          "role": "Giảng viên (Lecturer in Climate Science)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://environment.leeds.ac.uk/see/stafflist"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SEES — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://environment.leeds.ac.uk/see/stafflist",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tracy Aze",
+          "role": "Giáo sư (Professor of Micropalaeontology; Research Institute Director, Earth Surface Science Institute)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "David Barns",
+          "role": "Nghiên cứu viên (Research Fellow in Geosolutions)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Richard Collier",
+          "role": "Giảng viên (Senior Lecturer in Tectonics and Sedimentation)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Sian Davies-Vollum",
+          "role": "Giáo sư (Head of School and Professor of Environmental Geoscience)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Alexander Dunhill",
+          "role": "Giáo sư (Professor of Palaeobiology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Quentin Fisher",
+          "role": "Giáo sư (Professor of Petroleum Geoengineering)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Laura Gregory",
+          "role": "Phó giáo sư (Associate Professor of Earthquake Geology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "David Healy",
+          "role": "Giáo sư (Professor of Geomechanics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "David Hodgson",
+          "role": "Giáo sư (Professor of Sedimentology and Stratigraphy)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Harry Holmes",
+          "role": "Giảng viên (Lecturer in Engineering Geology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Ryan Kromer",
+          "role": "Giảng viên (Lecturer Engineering Geology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Amy McGuire",
+          "role": "Nghiên cứu viên (Research Fellow in Quaternary Palynology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Graham McLeod",
+          "role": "Giảng viên (Lecturer in Geology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Paul Wignall",
+          "role": "Giáo sư (Professor of Palaeoenvironments)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://environment.leeds.ac.uk/see/stafflist"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SEES — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://environment.leeds.ac.uk/see/stafflist",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adam Booth",
+          "role": "Phó giáo sư (Associate Professor of Applied Geophysics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Charlotte Botter",
+          "role": "Nghiên cứu viên (Teaching Fellow (Seismic interpretation))",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Emma Bramham",
+          "role": "Giảng viên (Lecturer in Applied Geophysics and Structural Geology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Christopher Davies",
+          "role": "Giáo sư (Professor of Theoretical Geophysics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Sjoerd de Ridder",
+          "role": "Giảng viên (Lecturer in Applied Seismology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Jin Fang",
+          "role": "Nghiên cứu viên (COMET Research Fellow in Ductile Tectonic Deformation with Satellite Geodesy)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Paul Glover",
+          "role": "Giáo sư (Chair of Petrophysics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Christopher Green",
+          "role": "Giảng viên (Lecturer in Geophysics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Andrew Hooper",
+          "role": "Giáo sư (Professor of Geodesy and Geophysics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Phil Livermore",
+          "role": "Giáo sư (Professor of Mathematical Geophysics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Camila Novoa Lizama",
+          "role": "Nghiên cứu viên (Research Fellow in Deformation Modelling)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Qi Ou",
+          "role": "Nghiên cứu viên (COMET Research Fellow in Strain Mapping with Satellite Geodesy)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Sebastian Rost",
+          "role": "Giáo sư (Professor of Global Seismology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Tim Wright",
+          "role": "Giáo sư (Professor of Satellite Geodesy; Director of NERC COMET)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://environment.leeds.ac.uk/see/stafflist"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "SEES — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://environment.leeds.ac.uk/see/stafflist",
+       "researchers": {
+        "people": [
+         {
+          "name": "William Dow",
+          "role": "Nghiên cứu viên (Research Fellow in Modelling Climate-Ice Sheet Interactions)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Lauren Gregoire",
+          "role": "Giáo sư (Professor of Climate and Cryosphere; UKRI Future Leaders Fellow)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Vernon Manville",
+          "role": "Giảng viên (Lecturer in Flood and Sediment Dynamics)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Ross Slater",
+          "role": "Nghiên cứu viên (Research Fellow in Earth Observation of the Polar Regions)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         },
+         {
+          "name": "Jared West",
+          "role": "Giáo sư (Professor of Hydrogeology)",
+          "url": "https://environment.leeds.ac.uk/see/stafflist"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://environment.leeds.ac.uk/see/stafflist"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "cambridge",
+   "city": "Cambridge",
+   "coordinates": [
+    0.12,
+    52.21
+   ],
+   "institutions": [
+    {
+     "name": "University of Cambridge — Department of Earth Sciences",
+     "type": "university",
+     "research": "Địa chất, núi lửa và thạch học, kiến tạo, địa chấn và địa động lực, địa hóa, cổ khí hậu, cổ sinh vật học.",
+     "url": "https://www.esc.cam.ac.uk",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.esc.cam.ac.uk/people/academic-staff",
+     "scopeNote": "Giảng viên (academic staff) theo trang danh sách của khoa; nhánh được gán theo chức danh chuyên môn ghi trên trang. Chưa có nghiên cứu viên.",
+     "units": [
+      {
+       "name": "Academic staff — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Al-Attar",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.esc.cam.ac.uk/people/david-al-attar"
+         },
+         {
+          "name": "Sanne Cottaar",
+          "role": "Giáo sư (Professor in Global Seismology)",
+          "url": "https://www.esc.cam.ac.uk/people/sanne-cottaar"
+         },
+         {
+          "name": "Adriano Gualandi",
+          "role": "Trợ lý giáo sư (Assistant Professor in Geophysics)",
+          "url": "https://www.esc.cam.ac.uk/people/adriano-gualandi"
+         },
+         {
+          "name": "Richard Harrison",
+          "role": "Giáo sư (Professor in Nanopalaeomagnetism)",
+          "url": "https://www.esc.cam.ac.uk/people/richard-harrison"
+         },
+         {
+          "name": "Sergei Lebedev",
+          "role": "Giáo sư (Professor of Geophysics)",
+          "url": "https://www.esc.cam.ac.uk/people/sergei-lebedev"
+         },
+         {
+          "name": "Jerome Neufeld",
+          "role": "Giáo sư (Professor of Earth and Planetary Fluid Dynamics; Head of Department (Interim))",
+          "url": "https://www.esc.cam.ac.uk/people/jerome-neufeld"
+         },
+         {
+          "name": "Nicholas Rawlinson",
+          "role": "Giáo sư (Professor in Earth Sciences)",
+          "url": "https://www.esc.cam.ac.uk/people/nicholas-rawlinson"
+         },
+         {
+          "name": "John Rudge",
+          "role": "Giáo sư (Professor of Geodynamics)",
+          "url": "https://www.esc.cam.ac.uk/people/john-rudge"
+         },
+         {
+          "name": "Nicky White",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.esc.cam.ac.uk/people/nicky-white"
+         },
+         {
+          "name": "Andy Woods",
+          "role": "Giáo sư (Professor; Head of Institute of Energy and Environmental Flows)",
+          "url": "https://www.esc.cam.ac.uk/people/andy-woods"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Academic staff — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Oscar Branson",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.esc.cam.ac.uk/people/dr-oscar-branson"
+         },
+         {
+          "name": "Sally Gibson",
+          "role": "Giáo sư (Professor of Petrology & Geochemistry)",
+          "url": "https://www.esc.cam.ac.uk/people/sally-gibson"
+         },
+         {
+          "name": "Edward Tipper",
+          "role": "Giáo sư (Professor of Geochemistry)",
+          "url": "https://www.esc.cam.ac.uk/people/edward-tipper"
+         },
+         {
+          "name": "Alexandra Turchyn",
+          "role": "Giáo sư (Professor of Geochemistry)",
+          "url": "https://www.esc.cam.ac.uk/people/alexandra-turchyn"
+         },
+         {
+          "name": "Helen Williams",
+          "role": "Giáo sư (Professor of Geochemistry and Planetary Science)",
+          "url": "https://www.esc.cam.ac.uk/people/helen-williams"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Academic staff — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicholas Butterfield",
+          "role": "Giáo sư (Professor in Palaeobiology)",
+          "url": "https://www.esc.cam.ac.uk/people/nicholas-butterfield"
+         },
+         {
+          "name": "Alex Copley",
+          "role": "Giáo sư (Professor of Tectonics)",
+          "url": "https://www.esc.cam.ac.uk/people/alex-copley"
+         },
+         {
+          "name": "Neil Davies",
+          "role": "Giáo sư (Professor of Sedimentary Geology)",
+          "url": "https://www.esc.cam.ac.uk/people/neil-davies"
+         },
+         {
+          "name": "Marie Edmonds",
+          "role": "Giáo sư (Professor of Volcanology and Petrology; Head of the School of Physical Sciences)",
+          "url": "https://www.esc.cam.ac.uk/people/marie-edmonds"
+         },
+         {
+          "name": "Daniel Field",
+          "role": "Giáo sư (Professor of Vertebrate Palaeontology)",
+          "url": "https://www.esc.cam.ac.uk/people/daniel-field"
+         },
+         {
+          "name": "Elizabeth Harper",
+          "role": "Giáo sư (Professor Evolutionary Malacology)",
+          "url": "https://www.esc.cam.ac.uk/people/elizabeth-harper"
+         },
+         {
+          "name": "Marian Holness",
+          "role": "Giáo sư (Professor in Igneous Petrology)",
+          "url": "https://www.esc.cam.ac.uk/people/marian-holness"
+         },
+         {
+          "name": "Alex Liu",
+          "role": "Giáo sư (Professor of Palaeobiology)",
+          "url": "https://www.esc.cam.ac.uk/people/alex-liu"
+         },
+         {
+          "name": "John Maclennan",
+          "role": "Giáo sư (Professor of Igneous Petrology)",
+          "url": "https://www.esc.cam.ac.uk/people/john-maclennan"
+         },
+         {
+          "name": "Oliver Shorttle",
+          "role": "Giáo sư (Professor of Planetary Geoscience)",
+          "url": "https://www.esc.cam.ac.uk/people/oliver-shorttle"
+         },
+         {
+          "name": "Nicholas Tosca",
+          "role": "Giáo sư (Professor of Mineralogy & Petrology)",
+          "url": "https://www.esc.cam.ac.uk/people/nicholas-tosca"
+         },
+         {
+          "name": "Maximillian Van Wyk de Vries",
+          "role": "Trợ lý giáo sư (Assistant Professor in Natural Hazards)",
+          "url": "https://www.esc.cam.ac.uk/people/maximillian-van-wyk-de-vries"
+         },
+         {
+          "name": "David Wallis",
+          "role": "Giáo sư (Professor of Rock Deformation; UKRI Future Leaders Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/david-wallis"
+         },
+         {
+          "name": "Owen Weller-Gibbs",
+          "role": "Giáo sư (Professor of Metamorphic Petrology; UKRI Future Leaders Fellow)",
+          "url": "https://www.esc.cam.ac.uk/people/owen-weller-gibbs-ne-weller"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Academic staff — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "David Hodell",
+          "role": "Giáo sư (Woodwardian Professor of Geology; Director, Godwin Laboratory for Palaeoclimate Research)",
+          "url": "https://www.esc.cam.ac.uk/people/david-hodell"
+         },
+         {
+          "name": "Ali Mashayek",
+          "role": "Giáo sư (Professor of Climate Dynamics)",
+          "url": "https://www.esc.cam.ac.uk/people/ali-mashayek"
+         },
+         {
+          "name": "Alexander Piotrowski",
+          "role": "Giáo sư (Professor of Palaeoclimatology)",
+          "url": "https://www.esc.cam.ac.uk/people/alexander-piotrowski"
+         },
+         {
+          "name": "Luke Skinner",
+          "role": "Giáo sư (Professor of Earth System Science)",
+          "url": "https://www.esc.cam.ac.uk/people/luke-skinner"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Academic staff — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Quentin Kriaa",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.esc.cam.ac.uk/people/quentin-kriaa"
+         },
+         {
+          "name": "Nicole Shibley",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.esc.cam.ac.uk/people/nicole-shibley"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Academic staff — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.esc.cam.ac.uk/people/academic-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Rachael Rhodes",
+          "role": "Trợ lý giáo sư (Assistant Professor; Honorary Researcher, British Antarctic Survey)",
+          "url": "https://www.esc.cam.ac.uk/people/rachael-rhodes"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.esc.cam.ac.uk/people/academic-staff"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "GBR",
+ "checked": "2026-12-27",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}
