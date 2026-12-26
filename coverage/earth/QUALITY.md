@@ -17,3 +17,18 @@ Mỗi đơn vị trên bản đồ được đặt tên theo nhánh ("<khoa> —
   - Chỉ 36 người (Cambridge) có link trang cá nhân; những người còn lại dẫn tới trang danh sách nhân sự của khoa.
   - Ở INAR, nhiều tên được trang nguồn hiển thị qua địa chỉ email, nên tên có thể thiếu dấu (ví dụ Back thay vì Bäck); vai trò của những người này có ghi chú.
   - Một số trang danh sách là bản lưu (stored copy) không rõ ngày.
+
+## Đợt 2 (27/12/2026)
+
+| Nước | Viện / đơn vị | Số người | Nguồn |
+|---|---|---|---|
+| DNK | Aarhus University — Department of Geoscience | 33 | geo.au.dk/en/about-geoscience/staff |
+| DNK | Københavns Universitet — NBI, Physics of Ice, Climate and Earth | 7 | ku.dk/nbi/en/employees (mới đọc một phần, chức danh Chưa rõ) |
+| SWE | Lund University — Department of Geology | 49 | trang nhân sự của khoa |
+| SWE | Lund University — Physical Geography & Ecosystem Science | 95 | trang nhân sự của khoa |
+| DEU | LMU München — Meteorologisches Institut | 44 | meteo.physik.uni-muenchen.de/personen |
+| DEU | Universität Hamburg — Meteorologisches Institut | 38 | mi.uni-hamburg.de/personen.html |
+| DEU | Universität Hamburg — Institut für Meereskunde | 64 | ifm.uni-hamburg.de/en/institute/staff |
+| DEU | Universität Hamburg — Institut für Geologie | 62 | geo.uni-hamburg.de/en/geologie/personen.html |
+
+Đã bỏ ra: giáo sư danh dự/đã nghỉ hưu, khách mời, kỹ sư, kỹ thuật viên, hành chính, điều phối dự án, trợ lý, sinh viên thạc sĩ, nhóm GIS của Lund, Sofia Feltzing (nhà thiên văn). Ở LMU, nhân viên không ghi học vị Dr. bị bỏ vì có thể là kỹ thuật viên. Trang Geologie Hamburg ghi "Scientist" cho cả giáo sư lẫn nghiên cứu viên, nên chức danh giữ nguyên như nguồn.

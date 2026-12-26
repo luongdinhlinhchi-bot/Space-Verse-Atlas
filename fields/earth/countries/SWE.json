@@ -1,0 +1,902 @@
+{
+ "cities": [
+  {
+   "id": "lund",
+   "city": "Lund",
+   "coordinates": [
+    13.19,
+    55.7
+   ],
+   "institutions": [
+    {
+     "name": "Lunds universitet — Department of Geology",
+     "type": "university",
+     "research": "Địa chất đá gốc và khoa học Đệ Tứ: cổ khí hậu, cổ hải dương, địa hóa và chu trình silic, cổ từ, địa niên đại, cổ sinh vật.",
+     "url": "https://www.geology.lu.se",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.lunduniversity.lu.se/lucat/group/v1000634",
+     "scopeNote": "Toàn bộ danh sách nhân sự của khoa theo danh bạ LUCAT; bỏ giáo sư danh dự, thành viên liên kết, khách mời, kỹ sư nghiên cứu và nhân viên hành chính.",
+     "units": [
+      {
+       "name": "Geology — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634",
+       "researchers": {
+        "people": [
+         {
+          "name": "Helena Alexanderson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Carl Alwmark",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Sanna Alwmark",
+          "role": "Trợ lý giáo sư (Associate senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Buhar Bacho",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Nikolas Benavides Höglund",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Mikael Calner",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Esben Skovhus Ditlefsen",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Ann Elofsson",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Mats Eriksson",
+          "role": "Giáo sư (Professor; Director of third cycle studies)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Katarzyna Gajewska",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Niklas Gunnarsson",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "William Hyde",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Ida Lunde Hygum",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Niklas Kappelt",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Maria Karamihalaki",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Hanna Kjellson",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Christian Lehmann",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Johan Lindgren",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Karl Ljung",
+          "role": "Giảng viên (Lecturer; Director of studies)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Miguel Patrick Marx",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Tomas Naeraa",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Anders Plan",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Anastasiia Plotnikova",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Sylvain Richoz",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Yevhenii Rohozin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Anders Scherstén",
+          "role": "Phó giáo sư (Senior lecturer; Head of department)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Steffi Schijf",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Ethan Silvester",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Göran Skog",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Patrycja Struzynska",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Ulf Söderlund",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Qin Tao",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Bingjie Yang",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Yan Ye",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Ziqi Yuan",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Gabriel Zachén",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634",
+       "researchers": {
+        "people": [
+         {
+          "name": "Caroline Björnerås",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Daniel Conley",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Johanna Stadmark",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634",
+       "researchers": {
+        "people": [
+         {
+          "name": "Karolina Brylka",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Helena Filipsson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Charlotte Sparrenbom",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634",
+       "researchers": {
+        "people": [
+         {
+          "name": "Johannes Edvardsson",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Dan Hammarlund",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Raimund Muscheler",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Mats Rundgren",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Jesper Sjolte",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geology — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Nilsson",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         },
+         {
+          "name": "Neil Suttie",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000634"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Lunds universitet — Department of Physical Geography and Ecosystem Science",
+     "type": "university",
+     "research": "Mô hình hệ sinh thái và chu trình carbon (LPJ-GUESS), trao đổi khí nhà kính, đất than bùn và băng vĩnh cửu, vi khí tượng, mây và khí hậu, thủy văn.",
+     "url": "https://www.nateko.lu.se",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.lunduniversity.lu.se/lucat/group/v1000639",
+     "scopeNote": "Toàn bộ danh sách nhân sự theo danh bạ LUCAT; chỉ lấy giảng viên, nhà nghiên cứu, nghiên cứu sau tiến sĩ và nghiên cứu sinh; bỏ thành viên liên kết, khách mời, kỹ sư, lập trình viên, nhân viên dự án và hành chính, và nhóm GIS.",
+     "units": [
+      {
+       "name": "INES — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anders Ahlström",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Cecilia Akselsson",
+          "role": "Giáo sư (Professor, Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Christina Elena Albus",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Arampola Mudiyanselage Nuwanthi Sashiprabha Arampola",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Jonas Ardö",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Tim Arnold",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Martin Berggren",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "John Bergkvist",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Freja Bjuhr",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Albert Brangarí",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Zhanzhang Cai",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Nitin Chaudhary",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Anders Dahlner",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Wenquan Dong",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Annemarie Eckes-Shephard",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Lina Eklund",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Lars Eklundh",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Filipe Gomes de Almeida",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Carlos Gomez",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Renkui Guo",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Adrian Gustafson",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Antje Gärtner",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Karin Hall",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Abdulghani Hasan",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Shaokun He",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Jutta Holst",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Thomas Holst",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Erica Jaakkola",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Hongxiao Jin",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Anna Maria Jönsson",
+          "role": "Giáo sư (Professor, Head of department)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Clarisse Kagoyire",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Calyne Khamila",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Natascha Kljun",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Margot Knapen",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Fredrik Lagergren",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Patryk Lakomiec",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Raija Lañas",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Jiahui Lin",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Wan Ni Lin",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Mats Lindeskog",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Zhengyao Lu",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Matilda Lundström",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Vishnu Thilakan Manaparambil",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Hanna Marsh",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Márcio Fernando Mathe",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Paul Miller",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Mengyuan Mu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Gilbert Nduwayezu",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Lars Nieradzik",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Per-Ola Olsson",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Rachid Oucheikh",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Didac Pascual",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Freddy Pazhambilly Paul",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Ross Petersen",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Alexandra Pongrácz",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Anneli Poska",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Thomas Pugh",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Emily Register",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Lovisa Rosenquist Ohlsson",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Enass Said",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Purnendu Sardar",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Anna Schultze",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Jonathan Seaquist",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Shubham Singh",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Benjamin Smith",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Chansopheaktra Sovann",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Lena Ström",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Tetiana Svystun",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Torbern Tagesson",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "David Tenenbaum",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Anna Terskaia",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Shangharsha Thapa",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Yohanna Villalobos",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral fellow)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Camille Volle",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Anna-Kristina Voss",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Lanhui Wang",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Yi Wang",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Veronika Widengren",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Aleksander Wieckowski",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Minchao Wu",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Zhendong Wu",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "David Wårlind",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Wenxin Zhang",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Pengxiang Zhao",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Haoming Zhong",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Hao Zhou",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Yuzuo Zhu",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "INES — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639",
+       "researchers": {
+        "people": [
+         {
+          "name": "Zheng Duan",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Emma Johansson",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Margareta Johansson",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Andreas Persson",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "INES — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ute Karstens",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Harry Lankreijer",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Vaughan Phillips",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         },
+         {
+          "name": "Marko Scholze",
+          "role": "Phó giáo sư (Senior lecturer)",
+          "url": "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.lunduniversity.lu.se/lucat/group/v1000639"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "SWE",
+ "checked": "2026-12-27",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng.",
+ "listSource": ""
+}
