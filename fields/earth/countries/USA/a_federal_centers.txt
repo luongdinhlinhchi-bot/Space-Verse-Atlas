@@ -1,0 +1,778 @@
+// Hoa Kỳ — Cơ quan Liên bang, Phòng thí nghiệm Quốc gia & Viện Nghiên cứu Độc lập về Khoa học Trái Đất (Earth Sciences)
+
+// ============================================================
+// 1. USGS — United States Geological Survey
+// ============================================================
+
+@inst USGS Earthquake Science Center (ESC)
+city: menlo_park
+type: agency
+url: https://earthquake.usgs.gov/contactus/menlo/staff/
+research: Nghiên cứu vật lý động đất, địa chấn học, đứt gãy hoạt động, cảnh báo sớm động đất (ShakeAlert) và đánh giá hiểm họa địa chấn tại miền Tây Hoa Kỳ và đới hút chìm Cascadia.
+coverage: partial
+structure: Trung tâm đặt trụ sở chính tại Menlo Park (CA) với các văn phòng vùng trọng điểm tại Pasadena (CA) và Seattle (WA).
+structureUrl: https://earthquake.usgs.gov/contactus/menlo/staff/
+scope: Tổng hợp lãnh đạo trung tâm và các nhà địa vật lý, địa chấn học, địa chất học nghiên cứu tiêu biểu đã xác minh từ danh bạ chính thức USGS.
+
+#unit Menlo Park Headquarters — Earthquake Physics & Hazards
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://earthquake.usgs.gov/contactus/menlo/staff/
+src: https://earthquake.usgs.gov/contactus/menlo/staff/ ; https://www.usgs.gov/connect/staff-profiles
+p: Christine A. Goulet | Giám đốc | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Shane Detweiler | Phó giám đốc | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Annemarie Baltay | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Jeanne Hardebeck | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Ruth Harris | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Sarah Minson | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Rufus D. Catchings | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Stephen J. Angster | Nghiên cứu viên | https://earthquake.usgs.gov/contactus/menlo/staff/
+
+#unit Pasadena & Seattle Field Offices — ShakeAlert & Cascadia Seismology
+kind: Nhóm nghiên cứu
+location: Pasadena (CA) & Seattle (WA)
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://earthquake.usgs.gov/contactus/menlo/staff/
+src: https://earthquake.usgs.gov/contactus/menlo/staff/ ; https://www.usgs.gov/connect/staff-profiles
+p: Elizabeth S. Cochran | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Susan E. Hough | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Morgan Page | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Katherine Scharer | Nghiên cứu viên | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Alan Yong | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Andrew J. Barbour | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Nicholas M. Beeler | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+p: Joan Gomberg | Nhà khoa học | https://earthquake.usgs.gov/contactus/menlo/staff/
+
+@inst USGS Volcano Science Center (VSC)
+city: vancouver_wa
+type: agency
+url: https://www.usgs.gov/volcano-science-center/about
+research: Giám sát núi lửa, địa chấn núi lửa, biến dạng vỏ Trái Đất, địa hóa khí núi lửa và đánh giá hiểm họa phun trào trên toàn Hoa Kỳ (Cascades, Hawaii, Alaska, California, Yellowstone).
+coverage: partial
+structure: Điều phối 5 đài quan sát núi lửa gồm Cascades (CVO), Hawaiian (HVO), Alaska (AVO), California (CalVO) và Yellowstone (YVO).
+structureUrl: https://www.usgs.gov/volcano-science-center/about
+scope: Tổng hợp lãnh đạo trung tâm, các nhà khoa học phụ trách đài quan sát và các nhà nghiên cứu núi lửa đã xác minh qua trang chính thức USGS.
+
+#unit Volcano Science Center & US Volcano Observatories
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.usgs.gov/volcano-science-center/about
+src: https://www.usgs.gov/volcano-science-center/about ; https://www.usgs.gov/volcano-science-center/cascades-volcano-observatory/connect ; https://www.usgs.gov/volcano-science-center/hawaiian-volcano-observatory/connect
+p: Christina Neal | Giám đốc | https://www.usgs.gov/volcano-science-center/about
+p: Wendy Stovall | Phó giám đốc | https://www.usgs.gov/volcano-science-center/about
+p: Jon Major | Trưởng bộ phận (Cascades Volcano Observatory) | https://www.usgs.gov/volcano-science-center/cascades-volcano-observatory/connect
+p: Ken Hon | Trưởng bộ phận (Hawaiian Volcano Observatory) | https://www.usgs.gov/volcano-science-center/hawaiian-volcano-observatory/connect
+p: David Phillips | Phó trưởng bộ phận (Hawaiian Volcano Observatory) | https://www.usgs.gov/volcano-science-center/hawaiian-volcano-observatory/connect
+p: Matt M. Haney | Trưởng bộ phận (Alaska Volcano Observatory) | https://www.usgs.gov/volcano-science-center/about
+p: Michael Poland | Trưởng bộ phận (Yellowstone Volcano Observatory) | https://www.usgs.gov/volcano-science-center/about
+p: Andrew Todd Calvert | Nhà khoa học (California Volcano Observatory) | https://www.usgs.gov/volcano-science-center/about
+p: Seth Moran | Nhà khoa học | https://www.usgs.gov/volcano-science-center/cascades-volcano-observatory/connect
+p: David Sherrod | Nghiên cứu viên | https://www.usgs.gov/volcano-science-center/about
+
+@inst USGS Geology, Minerals, Energy, and Geophysics Science Center (GMEGSC)
+city: lakewood
+type: agency
+url: https://www.usgs.gov/centers/geology-minerals-energy-and-geophysics-science-center/connect
+research: Lập bản đồ địa chất, đánh giá tài nguyên khoáng sản thiết yếu (đất hiếm), năng lượng địa nhiệt, địa vật lý điện từ trường (magnetotellurics), cổ từ và trượt lở đất tại miền Tây Hoa Kỳ.
+coverage: partial
+structure: Trực thuộc Khối Năng lượng và Khoáng sản của USGS với các văn phòng tại California, Washington, Colorado, Arizona và Nevada.
+structureUrl: https://www.usgs.gov/centers/geology-minerals-energy-and-geophysics-science-center/connect
+scope: Tổng hợp lãnh đạo trung tâm và các nhà địa chất, địa vật lý nghiên cứu đã xác minh qua cổng hồ sơ nhân sự USGS.
+
+#unit Geologic Mapping, Critical Minerals & Geophysics
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.usgs.gov/centers/geology-minerals-energy-and-geophysics-science-center/connect
+src: https://www.usgs.gov/centers/geology-minerals-energy-and-geophysics-science-center/connect ; https://www.usgs.gov/staff-profiles
+p: Jorge Vazquez | Giám đốc | https://www.usgs.gov/centers/geology-minerals-energy-and-geophysics-science-center/connect
+p: Lukas Zurcher | Phó giám đốc | https://www.usgs.gov/centers/geology-minerals-energy-and-geophysics-science-center/connect
+p: Kevin Schmidt | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+p: Mark J. Mihalasky | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+p: Allen Andersen | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+p: Jared Peacock | Nhà khoa học | https://www.usgs.gov/staff-profiles
+p: Jonathan Glen | Nhà khoa học | https://www.usgs.gov/staff-profiles
+p: Victoria Langenheim | Nhà khoa học | https://www.usgs.gov/staff-profiles
+
+@inst USGS Woods Hole Coastal and Marine Science Center (WHCMSC)
+city: woods_hole
+type: agency
+url: https://www.usgs.gov/centers/whcmsc
+research: Nghiên cứu địa chất biển và đới bờ Đại Tây Dương, vận chuyển trầm tích, động lực bờ biển, biến đổi mực nước biển và lập bản đồ đáy biển.
+coverage: partial
+structure: Thuộc Chương trình Hiểm họa và Tài nguyên Biển & Đới bờ của USGS tại Woods Hole (MA).
+structureUrl: https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+scope: Tổng hợp ban giám đốc và các nhà địa chất, hải dương học vật lý tiêu biểu đã xác minh từ trang chính thức WHCMSC.
+
+#unit Coastal & Marine Geology — Atlantic Margin
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+src: https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect ; https://www.usgs.gov/staff-profiles
+p: Brita J. Jessen | Giám đốc | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Jane F. Denny | Phó giám đốc | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Seth D. Ackerman | Nghiên cứu viên | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Kate Ackerman | Nghiên cứu viên | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Brian Andrews | Nghiên cứu viên | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Alfredo Aretxabaleta | Nhà khoa học | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Laura Brothers | Nghiên cứu viên | https://www.usgs.gov/centers/whcmsc/science/woods-hole-coastal-and-marine-science-center-connect
+p: Sarah J. Widlansky | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+
+@inst USGS Pacific Coastal and Marine Science Center (PCMSC)
+city: santa_cruz
+type: agency
+url: https://www.usgs.gov/centers/pcmsc
+research: Nghiên cứu hiểm họa ven biển Thái Bình Dương, hệ thống mô hình bão ven bờ (CoSMoS), xói lở bờ biển, động lực trầm tích cửa sông và rạn san hô bảo vệ bờ.
+coverage: partial
+structure: Trụ sở chính tại Santa Cruz (CA) cùng các cơ sở thực địa ở Menlo Park và Moffett Field.
+structureUrl: https://www.usgs.gov/centers/pcmsc/contacts-and-personnel-usgs-coastal-and-marine-geology-program
+scope: Bao gồm các nhà địa chất nghiên cứu trọng điểm của PCMSC đã xác minh qua hồ sơ nhân sự USGS.
+
+#unit Pacific Coastal Hazards & Sediment Dynamics
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.usgs.gov/centers/pcmsc
+src: https://www.usgs.gov/centers/pcmsc ; https://www.usgs.gov/staff-profiles
+p: Patrick Barnard | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+p: Curt Storlazzi | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+p: Jonathan Warrick | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+p: Amy East | Nghiên cứu viên | https://www.usgs.gov/staff-profiles
+
+@inst USGS Water Resources Mission Area (WMA) & Hydrologic Instrumentation Facility
+city: reston
+type: agency
+url: https://www.usgs.gov/mission-areas/water-resources
+research: Quan trắc tài nguyên nước quốc gia, mô hình hóa thủy văn tích hợp, dự báo lũ lụt và phát triển thiết bị đo thủy văn phối hợp cùng Trung tâm Nước Quốc gia (NWC) tại Tuscaloosa (AL).
+coverage: partial
+structure: Văn phòng điều hành tại Reston (VA) và Cơ sở Thiết bị Thủy văn (HIF) đặt cạnh NOAA National Water Center ở Tuscaloosa (AL).
+structureUrl: https://www.usgs.gov/mission-areas/water-resources
+scope: Tổng hợp ban lãnh đạo cấp cao của USGS Water Resources Mission Area đã xác minh từ trang chính thức USGS.
+
+#unit Water Resources Leadership & National Hydrologic Prediction
+kind: Nhóm nghiên cứu
+location: Reston (VA) & Tuscaloosa (AL)
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.usgs.gov/mission-areas/water-resources
+src: https://www.usgs.gov/mission-areas/water-resources
+p: Bill Werkheiser | Giám đốc | https://www.usgs.gov/mission-areas/water-resources
+p: Joshua Joseph | Phó giám đốc | https://www.usgs.gov/mission-areas/water-resources
+p: Meredith Martin | Nhà khoa học | https://www.usgs.gov/mission-areas/water-resources
+p: Tim McHale | Nhà khoa học | https://www.usgs.gov/mission-areas/water-resources
+p: Nate Booth | Phó giám đốc | https://www.usgs.gov/mission-areas/water-resources
+p: Andrea Ostroff | Phó giám đốc | https://www.usgs.gov/mission-areas/water-resources
+
+// ============================================================
+// 2. NOAA — National Oceanic and Atmospheric Administration
+// ============================================================
+
+@inst NOAA Geophysical Fluid Dynamics Laboratory (GFDL)
+city: princeton
+type: agency
+url: https://www.gfdl.noaa.gov/
+research: Mô hình hóa động lực học chất lưu địa vật lý, mô hình khí hậu và hệ thống Trái Đất toàn cầu (ESM4/CM4), vật lý khí quyển, hoàn lưu đại dương – băng quyển và sinh thái biển.
+coverage: partial
+structure: Gồm Ban giám đốc và 6 bộ phận nghiên cứu: Atmospheric Physics, Ocean & Cryosphere, Weather & Climate Dynamics, Earth System Processes, Marine Ecosystem & Downscaling, Modeling Systems.
+structureUrl: https://www.gfdl.noaa.gov/staff-directory/
+scope: Tổng hợp ban giám đốc, trưởng các bộ phận khoa học và các nhà khoa học vật lý tiêu biểu đã xác minh từ danh bạ GFDL.
+
+#unit Laboratory Directorate & Atmospheric Physics / Climate Dynamics
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.gfdl.noaa.gov/staff-directory/
+src: https://www.gfdl.noaa.gov/staff-directory/ ; https://www.gfdl.noaa.gov/meet-our-scientists/
+p: V. Ramaswamy | Giám đốc | https://www.gfdl.noaa.gov/staff-directory/
+p: Whit Anderson | Phó giám đốc | https://www.gfdl.noaa.gov/staff-directory/
+p: Lauren Koellermeier | Phó giám đốc | https://www.gfdl.noaa.gov/staff-directory/
+p: David Paynter | Trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Ming Zhao | Phó trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Lucas Harris | Trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Rusty Benson | Trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Lauren Chilutti | Phó trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Andrew Wittenberg | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+p: Leo Donner | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+p: Paul Ginoux | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+p: John Krasting | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+p: Kirsten Findell | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+p: Nadir Jeevanjee | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+p: Vaishali Naik | Nhà khoa học | https://www.gfdl.noaa.gov/meet-our-scientists/
+
+#unit Ocean, Cryosphere & Earth System Processes
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.gfdl.noaa.gov/staff-directory/
+src: https://www.gfdl.noaa.gov/staff-directory/ ; https://www.gfdl.noaa.gov/meet-our-scientists/
+p: Rong Zhang | Trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: John Dunne | Trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Charles Stock | Trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+p: Keith Dixon | Phó trưởng bộ phận | https://www.gfdl.noaa.gov/staff-directory/
+
+@inst NOAA Chemical Sciences Laboratory (CSL)
+city: boulder
+type: agency
+url: https://csl.noaa.gov/
+research: Hóa học khí quyển, quá trình sol khí – mây – khí hậu, hóa học tầng đối lưu và tầng bình lưu, viễn thám khí quyển và phát triển thiết bị đo thành phần hóa học khí quyển.
+coverage: partial
+structure: Gồm Ban giám đốc và các chương trình nghiên cứu về sol khí, thành phần khí quyển, mô hình hóa và hóa học tầng đối lưu/bình lưu.
+structureUrl: https://csl.noaa.gov/about/organization/
+scope: Tổng hợp lãnh đạo phòng thí nghiệm và các trưởng nhóm chương trình nghiên cứu đã xác minh từ trang tổ chức CSL.
+
+#unit Atmospheric Chemistry, Aerosols & Remote Sensing
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://csl.noaa.gov/about/organization/
+src: https://csl.noaa.gov/about/organization/ ; https://csl.noaa.gov/people/
+p: David W. Fahey | Giám đốc | https://csl.noaa.gov/about/organization/
+p: Steven S. Brown | Phó giám đốc | https://csl.noaa.gov/about/organization/
+p: Jason M. Watkins | Phó giám đốc | https://csl.noaa.gov/about/organization/
+p: Daniel Murphy | Trưởng nhóm nghiên cứu | https://csl.noaa.gov/people/
+p: Joshua Schwarz | Trưởng nhóm nghiên cứu | https://csl.noaa.gov/people/
+p: Carsten Warneke | Trưởng nhóm nghiên cứu | https://csl.noaa.gov/people/
+p: James Burkholder | Trưởng nhóm nghiên cứu | https://csl.noaa.gov/people/
+p: Amy Butler | Trưởng nhóm nghiên cứu | https://csl.noaa.gov/people/
+p: Brian McDonald | Trưởng nhóm nghiên cứu | https://csl.noaa.gov/people/
+
+@inst NOAA Physical Sciences Laboratory (PSL)
+city: boulder
+type: agency
+url: https://psl.noaa.gov/
+research: Vật lý khí quyển, tương tác khí quyển – đại dương, lớp biên khí quyển, thủy văn ứng dụng, dự báo thời tiết cực đoan và đồng hóa dữ liệu.
+coverage: partial
+structure: Gồm Văn phòng Giám đốc và 5 bộ phận nghiên cứu: Atmosphere–Ocean Processes, Boundary Layer, Data & Field Campaigns, Hydrology Applications, Model & Data Assimilation.
+structureUrl: https://psl.noaa.gov/about/organization/
+scope: Tổng hợp ban giám đốc và toàn bộ trưởng các bộ phận nghiên cứu của PSL đã xác minh từ trang chính thức PSL.
+
+#unit Physical Sciences & Boundary Layer / Hydrology Divisions
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://psl.noaa.gov/about/organization/
+src: https://psl.noaa.gov/about/organization/ ; https://psl.noaa.gov/people/staff.html
+p: Roger Pulwarty | Giám đốc | https://psl.noaa.gov/people/
+p: Gary Wick | Phó giám đốc | https://psl.noaa.gov/people/
+p: Juliana Dias | Trưởng bộ phận | https://psl.noaa.gov/about/organization/
+p: Jennifer Bednar | Trưởng bộ phận | https://psl.noaa.gov/about/organization/
+p: Ludovic Bariteau | Trưởng bộ phận | https://psl.noaa.gov/about/organization/
+p: Kelly Mahoney | Trưởng bộ phận | https://psl.noaa.gov/about/organization/
+p: Philip Pegion | Trưởng bộ phận | https://psl.noaa.gov/about/organization/
+
+@inst NOAA Global Monitoring Laboratory (GML)
+city: boulder
+type: agency
+url: https://gml.noaa.gov/
+research: Quan trắc dài hạn khí nhà kính, chu trình carbon toàn cầu (CCGG), chất suy giảm tầng ozone, bức xạ bề mặt, sol khí và vận hành các trạm quan trắc cơ sở toàn cầu (Mauna Loa, Barrow, Nam Cực).
+coverage: partial
+structure: Gồm Văn phòng Giám đốc và các bộ phận CCGG, GRAD, LOGOS, OZWV, TTEA, OBOP.
+structureUrl: https://gml.noaa.gov/about/organization.html
+scope: Tổng hợp ban lãnh đạo phòng thí nghiệm đã xác minh từ trang chính thức NOAA GML.
+
+#unit Global Greenhouse Gas, Ozone & Radiation Monitoring
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://gml.noaa.gov/about/contacts.html
+src: https://gml.noaa.gov/about/contacts.html ; https://gml.noaa.gov/about/organization.html ; https://gml.noaa.gov/staff/
+p: Vanda Grubišić | Giám đốc | https://gml.noaa.gov/about/contacts.html
+p: Brian Vasel | Phó giám đốc | https://gml.noaa.gov/about/contacts.html
+p: Colm Sweeney | Phó giám đốc | https://gml.noaa.gov/about/contacts.html
+
+@inst NOAA Atlantic Oceanographic and Meteorological Laboratory (AOML)
+city: miami
+type: agency
+url: https://www.aoml.noaa.gov/
+research: Nghiên cứu bão nhiệt đới (Hurricane Research Division), hải dương học vật lý Đại Tây Dương (PhOD) và hóa học – hệ sinh thái đại dương (OCED).
+coverage: partial
+structure: Gồm 3 bộ phận nghiên cứu chính: Hurricane Research Division (HRD), Physical Oceanography Division (PhOD) và Ocean Chemistry & Ecosystems Division (OCED).
+structureUrl: https://www.aoml.noaa.gov/
+scope: Tổng hợp lãnh đạo các bộ phận nghiên cứu bão và hải dương học vật lý đã xác minh từ trang chính thức AOML.
+
+#unit Hurricane Research Division (HRD)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.aoml.noaa.gov/
+src: https://www.aoml.noaa.gov/
+p: Ghassan Alaka | Giám đốc | https://www.aoml.noaa.gov/
+p: Shirley T. Murillo | Phó giám đốc | https://www.aoml.noaa.gov/
+
+#unit Physical Oceanography Division (PhOD)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.aoml.noaa.gov/
+src: https://www.aoml.noaa.gov/
+p: Candice Hall | Giám đốc | https://www.aoml.noaa.gov/
+p: Renellys Perez | Phó giám đốc | https://www.aoml.noaa.gov/
+
+@inst NOAA Pacific Marine Environmental Laboratory (PMEL)
+city: seattle
+type: agency
+url: https://www.pmel.noaa.gov/
+research: Hải dương học khí hậu Thái Bình Dương, El Niño / La Niña (hệ thống phao nhiệt đới toàn cầu), axit hóa đại dương, chu trình carbon biển và tương tác Trái Đất – đại dương.
+coverage: partial
+structure: Trụ sở chính tại Seattle (WA) và cơ sở phối hợp tại Newport (OR), gồm các bộ phận Ocean Environment, Ocean Climate và Engineering Development.
+structureUrl: https://www.pmel.noaa.gov/organization
+scope: Tổng hợp giám đốc phòng thí nghiệm và các nhà khoa học cao cấp tiêu biểu đã xác minh từ trang chính thức PMEL.
+
+#unit Ocean Climate, Carbon Cycle & Marine Environment
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.pmel.noaa.gov/people
+src: https://www.pmel.noaa.gov/people ; https://www.pmel.noaa.gov/organization
+p: Michelle M. McClure | Giám đốc | https://www.pmel.noaa.gov/people
+p: Richard A. Feely | Nhà khoa học | https://www.pmel.noaa.gov/people
+p: Michael McPhaden | Nhà khoa học | https://www.pmel.noaa.gov/people
+p: Simone Alin | Nhà khoa học | https://www.pmel.noaa.gov/people
+p: Adrienne J. Sutton | Nhà khoa học | https://www.pmel.noaa.gov/people
+p: Meghan Cronin | Nhà khoa học | https://www.pmel.noaa.gov/people
+p: Patricia Quinn | Nhà khoa học | https://www.pmel.noaa.gov/people
+p: Dongxiao Zhang | Nhà khoa học | https://www.pmel.noaa.gov/people
+
+@inst NOAA National Severe Storms Laboratory (NSSL)
+city: norman
+type: agency
+url: https://www.nssl.noaa.gov/
+research: Nghiên cứu dông bão cực đoan, lốc xoáy, radar thời tiết mảng pha, dự báo cảnh báo sớm (Warn-on-Forecast) và thủy văn lũ quét.
+coverage: partial
+structure: Đặt tại Norman (OK), phối hợp chặt chẽ với Đại học Oklahoma (CIWRO) qua các nhánh nghiên cứu radar, phân tích bão và mô hình dự báo.
+structureUrl: https://www.nssl.noaa.gov/directory/
+scope: Tổng hợp ban giám đốc và các nhà khoa học khí tượng nghiên cứu tiêu biểu đã xác minh từ danh bạ NSSL.
+
+#unit Severe Storms, Radar & Warn-on-Forecast Research
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.nssl.noaa.gov/directory/
+src: https://www.nssl.noaa.gov/directory/ ; https://inside.nssl.noaa.gov/profiles/
+p: DaNa L. Carlis | Giám đốc | https://www.nssl.noaa.gov/directory/
+p: Pam Heinselman | Phó giám đốc | https://www.nssl.noaa.gov/directory/
+p: Kurt Hondl | Phó giám đốc | https://www.nssl.noaa.gov/directory/
+p: Dusan S. Zrnic | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Addison Alford | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Kodi Berry | Phó trưởng bộ phận | https://www.nssl.noaa.gov/directory/
+p: Harold Brooks | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Patrick Burke | Trưởng nhóm nghiên cứu | https://www.nssl.noaa.gov/directory/
+p: Kristin Calhoun | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Jacob Carlin | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Adam J. Clark | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Michael Coniglio | Nhà khoa học | https://www.nssl.noaa.gov/directory/
+p: Jonathan J. Gourley | Trưởng nhóm nghiên cứu | https://www.nssl.noaa.gov/directory/
+
+@inst NOAA National Hurricane Center (NHC)
+city: miami
+type: agency
+url: https://www.nhc.noaa.gov/
+research: Dự báo, phân tích và cảnh báo bão nhiệt đới Đại Tây Dương và Đông Thái Bình Dương, nghiên cứu nước dâng do bão (Storm Surge) và công nghệ dự báo nhiệt đới.
+coverage: partial
+structure: Gồm Văn phòng Giám đốc, Hurricane Specialist Unit (HSU), Tropical Analysis & Forecast Branch (TAFB), Storm Surge Unit (SSU) và Technology & Science Branch (TSB).
+structureUrl: https://www.nhc.noaa.gov/
+scope: Tổng hợp ban giám đốc, chuyên gia bão, nhóm nước dâng do bão và nhánh khoa học công nghệ đã xác minh từ danh bạ NHC.
+
+#unit Hurricane Specialists, Storm Surge & Science Branch
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.nhc.noaa.gov/
+src: https://www.nhc.noaa.gov/
+p: Michael Brennan | Giám đốc | https://www.nhc.noaa.gov/
+p: Jamie Rhome | Phó giám đốc | https://www.nhc.noaa.gov/
+p: Jorge Aguirre-Echevarria | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Nelsie Ramos | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Evelyn Rivera-Acevedo | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Gladys Rubio | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Brian Adams | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Sandy Delgado | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Keren Rosado-Vazquez | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Cody Fritz | Trưởng nhóm nghiên cứu | https://www.nhc.noaa.gov/
+p: Laura Alaka | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Cassandra Mora | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Heather Nepaul | Nhà khoa học | https://www.nhc.noaa.gov/
+p: Pablo Santos | Trưởng bộ phận | https://www.nhc.noaa.gov/
+p: David Zelinsky | Trưởng nhóm nghiên cứu | https://www.nhc.noaa.gov/
+
+@inst NOAA National Centers for Environmental Information (NCEI)
+city: asheville
+type: agency
+url: https://www.ncei.noaa.gov/
+research: Trung tâm lưu trữ và quản lý dữ liệu khí hậu, thời tiết, đại dương, địa vật lý và bờ biển lớn nhất thế giới trực thuộc NOAA NESDIS.
+coverage: partial
+structure: Trụ sở chính đặt tại Asheville (NC), điều phối các kho dữ liệu khí hậu, đại dương và địa vật lý quốc gia.
+structureUrl: https://www.ncei.noaa.gov/
+scope: Tổng hợp ban giám đốc điều hành trung tâm đã xác minh từ trang chính thức NOAA NCEI.
+
+#unit Executive Directorate & Environmental Data Stewardship
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.ncei.noaa.gov/
+src: https://www.ncei.noaa.gov/
+p: Derek Arndt | Giám đốc | https://www.ncei.noaa.gov/
+p: Joseph Pica | Phó giám đốc | https://www.ncei.noaa.gov/
+p: Tim Owen | Phó giám đốc | https://www.ncei.noaa.gov/
+
+// ============================================================
+// 3. NSF NCAR — National Center for Atmospheric Research
+// ============================================================
+
+@inst NSF National Center for Atmospheric Research (NCAR)
+city: boulder
+type: institute
+url: https://ncar.ucar.edu/
+research: Trung tâm nghiên cứu hàng đầu của Hoa Kỳ về khoa học khí quyển và hệ thống Trái Đất: mô hình khí hậu CESM, dự báo thời tiết quy mô vừa WRF/MPAS, hóa học khí quyển, quan trắc hàng không/radar và vật lý tầng cao.
+coverage: partial
+structure: Do UCAR quản lý dưới sự tài trợ của NSF; gồm các phòng thí nghiệm CGD, MMM, ACOM, EOL, HAO, CISL và RAL tại Boulder (CO).
+structureUrl: https://ncar.ucar.edu/
+scope: Tổng hợp giám đốc các phòng thí nghiệm trọng điểm (CGD, MMM, ACOM, EOL, HAO) và các nhà khoa học cao cấp tiêu biểu đã xác minh từ trang UCAR/NCAR.
+
+#unit Climate and Global Dynamics Laboratory (CGD)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.cgd.ucar.edu/
+src: https://www.cgd.ucar.edu/ ; https://ncar.ucar.edu/
+p: Jon Petch | Giám đốc | https://www.cgd.ucar.edu/
+p: Gerald Meehl | Nhà khoa học | https://www.cgd.ucar.edu/
+p: Clara Deser | Nhà khoa học | https://www.cgd.ucar.edu/
+p: David Lawrence | Nhà khoa học | https://www.cgd.ucar.edu/
+p: Andy Wood | Nhà khoa học | https://www.cgd.ucar.edu/
+
+#unit Mesoscale & Microscale Meteorology Laboratory (MMM)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.mmm.ucar.edu/
+src: https://www.mmm.ucar.edu/ ; https://ncar.ucar.edu/
+p: Gretchen Mullendore | Giám đốc | https://www.mmm.ucar.edu/
+p: William Skamarock | Nhà khoa học | https://www.mmm.ucar.edu/
+p: Rich Rotunno | Nhà khoa học | https://www.mmm.ucar.edu/
+p: James Done | Nhà khoa học | https://www.mmm.ucar.edu/
+
+#unit Atmospheric Chemistry Observations & Modeling (ACOM)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường
+url: https://www.acom.ucar.edu/
+src: https://www.acom.ucar.edu/ ; https://ncar.ucar.edu/
+p: Pieternel Levelt | Giám đốc | https://www.acom.ucar.edu/
+p: Louisa Emmons | Nhà khoa học | https://www.acom.ucar.edu/
+p: Bill Randel | Nhà khoa học | https://www.acom.ucar.edu/
+p: David Edwards | Nhà khoa học | https://www.acom.ucar.edu/
+
+#unit Earth Observing Laboratory (EOL) & High Altitude Observatory (HAO)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.eol.ucar.edu/
+src: https://www.eol.ucar.edu/ ; https://www2.hao.ucar.edu/
+p: Allison McComiskey | Giám đốc | https://www.eol.ucar.edu/
+p: Mike Wiltberger | Giám đốc | https://www2.hao.ucar.edu/
+
+// ============================================================
+// 4. DOE National Laboratories — Earth & Environmental Sciences
+// ============================================================
+
+@inst Lawrence Berkeley National Laboratory (LBNL) — Earth and Environmental Sciences Area (EESA)
+city: berkeley
+type: institute
+url: https://eesa.lbl.gov/
+research: Khoa học khí hậu, hệ sinh thái trên cạn, thủy văn lưu vực, địa vật lý ứng dụng, địa hóa học dưới bề mặt, lưu trữ carbon địa chất và năng lượng địa nhiệt.
+coverage: partial
+structure: Khối EESA gồm 2 bộ phận khoa học chính: Climate and Ecosystem Sciences Division (CESD) và Energy Geosciences Division (EGD).
+structureUrl: https://eesa.lbl.gov/
+scope: Tổng hợp ban lãnh đạo khối EESA và giám đốc/phó giám đốc hai bộ phận CESD và EGD đã xác minh từ trang chính thức LBNL.
+
+#unit Climate & Ecosystem Sciences (CESD) and Energy Geosciences (EGD)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường
+url: https://eesa.lbl.gov/
+src: https://eesa.lbl.gov/
+p: Alistair Rogers | Phó giám đốc | https://eesa.lbl.gov/
+p: Sandy Chin | Phó giám đốc | https://eesa.lbl.gov/
+p: William J. Riley | Trưởng bộ phận | https://eesa.lbl.gov/
+p: Eoin Brodie | Phó trưởng bộ phận | https://eesa.lbl.gov/
+p: Peter S. Nico | Trưởng bộ phận | https://eesa.lbl.gov/
+
+@inst Pacific Northwest National Laboratory (PNNL) — Atmospheric, Climate & Earth Sciences (ACES)
+city: richland
+type: institute
+url: https://www.pnnl.gov/
+research: Khí tượng lớp biên, mô hình hóa hệ thống Trái Đất, tương tác khí quyển – sinh quyển, thủy văn học và vận chuyển phản ứng địa hóa đa tỷ lệ (thuộc Earth and Biological Sciences Directorate).
+coverage: partial
+structure: Đặt tại Richland (WA), vận hành cơ sở ARM (Atmospheric Radiation Measurement) và phòng thí nghiệm phân tử môi trường EMSL.
+structureUrl: https://www.pnnl.gov/
+scope: Tổng hợp các nhà khoa học khí quyển, thủy văn và địa hóa tiêu biểu thuộc khối EBSD/ACES đã xác minh từ trang chính thức PNNL.
+
+#unit Atmospheric, Climate & Earth System Modeling
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.pnnl.gov/
+src: https://www.pnnl.gov/
+p: Larry Berg | Giám đốc | https://www.pnnl.gov/
+p: Tirthankar Chakraborty | Nhà khoa học | https://www.pnnl.gov/
+p: Zeli Tan | Nhà khoa học | https://www.pnnl.gov/
+p: Nathalie Voisin | Nhà khoa học | https://www.pnnl.gov/
+p: Timothy Scheibe | Giám đốc | https://www.pnnl.gov/
+p: Pubudu Handakumbura | Trưởng nhóm nghiên cứu | https://www.pnnl.gov/
+p: Joshua Elmore | Nhà khoa học | https://www.pnnl.gov/
+
+@inst Oak Ridge National Laboratory (ORNL) — Environmental Sciences Division (ESD)
+city: oak_ridge
+type: institute
+url: https://www.ornl.gov/division/esd
+research: Sinh địa hóa hệ sinh thái Bắc Cực (NGEE Arctic), mô hình hóa hệ thống Trái Đất (E3SM), chu trình carbon, khoa học lưu vực nước và trung tâm dữ liệu sinh địa hóa ORNL DAAC.
+coverage: partial
+structure: Thuộc khối Biological and Environmental Systems Science Directorate (BESSD) của ORNL tại Oak Ridge (TN).
+structureUrl: https://www.ornl.gov/division/esd
+scope: Tổng hợp lãnh đạo khối/bộ phận và các nhà khoa học cao cấp của ESD đã xác minh từ trang chính thức ORNL.
+
+#unit Terrestrial Ecosystem, Biogeochemistry & Earth Systems
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường
+url: https://www.ornl.gov/division/esd
+src: https://www.ornl.gov/division/esd
+p: Kate Evans | Phó giám đốc | https://www.ornl.gov/division/esd
+p: Peter Thornton | Trưởng bộ phận | https://www.ornl.gov/division/esd
+p: Anthony Armstrong | Trưởng nhóm nghiên cứu | https://www.ornl.gov/division/esd
+p: Natalie Griffiths | Nhà khoa học | https://www.ornl.gov/division/esd
+p: Colleen Iversen | Nhà khoa học | https://www.ornl.gov/division/esd
+p: Daniel Ricciuto | Nhà khoa học | https://www.ornl.gov/division/esd
+p: Yaxing Wei | Nhà khoa học | https://www.ornl.gov/division/esd
+p: Richard Norby | Danh dự (emeritus) | https://www.ornl.gov/division/esd
+
+@inst Los Alamos National Laboratory (LANL) — Earth and Environmental Sciences (EES) Division
+city: los_alamos
+type: institute
+url: https://www.lanl.gov/
+research: Địa vật lý Trái Đất rắn và địa chấn an ninh quốc gia (EES-17), địa hóa phân tích và cơ học đá (EES-15), năng lượng địa nhiệt và lưu trữ carbon (EES-16), mô hình hóa khí hậu E3SM và cháy rừng.
+coverage: partial
+structure: Thuộc khối ALDCELS, gồm 4 nhóm kỹ thuật chính: Modeling & Observations, Analytical Earth Science (EES-15), Energy & Natural Resources Security (EES-16), National Security Earth Science (EES-17).
+structureUrl: https://www.lanl.gov/
+scope: Tổng hợp lãnh đạo khối/bộ phận và các nhà khoa học chủ chốt của EES Division đã xác minh từ trang chính thức LANL.
+
+#unit Solid Earth Geophysics, Geochemistry & Earth Systems
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://www.lanl.gov/
+src: https://www.lanl.gov/
+p: Srinivas Iyer | Phó giám đốc | https://www.lanl.gov/
+p: Dave Coblentz | Phó trưởng bộ phận | https://www.lanl.gov/
+p: Matthew Heavner | Phó trưởng bộ phận | https://www.lanl.gov/
+p: Jolante van Wijk | Trưởng nhóm nghiên cứu | https://www.lanl.gov/
+p: Hari Viswanathan | Nhà khoa học | https://www.lanl.gov/
+p: Rod Linn | Nhà khoa học | https://www.lanl.gov/
+p: Mohamed Mehana | Nhà khoa học | https://www.lanl.gov/
+
+@inst Lawrence Livermore National Laboratory (LLNL) — Atmospheric, Earth, and Energy Division (AEED)
+city: livermore
+type: institute
+url: https://www.llnl.gov/
+research: Khoa học khí quyển và khí hậu, địa vật lý tính toán, địa hóa học dưới bề mặt, năng lượng địa nhiệt và kiểm chứng mô hình khí hậu toàn cầu.
+coverage: partial
+structure: Thuộc Physical and Life Sciences Directorate tại LLNL (Livermore, CA).
+structureUrl: https://www.llnl.gov/
+scope: Tổng hợp ban lãnh đạo bộ phận AEED đã xác minh từ trang chính thức LLNL.
+
+#unit Atmospheric, Earth & Energy Division Leadership
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.llnl.gov/
+src: https://www.llnl.gov/
+p: Joshua A. White | Trưởng bộ phận | https://www.llnl.gov/
+p: Megan Smith | Phó trưởng bộ phận | https://www.llnl.gov/
+p: Tom Brown | Phó trưởng bộ phận | https://www.llnl.gov/
+
+@inst Argonne National Laboratory (ANL) — Environmental Science Division (EVS)
+city: lemont
+type: institute
+url: https://www.anl.gov/evs
+research: Khoa học hệ thống Trái Đất, tương tác sol khí – mây, thời tiết cực đoan đô thị, thủy văn học và phục hồi địa môi trường.
+coverage: partial
+structure: Bộ phận Khoa học Môi trường tại Argonne National Laboratory (Lemont, IL).
+structureUrl: https://www.anl.gov/evs
+scope: Tổng hợp ban giám đốc bộ phận EVS đã xác minh từ trang chính thức ANL.
+
+#unit Environmental Science & Atmospheric Processes
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường
+url: https://www.anl.gov/evs
+src: https://www.anl.gov/evs
+p: M. Cristina Negri | Trưởng bộ phận | https://www.anl.gov/evs
+p: Jiwen Fan | Phó trưởng bộ phận | https://www.anl.gov/evs
+
+// ============================================================
+// 5. NASA Earth Science & Major Independent Research Institutes
+// ============================================================
+
+@inst NASA Goddard Space Flight Center (GSFC) — Earth Sciences Division (Code 610)
+city: greenbelt
+type: agency
+url: https://earth.gsfc.nasa.gov/
+research: Ban Khoa học Trái Đất hàng đầu của NASA: quan sát Trái Đất từ không gian, băng quyển (ICESat-2), giáng thủy toàn cầu (GPM), khí quyển, thủy văn, sinh quyển và đồng hóa dữ liệu toàn cầu (GMAO).
+coverage: partial
+structure: Gồm văn phòng lãnh đạo Code 610, GMAO (Code 610.1), GISS (Code 611 tại New York) và các phòng thí nghiệm Code 612–619.
+structureUrl: https://earth.gsfc.nasa.gov/
+scope: Tổng hợp lãnh đạo chủ chốt của Code 610 và các phòng thí nghiệm trực thuộc đã xác minh từ trang chính thức NASA GSFC.
+
+#unit Earth Sciences Division Leadership & Core Labs (Code 610)
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://earth.gsfc.nasa.gov/
+src: https://earth.gsfc.nasa.gov/
+p: Thomas Neumann | Phó giám đốc | https://earth.gsfc.nasa.gov/
+p: Karen Mohr | Phó giám đốc | https://earth.gsfc.nasa.gov/
+p: Steven Pawson | Trưởng bộ phận | https://earth.gsfc.nasa.gov/
+p: George Huffman | Nhà khoa học | https://earth.gsfc.nasa.gov/
+p: Nathan Kurtz | Trưởng bộ phận | https://earth.gsfc.nasa.gov/
+
+@inst NASA Goddard Institute for Space Studies (GISS)
+city: new_york
+type: agency
+url: https://www.giss.nasa.gov/
+research: Nghiên cứu liên ngành về biến đổi toàn cầu, mô hình hóa khí hậu (GISS ModelE), vật lý khí quyển và theo dõi biến thiên nhiệt độ bề mặt Trái Đất.
+coverage: partial
+structure: Phòng thí nghiệm thuộc Earth Sciences Division của NASA GSFC (Code 611), đặt tại New York (NY).
+structureUrl: https://www.giss.nasa.gov/
+scope: Tổng hợp ban lãnh đạo phòng thí nghiệm đã xác minh từ trang chính thức NASA GISS.
+
+#unit Climate Modeling & Global Change
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://www.giss.nasa.gov/
+src: https://www.giss.nasa.gov/
+p: Gavin A. Schmidt | Giám đốc | https://www.giss.nasa.gov/
+p: Ron L. Miller | Phó giám đốc | https://www.giss.nasa.gov/
+
+@inst NASA Jet Propulsion Laboratory (JPL) — Earth Science and Technology Directorate
+city: pasadena
+type: institute
+url: https://science.jpl.nasa.gov/
+research: Nghiên cứu hệ thống Trái Đất, khí hậu, chu trình nước, băng quyển và phát triển công nghệ vệ tinh quan sát Trái Đất (NISAR, SWOT, GRACE-FO).
+coverage: partial
+structure: Gồm Ban giám đốc Directorate 800, Văn phòng Earth Science Research & Mission Formulation (Code 830) và Center for Climate Sciences.
+structureUrl: https://science.jpl.nasa.gov/
+scope: Tổng hợp lãnh đạo Directorate 800, các trưởng văn phòng khoa học và đồng giám đốc Center for Climate Sciences đã xác minh từ trang chính thức NASA JPL.
+
+#unit Earth Science Directorate & Center for Climate Sciences
+kind: Nhóm nghiên cứu
+topics: Nhánh: Khí quyển, khí tượng & khoa học khí hậu
+url: https://science.jpl.nasa.gov/
+src: https://science.jpl.nasa.gov/
+p: James Graf | Giám đốc | https://science.jpl.nasa.gov/
+p: Randall Friedl | Phó giám đốc | https://science.jpl.nasa.gov/
+p: Parag Vaze | Phó giám đốc | https://science.jpl.nasa.gov/
+p: Duane Waliser | Nhà khoa học | https://science.jpl.nasa.gov/
+p: Michelle Gierach | Nhà khoa học | https://science.jpl.nasa.gov/
+p: Frank Webb | Trưởng bộ phận | https://science.jpl.nasa.gov/
+p: Sharon Kedar | Phó trưởng bộ phận | https://science.jpl.nasa.gov/
+p: Felix Seidel | Trưởng nhóm nghiên cứu | https://science.jpl.nasa.gov/
+p: Eastwood Im | Trưởng nhóm nghiên cứu | https://science.jpl.nasa.gov/
+p: Kimberly Miner | Trưởng nhóm nghiên cứu | https://science.jpl.nasa.gov/
+p: Stephanie Granger | Trưởng nhóm nghiên cứu | https://science.jpl.nasa.gov/
+p: Lukas Mandrake | Trưởng bộ phận | https://science.jpl.nasa.gov/
+p: Graeme Stephens | Giám đốc | https://science.jpl.nasa.gov/
+p: João Teixeira | Giám đốc | https://science.jpl.nasa.gov/
+
+@inst Woods Hole Oceanographic Institution (WHOI)
+city: woods_hole
+type: institute
+url: https://www.whoi.edu/
+research: Viện nghiên cứu hải dương học độc lập phi lợi nhuận hàng đầu thế giới: địa chất và địa vật lý biển (G&G), hải dương học vật lý (PO), hóa học và địa hóa biển (MC&G), vận hành tàu nghiên cứu và tàu lặn sâu Alvin.
+coverage: partial
+structure: Tổ chức khoa học độc lập gồm các khoa chuyên môn lớn: Geology & Geophysics, Physical Oceanography, Marine Chemistry & Geochemistry, Biology và Applied Ocean Physics & Engineering.
+structureUrl: https://www.whoi.edu/
+scope: Tổng hợp chủ tịch/giám đốc viện, trưởng các khoa khoa học Trái Đất/đại dương và các nhà khoa học cao cấp (Senior Scientists) đã xác minh từ trang chính thức WHOI.
+
+#unit Geology and Geophysics (G&G) Department
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.whoi.edu/
+src: https://www.whoi.edu/
+p: Peter de Menocal | Giám đốc | https://www.whoi.edu/
+p: Daniel Lizarralde | Trưởng bộ phận | https://www.whoi.edu/
+p: Juan Pablo Canales | Nhà khoa học | https://www.whoi.edu/
+p: Jeffrey P. Donnelly | Nhà khoa học | https://www.whoi.edu/
+p: Rob L. Evans | Nhà khoa học | https://www.whoi.edu/
+p: Chris R. German | Nhà khoa học | https://www.whoi.edu/
+p: Olivier Marchal | Nhà khoa học | https://www.whoi.edu/
+p: Jeffrey McGuire | Nhà khoa học | https://www.whoi.edu/
+p: Robert A. Sohn | Nhà khoa học | https://www.whoi.edu/
+p: Joan Bernhard | Nhà khoa học | https://www.whoi.edu/
+p: Dan Fornari | Danh dự (emeritus) | https://www.whoi.edu/
+
+#unit Physical Oceanography (PO) Department
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.whoi.edu/
+src: https://www.whoi.edu/
+p: Young-Oh Kwon | Trưởng bộ phận | https://www.whoi.edu/
+p: Magdalena Andres | Nhà khoa học | https://www.whoi.edu/
+p: Amy Bower | Nhà khoa học | https://www.whoi.edu/
+p: Claudia Cenedese | Nhà khoa học | https://www.whoi.edu/
+p: J. Tom Farrar | Nhà khoa học | https://www.whoi.edu/
+p: Glen Gawarkiewicz | Nhà khoa học | https://www.whoi.edu/
+p: Geoffrey Gebbie | Nhà khoa học | https://www.whoi.edu/
+p: Steven R. Jayne | Nhà khoa học | https://www.whoi.edu/
+p: Amala Mahadevan | Nhà khoa học | https://www.whoi.edu/
+p: Robert S. Pickart | Nhà khoa học | https://www.whoi.edu/
+p: Albert J. Plueddemann | Nhà khoa học | https://www.whoi.edu/
+p: Irina Rypina | Nhà khoa học | https://www.whoi.edu/
+p: Robert Todd | Nhà khoa học | https://www.whoi.edu/
+p: Caroline Ummenhofer | Nhà khoa học | https://www.whoi.edu/
+p: Susan Wijffels | Nhà khoa học | https://www.whoi.edu/
+p: Jiayan Yang | Nhà khoa học | https://www.whoi.edu/
+p: Lisan Yu | Nhà khoa học | https://www.whoi.edu/
+
+#unit Marine Chemistry and Geochemistry (MC&G) Department
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường
+url: https://www.whoi.edu/
+src: https://www.whoi.edu/
+p: Colleen Hansel | Trưởng bộ phận | https://www.whoi.edu/
+p: Julie Huber | Nhà khoa học | https://www.whoi.edu/
+p: Konrad A. Hughen | Nhà khoa học | https://www.whoi.edu/
+p: Elizabeth B. Kujawinski | Nhà khoa học | https://www.whoi.edu/
+p: Zhaohui Aleck Wang | Nhà khoa học | https://www.whoi.edu/
+p: Ken Buesseler | Nhà khoa học | https://www.whoi.edu/
+p: Benjamin Van Mooy | Nhà khoa học | https://www.whoi.edu/
+p: Chris Reddy | Nhà khoa học | https://www.whoi.edu/
+
+@inst Monterey Bay Aquarium Research Institute (MBARI)
+city: moss_landing
+type: institute
+url: https://www.mbari.org/
+research: Viện nghiên cứu hải dương học độc lập tại Moss Landing (CA), tiên phong về robot tự hành biển sâu, cảm biến sinh địa hóa đại dương, địa chất đáy biển và tác động biến đổi khí hậu đại dương.
+coverage: partial
+structure: Gồm khối Khoa học (Science Division) và khối Kỹ thuật phối hợp nghiên cứu liên ngành đại dương sâu.
+structureUrl: https://www.mbari.org/about/leadership-staff/
+scope: Tổng hợp chủ tịch viện, trưởng khối khoa học và các nhà khoa học cao cấp (Senior Scientists) đã xác minh từ trang chính thức MBARI.
+
+#unit Deep-Sea Oceanography, Biogeochemistry & Marine Geology
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.mbari.org/about/leadership-staff/
+src: https://www.mbari.org/about/leadership-staff/
+p: Antje Boetius | Giám đốc | https://www.mbari.org/about/leadership-staff/
+p: James Barry | Trưởng bộ phận | https://www.mbari.org/about/leadership-staff/
+p: Christopher A. Scholin | Nhà khoa học | https://www.mbari.org/about/leadership-staff/
+p: Kelly Benoit-Bird | Nhà khoa học | https://www.mbari.org/about/leadership-staff/
+p: Steven Haddock | Nhà khoa học | https://www.mbari.org/about/leadership-staff/
+p: Francisco Chavez | Nhà khoa học | https://www.mbari.org/about/leadership-staff/
+p: Kenneth Johnson | Nhà khoa học | https://www.mbari.org/about/leadership-staff/
+p: Charles Paull | Nhà khoa học | https://www.mbari.org/about/leadership-staff/
+
+@inst Carnegie Science — Earth and Planets Laboratory (EPL)
+city: washington_dc
+type: institute
+url: https://carnegiescience.edu/about/our-people
+research: Địa hóa học đồng vị, thạch học thực nghiệm áp suất cao, vật lý khoáng vật, địa chấn học – kiến tạo mảng và khoa học hành tinh tại khuôn viên Broad Branch Road, Washington (DC).
+coverage: partial
+structure: Hợp nhất từ Geophysical Laboratory và Department of Terrestrial Magnetism của Carnegie Science tại Washington (DC).
+structureUrl: https://carnegiescience.edu/about/our-people
+scope: Tổng hợp ban lãnh đạo phòng thí nghiệm và các nhà khoa học biên chế (Staff Scientists) về địa hóa, thạch học và địa vật lý đã xác minh từ trang chính thức Carnegie Science.
+
+#unit Geochemistry, Petrology & Deep Earth Mineral Physics
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường
+url: https://carnegiescience.edu/about/our-people
+src: https://carnegiescience.edu/about/our-people
+p: Michael Walter | Giám đốc | https://carnegiescience.edu/about/our-people
+p: Alycia Weinberger | Phó giám đốc | https://carnegiescience.edu/about/our-people
+p: Andrea Giuliani | Nhà khoa học | https://carnegiescience.edu/about/our-people
+p: Jennifer Kasbohm | Nhà khoa học | https://carnegiescience.edu/about/our-people
+p: Anne Pommier | Nhà khoa học | https://carnegiescience.edu/about/our-people
+
+#unit Geophysics, Seismology & Tectonics
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa vật lý & cấu trúc sâu Trái Đất
+url: https://carnegiescience.edu/about/our-people
+src: https://carnegiescience.edu/about/our-people
+p: Diana Roman | Nhà khoa học | https://carnegiescience.edu/about/our-people
+p: Lara Wagner | Nhà khoa học | https://carnegiescience.edu/about/our-people
+p: Hélène Le Mével | Nhà khoa học | https://carnegiescience.edu/about/our-people
