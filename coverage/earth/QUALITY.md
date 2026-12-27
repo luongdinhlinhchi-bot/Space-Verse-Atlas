@@ -91,3 +91,15 @@ Sửa trùng: Matthew Varnam (Bristol) xuất hiện ở 2 trang nhóm với 2 v
 
 Đã bỏ ra: CEREGE bỏ nhân viên hỗ trợ (PAR), hành chính, thực tập sinh, emeritus; ISTerre bỏ kỹ thuật, thực tập sinh, emeritus, thành viên liên kết của nhóm khác; UiO bỏ emeritus, khách mời, cố vấn; NTNU bỏ kỹ sư, hành chính, người liên kết, giáo sư chuyên ngành kỹ thuật mỏ/khoáng sản và điều khiển dầu khí.
 Không lấy được: danh bạ ISTerre không ghi chức danh nên chỉ lấy theo trang nhóm; trang nhóm Waves & Structures và Mineralogy lỗi/hiển thị bằng JavaScript; danh bạ IPGP, UiB (GEO, GFI), Utrecht PhD hiển thị bằng JavaScript.
+
+## Đợt 8 (27/12/2026)
+
+| Nước | Viện / đơn vị | Số người thêm | Ghi chú |
+|---|---|---|---|
+| SWE | Stockholms universitet — MISU (khí tượng) | 55 | trang liên hệ nhân sự nghiên cứu |
+| ESP | GEO3BCN-CSIC (Barcelona) | 27 | đọc được trang 1 và 4/4 của danh sách |
+| NOR | Universitetet i Bergen — Department of Earth Science | 101 | danh bạ UiB (đọc qua trình duyệt), có link cá nhân |
+| NOR | Universitetet i Bergen — Geophysical Institute | 100 | như trên; 5 người nhóm Khí tượng đã có nên không lặp |
+
+Đã bỏ ra: MISU bỏ emeritus, kỹ sư, lập trình viên, trợ lý nghiên cứu, khách mời, liên kết; GEO3BCN bỏ kỹ thuật và dịch vụ chung, "Graduate Researcher" để Chưa rõ; UiB bỏ kỹ sư, kỹ thuật viên, hành chính/cố vấn/điều phối, tư vấn, khách mời, emeritus.
+Không lấy được: danh sách nghiên cứu sinh Utrecht hiện trống; IPGP từ chối trình duyệt; danh bạ UiT không tải.
