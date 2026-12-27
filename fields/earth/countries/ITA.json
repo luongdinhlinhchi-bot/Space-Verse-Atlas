@@ -1,6 +1,1281 @@
 {
  "cities": [
   {
+   "id": "genova",
+   "city": "Genova",
+   "coordinates": [
+    8.93,
+    44.41
+   ],
+   "institutions": [
+    {
+     "name": "Università degli Studi di Genova — Dipartimento di Scienze della Terra, dell'Ambiente e della Vita (DISTAV)",
+     "type": "university",
+     "research": "Khoáng vật, thạch học manti và vỏ đại dương, địa hóa, cổ sinh, địa chất cấu trúc, địa mạo, địa chất ứng dụng, địa chấn học, địa vật lý ứng dụng, hải dương học.",
+     "url": "https://distav.unige.it",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://rubrica.unige.it/ssd",
+     "scopeNote": "Danh bạ trường theo từng ngành GEOS (12 ngành khoa học Trái Đất), chỉ người thuộc DISTAV. Bỏ 3 người của khoa kỹ thuật (DICCA) ở ngành hải dương–khí tượng.",
+     "units": [
+      {
+       "name": "DISTAV Genova — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://rubrica.unige.it/ssd",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nicola Campomenosi",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato); SSD GEOS-01/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/A"
+         },
+         {
+          "name": "Cristina Carbone",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-01/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/A"
+         },
+         {
+          "name": "Carlotta Ferrando",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato); SSD GEOS-01/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/B"
+         },
+         {
+          "name": "Elisabetta Rampone",
+          "role": "Giáo sư chính thức (Professore ordinario); SSD GEOS-01/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/B"
+         },
+         {
+          "name": "Marco Scambelluri",
+          "role": "Giáo sư chính thức (Professore ordinario); SSD GEOS-01/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/B"
+         },
+         {
+          "name": "Roberto Cabella",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-01/D",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/D"
+         },
+         {
+          "name": "Laura Gaggero",
+          "role": "Giáo sư chính thức (Professore ordinario); SSD GEOS-01/D",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/D"
+         },
+         {
+          "name": "Federico Mantovani",
+          "role": "Nghiên cứu viên hợp đồng (Assegnista di ricerca); SSD GEOS-01/D",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/D"
+         },
+         {
+          "name": "Pietro Marescotti",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-01/D",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/D"
+         },
+         {
+          "name": "Antonino Briguglio",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-02/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/A"
+         },
+         {
+          "name": "Danilo Morelli",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato); SSD GEOS-02/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/B"
+         },
+         {
+          "name": "Kei Ogata",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-02/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/B"
+         },
+         {
+          "name": "Michele Piazza",
+          "role": "Nghiên cứu viên biên chế (Ricercatore universitario); SSD GEOS-02/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/B"
+         },
+         {
+          "name": "Paola Cianfarra",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-02/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/C"
+         },
+         {
+          "name": "Laura Crispini",
+          "role": "Giáo sư chính thức (Professore ordinario); SSD GEOS-02/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/C"
+         },
+         {
+          "name": "Laura Federico",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-02/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/C"
+         },
+         {
+          "name": "Michele Locatelli",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato); SSD GEOS-02/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-02/C"
+         },
+         {
+          "name": "Pierluigi Brandolini",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-03/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/A"
+         },
+         {
+          "name": "Luca Carpi",
+          "role": "Nghiên cứu viên hợp đồng (Assegnista di ricerca); SSD GEOS-03/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/A"
+         },
+         {
+          "name": "Francesco Faccini",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-03/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/A"
+         },
+         {
+          "name": "Marco Ferrari",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-03/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/A"
+         },
+         {
+          "name": "Ivano Rellini",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-03/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/A"
+         },
+         {
+          "name": "Andrea Cevasco",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-03/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/B"
+         },
+         {
+          "name": "Giacomino Pepe",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-03/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-03/B"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rubrica.unige.it/ssd"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DISTAV Genova — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://rubrica.unige.it/ssd",
+       "researchers": {
+        "people": [
+         {
+          "name": "Donato Belmonte",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-01/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/C"
+         },
+         {
+          "name": "Marino Vetuschi Zuccolini",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-01/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-01/C"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rubrica.unige.it/ssd"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DISTAV Genova — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://rubrica.unige.it/ssd",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simone Barani",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-04/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/A"
+         },
+         {
+          "name": "Gabriele Ferretti",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-04/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/A"
+         },
+         {
+          "name": "Daniele Spallarossa",
+          "role": "Giáo sư chính thức (Professore ordinario); SSD GEOS-04/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/A"
+         },
+         {
+          "name": "Gabriele Tarchini",
+          "role": "Nghiên cứu viên hợp đồng (Assegnista di ricerca); SSD GEOS-04/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/A"
+         },
+         {
+          "name": "Massimo Verdoya",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-04/A",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/A"
+         },
+         {
+          "name": "Egidio Armadillo",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-04/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/B"
+         },
+         {
+          "name": "Fabio Caratori Tontini",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-04/B",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/B"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rubrica.unige.it/ssd"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DISTAV Genova — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://rubrica.unige.it/ssd",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marco Capello",
+          "role": "Phó giáo sư (Professore associato); SSD GEOS-04/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/C"
+         },
+         {
+          "name": "Laura Cutroneo",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato); SSD GEOS-04/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/C"
+         },
+         {
+          "name": "Sarah Vercelli",
+          "role": "Nghiên cứu viên hợp đồng (Assegnista di ricerca); SSD GEOS-04/C",
+          "url": "https://rubrica.unige.it/ssd/GEOS-04/C"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rubrica.unige.it/ssd"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "pisa",
+   "city": "Pisa",
+   "coordinates": [
+    10.4,
+    43.72
+   ],
+   "institutions": [
+    {
+     "name": "Università di Pisa — Dipartimento di Scienze della Terra",
+     "type": "university",
+     "research": "Núi lửa và địa hóa, khoáng vật, địa chất cấu trúc, cổ sinh, địa mạo ven biển, thủy văn địa chất, địa vật lý ứng dụng.",
+     "url": "https://www.dst.unipi.it",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.unipi.it/en/ateneo/organizzazione/strutture/dipartimenti-en/dipartimento-di-scienze-della-terra-579999-en/",
+     "scopeNote": "Trang cơ cấu tổ chức của trường liệt kê người thuộc khoa theo nhóm Academic staff và Research staff, không ghi hạng. Có hai người cùng tên Luca Pandolfi (hai trang cá nhân khác nhau). Bỏ emeritus và nhân viên kỹ thuật–hành chính.",
+     "units": [
+      {
+       "name": "DST Pisa — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.unipi.it/en/ateneo/organizzazione/strutture/dipartimenti-en/dipartimento-di-scienze-della-terra-579999-en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mattia Aleardi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/mattia-aleardi-115626-en/"
+         },
+         {
+          "name": "Duccio Bertoni",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/duccio-bertoni-70024-en/"
+         },
+         {
+          "name": "Cristian Biagioni",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/cristian-biagioni-78076-en/"
+         },
+         {
+          "name": "Giovanni Bianucci",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giovanni-bianucci-5715-en/"
+         },
+         {
+          "name": "Monica Bini",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/monica-bini-21469-en/"
+         },
+         {
+          "name": "Elena Bonaccorsi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/elena-bonaccorsi-4650-en/"
+         },
+         {
+          "name": "Alberto Collareta",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/alberto-collareta-128999-en/"
+         },
+         {
+          "name": "Andrea Columbu",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/andrea-columbu-178058-en/"
+         },
+         {
+          "name": "Massimo D'Orazio",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/massimo-dorazio-322-en/"
+         },
+         {
+          "name": "Maria Di Rosa",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/maria-di-rosa-168041-en/"
+         },
+         {
+          "name": "Marco Doveri",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marco-doveri-186742-en/"
+         },
+         {
+          "name": "Elena Amalia Ferioli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/elena-amalia-ferioli-178912-en/"
+         },
+         {
+          "name": "Luigi Folco",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/luigi-folco-87888-en/"
+         },
+         {
+          "name": "Chiara Frassi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/chiara-frassi-6825-en/"
+         },
+         {
+          "name": "Paolo Fulignati",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/paolo-fulignati-5554-en/"
+         },
+         {
+          "name": "Karen Gariboldi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/karen-gariboldi-121212-en/"
+         },
+         {
+          "name": "Pier Paolo Giacomoni",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/pier-paolo-giacomoni-177470-en/"
+         },
+         {
+          "name": "Roberto Giannecchini",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/roberto-giannecchini-4620-en/"
+         },
+         {
+          "name": "Anna Gioncada",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/anna-gioncada-8876-en/"
+         },
+         {
+          "name": "Francesco Grigoli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/francesco-grigoli-164591-en/"
+         },
+         {
+          "name": "Laura Gulia",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/laura-gulia-217856-en/"
+         },
+         {
+          "name": "Claudio Lardicci",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/claudio-lardicci-5998-en/"
+         },
+         {
+          "name": "Marco Lezzerini",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marco-lezzerini-4394-en/"
+         },
+         {
+          "name": "Paola Marianelli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/paola-marianelli-3988-en/"
+         },
+         {
+          "name": "Michele Marroni",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/michele-marroni-4245-en/"
+         },
+         {
+          "name": "Matteo Masotta",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/matteo-masotta-120676-en/"
+         },
+         {
+          "name": "Daniela Mauro",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/daniela-mauro-153314-en/"
+         },
+         {
+          "name": "Konstantinos Mavrogonatos",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/konstantinos-mavrogonatos-199077-en/"
+         },
+         {
+          "name": "Francesca Meneghini",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/francesca-meneghini-5187-en/"
+         },
+         {
+          "name": "Giancarlo Molli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giancarlo-molli-3917-en/"
+         },
+         {
+          "name": "Caterina Morigi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/caterina-morigi-95328-en/"
+         },
+         {
+          "name": "Enrico Mugnaioli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/enrico-mugnaioli-176181-en/"
+         },
+         {
+          "name": "Carolina Pagli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/carolina-pagli-103078-en/"
+         },
+         {
+          "name": "Luca Pandolfi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/luca-pandolfi-202819-en/"
+         },
+         {
+          "name": "Marta Pappalardo",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marta-pappalardo-3916-en/"
+         },
+         {
+          "name": "Marco Pasero",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marco-pasero-186-en/"
+         },
+         {
+          "name": "Natale Perchiazzi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/natale-perchiazzi-313-en/"
+         },
+         {
+          "name": "Marco Pistolesi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marco-pistolesi-24636-en/"
+         },
+         {
+          "name": "Viviana Re",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/viviana-re-136760-en/"
+         },
+         {
+          "name": "Adriano Ribolini",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/adriano-ribolini-5544-en/"
+         },
+         {
+          "name": "Sergio Rocchi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/sergio-rocchi-4258-en/"
+         },
+         {
+          "name": "Maria Cristina Salvatore",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/maria-cristina-salvatore-87868-en/"
+         },
+         {
+          "name": "Giovanni Sarti",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giovanni-sarti-323-en/"
+         },
+         {
+          "name": "Eusebio Maria Stucchi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/eusebio-maria-stucchi-80014-en/"
+         },
+         {
+          "name": "Andrea Tognarelli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/andrea-tognarelli-87585-en/"
+         },
+         {
+          "name": "Matteo Vacchi",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/matteo-vacchi-135482-en/"
+         },
+         {
+          "name": "Stefano Viaroli",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/stefano-viaroli-179661-en/"
+         },
+         {
+          "name": "Giovanni Zanchetta",
+          "role": "Giảng viên (Academic staff — trang không ghi hạng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giovanni-zanchetta-5583-en/"
+         },
+         {
+          "name": "Alexandra Lyselott Astudillo Montenegro",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/alexandra-lyselott-astudillo-montenegro-184613-en/"
+         },
+         {
+          "name": "Sean Berti",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/sean-berti-210043-en/"
+         },
+         {
+          "name": "Giulia Bosio",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/giulia-bosio-196915-en/"
+         },
+         {
+          "name": "Riccardo Cerrato",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/riccardo-cerrato-134882-en/"
+         },
+         {
+          "name": "Alessandro La Rosa",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/alessandro-la-rosa-166797-en/"
+         },
+         {
+          "name": "Marco Luppichini",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marco-luppichini-152271-en/"
+         },
+         {
+          "name": "Pierina Lisbeth Mendoza Arteaga",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/pierina-lisbeth-mendoza-arteaga-220722-en/"
+         },
+         {
+          "name": "Katherine Elizabeth Villavicencio Valero",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/katherine-elizabeth-villavicencio-valero-210810-en/"
+         },
+         {
+          "name": "Marija Sergiivna Voloschina",
+          "role": "Nghiên cứu viên hợp đồng (Research staff — trang không ghi loại hợp đồng)",
+          "url": "https://www.unipi.it/en/about-us/organisation/people/marija-sergiivna-voloschina-166984-en/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.unipi.it/en/ateneo/organizzazione/strutture/dipartimenti-en/dipartimento-di-scienze-della-terra-579999-en/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "torino",
+   "city": "Torino",
+   "coordinates": [
+    7.68,
+    45.07
+   ],
+   "institutions": [
+    {
+     "name": "Università degli Studi di Torino — Dipartimento di Scienze della Terra",
+     "type": "university",
+     "research": "Khoáng vật, thạch học, địa chất cấu trúc, địa tầng và cổ sinh, địa mạo, địa chất ứng dụng, địa vật lý.",
+     "url": "https://www.dst.unito.it",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://unifind.unito.it/resource/orgunit/105110",
+     "scopeNote": "Danh sách nhân sự của khoa trên UniFind. Chỉ lấy giảng viên và nghiên cứu viên (ghi họ in hoa, tên thường nên tách được). Chưa lấy assegnisti, nghiên cứu sinh, người nhận học bổng vì tên ghi toàn chữ in hoa, không tách chắc chắn họ và tên. Bỏ nhân viên kỹ thuật–hành chính.",
+     "units": [
+      {
+       "name": "DST Torino — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://unifind.unito.it/resource/orgunit/105110",
+       "researchers": {
+        "people": [
+         {
+          "name": "Fiorella Acquaotta",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Guido Maria Adinolfi",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Gianni Balestro",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Elena Belluso",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Andrea Bernasconi",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Carlo Bertok",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Giovanni Andrea Blengini",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Sabrina Maria Rita Bonetto",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Marco Bruno",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Giorgio Carnevale",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Rodolfo Carosi",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Cesare Comina",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Diego Coppola",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Emanuele Costa",
+          "role": "Nghiên cứu viên biên chế (Ricercatore)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Anna Raffaella D'Atri",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Francesco Dela Pierre",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Massimo Delfino",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Simona Ferrando",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Anna Maria Ferrero",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Andrea Festa",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Giandomenico Fubelli",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Rocco Gennari",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Franco Gianotti",
+          "role": "Nghiên cứu viên biên chế (Ricercatore)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Marco Giardino",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Daniele Giordano",
+          "role": "Nghiên cứu viên biên chế (Ricercatore)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Roberto Giustetto",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Chiara Teresa Groppo",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Salvatore Iaccarino",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Manuela Lasagna",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Francesca Maria Jolanda Lozar",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Guido Stefano Mariani",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Giuseppe Marramà",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Edoardo Martinetto",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Luca Martire",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Chiara Montomoli",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Luigi Motta",
+          "role": "Nghiên cứu viên biên chế (Ricercatore)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Michele Motta",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Marcello Natalicchio",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Linda Pastero",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Alessandro Pavese",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Luca Pellegrino",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Jasmine Rita Petriglieri",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Pierluigi Pieruccini",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Mauro Prencipe",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Franco Rolfo",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Licia Santoro",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Matteo Spagnolo",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Marco Davide Tonon",
+          "role": "Nghiên cứu viên biên chế (Ricercatore)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Mario Tribaudino",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Fabrizio Tursi",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore a tempo determinato)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Gessica Umili",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Ruggero Vigliaturo",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Sergio Carmelo Guglielmo Vinciguerra",
+          "role": "Giáo sư chính thức (Docente di ruolo di Ia fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         },
+         {
+          "name": "Elena Zanella",
+          "role": "Phó giáo sư (Docente di ruolo di IIa fascia)",
+          "url": "https://unifind.unito.it/resource/orgunit/105110"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://unifind.unito.it/resource/orgunit/105110"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bari",
+   "city": "Bari",
+   "coordinates": [
+    16.87,
+    41.12
+   ],
+   "institutions": [
+    {
+     "name": "Università degli Studi di Bari Aldo Moro — Dipartimento di Scienze della Terra e Geoambientali",
+     "type": "university",
+     "research": "Khoáng vật học, thạch học, địa hóa và núi lửa, cổ sinh và địa tầng, trầm tích, địa chất cấu trúc, địa mạo, địa chất ứng dụng, địa vật lý.",
+     "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti",
+     "scopeNote": "Danh sách giảng viên của khoa (bảng \"Personale docente\"). Bỏ 2 người thuộc ngành sinh học và kiến trúc. Bảng ghi họ trước tên; đã đổi sang tên trước họ.",
+     "units": [
+      {
+       "name": "DiSTeGeo Bari — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pasquale Acquafredda",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Giovanna Agrosì",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Gioacchino Francesco Andriani",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-03/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Andrea Brogi",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-02/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Alfredo Caggianelli",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Domenico Capolongo",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Rosa Colacicco",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Vincenzo De Santis",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Giacomo Eramo",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/D",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Vincenzo Festa",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Annamaria Fornelli",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Fulvio Franchi",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Rosa Anna Fregola",
+          "role": "Nghiên cứu viên biên chế (Ricercatore); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Salvatore Gallicchio",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Anna Garavelli",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Angela Girone",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Rafael La Perna",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Marco La Salandra",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Maria Lacalamita",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Isabella Lapietra",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Domenico Liotta",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Stefania Nunzia Lisco",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Piernicola Lollino",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-03/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Federico Lucci",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Patrizia Maiorano",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-02/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Maria Marino",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Antonella Marsico",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Giuseppe Mastronuzzi",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Ernesto Mesto",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Francesca Micheletti",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Alessandro Monno",
+          "role": "Nghiên cứu viên biên chế (Ricercatore); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Massimo Moretti",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Pietro Pagliarulo",
+          "role": "Nghiên cứu viên biên chế (Ricercatore); SSD GEOS-03/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Mario Parise",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-03/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Daniela Pinto",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/D",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Angela Rizzo",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Luisa Sabato",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Emanuela Schingaro",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Giovanni Scicchitano",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-03/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Luigi Spalluto",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Gioacchino Tempesta",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/D",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Marcello Tropeano",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-02/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Gennaro Ventruti",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Michele Zema",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Martina Zucchi",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-02/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DiSTeGeo Bari — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pierfrancesco Dellino",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-01/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Fabio Dioguardi",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Silvia Massaro",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-01/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Daniela Mele",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-01/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Francesco Neglia",
+          "role": "Nghiên cứu viên hợp đồng có thời hạn (Ricercatore t. d.); SSD GEOS-01/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Roberto Sulpizio",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-01/C",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "DiSTeGeo Bari — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti",
+       "researchers": {
+        "people": [
+         {
+          "name": "Salvatore De Lorenzo",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-04/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Vincenzo Del Gaudio",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-04/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Marilena Filippucci",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-04/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Pierpaolo Pierri",
+          "role": "Nghiên cứu viên biên chế (Ricercatore); SSD GEOS-04/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Gerardo Romano",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-04/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Agata Siniscalchi",
+          "role": "Giáo sư chính thức (Professore I fascia); SSD GEOS-04/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Andrea Tallarico",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-04/A",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         },
+         {
+          "name": "Simona Tripaldi",
+          "role": "Phó giáo sư (Professore II fascia); SSD GEOS-04/B",
+          "url": "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uniba.it/it/ricerca/dipartimenti/geo/dipartimento/personale/docenti"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "padova",
    "city": "Padova",
    "coordinates": [

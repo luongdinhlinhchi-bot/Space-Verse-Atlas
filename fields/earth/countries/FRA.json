@@ -1,6 +1,171 @@
 {
  "cities": [
   {
+   "id": "marseille",
+   "city": "Marseille",
+   "coordinates": [
+    5.37,
+    43.3
+   ],
+   "institutions": [
+    {
+     "name": "MIO — Institut Méditerranéen d'Océanologie (Aix-Marseille Université, CNRS, IRD, Univ. Toulon)",
+     "type": "institute",
+     "research": "Hải dương học vật lý ven bờ và thềm lục địa, sinh địa hóa biển, sinh thái biển.",
+     "url": "https://www.mio.osupytheas.fr",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331",
+     "scopeNote": "Mới lấy được nhóm OPLC (hải dương học vật lý ven bờ) từ danh bạ của viện. Danh bạ ghi tên chữ thường nên đã viết hoa chữ cái đầu; có thể thiếu dấu so với tên thật. Bỏ ITA (kỹ sư, kỹ thuật viên).",
+     "units": [
+      {
+       "name": "MIO — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maxime Arnaud",
+          "role": "Nghiên cứu sinh (DC — doctorant); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Stephanie Barrillon",
+          "role": "Nghiên cứu viên (CR — chargé de recherche); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Anthony Bosse",
+          "role": "Nhà nghiên cứu (ASAD — astronome adjoint); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Denis Bourras",
+          "role": "Nghiên cứu viên (CR — chargé de recherche); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Alejandro Caceres Euse",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Lucie Chauche",
+          "role": "Nghiên cứu sinh (DC — doctorant); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Elisabeth Chevillon",
+          "role": "Nghiên cứu sinh (DC — doctorant); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Charlotte Cunci",
+          "role": "Nghiên cứu sinh (DC — doctorant); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Jean-Luc Devenon",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Marc Francius",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Philippe Fraunie",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Charles-Antoine Guerin",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Olivier Le Calve",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Anne Molcard",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Baptiste Néel",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Yann Ourmieres",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Anne Petrenko",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Jacques Piazzola",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Vincent Rey",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Kevin Robache",
+          "role": "Nghiên cứu sau tiến sĩ (PD — post-doctorant); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Marc Saillard",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Damien Sous",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Isabelle Taupier-Letage",
+          "role": "Nghiên cứu viên (CR — chargé de recherche); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Gilles Tedeschi",
+          "role": "Giảng viên (MCF — maître de conférences); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         },
+         {
+          "name": "Bruno Zakardjian",
+          "role": "Giáo sư (PR — professeur); nhóm OPLC — Océanographie Physique Littorale et Côtière",
+          "url": "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mio.osupytheas.fr/fr/wp-json/wp/v2/pages/8331"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "montpellier",
    "city": "Montpellier",
    "coordinates": [
