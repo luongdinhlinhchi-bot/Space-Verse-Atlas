@@ -1,6 +1,885 @@
 {
  "cities": [
   {
+   "id": "leipzig",
+   "city": "Leipzig",
+   "coordinates": [
+    12.37,
+    51.34
+   ],
+   "institutions": [
+    {
+     "name": "Universität Leipzig — Leipziger Institut für Meteorologie (LIM)",
+     "type": "university",
+     "research": "Khí tượng lý thuyết, bức xạ khí quyển, khuếch đại Bắc Cực, khí tượng tầng cao, nhân quả và quy kết khí hậu, sol khí và mây, mô hình nghịch phát thải khí nhà kính.",
+     "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team",
+     "scopeNote": "Trang \"Team\" của viện. \"Research Fellow\" là nhân sự khoa học (wiss. Mitarbeiter/in) gồm cả postdoc lẫn nghiên cứu sinh, nên được xếp chung, không tính là người hướng dẫn trừ khi có PD. Bỏ: kỹ thuật, hành chính, thư ký, thành viên dự án không ghi chức danh khoa học.",
+     "units": [
+      {
+       "name": "LIM Leipzig — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Marlen Brückner",
+          "role": "Nhà nghiên cứu (Wissenschaftliche Mitarbeiterin, Dr.; Atmospheric Radiation)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-marlen-brueckner"
+         },
+         {
+          "name": "Amir Hossein Abdi",
+          "role": "Nghiên cứu viên (Research Fellow; Inverse Modelling of Greenhouse Gas Emissions) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Ernest Agyemang-Oko",
+          "role": "Nghiên cứu viên (Research Fellow; Climate Causality) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Mohamad Khaled Al Hajjar",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Richard Alawode",
+          "role": "Nghiên cứu viên (Research Fellow; Arctic Amplification) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/richard-alawode"
+         },
+         {
+          "name": "Beril Aydin",
+          "role": "Nghiên cứu viên (Research Fellow; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Abdellah Bizdaz",
+          "role": "Nghiên cứu viên (Research Fellow; Meteorology of the Upper Atmosphere) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Karoline Block",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/karoline-block"
+         },
+         {
+          "name": "Julianna Carvalho Oliveira",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Climate Causality) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-julianna-carvalho-oliveira"
+         },
+         {
+          "name": "Yutong Chen",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Fathima Cherichi Purayil",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Stefan Döding",
+          "role": "Nghiên cứu viên (Research Fellow; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Henning Dorff",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "István Dunkl",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Climate Attribution) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/istvan-dunkl"
+         },
+         {
+          "name": "Oliver Eckermann",
+          "role": "Nghiên cứu viên (Research Fellow; Arctic Amplification) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "André Ehrlich",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-andre-ehrlich"
+         },
+         {
+          "name": "Hannah Marie Eichholz",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Andreas Foth",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Arctic Amplification) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-andreas-foth"
+         },
+         {
+          "name": "Marina Friedel",
+          "role": "Nghiên cứu viên (Research Fellow; Climate Causality) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/marina-friedel"
+         },
+         {
+          "name": "Martje Susanne Hänsch",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Mareike Heckl",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Hartmut Herrmann",
+          "role": "Giáo sư (Professor; joint appointment with TROPOS; Atmospheric Chemistry)",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Christoph Jacobi",
+          "role": "Giáo sư (Professor; Meteorology of the Upper Atmosphere)",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Evelyn Jäkel",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-evelyn-jaekel"
+         },
+         {
+          "name": "Julia Sophia Joswig",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Heike Kalesse-Los",
+          "role": "Giáo sư (Professor; Arctic Amplification)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/juniorprof-dr-heike-kalesse-los"
+         },
+         {
+          "name": "Marcus Klingebiel",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-marcus-klingebiel"
+         },
+         {
+          "name": "Anton Kötsche",
+          "role": "Nghiên cứu viên (Research Fellow; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Florian Kraulich",
+          "role": "Nghiên cứu viên (Research Fellow; Climate Attribution) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Marlene Kretschmer",
+          "role": "Giáo sư trẻ (Junior Professor; Climate Causality)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/jun-prof-dr-marlene-kretschmer"
+         },
+         {
+          "name": "Jan Kretzschmar",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Charlotte Lange",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Moritz Lochmann",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Arctic Amplification) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/moritz-lochmann"
+         },
+         {
+          "name": "Frieder Loer",
+          "role": "Nghiên cứu viên (Research Fellow; Climate Attribution) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/frieder-loer"
+         },
+         {
+          "name": "Anna Luebke",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-anna-luebke"
+         },
+         {
+          "name": "Hao Luo",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Maximilian Maahn",
+          "role": "Privatdozent (PD Dr.; Research Fellow; Institute for Meteorology)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-maximilian-maahn"
+         },
+         {
+          "name": "Andreas Macke",
+          "role": "Giáo sư (Professor; joint appointment with TROPOS; Atmospheric Physics)",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Julia Marshall",
+          "role": "Giáo sư (Professor; joint appointment with DLR; Inverse Modelling of Greenhouse Gas Emissions)",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Julius Levin Ferdinand Mex",
+          "role": "Nghiên cứu viên (Research Fellow; Climate Causality) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Julia Mindlin",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Climate Causality) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Seyedvahid Mousavi",
+          "role": "Nghiên cứu viên (Research Fellow; Inverse Modelling of Greenhouse Gas Emissions) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Joshua Müller",
+          "role": "Nghiên cứu viên (Research Fellow; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Mareike Müller",
+          "role": "Nghiên cứu viên (Research Fellow; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Gautami Suhas Niwane",
+          "role": "Nghiên cứu viên (Research Fellow; Arctic Amplification) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Nils Pfeifer",
+          "role": "Nghiên cứu viên (Research Fellow; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Peter Pfleiderer",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Climate Attribution) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-peter-pfleiderer"
+         },
+         {
+          "name": "Mira Pöhlker",
+          "role": "Giáo sư (Professor; joint appointment with TROPOS; Experimental Aerosol and Cloud Microphysics)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/prof-dr-mira-poehlker"
+         },
+         {
+          "name": "Nelly Pomnitz",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Johannes Quaas",
+          "role": "Giáo sư (Professor; Theoretical Meteorology)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/prof-dr-johannes-quaas"
+         },
+         {
+          "name": "Sreelekha Raju",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Johanna Theresia Roschke",
+          "role": "Nghiên cứu viên (Research Fellow; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Sophie Rosenburg",
+          "role": "Nghiên cứu viên (Research Fellow; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Marc Salzmann",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Michael Schäfer",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-michael-schaefer"
+         },
+         {
+          "name": "Patrick Schnotalle",
+          "role": "Nghiên cứu viên (Research Fellow; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Patrizia Schoch",
+          "role": "Nghiên cứu viên (Research Fellow; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Anja Schwarz",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Torsten Seelig",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-torsten-seelig"
+         },
+         {
+          "name": "Sebastian Sippel",
+          "role": "Giáo sư trẻ (Junior Professor; Climate Attribution)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/jun-prof-dr-sebastian-sippel"
+         },
+         {
+          "name": "Mahshad Soleimanpourboroujeni",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Ina Tegen",
+          "role": "Giáo sư (Professor; joint appointment with TROPOS; Modelling of Atmospheric Processes)",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Matthias Tesche",
+          "role": "Privatdozent (PD Dr.; Research Fellow; Institute for Meteorology)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-matthias-tesche"
+         },
+         {
+          "name": "Peggy Tesche-Achtert",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Institute for Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Rajesh Ishwardas Vaishnav",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Meteorology of the Upper Atmosphere) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Sophie Vliegen",
+          "role": "Nghiên cứu viên (Research Fellow; Theoretical Meteorology) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+         },
+         {
+          "name": "Manfred Wendisch",
+          "role": "Giáo sư (Professor; Atmospheric Radiation)",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/prof-dr-manfred-wendisch"
+         },
+         {
+          "name": "Kevin Wolf",
+          "role": "Nghiên cứu viên (Research Fellow, Dr.; Atmospheric Radiation) — trang không tách postdoc và nghiên cứu sinh",
+          "url": "https://www.uni-leipzig.de/en/profile/mitarbeiter/dr-kevin-wolf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.physes.uni-leipzig.de/en/institute-for-meteorology/institute/team"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "berlin",
+   "city": "Berlin",
+   "coordinates": [
+    13.4,
+    52.52
+   ],
+   "institutions": [
+    {
+     "name": "Freie Universität Berlin — Institut für Geologische Wissenschaften",
+     "type": "university",
+     "research": "Địa hóa, khoáng vật – thạch học, địa vật lý (địa chấn, động lực Trái Đất), hệ trầm tích, kiến tạo, thủy văn địa chất, cổ sinh vật học.",
+     "url": "https://www.geo.fu-berlin.de/en/geol/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html",
+     "scopeNote": "Danh sách nhân sự của viện (388 mục) lẫn rất nhiều cựu thành viên, người nghỉ hưu, sinh viên. Chỉ giữ người có trang nằm trong mục hiện hành (Professors, Faculty, wissenschaftliche Mitarbeiter, Wimis, doktoranden/Promovierende, scientific-staff, Lehrpersonal, adjunct). Bỏ: mục ehemalige/alumni/retired, Hiwis, sinh viên, tutor, kỹ thuật, văn phòng, khách, giảng viên thỉnh giảng, toàn bộ nhóm Khoa học hành tinh (thuộc lĩnh vực thiên văn). Vai trò ghi theo mục chứa trang cá nhân khi cột chức danh trống.",
+     "units": [
+      {
+       "name": "Geologie FU Berlin — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Harry Becker",
+          "role": "Giáo sư (Head of the Geochemistry group)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Professors/Becker/index.html"
+         },
+         {
+          "name": "Liane G. Benning",
+          "role": "Giáo sư (Interface Geochemistry)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Professors/Benning/index.html"
+         },
+         {
+          "name": "Friedhelm von Blanckenburg",
+          "role": "Giáo sư (Geochemistry of the Earth Surface)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Professors/von_Blanckenburg/index.html"
+         },
+         {
+          "name": "Chiara Bazzucchi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher, DEVENDRA Group)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Faculty/Chiara-Bazzuchi/index.html"
+         },
+         {
+          "name": "Philipp Gleißner",
+          "role": "Nhà nghiên cứu (Research Scientist, MC-ICP-MS Lab Manager)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Faculty/Gleissner/index.html"
+         },
+         {
+          "name": "Jörg Elis Hoffmann",
+          "role": "Privatdozent (Priv.-Doz.; Research Scientist, Akademischer Oberrat)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Faculty/Hoffmann/index.html"
+         },
+         {
+          "name": "David Uhlig",
+          "role": "Nhà nghiên cứu (Research Scientist, DEVENDRA Group)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Faculty/Uhlig/index.html"
+         },
+         {
+          "name": "Clara Geneste",
+          "role": "Nghiên cứu sinh (Doctoral Student - DEVENDRA)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Graduate-Students/Clara-Geneste/index.html"
+         },
+         {
+          "name": "Lingzhi Hu",
+          "role": "Nghiên cứu sinh (China Scholarship Council - Doctoral Student)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Graduate-Students/Hu/index.html"
+         },
+         {
+          "name": "Nicholas Iff",
+          "role": "Nghiên cứu sinh (Doctoral Student - DEVENDRA)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Graduate-Students/Iff/index.html"
+         },
+         {
+          "name": "Sijie Wang",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Graduate-Students/Shijie-Wang/index.html"
+         },
+         {
+          "name": "Yuwei Zhang",
+          "role": "Nghiên cứu sinh (Doctoral student)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/geochemie/Overview_people/people_new/Graduate-Students/Yuwei-Zhang/index.html"
+         },
+         {
+          "name": "Nadine Göppert",
+          "role": "Giáo sư (Prof. Dr.; Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/Professor/goeppert/index.html"
+         },
+         {
+          "name": "Vera Härle",
+          "role": "Nhà nghiên cứu (scientific staff, Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/scientific-staff/Haerle.html"
+         },
+         {
+          "name": "Selina Kohl",
+          "role": "Nhà nghiên cứu (scientific staff, Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/scientific-staff/Kohl/index.html"
+         },
+         {
+          "name": "Eva Meussen",
+          "role": "Nhà nghiên cứu (scientific staff, Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/scientific-staff/Meussen.html"
+         },
+         {
+          "name": "Isabelle Schmidt",
+          "role": "Nhà nghiên cứu (scientific staff, Dr., Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/scientific-staff/Schmidt.html"
+         },
+         {
+          "name": "Thomas Schön",
+          "role": "Nhà nghiên cứu (scientific staff, Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/scientific-staff/Schoen.html"
+         },
+         {
+          "name": "Carolin Leitl",
+          "role": "Nghiên cứu sinh (doctoral candidate, Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/doctcan/Leitl.html"
+         },
+         {
+          "name": "Zhe Leng",
+          "role": "Nghiên cứu sinh (doctoral candidate, Hydrogeologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/hydrogeologie/Liste-Team/doctcan/Zhe/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geologie FU Berlin — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andreas Beinlich",
+          "role": "Nhà nghiên cứu (Faculty, Mineralogie-Petrologie, Dr.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/Beinlich/index.html"
+         },
+         {
+          "name": "Rui Cheng",
+          "role": "Nhà nghiên cứu (Faculty, Mineralogie-Petrologie, Dr.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/Cheng/index.html"
+         },
+         {
+          "name": "Timm John",
+          "role": "Giáo sư (Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/John/index.html"
+         },
+         {
+          "name": "Josephine Moore",
+          "role": "Nhà nghiên cứu (Faculty, Mineralogie-Petrologie, Dr.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/Moore/index.html"
+         },
+         {
+          "name": "Tannaz Naseri",
+          "role": "Nhà nghiên cứu (Faculty, Mineralogie-Petrologie, Dr.-Ing.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/Naseri/index.html"
+         },
+         {
+          "name": "Susanne Stein",
+          "role": "Nhà nghiên cứu (Faculty, Mineralogie-Petrologie, Dr.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/Stein/index.html"
+         },
+         {
+          "name": "Johannes C. Vrijmoed",
+          "role": "Nhà nghiên cứu (Faculty, Mineralogie-Petrologie, Dr.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Faculty/Vrijmoed/index.html"
+         },
+         {
+          "name": "Anna Gorbushina",
+          "role": "Giáo sư ngoài biên chế (adjunct professor, Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Adjunct/Gorbushina/index.html"
+         },
+         {
+          "name": "Lutz Hecht",
+          "role": "Giáo sư ngoài biên chế (adjunct professor — apl. Prof., Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Adjunct/Hecht/index.html"
+         },
+         {
+          "name": "Susan Schorr",
+          "role": "Giáo sư ngoài biên chế (adjunct professor, Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Adjunct/Schorr/index.html"
+         },
+         {
+          "name": "Boris Antonenko",
+          "role": "Nghiên cứu sinh (Promovierende, Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Promovierende/Antonenko/index.html"
+         },
+         {
+          "name": "Mathieu Berbineau",
+          "role": "Nghiên cứu sinh (Promovierende, Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Promovierende/Berbineau/index.html"
+         },
+         {
+          "name": "Hanna Brüschke",
+          "role": "Nghiên cứu sinh (Promovierende, Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Promovierende/Brueschke/index.html"
+         },
+         {
+          "name": "Gina Rüdiger",
+          "role": "Nghiên cứu sinh (Promovierende, Mineralogie-Petrologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Promovierende/Ruediger/index.html"
+         },
+         {
+          "name": "Iris Wannhoff",
+          "role": "Nghiên cứu sinh (Promovierende, Mineralogie-Petrologie / Tectonics)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geochemhydromin/mineralogie/People/Promovierende/Wannhoff/index.html"
+         },
+         {
+          "name": "Anne Bernhardt",
+          "role": "Giáo sư (Prof. Dr.; Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/wissenschaftliche_mitarbeiter/abernhardt/index.html"
+         },
+         {
+          "name": "Alexander Rohrmann",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/wissenschaftliche_mitarbeiter/arohrmann/index.html"
+         },
+         {
+          "name": "Anton Tiepner",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/wissenschaftliche_mitarbeiter/atiepner/index.html"
+         },
+         {
+          "name": "Stefanie Tofelde",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/wissenschaftliche_mitarbeiter/stofelde/index.html"
+         },
+         {
+          "name": "Nathalia Paola Cerón Espejo",
+          "role": "Nghiên cứu sinh (Doktorandin, Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/doktoranden/nceronespejo/index.html"
+         },
+         {
+          "name": "Debayan Chatterjee",
+          "role": "Nghiên cứu sinh (Doktorand, Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/doktoranden/dchatterjee/index.html"
+         },
+         {
+          "name": "Sarah Mosser",
+          "role": "Nghiên cứu sinh (Doktorandin, Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/doktoranden/smosser/index.html"
+         },
+         {
+          "name": "Lukas Rowald",
+          "role": "Nghiên cứu sinh (Doktorand, Sedimentary Systems)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/sedimentary-systems/mitarbeiter/doktoranden/lrowald/index.html"
+         },
+         {
+          "name": "Alexander Webb",
+          "role": "Giáo sư (Prof. Dr.; Tectonics)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/tectonics/mitarbeiter/Professoren/awebb/index.html"
+         },
+         {
+          "name": "Jan Pleuger",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Tectonics)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/tectonics/mitarbeiter/wissenschaftliche_mitarbeiter/jpleuger/index.html"
+         },
+         {
+          "name": "Yanchao Pang",
+          "role": "Nghiên cứu sinh (Doktorand, Tectonics)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/tectonics/mitarbeiter/doktoranden/Pang/index.html"
+         },
+         {
+          "name": "Mathias Schannor",
+          "role": "Nhà nghiên cứu (Research Scientist, Dr.)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geologie/mitarbeiter/wissenschaftliche_mitarbeiter/Schannor/index.html"
+         },
+         {
+          "name": "Zahra Al Lawati",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/allawati/index.html"
+         },
+         {
+          "name": "Bruk Lemma Debebe",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/debebe/index.html"
+         },
+         {
+          "name": "Jana Gliwa",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/gliwa/index.html"
+         },
+         {
+          "name": "Linda-Helen Habermann",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/habermann/index.html"
+         },
+         {
+          "name": "Kai Hartmann",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/hartmann/index.html"
+         },
+         {
+          "name": "Laura Lehnhoff",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/lehnhoff/index.html"
+         },
+         {
+          "name": "Mina Mazaherijohari",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/mazaherijohari/index.html"
+         },
+         {
+          "name": "Filippo Maria Rotatori",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/rotatori/index.html"
+         },
+         {
+          "name": "Anna Schubert",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dipl.-Geol., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/schubert/index.html"
+         },
+         {
+          "name": "Ennie Schulze",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/schulze/index.html"
+         },
+         {
+          "name": "Marc Valois",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/valois/index.html"
+         },
+         {
+          "name": "Tom T. P. van der Linden",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/vanderLinden/index.html"
+         },
+         {
+          "name": "Rui Wang",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/wissenschaftliche-mitarbeiter/wang/index.html"
+         },
+         {
+          "name": "Pavel E. Tarasov",
+          "role": "Giáo sư (Prof. Dr.; akademischer Mittelbau, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/akademischer-mittelbau/tarasov/index.html"
+         },
+         {
+          "name": "Stefanie Kaboth-Bahr",
+          "role": "Giáo sư (Prof. Dr.; Lehrpersonal, Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/lehrpersonal/kaboth-bahr/index.html"
+         },
+         {
+          "name": "Emanuel Tschopp",
+          "role": "Giảng viên (Lehrpersonal, Dr., Paläontologie)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/lehrpersonal/tschopp/index.html"
+         },
+         {
+          "name": "Christian Foth",
+          "role": "Giảng viên (Lehrpersonal, Dr.; Museum für Naturkunde)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/lehrpersonal/foth/index.html"
+         },
+         {
+          "name": "Oliver Hampe",
+          "role": "Privatdozent (PD Dr.; Lehrpersonal; Museum für Naturkunde)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/lehrpersonal/hampe/index.html"
+         },
+         {
+          "name": "Ulrich Struck",
+          "role": "Giáo sư (Prof. Dr.; Lehrpersonal; Museum für Naturkunde)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/pal/employees/lehrpersonal/struck/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geologie FU Berlin — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Serge A. Shapiro",
+          "role": "Giáo sư (Geophysik, AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Professoren/SHAPIRO_SERGE/index.html"
+         },
+         {
+          "name": "Nepomuk Boitz",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/BOITZ_NEPOMUK/index.html"
+         },
+         {
+          "name": "Jonas Folesky",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/FOLESKY_JONAS/index.html"
+         },
+         {
+          "name": "Stine Gutjahr",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/GUTJAHR_STINE/index.html"
+         },
+         {
+          "name": "Jörn Kummerow",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/KUMMEROW_JOERN/index.html"
+         },
+         {
+          "name": "Cornelius Langenbruch",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/LANGENBRUCH_CORNELIUS/index.html"
+         },
+         {
+          "name": "Sibylle Mayr",
+          "role": "Privatdozent (PD Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/MAYR_SIBYLLE/index.html"
+         },
+         {
+          "name": "Mohammad Moein",
+          "role": "Nhà nghiên cứu (wissenschaftliche/r Mitarbeiter/in, Dr., AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Wimis/MOEIN_MOHAMMAD/index.html"
+         },
+         {
+          "name": "Rens Hofman",
+          "role": "Nghiên cứu sinh (Doktorand, AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Doktoranden/HOFMAN_RENS/index.html"
+         },
+         {
+          "name": "Viacheslav Sviridov",
+          "role": "Nghiên cứu sinh (Doktorand, AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Doktoranden/SVIRIDOV_VIACHESLAV/index.html"
+         },
+         {
+          "name": "William Tegtow",
+          "role": "Nghiên cứu sinh (Doktorand, AG Seismik)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Seismik/Mitarbeiter/Doktoranden/TEGTOW_WLLIAM/index.html"
+         },
+         {
+          "name": "Marco Bohnhoff",
+          "role": "Giáo sư (Prof. Dr.; GFZ Section 4.2 Geomechanics and Rheology)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/Mitarbeiter/BOHNHOFF_MARCO/index.html"
+         },
+         {
+          "name": "Audrey Bonnelye",
+          "role": "Nhà nghiên cứu (Dr.; Geomechanics and Scientific Drilling)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/Mitarbeiter/BONNELYE_AUDREY/index.html"
+         },
+         {
+          "name": "Grzegorz Kwiatek",
+          "role": "Nhà nghiên cứu (Dr.; GFZ Section 4.2 Geomechanics and Rheology)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/Mitarbeiter/KWIATEK_GRZEGORZ/index.html"
+         },
+         {
+          "name": "Oliver Ritter",
+          "role": "Giáo sư (Prof. Dr.; GFZ Section 2.7 Near-surface Geophysics)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/Mitarbeiter/RITTER_OLIVER/index.html"
+         },
+         {
+          "name": "Frederik Tilmann",
+          "role": "Giáo sư (Prof. Dr.; GFZ Section 2.4 Seismology)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/Mitarbeiter/TILMANN_FREDERIK/index.html"
+         },
+         {
+          "name": "Georg Kaufmann",
+          "role": "Giáo sư (Prof. Dr.; AG Dynamik der Erde)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Dynamik_der_Erde/Mitarbeiter/KAUFMANN_GEORG/index.html"
+         },
+         {
+          "name": "Douchko Romanov",
+          "role": "Nhà nghiên cứu (Dr.; AG Dynamik der Erde)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Dynamik_der_Erde/Mitarbeiter/ROMANOV_DOUCHKO/index.html"
+         },
+         {
+          "name": "Sibo Zeng",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh (AG Dynamik der Erde)",
+          "url": "https://www.geo.fu-berlin.de/en/geol/fachrichtungen/geophy/AG_Dynamik_der_Erde/Mitarbeiter/ZENG_SIBO/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.fu-berlin.de/en/geol/mitarbeiterliste/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "kiel",
    "city": "Kiel",
    "coordinates": [
@@ -115,6 +994,862 @@
         "external": [],
         "sources": [
          "https://geomar.de/en/fb1-me/team"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Christian-Albrechts-Universität zu Kiel — Institut für Geowissenschaften",
+     "type": "university",
+     "research": "Địa hóa, địa chất bờ biển và trầm tích, nghiên cứu khí hậu biển, thủy văn địa chất, cổ sinh vật, vi cổ sinh biển, địa vật lý, thạch học thực nghiệm, địa động lực, mô hình thủy địa chất, địa kỹ thuật biển.",
+     "url": "https://www.ifg.uni-kiel.de",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande",
+     "scopeNote": "Danh bạ điện thoại UnivIS của 12 nhóm thuộc viện. Giữ: trưởng nhóm (management), academic staff, project funded staff (UnivIS không tách postdoc và nghiên cứu sinh nên hai nhóm này đều ghi \"Nhà nghiên cứu\"). Bỏ: thư ký, kỹ thuật, emeritus/nghỉ hưu, \"Weitere Personeneinträge\". Link dẫn tới trang danh bạ của nhóm (UnivIS không có link cá nhân cố định).",
+     "units": [
+      {
+       "name": "Geowissenschaften Kiel — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lorenz Schwark",
+          "role": "Giáo sư (management; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Tim Marten",
+          "role": "Nhà nghiên cứu (academic staff; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Wolfgang Rübsam",
+          "role": "Nhà nghiên cứu (academic staff; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "John Gama",
+          "role": "Nhà nghiên cứu (project funded staff; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Nicole Häuser",
+          "role": "Nhà nghiên cứu (project funded staff; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ann-Sophie Jonas",
+          "role": "Nhà nghiên cứu (project funded staff; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Mina Mazaheri-Johari",
+          "role": "Nhà nghiên cứu (project funded staff; Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Adrian Mellage",
+          "role": "Trưởng nhóm nghiên cứu (management; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Markus Ebert",
+          "role": "Giáo sư (Prof. Dr.; scientific assistant; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Dinithi Amarawardana Dorape Witharange",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Götz Hornbruch",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ralf Köber",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Klas Lüders",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Mahdi Miri",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Agnes Sachse",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Jan Voß",
+          "role": "Nhà nghiên cứu (project funded staff; Hydrogeology and Aquatic Geochemistry)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F3_26ref_3Dtel_26lang_3Den"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften Kiel — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande",
+       "researchers": {
+        "people": [
+         {
+          "name": "Christian Winter",
+          "role": "Giáo sư (management; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Marius Becker",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Carolina Consuegra Sanchez",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Giuliana Andrea Diaz Mendoza",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Arne Knies",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Robert Kopte",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Knut Krämer",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Anthony Noronha",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Gianna Persichini",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Clayton Cyril Soares",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Gitta Ann von Rönn",
+          "role": "Nhà nghiên cứu (project funded staff; Coastal Geology and Sedimentology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Julia Gottschalk",
+          "role": "Giáo sư (management; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Birgit Schneider",
+          "role": "Giáo sư (management; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ralph Schneider",
+          "role": "Giáo sư (management; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Thomas Blanz",
+          "role": "Nhà nghiên cứu (academic staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "C.-Dieter Garbe-Schönberg",
+          "role": "Nhà nghiên cứu (academic staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Nina Keul",
+          "role": "Nhà nghiên cứu (academic staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Joachim Segschneider",
+          "role": "Nhà nghiên cứu (academic staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Heiner Dietze",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ole Jasper Ferber",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Malte Heinemann",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Vyacheslav Khon",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Henriette Kolling",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ulrike Löptien",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Franco Renato Salvatteci Merino",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Climate Research)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F2_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Luisa Franzen",
+          "role": "Nhà nghiên cứu (academic staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Lisa Oelkers",
+          "role": "Nhà nghiên cứu (academic staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sofia Barragan-Montilla",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Daniel A. Frick",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Lena Jebasinski",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Peter Matzerath",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Tim Stobbe",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_5F1_26ref_3Dtel_26lang_3Den"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften Kiel — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miriam Pfeiffer",
+          "role": "Giáo sư (management; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Lars Reuning",
+          "role": "Nhà nghiên cứu (academic staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Steffen Hetzinger",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Saori Ito",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ayu Utami Nurhidayati",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Benjamin Petrick",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Rasmus C. Thiede",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Bayu Hary Utomo",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Takaaki Watanabe",
+          "role": "Nhà nghiên cứu (project funded staff; Paleontology and Historical Geology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F4_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Denise Kulhanek",
+          "role": "Giáo sư (management; Marine Micropaleontology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F5_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Mauricio Bonilla Flores",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Micropaleontology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F5_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Juan Fernando Diaz Tamayo",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Micropaleontology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F5_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Claire Routledge",
+          "role": "Nhà nghiên cứu (project funded staff; Marine Micropaleontology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F5_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Astrid Holzheid",
+          "role": "Giáo sư (management; Experimental and Theoretical Petrology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F9_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Oliver Beermann",
+          "role": "Nhà nghiên cứu (academic staff; Experimental and Theoretical Petrology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F9_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Basem Ahmed Zoheir",
+          "role": "Nhà nghiên cứu (academic staff; Experimental and Theoretical Petrology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F9_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Artem Borisov",
+          "role": "Nhà nghiên cứu (project funded staff; Experimental and Theoretical Petrology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F9_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Eleonora Kulik",
+          "role": "Nhà nghiên cứu (project funded staff; Experimental and Theoretical Petrology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F9_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Thies Schuldt",
+          "role": "Nhà nghiên cứu (project funded staff; Experimental and Theoretical Petrology)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F9_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Romain Bousquet",
+          "role": "Giáo sư (management; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Peter Appel",
+          "role": "Nhà nghiên cứu (academic staff; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Petra Herms",
+          "role": "Nhà nghiên cứu (academic staff; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Anna Hagen",
+          "role": "Nhà nghiên cứu (project funded staff; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Jonas Kordt",
+          "role": "Nhà nghiên cứu (project funded staff; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Till Dimitrios Malliakas",
+          "role": "Nhà nghiên cứu (project funded staff; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sandra Wind",
+          "role": "Nhà nghiên cứu (project funded staff; Petrology and Geodynamics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F11_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sebastian Bauer",
+          "role": "Giáo sư (management; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Christof Beyer",
+          "role": "Nhà nghiên cứu (academic staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Firdovsi Gasanzade",
+          "role": "Nhà nghiên cứu (academic staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ali Al Sayah",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Renee Dubberke",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Stefan Heldt",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Elisa Löschner",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Jan Niklas Nordheim",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Abullqasim Shakeri",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Yuxiao Wang",
+          "role": "Nhà nghiên cứu (project funded staff; Geohydromodelling)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fgeohyd_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Frank Wuttke",
+          "role": "Giáo sư (management; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Hendrawan Diandaru Bayu Aji",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ralf Doose",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Henok Hailemariam",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Binod Kafle",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Hem Bahadur Motra",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Aycan Özlem Özarmut",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Zarghaam Haider Rizvi",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Amir Shoarian Sattari",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Dinesh Shrestha",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Robin Stechert",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Wurood Talib Sabeeh",
+          "role": "Nhà nghiên cứu (project funded staff; Marine and Land Geomechanics and Geotechnics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Fmarine_26ref_3Dtel_26lang_3Den"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geowissenschaften Kiel — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande",
+       "researchers": {
+        "people": [
+         {
+          "name": "Matthias Bücker",
+          "role": "Giáo sư (management; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Jörg Ebbing",
+          "role": "Giáo sư (management; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sebastian Krastel-Gudegast",
+          "role": "Giáo sư (management; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Thomas Meier",
+          "role": "Giáo sư (management; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Wolfgang Rabbel",
+          "role": "Giáo sư (management; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ercan Erkul",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Judith Freienstein",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Nils Holzrichter",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sabine Schmidt",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Tim Steinkraus",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Wolfgang Szwillus",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Martin Thorwart",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Christian Weidle",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Dennis Wilken",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Tina Wunderlich",
+          "role": "Nhà nghiên cứu (academic staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Said Attia al Hagrey",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Rachel Barrett",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sarah Bäumler",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Christoph Böttner",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Erica Corradini",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Luigia Cristiano",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Felix Eckel",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Amr El-Sharkawy",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Annika Fediuk",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Meret Felgendreher",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Simon Fischer",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Estelle Eric Fosso Teguia Mousse",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Jacob Geersen",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Henrik Jan Grob",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Felix Gross",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Emma Hadré",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Sven Heinrich",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Philipp Held",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Georga-Marie Hooton",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Ran Issachar",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Merve Jensen",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Daniel Köhn",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Dennis Kreith",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Johanna Lehr",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Kai-Frederik Lenz",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Mareen Lösing",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Maximilian Lowe",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Natalie Müller",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Natalie Pickartz",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Henrique Berger Roisenberg",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Katharina Rusch",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Jens Schneider von Deimling",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Azul Senn",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Johannes Stampa",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Qinqin Tang",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Viktoria Thamm",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Christian Theden",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Komal Tiwari",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Chiara Alina Tobisch",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Daniel Unverricht",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Agnes Wansing",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Lars Wiesenberg",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Clemens Wunderlich",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         },
+         {
+          "name": "Manuel Zolchow",
+          "role": "Nhà nghiên cứu (project funded staff; Geophysics)",
+          "url": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Ftel_26dir_3Dmathe_2Finstit_8_2Farbeit_5F13_26ref_3Dtel_26lang_3Den"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_8_26lang_3Den_26ref_3Dpande"
         ],
         "note": "",
         "checked": "2026-12-27"

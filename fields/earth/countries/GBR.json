@@ -1,6 +1,1065 @@
 {
  "cities": [
   {
+   "id": "reading",
+   "city": "Reading",
+   "coordinates": [
+    -0.97,
+    51.44
+   ],
+   "institutions": [
+    {
+     "name": "University of Reading — Department of Meteorology",
+     "type": "university",
+     "research": "Động lực khí quyển, đối lưu, khí hậu và quá trình khí hậu, đồng hóa số liệu (NCEO), quan trắc Trái Đất, khí tượng đô thị, hải dương học vật lý và băng biển, hóa học khí quyển, vật lý không gian.",
+     "url": "https://research.reading.ac.uk/meteorology/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://research.reading.ac.uk/meteorology/our-staff/",
+     "scopeNote": "Danh bạ theo tòa nhà (Meteorology building và Brian Hoskins building). Nhà khoa học Met Office làm việc tại khoa (MetOffice@Reading) được giữ và ghi rõ. Nhiều người chỉ ghi đề tài thay cho chức danh, nên để \"Chưa rõ\". Bỏ: emeritus, khách mời, honorary, kỹ thuật, lập trình viên, hành chính, quản lý dự án, thủ thư; 1 người bị cắt khỏi trang (không thấy link). Nhóm vật lý không gian để nhánh chưa gán.",
+     "units": [
+      {
+       "name": "Meteorology Reading — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://research.reading.ac.uk/meteorology/our-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jake Aylmer",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jake-aylmer/"
+         },
+         {
+          "name": "Ross Bannister",
+          "role": "Nghiên cứu viên (Senior Research Fellow (NCEO))",
+          "url": "https://research.reading.ac.uk/meteorology/people/ross-bannister/"
+         },
+         {
+          "name": "Lewis Blunn",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading – Senior Scientist, Urban-scale Modelling)",
+          "url": "https://research.reading.ac.uk/meteorology/people/lewis-blunn/"
+         },
+         {
+          "name": "Sylvia Bohnenstengel",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Scientific manager regional system evaluation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sylvia-bohnenstengel/"
+         },
+         {
+          "name": "Neal Butchart",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Expert Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/neal-butchart/"
+         },
+         {
+          "name": "Laura Carrea",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/laura-carrea/"
+         },
+         {
+          "name": "Cristina Charlton-Perez",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist - Land Data Assimilation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/cristina-charlton-perez/"
+         },
+         {
+          "name": "Helen Dacre",
+          "role": "Giáo sư (Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/helen-dacre/"
+         },
+         {
+          "name": "Chimene Daleu",
+          "role": "Nhà nghiên cứu (Senior Research Scientist in Atmospheric convection)",
+          "url": "https://research.reading.ac.uk/meteorology/people/chimene-daleu/"
+         },
+         {
+          "name": "Veronica Escobar-Ruiz",
+          "role": "Nhà nghiên cứu (Senior Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/veronica-escobar-ruiz/"
+         },
+         {
+          "name": "Alison Fowler",
+          "role": "Nghiên cứu viên (Research Fellow (NCEO))",
+          "url": "https://research.reading.ac.uk/meteorology/people/alison-fowler/"
+         },
+         {
+          "name": "Thomas Frame",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://research.reading.ac.uk/meteorology/people/thomas-frame/"
+         },
+         {
+          "name": "Laila Gohar",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Climate Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/laila-gohar/"
+         },
+         {
+          "name": "Paula Gonzalez",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading, Senior Scientist, Industry Applications)",
+          "url": "https://research.reading.ac.uk/meteorology/people/paula-gonzalez/"
+         },
+         {
+          "name": "Suzanne Gray",
+          "role": "Giáo sư (Professor of Meteorology)",
+          "url": "https://research.reading.ac.uk/meteorology/people/suzanne-gray/"
+         },
+         {
+          "name": "Carol Halliwell",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist, Regional System Evaluation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/carol-halliwell/"
+         },
+         {
+          "name": "Kirsty Hanley",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist, Urban-scale Modelling)",
+          "url": "https://research.reading.ac.uk/meteorology/people/kirsty-hanley/"
+         },
+         {
+          "name": "Giles Harrison",
+          "role": "Giáo sư (Professor of Atmospheric Physics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/giles-harrison/"
+         },
+         {
+          "name": "Ben Harvey",
+          "role": "Phó giáo sư (Associate Professor (NCAS))",
+          "url": "https://research.reading.ac.uk/meteorology/people/ben-harvey/"
+         },
+         {
+          "name": "Lee Hawkness-Smith",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist, Assimilation Surface-based Observation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/lee-hawkness-smith/"
+         },
+         {
+          "name": "Denise Hertwig",
+          "role": "Nghiên cứu viên (Senior Research Fellow in Urban Weather and Climate)",
+          "url": "https://research.reading.ac.uk/meteorology/people/denise-hertwig/"
+         },
+         {
+          "name": "Christopher Holloway",
+          "role": "Giáo sư (Professor in Convection)",
+          "url": "https://research.reading.ac.uk/meteorology/people/christopher-holloway/"
+         },
+         {
+          "name": "Pete Inness",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/pete-inness/"
+         },
+         {
+          "name": "Richard Jones",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Science Fellow Regional Climate Information)",
+          "url": "https://research.reading.ac.uk/meteorology/people/richard-jones/"
+         },
+         {
+          "name": "Graeme Kelly",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Expert Scientist Data Assimilation at Reading)",
+          "url": "https://research.reading.ac.uk/meteorology/people/graeme-kelly/"
+         },
+         {
+          "name": "Humphrey Lean",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Manager Urban-scale Modelling Research)",
+          "url": "https://research.reading.ac.uk/meteorology/people/humphrey-lean/"
+         },
+         {
+          "name": "Zhihong Li",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Research Scientist Obs R&D Surface Team)",
+          "url": "https://research.reading.ac.uk/meteorology/people/zhihong-li/"
+         },
+         {
+          "name": "Dingmin Li",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist Convective–Scale NWP)",
+          "url": "https://research.reading.ac.uk/meteorology/people/dingmin-li/"
+         },
+         {
+          "name": "Jason Lowe",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Principal Fellow, Head of Climate Services (Met Office); Priestley Chair in Interdisciplinary Climate Services)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jason-lowe/"
+         },
+         {
+          "name": "Josephine Mahony",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading – Senior Scientist - Applied Climate)",
+          "url": "https://research.reading.ac.uk/meteorology/people/josephine-mahony/"
+         },
+         {
+          "name": "Ross Maidment",
+          "role": "Nhà nghiên cứu (Earth Observation Core Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/ross-maidment/"
+         },
+         {
+          "name": "Megan McGrory",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/megan-mcgrory/"
+         },
+         {
+          "name": "Jonathan Mittaz",
+          "role": "Nghiên cứu viên (Senior Research Fellow ESA CCI SST)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jonathan-mittaz/"
+         },
+         {
+          "name": "Nancy Nichols",
+          "role": "Giáo sư (Professor of Applied Mathematics (NCEO))",
+          "url": "https://research.reading.ac.uk/meteorology/people/nancy-nichols/"
+         },
+         {
+          "name": "Ritche Nuevo",
+          "role": "Chưa rõ — trang không ghi chức danh",
+          "url": "https://research.reading.ac.uk/meteorology/people/ritche-nuevo/"
+         },
+         {
+          "name": "Christopher O'Reilly",
+          "role": "Giảng viên (Lecturer and Royal Society University Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/christopher-oreilly/"
+         },
+         {
+          "name": "Robert Plant",
+          "role": "Giáo sư (Professor of Atmospheric Convection)",
+          "url": "https://research.reading.ac.uk/meteorology/people/robert-plant/"
+         },
+         {
+          "name": "Aurore Porson",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Manager Operational and Evaluation Monitoring)",
+          "url": "https://research.reading.ac.uk/meteorology/people/aurore-porson/"
+         },
+         {
+          "name": "Tristan Quaife",
+          "role": "Giáo sư (Professor of Earth System Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/tristan-quaife/"
+         },
+         {
+          "name": "Ted Shepherd",
+          "role": "Giáo sư (Grantham Professor of Climate Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/ted-shepherd/"
+         },
+         {
+          "name": "Jon Shonk",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist, Urban-scale Modelling Research)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jon-shonk/"
+         },
+         {
+          "name": "David Simonin",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Strategic Head, Manager Assimilation of Surface-based observations)",
+          "url": "https://research.reading.ac.uk/meteorology/people/david-simonin/"
+         },
+         {
+          "name": "Liz Stephens",
+          "role": "Giáo sư (Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/liz-stephens/"
+         },
+         {
+          "name": "Yongming Tang",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading - Senior Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/yongming-tang/"
+         },
+         {
+          "name": "Christopher Thomas",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading – Senior Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/christopher-thomas/"
+         },
+         {
+          "name": "Remi Vandaele",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/remi-vandaele/"
+         },
+         {
+          "name": "Ambrogio Volonté",
+          "role": "Nghiên cứu viên (Senior Research Fellow (NCAS))",
+          "url": "https://research.reading.ac.uk/meteorology/people/ambrogio-volonte/"
+         },
+         {
+          "name": "Joanne Waller",
+          "role": "Nhà khoa học Met Office (MetOffice@Reading – Scientific Manager atmospheric and land data assimilation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/joanne-waller/"
+         },
+         {
+          "name": "Hilary Weller",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/hilary-weller/"
+         },
+         {
+          "name": "Sakina Alblooshi",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Effects of charged dust on meteorological processes",
+          "url": "https://research.reading.ac.uk/meteorology/people/sakina-alblooshi/"
+         },
+         {
+          "name": "Richard Allan",
+          "role": "Giáo sư (Professor in Climate Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/richard-allan/"
+         },
+         {
+          "name": "Maarten Ambaum",
+          "role": "Giáo sư (Professor of Atmospheric Physics and Dynamics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/maarten-ambaum/"
+         },
+         {
+          "name": "Andressa Andrade Cardoso",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant - Mediterranean Cyclones)",
+          "url": "https://research.reading.ac.uk/meteorology/people/andressa-andrade-cardoso/"
+         },
+         {
+          "name": "Ana Arama",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: How will extreme weather affect the energy sector in Europe under climate change?",
+          "url": "https://research.reading.ac.uk/meteorology/people/ana-arama/"
+         },
+         {
+          "name": "Izzi Ariail",
+          "role": "Chưa rõ — trang không ghi chức danh",
+          "url": "https://research.reading.ac.uk/meteorology/people/izzi-ariail/"
+         },
+         {
+          "name": "Nigel Arnell",
+          "role": "Giáo sư (Professor of Climate System Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/nigel-arnell/"
+         },
+         {
+          "name": "Eviatar Bach",
+          "role": "Giảng viên (Lecturer in Mathematics of Environmental Data Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/eviatar-bach/"
+         },
+         {
+          "name": "Ajatshatru Balaji",
+          "role": "Nghiên cứu sinh (Doctoral Researcher - Atmospheric Sedimentation of Non-Spherical Dust Particles)",
+          "url": "https://research.reading.ac.uk/meteorology/people/ajatshatru-balaji/"
+         },
+         {
+          "name": "Janet Barlow",
+          "role": "Giáo sư (Professor of Environmental Physics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/janet-barlow/"
+         },
+         {
+          "name": "Adam Bateson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/adam-bateson/"
+         },
+         {
+          "name": "Nicolas Bellouin",
+          "role": "Giáo sư (Professor in Climate Processes)",
+          "url": "https://research.reading.ac.uk/meteorology/people/nicolas-bellouin/"
+         },
+         {
+          "name": "Rishabh Bhatt",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher in Data Assimilation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/rishabh-bhatt/"
+         },
+         {
+          "name": "Rhiannon Biddiscombe",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Moist processes and their interaction with storm tracks",
+          "url": "https://research.reading.ac.uk/meteorology/people/rhiannon-biddiscombe/"
+         },
+         {
+          "name": "Emily Black",
+          "role": "Giáo sư (Climate Professor (NCAS))",
+          "url": "https://research.reading.ac.uk/meteorology/people/emily-black/"
+         },
+         {
+          "name": "Jake Bland",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher on the moist convective environment)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jake-bland/"
+         },
+         {
+          "name": "David Brayshaw",
+          "role": "Giáo sư (Professor in Climate Science and Energy Meteorology)",
+          "url": "https://research.reading.ac.uk/meteorology/people/david-brayshaw/"
+         },
+         {
+          "name": "Claire Bulgin",
+          "role": "Nghiên cứu viên (Principal Research Fellow in Earth Observation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/claire-bulgin/"
+         },
+         {
+          "name": "Marco Burderi",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Utilising AI emulators for subseasonal-to-seasonal forecasting",
+          "url": "https://research.reading.ac.uk/meteorology/people/marco-burderi/"
+         },
+         {
+          "name": "Jonnathan Céspedes",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant for analysis of urban observations)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jonnathan-cespedes/"
+         },
+         {
+          "name": "Andrew Charlton-Perez",
+          "role": "Giáo sư (Professor of Meteorology, Head of School)",
+          "url": "https://research.reading.ac.uk/meteorology/people/andrew-charlton-perez-obe/"
+         },
+         {
+          "name": "Sukun Cheng",
+          "role": "Nhà nghiên cứu (Strategic Research Scientist (NCEO))",
+          "url": "https://research.reading.ac.uk/meteorology/people/sukun-cheng/"
+         },
+         {
+          "name": "Dony Christianto",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Interactions Between Regional and Local Circulations In Maritime Continent",
+          "url": "https://research.reading.ac.uk/meteorology/people/dony-christianto/"
+         },
+         {
+          "name": "Leong Wang Chung",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Improving subseasonal-to-seasonal forecasts in the tropics using AI",
+          "url": "https://research.reading.ac.uk/meteorology/people/leong-wang-chung/"
+         },
+         {
+          "name": "Peter Clark",
+          "role": "Giáo sư (Professor of Meteorology, Honorary Met Office Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/peter-clark/"
+         },
+         {
+          "name": "Hannah Cloke",
+          "role": "Giáo sư (Regius Professor of Meteorology and Climate Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/hannah-cloke-obe/"
+         },
+         {
+          "name": "Omduth Coceal",
+          "role": "Nghiên cứu viên (Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/omduth-coceal/"
+         },
+         {
+          "name": "Max Coleman",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/max-coleman/"
+         },
+         {
+          "name": "Lizzie Collingwood",
+          "role": "Nghiên cứu sau tiến sĩ (Post Doctoral Research Assistant - AUSPICE Project)",
+          "url": "https://research.reading.ac.uk/meteorology/people/lizzie-collingwood/"
+         },
+         {
+          "name": "William Collins",
+          "role": "Giáo sư (Professor of Climate Processes)",
+          "url": "https://research.reading.ac.uk/meteorology/people/william-collins/"
+         },
+         {
+          "name": "Liz Cooper",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/liz-cooper/"
+         },
+         {
+          "name": "Sophie Cuckow",
+          "role": "Nhà nghiên cứu (Research Scientist for the Hazard Impact Tracker)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sophie-cuckow/"
+         },
+         {
+          "name": "Deepti Dahiya",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Cloud feedbacks on tropical climate at sub seasonal scales",
+          "url": "https://research.reading.ac.uk/meteorology/people/deepti-dahiya/"
+         },
+         {
+          "name": "Sarah Dance",
+          "role": "Giáo sư (Professor of Data Assimilation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sarah-dance/"
+         },
+         {
+          "name": "Aheli Das",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher in Enhanced Forecasting for Energy Applications)",
+          "url": "https://research.reading.ac.uk/meteorology/people/aheli-das/"
+         },
+         {
+          "name": "Eme Dean-Lewis",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Climate variability and societal responses in Pre-Columbian South America",
+          "url": "https://research.reading.ac.uk/meteorology/people/eme-dean-lewis/"
+         },
+         {
+          "name": "Gaurav Dogra",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant (Aviation Non-CO2))",
+          "url": "https://research.reading.ac.uk/meteorology/people/gaurav-dogra/"
+         },
+         {
+          "name": "Natalie Douglas",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Land Surface Data Assimilation (NCEO))",
+          "url": "https://research.reading.ac.uk/meteorology/people/natalie-douglas/"
+         },
+         {
+          "name": "Charlie Egan",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher)",
+          "url": "https://research.reading.ac.uk/meteorology/people/charlie-egan/"
+         },
+         {
+          "name": "Owen Embury",
+          "role": "Nhà nghiên cứu (Earth surface remote sensing scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/owen-embury/"
+         },
+         {
+          "name": "James Fallon",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher in Decarbonising National Power Systems)",
+          "url": "https://research.reading.ac.uk/meteorology/people/james-fallon/"
+         },
+         {
+          "name": "Ken Rui Fong",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Multi-Scale Parameterization for the Convection Grey Zone",
+          "url": "https://research.reading.ac.uk/meteorology/people/ken-rui-fong/"
+         },
+         {
+          "name": "Mohamed Foudad",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher in Turbulence Modelling)",
+          "url": "https://research.reading.ac.uk/meteorology/people/mohamed-foudad/"
+         },
+         {
+          "name": "Vivian Fraser-Leonhardt",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Predicting the surprises: Extreme events in Northern Europe",
+          "url": "https://research.reading.ac.uk/meteorology/people/vivian-fraser-leonhardt/"
+         },
+         {
+          "name": "Adam Gainford",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/adam-gainford/"
+         },
+         {
+          "name": "Junyu (Alex) Gao",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Prediction of high impact extratropical cyclone clustering events",
+          "url": "https://research.reading.ac.uk/meteorology/people/junyu-alex-gao/"
+         },
+         {
+          "name": "Juan Garcia Valencia",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Sea surface temperature pattern influence on monsoon variability and change",
+          "url": "https://research.reading.ac.uk/meteorology/people/juan-garcia-valencia/"
+         },
+         {
+          "name": "Giacomo Giuliani",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Understanding (and predicting) tropical cyclone genesis and evolution in the Indian Ocean",
+          "url": "https://research.reading.ac.uk/meteorology/people/giacomo-giuliani/"
+         },
+         {
+          "name": "Deepak Gopalakrishnan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Scientist UPFLO)",
+          "url": "https://research.reading.ac.uk/meteorology/people/deepak-gopalakrishnan/"
+         },
+         {
+          "name": "Isabelle Gorst",
+          "role": "Nghiên cứu sau tiến sĩ (Post Doctoral Research Assistant Urban Meteorology)",
+          "url": "https://research.reading.ac.uk/meteorology/people/isabelle-gorst/"
+         },
+         {
+          "name": "Lewis Grant",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Unleashing the potential of high-resolution sub-seasonal tropical cyclone predictions",
+          "url": "https://research.reading.ac.uk/meteorology/people/lewis-grant/"
+         },
+         {
+          "name": "Sue Grimmond",
+          "role": "Giáo sư (Professor of Atmospheric and Oceanic Science)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sue-grimmond/"
+         },
+         {
+          "name": "Harshita Gupta",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Modelling the frequency of extreme event forecasts for humanitarian action",
+          "url": "https://research.reading.ac.uk/meteorology/people/harshita-gupta/"
+         },
+         {
+          "name": "Natalie Harvey",
+          "role": "Nhà nghiên cứu (Senior Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/natalie-harvey/"
+         },
+         {
+          "name": "Miranti Indri Hastuti",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: The Ensemble-Based Assimilation of Satellite All-Sky Radiances for Convective-Permitting NWP in Indonesia",
+          "url": "https://research.reading.ac.uk/meteorology/people/miranti-indri-hastuti/"
+         },
+         {
+          "name": "Michaela Hegglin",
+          "role": "Giáo sư (Professor in Atmospheric Chemistry)",
+          "url": "https://research.reading.ac.uk/meteorology/people/michaela-hegglin/"
+         },
+         {
+          "name": "Guannan Hu",
+          "role": "Nghiên cứu viên (Data Assimilation Senior Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/guannan-hu/"
+         },
+         {
+          "name": "Jiwon Hwang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Aviation Contrails)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jiwon-hwang/"
+         },
+         {
+          "name": "Meena Jagait",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Engaging in climate change adaptation strategies with farmers in the Peruvian Andes",
+          "url": "https://research.reading.ac.uk/meteorology/people/meena-jagait/"
+         },
+         {
+          "name": "Lauren James",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/lauren-james/"
+         },
+         {
+          "name": "Gilbert Jesse",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Large ensembles of machine learning forecasts for advanced nonlinear filters",
+          "url": "https://research.reading.ac.uk/meteorology/people/gilbert-jesse/"
+         },
+         {
+          "name": "Rajsekhar Kandala",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant (AFESP))",
+          "url": "https://research.reading.ac.uk/meteorology/people/rajsekhar-kandala/"
+         },
+         {
+          "name": "Jake Keller",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Downstream impacts of embedded convection in warm conveyor belts",
+          "url": "https://research.reading.ac.uk/meteorology/people/jake-keller/"
+         },
+         {
+          "name": "Andrew Kenny",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Do Late-Spring Stratospheric Precursors Provide Sub-Seasonal Predictability for the Summer North Atlantic Oscillation?",
+          "url": "https://research.reading.ac.uk/meteorology/people/andrew-kenny/"
+         },
+         {
+          "name": "Fahmida Khanom",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Understanding the mechanisms linking the solar wind and terrestrial lightning",
+          "url": "https://research.reading.ac.uk/meteorology/people/fahmida-khanom/"
+         },
+         {
+          "name": "Julia Kukulies",
+          "role": "Nghiên cứu viên (AFESP Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/julia-kukulies/"
+         },
+         {
+          "name": "Sai Amritha Kuttippurath",
+          "role": "Nghiên cứu sinh (Doctoral Researcher - The impact of mineral dust on Aircraft Engines in the Middle East)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sai-amritha-kuttippurath/"
+         },
+         {
+          "name": "Vitor Lavor",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant for Urban Micrometeorology)",
+          "url": "https://research.reading.ac.uk/meteorology/people/vitor-lavor/"
+         },
+         {
+          "name": "Robert Lee",
+          "role": "Nghiên cứu sau tiến sĩ (PDRA in Stratospheric Dynamics and Predictability)",
+          "url": "https://research.reading.ac.uk/meteorology/people/robert-lee/"
+         },
+         {
+          "name": "Chaoyue Lin",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Improved turbulence forecasts for the aviation sector",
+          "url": "https://research.reading.ac.uk/meteorology/people/chaoyue-lin/"
+         },
+         {
+          "name": "Xueqing Ling",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Development of Arctic cyclones",
+          "url": "https://research.reading.ac.uk/meteorology/people/xueqing-ling/"
+         },
+         {
+          "name": "Yiqing Liu",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/yiqing-liu/"
+         },
+         {
+          "name": "Shuxian Liu",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Identifying physically-consistent worst case scenarios for extreme regional precipitation",
+          "url": "https://research.reading.ac.uk/meteorology/people/shuxian-liu/"
+         },
+         {
+          "name": "Brian Lo",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher)",
+          "url": "https://research.reading.ac.uk/meteorology/people/brian-lo/"
+         },
+         {
+          "name": "Danqing Luo",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Hazardous Mediterranean cyclones in the current and future climate",
+          "url": "https://research.reading.ac.uk/meteorology/people/danqing-luo/"
+         },
+         {
+          "name": "Wenyu Luo",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Climate change and aviation turbulence trends at different altitudes",
+          "url": "https://research.reading.ac.uk/meteorology/people/wenyu-luo/"
+         },
+         {
+          "name": "Molly MacRae",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Seaweed cultivation for climate change mitigation",
+          "url": "https://research.reading.ac.uk/meteorology/people/molly-macrae/"
+         },
+         {
+          "name": "Blair Mcginness",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant - Brightspark: Cloud Brightening with Electric Charge)",
+          "url": "https://research.reading.ac.uk/meteorology/people/blair-mcginness/"
+         },
+         {
+          "name": "Elliot McKinnon-Gray",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Are tropical waves an untapped source of predictability in the tropics?",
+          "url": "https://research.reading.ac.uk/meteorology/people/elliot-mckinnon-gray/"
+         },
+         {
+          "name": "Laura McNamara",
+          "role": "Trợ lý nghiên cứu (Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/laura-mcnamara/"
+         },
+         {
+          "name": "Joana Medeiros",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Aviation turbulence in a warmer world",
+          "url": "https://research.reading.ac.uk/meteorology/people/joana-medeiros/"
+         },
+         {
+          "name": "John Methven",
+          "role": "Giáo sư (Professor in Atmospheric Dynamics, Head of Department (Facilities and Finance))",
+          "url": "https://research.reading.ac.uk/meteorology/people/john-methven/"
+         },
+         {
+          "name": "Caleb Miller",
+          "role": "Nghiên cứu sau tiến sĩ (Post-Doctoral Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/caleb-miller/"
+         },
+         {
+          "name": "Kaustubh Mittal",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Discovering the Mechanisms Behind Forecast Busts",
+          "url": "https://research.reading.ac.uk/meteorology/people/kaustubh-mittal/"
+         },
+         {
+          "name": "Riccardo Monfardini",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Assimilating satellite land surface temperature data to improve numerical weather prediction skill",
+          "url": "https://research.reading.ac.uk/meteorology/people/riccardo-monfardini/"
+         },
+         {
+          "name": "Watcharaporn Moonsap",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Modelling for urban climate services",
+          "url": "https://research.reading.ac.uk/meteorology/people/watcharaporn-moonsap/"
+         },
+         {
+          "name": "Farrell Morgan",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Windstorms in a changing climate",
+          "url": "https://research.reading.ac.uk/meteorology/people/farrell-morgan/"
+         },
+         {
+          "name": "Hamidreza Mosaffa",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher - ECFoundLand)",
+          "url": "https://research.reading.ac.uk/meteorology/people/hamidreza-mosaffa/"
+         },
+         {
+          "name": "Mark Muetzelfeldt",
+          "role": "Nghiên cứu viên (AFESP Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/mark-muetzelfeldt/"
+         },
+         {
+          "name": "Indrakshi Mukherjee",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Understanding the potential for month-ahead prediction for monsoon systems",
+          "url": "https://research.reading.ac.uk/meteorology/people/indrakshi-mukherjee/"
+         },
+         {
+          "name": "Douglas Mulangwa",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Hydrological forecasting on the Victoria Nile in Uganda",
+          "url": "https://research.reading.ac.uk/meteorology/people/douglas-mulangwa/"
+         },
+         {
+          "name": "Ravi Shankar Nemani",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Machine learning driven balance relationships for next generation data assimilation systems",
+          "url": "https://research.reading.ac.uk/meteorology/people/ravi-shankar-nemani/"
+         },
+         {
+          "name": "Keri Nicoll",
+          "role": "Giáo sư (Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/keri-nicoll/"
+         },
+         {
+          "name": "Khomkrit (Guy) Onkaew",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Solar induced fluorescence as a tool for monitoring crop productivity",
+          "url": "https://research.reading.ac.uk/meteorology/people/khomkrit-guy-onkaew/"
+         },
+         {
+          "name": "Jiamin Pan",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant - NCEO)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jiamin-pan/"
+         },
+         {
+          "name": "Emma Phillips",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Improving precipitation forecasts using airborne and EarthCARE satellite observations",
+          "url": "https://research.reading.ac.uk/meteorology/people/emma-phillips/"
+         },
+         {
+          "name": "Ryan Pound",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Scientist, Determination of Tropical Oxidising Capacity)",
+          "url": "https://research.reading.ac.uk/meteorology/people/ryan-pound/"
+         },
+         {
+          "name": "Arthur Povey",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Developing an urban canopy model for improved weather forecasts in cities",
+          "url": "https://research.reading.ac.uk/meteorology/people/arthur-povey/"
+         },
+         {
+          "name": "Maulana Sunu Pratama",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: The effect of climate change on aviation turbulence",
+          "url": "https://research.reading.ac.uk/meteorology/people/maulana-sunu-pratama/"
+         },
+         {
+          "name": "Andrea Rivosecchi",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: European weather and climate extremes in a net-zero world",
+          "url": "https://research.reading.ac.uk/meteorology/people/andrea-rivosecchi/"
+         },
+         {
+          "name": "Corey Robinson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant for Arctic Butterflies project)",
+          "url": "https://research.reading.ac.uk/meteorology/people/corey-robinson/"
+         },
+         {
+          "name": "Muhammad Ryan",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: The State-of-The-Art Neural Networks for Spatiotemporal super-resolution turbulence prediction",
+          "url": "https://research.reading.ac.uk/meteorology/people/muhammad-ryan/"
+         },
+         {
+          "name": "Claire Ryder",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/claire-ryder/"
+         },
+         {
+          "name": "Chitradeep Saha",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/chitradeep-saha/"
+         },
+         {
+          "name": "Melissa Seabrook",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Multidecadal atmospheric circulation trends and their links to extremes",
+          "url": "https://research.reading.ac.uk/meteorology/people/melissa-seabrook/"
+         },
+         {
+          "name": "Balaji Senapati",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/balaji-senapati/"
+         },
+         {
+          "name": "Sarah Shannon",
+          "role": "Nhà nghiên cứu (Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sarah-shannon/"
+         },
+         {
+          "name": "Nischal Sharma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant)",
+          "url": "https://research.reading.ac.uk/meteorology/people/nischal-sharma/"
+         },
+         {
+          "name": "Xiaocen Shen",
+          "role": "Nghiên cứu viên (Independent Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/xiaocen-shen/"
+         },
+         {
+          "name": "Dan Shipley",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher)",
+          "url": "https://research.reading.ac.uk/meteorology/people/dan-shipley/"
+         },
+         {
+          "name": "Joy Singarayer",
+          "role": "Giáo sư (Professor of Palaeoclimatology)",
+          "url": "https://research.reading.ac.uk/meteorology/people/joy-singarayer/"
+         },
+         {
+          "name": "Cameron Southgate-Ash",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant for Urban Micrometeorology)",
+          "url": "https://research.reading.ac.uk/meteorology/people/cameron-southgate-ash/"
+         },
+         {
+          "name": "Thorwald Stein",
+          "role": "Giáo sư (Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/thorwald-stein/"
+         },
+         {
+          "name": "Charley Stockdale",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Realising the benefits of next generation sub-km ensemble weather forecasts",
+          "url": "https://research.reading.ac.uk/meteorology/people/charley-stockdale/"
+         },
+         {
+          "name": "Jennifer Stout",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Associate)",
+          "url": "https://research.reading.ac.uk/meteorology/people/jennifer-stout/"
+         },
+         {
+          "name": "Amber Te Winkel",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Improving the Efficiency of Weather and Climate Prediction by developing Mathematical Methods to take Long Time Steps",
+          "url": "https://research.reading.ac.uk/meteorology/people/amber-te-winkel/"
+         },
+         {
+          "name": "Russell Thomas",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Remote Sensing of Solar Induced Fluorescence in Forests",
+          "url": "https://research.reading.ac.uk/meteorology/people/russell-thomas/"
+         },
+         {
+          "name": "Robert Thompson",
+          "role": "Nghiên cứu sinh (Postdoctoral Researcher)",
+          "url": "https://research.reading.ac.uk/meteorology/people/robert-thompson/"
+         },
+         {
+          "name": "Jamie Todd",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Monsoons at the kilometre scale",
+          "url": "https://research.reading.ac.uk/meteorology/people/jamie-todd/"
+         },
+         {
+          "name": "Jaylen Vicol",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Sub-seasonal to seasonal predictability and prediction of East African Rainfall",
+          "url": "https://research.reading.ac.uk/meteorology/people/jaylen-vicol/"
+         },
+         {
+          "name": "Asha Vijayeta",
+          "role": "Nghiên cứu sau tiến sĩ (Post-Doctoral Research Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/asha-vijayeta/"
+         },
+         {
+          "name": "Cristian Vraciu",
+          "role": "Nghiên cứu viên (Marie Curie Research Fellow)",
+          "url": "https://research.reading.ac.uk/meteorology/people/cristian-vraciu/"
+         },
+         {
+          "name": "Christopher Westbrook",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/christopher-westbrook/"
+         },
+         {
+          "name": "Paul Williams",
+          "role": "Giáo sư (Professor of Atmospheric Science, Head of Department (Academic staff))",
+          "url": "https://research.reading.ac.uk/meteorology/people/paul-williams/"
+         },
+         {
+          "name": "Doug Wood",
+          "role": "Chưa rõ — trang không ghi chức danh",
+          "url": "https://research.reading.ac.uk/meteorology/people/doug-wood/"
+         },
+         {
+          "name": "Hei Tung Wu",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Storm track regimes and medium range predictability",
+          "url": "https://research.reading.ac.uk/meteorology/people/hei-tung-wu/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.reading.ac.uk/meteorology/our-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Meteorology Reading — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://research.reading.ac.uk/meteorology/our-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Danny Feltham",
+          "role": "Giáo sư (Professor of Climate Physics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/danny-feltham-2/"
+         },
+         {
+          "name": "David Ferreira",
+          "role": "Giáo sư (Professor in Climate Processes)",
+          "url": "https://research.reading.ac.uk/meteorology/people/david-ferreira/"
+         },
+         {
+          "name": "Keith Haines",
+          "role": "Giáo sư (Professor of Marine Informatics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/keith-haines/"
+         },
+         {
+          "name": "David Schroeder",
+          "role": "Nhà nghiên cứu (Senior Sea Ice Model Development Scientist)",
+          "url": "https://research.reading.ac.uk/meteorology/people/david-schroeder/"
+         },
+         {
+          "name": "Gabrielle Ching-Johnson",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Where do we need the high resolution in the ocean?",
+          "url": "https://research.reading.ac.uk/meteorology/people/gabrielle-ching-johnson/"
+         },
+         {
+          "name": "Matthew Goodwin",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Tracing the Impact of Timing and Location of Flooding on Arctic Sea Ice Thickness",
+          "url": "https://research.reading.ac.uk/meteorology/people/matthew-goodwin/"
+         },
+         {
+          "name": "Piyali Goswami",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: S2S prediction of marine heat waves and associated compound events",
+          "url": "https://research.reading.ac.uk/meteorology/people/piyali-goswami/"
+         },
+         {
+          "name": "Nishit Anand Jajodia",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: What is causing Southern Ocean sea ice loss?",
+          "url": "https://research.reading.ac.uk/meteorology/people/nishit-anand-jajodia/"
+         },
+         {
+          "name": "Christopher Merchant",
+          "role": "Giáo sư (Professor in Ocean and Earth Observation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/christopher-merchant/"
+         },
+         {
+          "name": "Niamh O'Callaghan",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Understanding and improving AMOC forecasts in inter-annual to decadal climate predictions",
+          "url": "https://research.reading.ac.uk/meteorology/people/niamh-ocallaghan/"
+         },
+         {
+          "name": "Remi Tailleux",
+          "role": "Phó giáo sư (Associate Professor in Physical Oceanography)",
+          "url": "https://research.reading.ac.uk/meteorology/people/remi-tailleux/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.reading.ac.uk/meteorology/our-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Meteorology Reading — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://research.reading.ac.uk/meteorology/our-staff/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michael Lockwood",
+          "role": "Giáo sư (Professor of Space Environment Physics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/michael-lockwood/"
+         },
+         {
+          "name": "Mathew Owens",
+          "role": "Giáo sư (Professor of Space Physics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/mathew-owens/"
+         },
+         {
+          "name": "Christopher Scott (formerly Davis)",
+          "role": "Giáo sư (Professor in Space & Atmospheric Physics)",
+          "url": "https://research.reading.ac.uk/meteorology/people/christopher-scott-formerly-davis/"
+         },
+         {
+          "name": "Luke Barnard",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://research.reading.ac.uk/meteorology/people/luke-barnard/"
+         },
+         {
+          "name": "Nathaniel Edward-Inatimi",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Smarter Ensembles for solar wind forecasts",
+          "url": "https://research.reading.ac.uk/meteorology/people/nathaniel-edward-inatimi/"
+         },
+         {
+          "name": "Dechen Gyeltshen",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: The dynamics of coronal mass ejections between the Sun and the Earth",
+          "url": "https://research.reading.ac.uk/meteorology/people/dechen-gyeltshen/"
+         },
+         {
+          "name": "Pak Yin (Renzo) Lam",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Probabilistic Assessment of Concurrent Space Weather Phenomena for Extreme Scenario Modelling",
+          "url": "https://research.reading.ac.uk/meteorology/people/pak-yin-renzo-lam/"
+         },
+         {
+          "name": "Matthew Lang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Space Weather Data Assimilation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/matthew-lang/"
+         },
+         {
+          "name": "Harry Rumer",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Investigating Earth-like responses to the Solar Wind in Gas Giant Upper Atmospheres",
+          "url": "https://research.reading.ac.uk/meteorology/people/harry-rumer/"
+         },
+         {
+          "name": "Natasha Sullivan",
+          "role": "Chưa rõ — trang chỉ ghi đề tài: Solar Wind – Magnetosphere Coupling at the Giant Planets",
+          "url": "https://research.reading.ac.uk/meteorology/people/natasha-sullivan/"
+         },
+         {
+          "name": "Sarah Watson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Research Assistant in Solar Wind Data Assimilation)",
+          "url": "https://research.reading.ac.uk/meteorology/people/sarah-watson/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://research.reading.ac.uk/meteorology/our-staff/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "standrews",
    "city": "St Andrews",
    "coordinates": [
@@ -3392,6 +4451,349 @@
         "external": [],
         "sources": [
          "https://www.imperial.ac.uk/earth-science/people/academic/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "University College London — Department of Earth Sciences",
+     "type": "university",
+     "research": "Địa chấn học, vật lý khoáng vật, địa động lực, núi lửa và tai biến, địa hóa đồng vị, cổ sinh vật và vi cổ sinh, kiến tạo, địa mạo, quan trắc vùng cực và băng biển.",
+     "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people",
+     "scopeNote": "Trang People của khoa: Academic staff và Research staff. Danh sách nghiên cứu sinh không tải được. Academic staff ghi theo danh xưng (Prof → giáo sư, Dr → giảng viên) vì trang không ghi hạng.",
+     "units": [
+      {
+       "name": "Earth Sciences UCL — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Byron Adams",
+          "role": "Giảng viên (Academic staff, Dr; Tectonic Geomorphology)",
+          "url": "https://profiles.ucl.ac.uk/91766-byron-adams"
+         },
+         {
+          "name": "Paul Bown",
+          "role": "Giáo sư (Academic staff, Prof; Micropalaeontology)",
+          "url": "https://profiles.ucl.ac.uk/3755-paul-bown"
+         },
+         {
+          "name": "John Browning",
+          "role": "Giảng viên (Academic staff, Dr; Volcanology)",
+          "url": "https://profiles.ucl.ac.uk/42111-john-browning"
+         },
+         {
+          "name": "Peter Clift",
+          "role": "Giáo sư (Academic staff, Prof; Sedimentary and Tectonic Geology)",
+          "url": "https://profiles.ucl.ac.uk/94354-peter-clift"
+         },
+         {
+          "name": "Frances J. Cooper",
+          "role": "Giảng viên (Academic staff, Dr; Tectonics)",
+          "url": "https://profiles.ucl.ac.uk/91803-frances-cooper"
+         },
+         {
+          "name": "Adam Cotterill",
+          "role": "Giảng viên (Academic staff, Dr; Volcanology and GIS/Remote Sensing)",
+          "url": "https://profiles.ucl.ac.uk/73186-adam-cotterill/about"
+         },
+         {
+          "name": "Matthew Fox",
+          "role": "Giảng viên (Academic staff, Dr; Geomorphology, Thermochronometry)",
+          "url": "https://profiles.ucl.ac.uk/60895-matthew-fox"
+         },
+         {
+          "name": "Ery Hughes",
+          "role": "Giảng viên (Academic staff, Dr; Volcanology)",
+          "url": "https://profiles.ucl.ac.uk/103908-ery-hughes"
+         },
+         {
+          "name": "Katie McFall",
+          "role": "Giảng viên (Academic staff, Dr; Economic Geology)",
+          "url": "https://profiles.ucl.ac.uk/87012-katie-mcfall"
+         },
+         {
+          "name": "Philip Mannion",
+          "role": "Giáo sư (Academic staff, Prof; Palaeobiology)",
+          "url": "https://profiles.ucl.ac.uk/25923-philip-mannion"
+         },
+         {
+          "name": "Stephen Pates",
+          "role": "Giảng viên (Academic staff, Dr; Invertebrate Palaeobiology)",
+          "url": "https://profiles.ucl.ac.uk/100755-stephen-pates/about"
+         },
+         {
+          "name": "Alexander Steele",
+          "role": "Giảng viên (Academic staff, Dr; Volcanology and Natural Hazards)",
+          "url": "https://profiles.ucl.ac.uk/46100-alexander-steele"
+         },
+         {
+          "name": "Brian Thomas",
+          "role": "Giảng viên (Academic staff, Dr; Hydrogeology)",
+          "url": "https://profiles.ucl.ac.uk/91651-brian-thomas"
+         },
+         {
+          "name": "Andrew Thomson",
+          "role": "Giáo sư (Academic staff, Prof; Experimental Petrology)",
+          "url": "https://profiles.ucl.ac.uk/47506"
+         },
+         {
+          "name": "Paul Upchurch",
+          "role": "Giáo sư (Academic staff, Prof; Palaeobiology)",
+          "url": "https://profiles.ucl.ac.uk/20382-paul-upchurch"
+         },
+         {
+          "name": "Bridget Wade",
+          "role": "Giáo sư (Academic staff, Prof; Micropalaeontology)",
+          "url": "https://www.ucl.ac.uk/earth-sciences/people/academic/prof-bridget-wade"
+         },
+         {
+          "name": "Penelope Wilson",
+          "role": "Giảng viên (Academic staff, Dr; Structural, Igneous and Field Geology)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people/dr-penelope-wilson"
+         },
+         {
+          "name": "Ian Wood",
+          "role": "Giáo sư (Academic staff, Prof; Crystallography)",
+          "url": "https://profiles.ucl.ac.uk/1183-ian-wood"
+         },
+         {
+          "name": "Ying Zhou",
+          "role": "Giảng viên (Academic staff, Dr; Environmental Geosciences)",
+          "url": "https://profiles.ucl.ac.uk/8146-ying-zhou"
+         },
+         {
+          "name": "Cécile Figus",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Micropalaeontology)",
+          "url": "https://profiles.ucl.ac.uk/104286-cecile-figus/"
+         },
+         {
+          "name": "Diederik Liebrand",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Micropalaeontology)",
+          "url": "https://profiles.ucl.ac.uk/106274-diederik-liebrand"
+         },
+         {
+          "name": "Guido Pastore",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Antarctic Geomorphology)",
+          "url": "https://profiles.ucl.ac.uk/107199-guido-pastore"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Earth Sciences UCL — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maxim Ballmer",
+          "role": "Giảng viên (Academic staff, Dr; Geodynamics)",
+          "url": "https://profiles.ucl.ac.uk/70777-maxim-ballmer"
+         },
+         {
+          "name": "John Brodholt",
+          "role": "Giáo sư (Academic staff, Prof; Geophysics and Mineral Physics)",
+          "url": "https://profiles.ucl.ac.uk/3014-john-brodholt"
+         },
+         {
+          "name": "David Dobson",
+          "role": "Giáo sư (Academic staff, Prof; Deep Earth)",
+          "url": "https://profiles.ucl.ac.uk/1370-david-dobson"
+         },
+         {
+          "name": "Benjamin Fernando",
+          "role": "Giảng viên (Academic staff, Dr; Seismology and Planetary Science)",
+          "url": "https://profiles.ucl.ac.uk/107372-benjamin-fernando"
+         },
+         {
+          "name": "Ana Ferreira",
+          "role": "Giáo sư (Academic staff, Prof; Seismology)",
+          "url": "https://profiles.ucl.ac.uk/40076-ana-ferreira"
+         },
+         {
+          "name": "Stephen Hicks",
+          "role": "Giảng viên (Academic staff, Dr; Seismology)",
+          "url": "https://profiles.ucl.ac.uk/89579-stephen-hicks"
+         },
+         {
+          "name": "Christopher Kilburn",
+          "role": "Giáo sư (Academic staff, Prof; Volcanology and Geophysical Hazards)",
+          "url": "https://profiles.ucl.ac.uk/10894-christopher-kilburn"
+         },
+         {
+          "name": "Tom Mitchell",
+          "role": "Giáo sư (Academic staff, Prof; Earthquake Geology and Rock Physics)",
+          "url": "https://profiles.ucl.ac.uk/40359-tom-mitchell"
+         },
+         {
+          "name": "Alex Song",
+          "role": "Giảng viên (Academic staff, Dr; Seismology)",
+          "url": "https://profiles.ucl.ac.uk/42206-tehru-song"
+         },
+         {
+          "name": "Lidunka Vočadlo",
+          "role": "Giáo sư (Academic staff, Prof; Mineral Physics)",
+          "url": "https://profiles.ucl.ac.uk/1114-lidunka-vocadlo"
+         },
+         {
+          "name": "Rosie Willatt",
+          "role": "Giảng viên (Academic staff, Dr; Experimental Ice and Rock Physics)",
+          "url": "https://profiles.ucl.ac.uk/27908-rosemary-willatt-willatt"
+         },
+         {
+          "name": "Matteo Desiderio",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Seismology)",
+          "url": "https://profiles.ucl.ac.uk/80510-matteo-desiderio"
+         },
+         {
+          "name": "Ado Farsi",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Computational Mechanics)",
+          "url": "https://profiles.ucl.ac.uk/93231-ado-farsi"
+         },
+         {
+          "name": "Zhi Li",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Computational Mineral Physics)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+         },
+         {
+          "name": "Mohammad Veisi",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Seismology)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Earth Sciences UCL — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alex Lipp",
+          "role": "Giảng viên (Academic staff, Dr; Geochemistry)",
+          "url": "https://profiles.ucl.ac.uk/99868-alexander-lipp"
+         },
+         {
+          "name": "Susan Little",
+          "role": "Giảng viên (Academic staff, Dr; Isotope Geochemistry)",
+          "url": "https://profiles.ucl.ac.uk/71653-susan-little"
+         },
+         {
+          "name": "John McArthur",
+          "role": "Giáo sư (Academic staff, Prof; Low Temperature Geochemistry)",
+          "url": "https://profiles.ucl.ac.uk/7442-j-mcarthur"
+         },
+         {
+          "name": "Graham Shields",
+          "role": "Giáo sư (Academic staff, Prof; Sedimentary Geochemistry / Early Earth Studies)",
+          "url": "https://profiles.ucl.ac.uk/1468-graham-shields"
+         },
+         {
+          "name": "Pieter Vermeesch",
+          "role": "Giáo sư (Academic staff, Prof; Geochronology)",
+          "url": "https://profiles.ucl.ac.uk/6441-pieter-vermeesch"
+         },
+         {
+          "name": "David Wilson",
+          "role": "Giảng viên (Academic staff, Dr; Isotope Geochemistry & Climate)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people/dr-david-wilson"
+         },
+         {
+          "name": "Kun Zhang",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Geochemistry)",
+          "url": "https://profiles.ucl.ac.uk/73936-kun-zhang/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Earth Sciences UCL — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Lavenia Ratnarajah",
+          "role": "Giảng viên (Academic staff, Dr; Climate Science)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/dr-lavenia-ratnarajah"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Earth Sciences UCL — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michel Tsamados",
+          "role": "Giảng viên (Academic staff, Dr; Polar Observation & Modelling / Rheology)",
+          "url": "https://profiles.ucl.ac.uk/11855-michel-tsamados"
+         },
+         {
+          "name": "Thomas Johnson",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Sea Ice Products from Satellite Remote Sensing)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+         },
+         {
+          "name": "Tom Newman",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Polar Observation & Modelling)",
+          "url": "https://profiles.ucl.ac.uk/26623-thomas-newman"
+         },
+         {
+          "name": "Joseph Smith",
+          "role": "Nhà nghiên cứu (Research staff, Dr; Sea Ice Feedback)",
+          "url": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/people"
         ],
         "note": "",
         "checked": "2026-12-27"

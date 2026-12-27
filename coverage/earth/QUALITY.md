@@ -112,3 +112,12 @@ Không lấy được: danh sách nghiên cứu sinh Utrecht hiện trống; IPG
 - **Bern Institut für Geologie** (92): danh bạ viện (tải qua trình duyệt), có trang cá nhân cho từng người. Bỏ emeritus, nghiên cứu sinh khách, giảng viên thỉnh giảng.
 - **GEOMAR Kiel — Earth System Modelling** (17): trang nhóm, có trang cá nhân. 2 người "Scholarship holder" để "Chưa rõ".
 - Không lấy được: IPGP (trang không tải), danh bạ Complutense (không có tên), LSCE (trang thành viên không ghi chức danh).
+
+## Đợt 10 (27/12/2026) — Kiel, FU Berlin, Leipzig, Reading, UCL
+
+- **Kiel Institut für Geowissenschaften** (155): danh bạ UnivIS của 12 nhóm. UnivIS gộp postdoc và nghiên cứu sinh vào "academic staff"/"project funded staff" nên ghi "Nhà nghiên cứu". Link dẫn tới trang danh bạ của nhóm.
+- **FU Berlin Geologische Wissenschaften** (85): danh sách 388 mục lẫn nhiều cựu thành viên; chỉ giữ người có trang ở mục hiện hành (đường dẫn trang cá nhân cho biết mục). Bỏ toàn bộ nhóm Khoa học hành tinh.
+- **Leipzig LIM** (68): trang Team. "Research Fellow" không tách postdoc/nghiên cứu sinh nên không tính là người hướng dẫn.
+- **Reading Meteorology** (197): danh bạ theo 2 tòa nhà. Giữ cả nhà khoa học Met Office làm việc tại khoa (ghi rõ). Người chỉ ghi đề tài để "Chưa rõ".
+- **UCL Earth Sciences** (49): Academic staff (Prof → giáo sư, Dr → giảng viên) và Research staff.
+- Trình duyệt bị treo khi mở trang mới, nên các trang cần JavaScript (Copenhagen IGN, Reading đầy đủ) chưa lấy được.
