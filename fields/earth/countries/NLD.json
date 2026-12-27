@@ -1,6 +1,811 @@
 {
  "cities": [
   {
+   "id": "wageningen",
+   "city": "Wageningen",
+   "coordinates": [
+    5.66,
+    51.97
+   ],
+   "institutions": [
+    {
+     "name": "Wageningen University — Meteorology and Air Quality Group (MAQ)",
+     "type": "university",
+     "research": "Lớp biên khí quyển, đối lưu và mây, chất lượng không khí và hóa học khí quyển, chu trình carbon, khí hậu đô thị, cháy rừng.",
+     "url": "https://www.wur.nl/maq",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.wur.nl/en/chair-groups/meteorology-and-air-quality/people",
+     "scopeNote": "Trang People của nhóm. Tên lấy theo tên gọi trong ngoặc của nguồn (vd. \"MC (Maarten) Krol\" → Maarten Krol), bỏ học vị. Bỏ emeritus, giáo sư là cộng tác viên ngoài, 1 nghiên cứu sinh ghi \"Externe medewerker\", nhân viên hỗ trợ.",
+     "units": [
+      {
+       "name": "MAQ Wageningen — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.wur.nl/en/chair-groups/meteorology-and-air-quality/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jordi Vila-Guerau de Arellano",
+          "role": "Giáo sư (Professor/Chairholder)",
+          "url": "https://www.wur.nl/en/persons/profdr-j-jordi-vila-guerau-de-arellano"
+         },
+         {
+          "name": "Maarten Krol",
+          "role": "Giáo sư (Professor/Chair Air Quality and Atmospheric Chemistry)",
+          "url": "https://www.wur.nl/en/persons/profdr-mc-maarten-krol"
+         },
+         {
+          "name": "Wouter Peters",
+          "role": "Giáo sư (Professor (personal professor))",
+          "url": "https://www.wur.nl/en/persons/profdr-w-wouter-peters"
+         },
+         {
+          "name": "Guido van der Werf",
+          "role": "Giáo sư (Professor of Landscape Fires and Carbon Cycle)",
+          "url": "https://www.wur.nl/en/persons/profdr-gr-guido-van-der-werf"
+         },
+         {
+          "name": "Oscar Hartogensis",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.wur.nl/en/persons/drir-ok-oscar-hartogensis"
+         },
+         {
+          "name": "Bert Heusinkveld",
+          "role": "Nhà nghiên cứu (Senior scientist)",
+          "url": "https://www.wur.nl/en/persons/dring-bg-bert-heusinkveld"
+         },
+         {
+          "name": "Ingrid Luijkx",
+          "role": "Phó giáo sư (Associate professor)",
+          "url": "https://www.wur.nl/en/persons/dr-it-ingrid-luijkx"
+         },
+         {
+          "name": "Arnold Moene",
+          "role": "Phó giáo sư (Associate professor; Programme director BSW/MEE)",
+          "url": "https://www.wur.nl/en/persons/drir-af-arnold-moene"
+         },
+         {
+          "name": "Michiel van der Molen",
+          "role": "Giảng viên (University Lecturer)",
+          "url": "https://www.wur.nl/en/persons/drir-mk-michiel-van-der-molen"
+         },
+         {
+          "name": "Gert-Jan Steeneveld",
+          "role": "Phó giáo sư (Associate professor)",
+          "url": "https://www.wur.nl/en/persons/drir-gj-gert-jan-steeneveld"
+         },
+         {
+          "name": "Folkert Boersma",
+          "role": "Phó giáo sư (Universitair hoofddocent (prof.dr.))",
+          "url": "https://www.wur.nl/en/persons/profdr-kf-folkert-boersma"
+         },
+         {
+          "name": "Chiel van Heerwaarden",
+          "role": "Phó giáo sư (Associate professor)",
+          "url": "https://www.wur.nl/en/persons/drir-cc-chiel-van-heerwaarden"
+         },
+         {
+          "name": "Laurens Ganzeveld",
+          "role": "Giảng viên (Universitair docent)",
+          "url": "https://www.wur.nl/en/persons/drir-ln-laurens-ganzeveld"
+         },
+         {
+          "name": "Dragan Milošević",
+          "role": "Giảng viên (Universitair docent)",
+          "url": "https://www.wur.nl/en/persons/d-dragan-milosevic"
+         },
+         {
+          "name": "Imme Benedict",
+          "role": "Giảng viên (Lecturer & researcher)",
+          "url": "https://www.wur.nl/en/persons/ib-imme-benedict-phd"
+         },
+         {
+          "name": "Wiebke Frey",
+          "role": "Trợ lý giáo sư (Assistant professor)",
+          "url": "https://www.wur.nl/en/persons/dr-w-wiebke-frey"
+         },
+         {
+          "name": "Martin Janssens",
+          "role": "Giảng viên (Universitair docent)",
+          "url": "https://www.wur.nl/en/persons/dr-m-martin-janssens"
+         },
+         {
+          "name": "Laura Suarez Gutierrez",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.wur.nl/en/persons/dr-l-laura-suarez-gutierrez"
+         },
+         {
+          "name": "Juliane Fry",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.wur.nl/en/persons/dr-jl-juliane-fry"
+         },
+         {
+          "name": "Mahrooz Rezaei",
+          "role": "Phó giáo sư (Associate Professor (SLM & MAQ))",
+          "url": "https://www.wur.nl/en/persons/dr-m-mahrooz-rezaei"
+         },
+         {
+          "name": "Bart van Stratum",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.wur.nl/en/persons/drir-bjh-bart-van-stratum"
+         },
+         {
+          "name": "Joram Hooghiem",
+          "role": "Nhà nghiên cứu (Onderzoeker (PhD))",
+          "url": "https://www.wur.nl/en/persons/jjd-joram-hooghiem-phd"
+         },
+         {
+          "name": "Sjoerd Barten",
+          "role": "Nhà nghiên cứu (Researcher (PhD))",
+          "url": "https://www.wur.nl/en/persons/jgm-sjoerd-barten-phd"
+         },
+         {
+          "name": "Hong Zhao",
+          "role": "Nhà nghiên cứu (Researcher (dr.; Earth Systems and global change group))",
+          "url": "https://www.wur.nl/en/persons/dr-h-hong-zhao"
+         },
+         {
+          "name": "Antonija Rimac-van Heerwaarden",
+          "role": "Giảng viên (Docent)",
+          "url": "https://www.wur.nl/en/persons/dr-antonija-rimac-van-heerwaarden"
+         },
+         {
+          "name": "Auke van der Woude",
+          "role": "Nhà nghiên cứu (Onderzoeker (dr.))",
+          "url": "https://www.wur.nl/en/persons/dr-am-auke-van-der-woude"
+         },
+         {
+          "name": "Menno Veerman",
+          "role": "Nhà nghiên cứu (Onderzoeker (dr.))",
+          "url": "https://www.wur.nl/en/persons/dr-ma-menno-veerman"
+         },
+         {
+          "name": "Sijie Feng",
+          "role": "Nghiên cứu sinh (Onderzoeker / PhD student)",
+          "url": "https://www.wur.nl/en/persons/dr-s-sijie-feng"
+         },
+         {
+          "name": "Anja Raznjevic",
+          "role": "Nhà nghiên cứu (Onderzoeker (MSc))",
+          "url": "https://www.wur.nl/en/persons/anja-raznjevic-msc"
+         },
+         {
+          "name": "Arka Mitra",
+          "role": "Nhà nghiên cứu (Onderzoeker)",
+          "url": "https://www.wur.nl/en/persons/arka-mitra"
+         },
+         {
+          "name": "Mirjam Tijhuis",
+          "role": "Nhà nghiên cứu (Onderzoeker (PhD))",
+          "url": "https://www.wur.nl/en/persons/mgj-mirjam-tijhuis-phd-msc"
+         },
+         {
+          "name": "Raquel González Armas",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/r-raquel-gonzalez-armas-msc-bsc"
+         },
+         {
+          "name": "Anna Huitema",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ac-anna-huitema-msc"
+         },
+         {
+          "name": "Esther Peerlings",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/eem-esther-peerlings-msc"
+         },
+         {
+          "name": "Thomas Batelaan",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/tj-thomas-batelaan-msc"
+         },
+         {
+          "name": "Anne-Wil van den Berg",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/anne-wil-van-den-berg-msc"
+         },
+         {
+          "name": "Marnix van de Sande",
+          "role": "Nghiên cứu sinh (Promovendus / PhD Candidate)",
+          "url": "https://www.wur.nl/en/persons/maj-marnix-van-de-sande-msc"
+         },
+         {
+          "name": "Lucas Hulsman",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/lm-lucas-hulsman-msc"
+         },
+         {
+          "name": "Mohamad Rashidi",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/mr-mohamad-rashidi"
+         },
+         {
+          "name": "Vincent de Feiter",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/vs-vincent-de-feiter-msc-bsc"
+         },
+         {
+          "name": "Tristan Roelofs",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/t-tristan-roelofs-msc-bsc"
+         },
+         {
+          "name": "Bianca Sandvik",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/be-bianca-sandvik-msc"
+         },
+         {
+          "name": "Alba Mols",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.wur.nl/en/persons/ir-av-alba-mols"
+         },
+         {
+          "name": "Reinaart van Loon",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/r-reinaart-van-loon-msc"
+         },
+         {
+          "name": "Sreehari Kizhuveettil",
+          "role": "Nghiên cứu sinh (Promovendus / PhD student)",
+          "url": "https://www.wur.nl/en/persons/s-sreehari-kizhuveettil-msc"
+         },
+         {
+          "name": "Ruben van 't Loo",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ir-r-ruben-van-t-loo-msc"
+         },
+         {
+          "name": "Laurie Novák",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/la-laurie-novak-msc"
+         },
+         {
+          "name": "Marloes van Driel",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ir-m-marloes-van-driel"
+         },
+         {
+          "name": "Pascale Ooms",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/pl-pascale-ooms"
+         },
+         {
+          "name": "Fera Adrianita",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/f-fera-adrianita-msc"
+         },
+         {
+          "name": "Kevin van Diepen",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/khh-kevin-van-diepen-msc"
+         },
+         {
+          "name": "Manouk Geurts",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/mjj-manouk-geurts-msc"
+         },
+         {
+          "name": "Sebastiaan de Haas",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/sem-sebastiaan-de-haas-msc"
+         },
+         {
+          "name": "Thijs Wissing",
+          "role": "Nghiên cứu sinh (Promovendus (externe medewerker))",
+          "url": "https://www.wur.nl/en/persons/ir-taa-thijs-wissing"
+         },
+         {
+          "name": "Agatha Zamuner",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/agatha-zamuner"
+         },
+         {
+          "name": "Jianan Chen",
+          "role": "Nghiên cứu sinh (Promovendus (externe medewerker))",
+          "url": "https://www.wur.nl/en/persons/j-jianan-chen-msc"
+         },
+         {
+          "name": "Jonathan Eyken",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/jb-jonathan-eyken"
+         },
+         {
+          "name": "Nora Belágyi",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/n-nora-belagyi"
+         },
+         {
+          "name": "Xiaoxing Zuo",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/x-xiaoxing-zuo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.wur.nl/en/chair-groups/meteorology-and-air-quality/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Wageningen University — Hydrology and Environmental Hydraulics Group (HWM)",
+     "type": "university",
+     "research": "Thủy văn lưu vực và bề mặt đất, nước ngầm, thủy lực sông và châu thổ, dự báo lũ/hạn, nhựa trong sông.",
+     "url": "https://www.wur.nl/en/chair-groups/hydrology-and-environmental-hydraulics",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.wur.nl/en/chair-groups/hydrology-and-environmental-hydraulics/people",
+     "scopeNote": "Trang People. Bỏ nhân viên hỗ trợ (kể cả 1 Onderzoeker xếp trong mục Support staff), mục External / guest researchers, 1 EngD trainee (\"Ontwerper in opleiding\"); Dragan Milošević đã có ở MAQ nên không lặp.",
+     "units": [
+      {
+       "name": "HWM Wageningen — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.wur.nl/en/chair-groups/hydrology-and-environmental-hydraulics/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Martine van der Ploeg",
+          "role": "Giáo sư (Professor / Chairholder)",
+          "url": "https://www.wur.nl/en/persons/profdrir-mj-martine-van-der-ploeg"
+         },
+         {
+          "name": "Victor Bense",
+          "role": "Phó giáo sư (Universitair hoofddocent)",
+          "url": "https://www.wur.nl/en/persons/dr-vf-victor-bense"
+         },
+         {
+          "name": "Claudia Brauer",
+          "role": "Giảng viên (Senior lecturer)",
+          "url": "https://www.wur.nl/en/persons/drir-cc-claudia-brauer"
+         },
+         {
+          "name": "Roel Dijksma",
+          "role": "Giảng viên (Docent)",
+          "url": "https://www.wur.nl/en/persons/r-roel-dijksma"
+         },
+         {
+          "name": "Tim van Emmerik",
+          "role": "Phó giáo sư (Universitair hoofddocent)",
+          "url": "https://www.wur.nl/en/persons/drir-thm-tim-van-emmerik"
+         },
+         {
+          "name": "Svenja Fischer",
+          "role": "Trợ lý giáo sư (Assistant professor)",
+          "url": "https://www.wur.nl/en/persons/dr-s-svenja-fischer"
+         },
+         {
+          "name": "Ton Hoitink",
+          "role": "Giáo sư (Personal professor)",
+          "url": "https://www.wur.nl/en/persons/profdrir-ajf-ton-hoitink"
+         },
+         {
+          "name": "Lieke Melsen",
+          "role": "Phó giáo sư (Associate Professor Sociology and politics of environmental modelling)",
+          "url": "https://www.wur.nl/en/persons/la-lieke-melsen-phd-msc"
+         },
+         {
+          "name": "Syed Mustafa",
+          "role": "Trợ lý giáo sư (Assistant professor)",
+          "url": "https://www.wur.nl/en/persons/drir-smt-syed-mustafa"
+         },
+         {
+          "name": "Silke Tas",
+          "role": "Giảng viên (Universitair docent)",
+          "url": "https://www.wur.nl/en/persons/drir-saj-silke-tas"
+         },
+         {
+          "name": "Ryan Teuling",
+          "role": "Phó giáo sư (Associate professor)",
+          "url": "https://www.wur.nl/en/persons/drir-aj-ryan-teuling"
+         },
+         {
+          "name": "Roeland van de Vijsel",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.wur.nl/en/persons/dr-rc-roeland-van-de-vijsel"
+         },
+         {
+          "name": "Kryss Waldschlager",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.wur.nl/en/persons/dring-kl-kryss-waldschlager"
+         },
+         {
+          "name": "Micha Werner",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.wur.nl/en/persons/profdr-mgf-micha-werner"
+         },
+         {
+          "name": "Jelte de Bruin",
+          "role": "Nghiên cứu sau tiến sĩ (Onderzoeker (Postdoc))",
+          "url": "https://www.wur.nl/en/persons/jgh-jelte-de-bruin-phd"
+         },
+         {
+          "name": "Henk Jongbloed",
+          "role": "Nghiên cứu sau tiến sĩ (Onderzoeker (Postdoc))",
+          "url": "https://www.wur.nl/en/persons/ir-h-henk-jongbloed"
+         },
+         {
+          "name": "Ulrike Proske",
+          "role": "Nghiên cứu sau tiến sĩ (PostDoc)",
+          "url": "https://www.wur.nl/en/persons/ju-ulrike-proske"
+         },
+         {
+          "name": "Bích Tran",
+          "role": "Nghiên cứu sau tiến sĩ (Onderzoeker (Postdoc))",
+          "url": "https://www.wur.nl/en/persons/nb-bich-tran-phd-msc"
+         },
+         {
+          "name": "Pim Willemsen",
+          "role": "Nghiên cứu sau tiến sĩ (Onderzoeker (Postdoc))",
+          "url": "https://www.wur.nl/en/persons/drir-pwjm-pim-willemsen"
+         },
+         {
+          "name": "Eissa Alnufaily",
+          "role": "Nghiên cứu sinh (PhD Candidate)",
+          "url": "https://www.wur.nl/en/persons/ea-eissa-alnufaily"
+         },
+         {
+          "name": "Hadeel Alzawaidah",
+          "role": "Nghiên cứu sinh (WR Onderzoeker / Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ir-hza-hadeel-alzawaidah"
+         },
+         {
+          "name": "Joris Beemster",
+          "role": "Nghiên cứu sinh (PhD student)",
+          "url": "https://www.wur.nl/en/persons/jgw-joris-beemster"
+         },
+         {
+          "name": "Janien van der Greft-van Rossum",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/drs-jgm-janien-van-der-greft-van-rossum"
+         },
+         {
+          "name": "Derk van Grootheest",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/dn-derk-van-grootheest-msc"
+         },
+         {
+          "name": "Haftu Hadush",
+          "role": "Nghiên cứu sinh (PhD Student / Promovendus)",
+          "url": "https://www.wur.nl/en/persons/hy-haftu-hadush"
+         },
+         {
+          "name": "Niguse Hagos",
+          "role": "Nghiên cứu sinh (PhD Student / PhD candidate)",
+          "url": "https://www.wur.nl/en/persons/na-niguse-hagos-msc"
+         },
+         {
+          "name": "Elisa Klophaus",
+          "role": "Nhà nghiên cứu (Onderzoeker (junior))",
+          "url": "https://www.wur.nl/en/persons/em-elisa-klophaus"
+         },
+         {
+          "name": "Gaël Kobessen",
+          "role": "Nghiên cứu sinh (Promovendus / PhD Candidate)",
+          "url": "https://www.wur.nl/en/persons/ga-gael-kobessen-msc"
+         },
+         {
+          "name": "Naddi Liese",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/nh-naddi-liese"
+         },
+         {
+          "name": "Narongrit Luangdilok",
+          "role": "Nghiên cứu sinh (Promovendus / Externe medewerker)",
+          "url": "https://www.wur.nl/en/persons/n-narongrit-luangdilok"
+         },
+         {
+          "name": "Awad Mohammed Ali",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ir-ana-awad-mohammed-ali-msc"
+         },
+         {
+          "name": "Lamia Mohsin",
+          "role": "Nghiên cứu sinh (Promovendus / PhD Candidate)",
+          "url": "https://www.wur.nl/en/persons/l-lamia-mohsin"
+         },
+         {
+          "name": "Sina Nabaei",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/s-sina-nabaei-msc"
+         },
+         {
+          "name": "Noortje Oosterhoff",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/n-noortje-oosterhoff-msc"
+         },
+         {
+          "name": "Rick Robben",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/rl-rick-robben-msc"
+         },
+         {
+          "name": "Reinier Schrijvershof",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ra-reinier-schrijvershof-msc"
+         },
+         {
+          "name": "Miranda Stibora",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/ml-miranda-stibora"
+         },
+         {
+          "name": "Nazwa Tahsin",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/n-nazwa-tahsin-msc"
+         },
+         {
+          "name": "Paolo Tasseron",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/pf-paolo-tasseron"
+         },
+         {
+          "name": "Khoa Thi",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/vlk-khoa-thi"
+         },
+         {
+          "name": "Zamil Uddin",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/m-zamil-uddin"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.wur.nl/en/chair-groups/hydrology-and-environmental-hydraulics/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Wageningen University — Soil Geography and Landscape Group (SGL)",
+     "type": "university",
+     "research": "Địa mạo và tiến hóa cảnh quan, địa niên đại phát quang (NCL), lập bản đồ đất số, sụt lún châu thổ, tương tác người–cảnh quan.",
+     "url": "https://www.wur.nl/en/chair-groups/soil-science-cluster/soil-geography-and-landscape",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.wur.nl/en/chair-groups/soil-science-cluster/soil-geography-and-landscape/people",
+     "scopeNote": "Trang People. Bỏ kỹ thuật viên phòng lab, nhân viên hỗ trợ, mục Guest researchers và 2 người chỉ ghi \"Externe medewerker\". Hein Bouwmeester nguồn chỉ ghi \"PhD\" → Chưa rõ.",
+     "units": [
+      {
+       "name": "SGL Wageningen — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.wur.nl/en/chair-groups/soil-science-cluster/soil-geography-and-landscape/people",
+       "researchers": {
+        "people": [
+         {
+          "name": "Veerle Vanacker",
+          "role": "Giáo sư (Professor / Chairholder)",
+          "url": "https://www.wur.nl/en/persons/profdr-vam-veerle-vanacker"
+         },
+         {
+          "name": "Jakob Wallinga",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://www.wur.nl/en/persons/profdr-j-jakob-wallinga"
+         },
+         {
+          "name": "Gerard Heuvelink",
+          "role": "Giáo sư (Special Professor in Pedometrics and Digital Soil Mapping)",
+          "url": "https://www.wur.nl/en/persons/profdrir-gbm-gerard-heuvelink"
+         },
+         {
+          "name": "Jetse Stoorvogel",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.wur.nl/en/persons/drir-jj-jetse-stoorvogel"
+         },
+         {
+          "name": "Roy van Beek",
+          "role": "Phó giáo sư (Associate professor Landscape Archaeology)",
+          "url": "https://www.wur.nl/en/persons/dr-r-roy-van-beek"
+         },
+         {
+          "name": "Titia Mulder",
+          "role": "Phó giáo sư (Associate Professor (SGL))",
+          "url": "https://www.wur.nl/en/persons/drir-vl-titia-mulder"
+         },
+         {
+          "name": "Jeroen Schoorl",
+          "role": "Phó giáo sư (Associate Professor Geomorphology and Landscape Evolution Modelling)",
+          "url": "https://www.wur.nl/en/persons/dr-jm-jeroen-schoorl"
+         },
+         {
+          "name": "Philip Minderhoud",
+          "role": "Phó giáo sư (Associate Professor Coastal-deltaic Land Subsidence and Relative Sea-Level Rise)",
+          "url": "https://www.wur.nl/en/persons/dr-psj-philip-minderhoud"
+         },
+         {
+          "name": "Jasper Candel",
+          "role": "Trợ lý giáo sư (Assistant Professor Geomorphology and Soil Geography)",
+          "url": "https://www.wur.nl/en/persons/dr-jhj-jasper-candel"
+         },
+         {
+          "name": "Liz Chamberlain",
+          "role": "Trợ lý giáo sư (Assistant Professor - Quaternary Geochronology, Coasts and Deltas)",
+          "url": "https://www.wur.nl/en/persons/dr-el-liz-chamberlain"
+         },
+         {
+          "name": "Julian Helfenstein",
+          "role": "Trợ lý giáo sư (Assistant Professor in Soil Geography and Land Use)",
+          "url": "https://www.wur.nl/en/persons/dr-ja-julian-helfenstein"
+         },
+         {
+          "name": "Annegret Larsen",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.wur.nl/en/persons/dr-annegret-larsen"
+         },
+         {
+          "name": "Slava Vasenev",
+          "role": "Giảng viên (Universitair docent)",
+          "url": "https://www.wur.nl/en/persons/dr-v-slava-vasenev"
+         },
+         {
+          "name": "Ingrid Lubbers",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.wur.nl/en/persons/dr-im-ingrid-lubbers"
+         },
+         {
+          "name": "Bart Makaske",
+          "role": "Giảng viên (Lecturer)",
+          "url": "https://www.wur.nl/en/persons/dr-bart-makaske"
+         },
+         {
+          "name": "Gwyn Buchanan",
+          "role": "Nhà nghiên cứu (Onderwijs-/Onderzoeksmedewerker)",
+          "url": "https://www.wur.nl/en/persons/dr-gr-gwyn-buchanan"
+         },
+         {
+          "name": "Musefa Abegaz",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/mr-musefa-abegaz"
+         },
+         {
+          "name": "Anna-Maartje de Boer",
+          "role": "Nghiên cứu sinh (Promovendus / Externe medewerker)",
+          "url": "https://www.wur.nl/en/persons/am-anna-maartje-de-boer-msc"
+         },
+         {
+          "name": "Laxmi Chaulagain",
+          "role": "Nghiên cứu sinh (PhD Candidate)",
+          "url": "https://www.wur.nl/en/persons/l-laxmi-chaulagain-msc"
+         },
+         {
+          "name": "Jungyu Choi",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/j-jungyu-choi-msc"
+         },
+         {
+          "name": "Emad Farzanegan",
+          "role": "Nghiên cứu sinh (PhD Candidate)",
+          "url": "https://www.wur.nl/en/persons/e-emad-farzanegan-msc"
+         },
+         {
+          "name": "Chengcheng Feng",
+          "role": "Nghiên cứu sinh (PhD Candidate Living Technosols)",
+          "url": "https://www.wur.nl/en/persons/c-chengcheng-feng-msc"
+         },
+         {
+          "name": "Chang Huang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.wur.nl/en/persons/dr-c-chang-huang"
+         },
+         {
+          "name": "Qiuhong Huang",
+          "role": "Nghiên cứu sinh (Promovendus / PhD student)",
+          "url": "https://www.wur.nl/en/persons/q-qiuhong-huang-msc"
+         },
+         {
+          "name": "Zoë Kleijwegt",
+          "role": "Nghiên cứu sinh (PhD candidate SedaDNA in paleolandscape reconstruction)",
+          "url": "https://www.wur.nl/en/persons/zs-zoe-kleijwegt"
+         },
+         {
+          "name": "Anselme Kouame",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/kka-anselme-kouame-msc"
+         },
+         {
+          "name": "Cynthia van Leeuwen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.wur.nl/en/persons/dr-cce-cynthia-van-leeuwen"
+         },
+         {
+          "name": "Yuqing Lai",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/y-yuqing-lai"
+         },
+         {
+          "name": "Marta Loreggian",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/m-marta-loreggian-msc"
+         },
+         {
+          "name": "Doina Mani",
+          "role": "Nghiên cứu sinh (Promovendus / PhD candidate Functional Diversity of Soil Organisms)",
+          "url": "https://www.wur.nl/en/persons/dtc-doina-mani-bsc"
+         },
+         {
+          "name": "Sophie van Mastrigt-van Rijssel",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.wur.nl/en/persons/dr-sq-sophie-van-mastrigt-van-rijssel"
+         },
+         {
+          "name": "Christopher Wittmann",
+          "role": "Nghiên cứu sinh (Promovendus / PhD candidate landscape hydrology)",
+          "url": "https://www.wur.nl/en/persons/cd-christopher-wittmann-msc"
+         },
+         {
+          "name": "Mendy van der Vliet",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.wur.nl/en/persons/m-mendy-van-der-vliet-msc"
+         },
+         {
+          "name": "Lisa Boterman",
+          "role": "Nghiên cứu sinh (PhD candidate / Controls on Carbon Storage in River Systems)",
+          "url": "https://www.wur.nl/en/persons/l-lisa-boterman-msc"
+         },
+         {
+          "name": "Alessio Monacchia",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.wur.nl/en/persons/alessio-monacchia-msc"
+         },
+         {
+          "name": "Wietse Wiersma",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher Landscape Transformation)",
+          "url": "https://www.wur.nl/en/persons/w-wietse-wiersma-msc"
+         },
+         {
+          "name": "Brian Ramirez-Cortes",
+          "role": "Nghiên cứu sinh (PhD candidate)",
+          "url": "https://www.wur.nl/en/persons/b-brian-ramirez-cortes-msc"
+         },
+         {
+          "name": "Hugo Bosland",
+          "role": "Nghiên cứu sinh (PhD Candidate Rice on peatland)",
+          "url": "https://www.wur.nl/en/persons/hj-hugo-bosland-msc"
+         },
+         {
+          "name": "Lenka Gava-Danilovic",
+          "role": "Nghiên cứu sinh (Promovendus)",
+          "url": "https://www.wur.nl/en/persons/l-lenka-gava-danilovic"
+         },
+         {
+          "name": "Robbert van Himbeeck",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher)",
+          "url": "https://www.wur.nl/en/persons/dr-raf-robbert-van-himbeeck"
+         },
+         {
+          "name": "Hein Bouwmeester",
+          "role": "Chưa rõ — nguồn chỉ ghi \"PhD\" trong mục \"PhD candidates and PostDocs\"",
+          "url": "https://www.wur.nl/en/persons/h-hein-bouwmeester"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.wur.nl/en/chair-groups/soil-science-cluster/soil-geography-and-landscape/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "utrecht",
    "city": "Utrecht",
    "coordinates": [

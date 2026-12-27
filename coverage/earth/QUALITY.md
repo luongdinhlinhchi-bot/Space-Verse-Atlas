@@ -128,3 +128,22 @@ Không lấy được: danh sách nghiên cứu sinh Utrecht hiện trống; IPG
 - **Stockholm IGV** (+36, tổng 48): mở rộng từ nhóm Geology ra toàn bộ danh sách nhân sự của IGV; đổi tên viện cho đúng phạm vi. Bỏ emeritus, khách mời, kỹ sư, hành chính, trợ giảng.
 - **Aarhus Geoscience** (+27): danh sách nghiên cứu sinh trên cùng trang nhân sự (đợt trước chỉ lấy nhân sự khoa học). 1 người không ghi chức danh để "Chưa rõ".
 - Không dùng được: Helsinki Geosciences & Geography (trang chỉ cho địa chỉ email, đoán tên từ email sẽ sai dấu), Geneva DST và Innsbruck ACINN (trang tải bằng JavaScript), Gothenburg (không có danh sách), Ghent (cổng nghiên cứu chỉ ghi "Member", không có chức danh).
+
+## Đợt 12 (4.090 → 4.343)
+
+| Nước | Đơn vị | Người | Nguồn / ghi chú |
+|---|---|---|---|
+| GBR | Royal Holloway — Earth Sciences | 28 | trang People; Egham |
+| FRA | MIO Marseille — nhóm OPLC | 25 | tên viết thường được viết hoa chữ đầu |
+| ITA | Bari DiSTeGeo | 59 | trang khoa |
+| ITA | Torino DST | 54 | UniFind; chỉ cán bộ (bỏ assegnisti viết HOA chưa rõ thứ tự tên) |
+| ITA | Pisa DST | 58 | giữ 2 người cùng tên Luca Pandolfi (2 hồ sơ khác nhau) |
+| ITA | Genova DISTAV | 36 | rubrica.unige.it theo SSD |
+| ESP | Universitat de Barcelona — Facultat de Ciències de la Terra | 82 | webgrec.ub.edu |
+| ESP | IACT-UGR Granada | 17 | bản in PDF trang nhân sự |
+| ESP | IAG-UGR (địa vật lý) | 13 | bản in PDF trang nhân sự |
+| NLD | Wageningen — Meteorology and Air Quality | 59 | trang People; bỏ emeritus, cộng tác viên ngoài, hỗ trợ |
+| NLD | Wageningen — Hydrology and Environmental Hydraulics | 41 | bỏ khách mời, hỗ trợ, EngD trainee |
+| NLD | Wageningen — Soil Geography and Landscape | 41 | bỏ khách mời, kỹ thuật viên, hỗ trợ; 1 "Chưa rõ" |
+
+Nguồn thử nhưng không dùng: Trinity College Dublin Geology (trang tổng chỉ có tên NCS, không chức danh), UCLouvain ELIE (chỉ tên + chủ đề, không chức danh), KU Leuven Geology (researchportal chỉ ghi "Member").

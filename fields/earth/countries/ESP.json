@@ -1,6 +1,226 @@
 {
  "cities": [
   {
+   "id": "granada",
+   "city": "Granada",
+   "coordinates": [
+    -3.6,
+    37.18
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Granada — Instituto Andaluz de Ciencias de la Tierra (IACT-UGR)",
+     "type": "institute",
+     "research": "Địa động lực, kiến tạo cung Gibraltar, khoáng vật và thạch học, địa tầng và cổ sinh.",
+     "url": "http://iact.ugr.es/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://iact.ugr.es/print/pdf/node/43",
+     "scopeNote": "Danh sách thành viên của viện (trang tổ chức). Bỏ emeritus, quản lý, kỹ thuật viên.",
+     "units": [
+      {
+       "name": "IACT-UGR — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://iact.ugr.es/print/pdf/node/43",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dominicus G.A.M. Aerden",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/dominicus-gam-aerden"
+         },
+         {
+          "name": "José Miguel Azañón Hernández",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/jose-miguel-azanon-hernandez"
+         },
+         {
+          "name": "María Gracia Bagur González",
+          "role": "Phó giáo sư (Profesora Titular de Universidad; Departamento de Química Analítica)",
+          "url": "https://www.ugr.es/personal/maria-gracia-bagur-gonzalez"
+         },
+         {
+          "name": "Guillermo Booth Rea",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/guillermo-booth-rea"
+         },
+         {
+          "name": "Francisco Javier Carrillo Rosúa",
+          "role": "Phó giáo sư (Profesor Titular de Universidad; Departamento de Didáctica de las Ciencias Experimentales)",
+          "url": "https://www.ugr.es/personal/francisco-javier-carrillo-rosua"
+         },
+         {
+          "name": "Antonio G. Checa González",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Estratigrafía y Paleontología)",
+          "url": "https://www.ugr.es/personal/antonio-g-checa-gonzalez"
+         },
+         {
+          "name": "Juan Manuel Fernández Soler",
+          "role": "Phó giáo sư (Profesor Titular de Universidad; Departamento de Mineralogía y Petrología)",
+          "url": "https://www.ugr.es/personal/juan-manuel-fernandez-soler"
+         },
+         {
+          "name": "Jesús Galindo Zaldívar",
+          "role": "Giáo sư (Catedrático de Universidad; Director; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/jesus-galindo-zaldivar"
+         },
+         {
+          "name": "Antonio García Casco",
+          "role": "Giáo sư (Catedrático de Universidad; Secretario; Departamento de Mineralogía y Petrología)",
+          "url": "https://www.ugr.es/personal/antonio-garcia-casco-2"
+         },
+         {
+          "name": "Fernando Gervilla Linares",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Mineralogía y Petrología)",
+          "url": "https://www.ugr.es/personal/fernando-gervilla-linares"
+         },
+         {
+          "name": "Agustín Martín Algarra",
+          "role": "Giáo sư (Catedrático de Universidad; Subdirector; Departamento de Estratigrafía y Paleontología)",
+          "url": "https://www.ugr.es/personal/agustin-martin-algarra"
+         },
+         {
+          "name": "Salvador Morales Ruano",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Mineralogía y Petrología)",
+          "url": "https://www.ugr.es/personal/salvador-morales-ruano"
+         },
+         {
+          "name": "Alberto Diego Pérez López",
+          "role": "Phó giáo sư (Profesor Titular de Universidad; Departamento de Estratigrafía y Paleontología)",
+          "url": "https://www.ugr.es/personal/alberto-diego-perez-lopez"
+         },
+         {
+          "name": "Patricia Ruano Roca",
+          "role": "Giáo sư (Catedrática de Universidad; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/patricia-ruano-roca"
+         },
+         {
+          "name": "Antonio Sánchez Navas",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Mineralogía y Petrología)",
+          "url": "https://www.ugr.es/personal/antonio-sanchez-navas"
+         },
+         {
+          "name": "Juan Ignacio Soto Hermoso",
+          "role": "Giáo sư (Catedrático de Universidad; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/juan-ignacio-soto-hermoso"
+         },
+         {
+          "name": "Víctor María Mora Bajén",
+          "role": "Nghiên cứu sinh (Contrato Predoctoral FPI; Departamento de Geodinámica)",
+          "url": "https://www.ugr.es/personal/victor-maria-mora-bajen"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iact.ugr.es/print/pdf/node/43"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidad de Granada — Instituto Andaluz de Geofísica y Prevención de Desastres Sísmicos",
+     "type": "institute",
+     "research": "Địa chấn học, núi lửa học địa vật lý, nguy cơ động đất.",
+     "url": "http://iagpds.ugr.es/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://iagpds.ugr.es/print/pdf/node/328",
+     "scopeNote": "Trang tổ chức của viện. Chỉ giữ người thuộc ngành Vật lý Trái Đất/Địa động lực; bỏ thành viên ngành khảo cổ, lịch sử, kiến trúc, kết cấu; bỏ người đã nghỉ hưu, cộng tác viên ngoài trường, người không ghi chức danh và hành chính–kỹ thuật.",
+     "units": [
+      {
+       "name": "IAG-UGR — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://iagpds.ugr.es/print/pdf/node/328",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gerardo Alguacil de la Blanca",
+          "role": "Phó giáo sư (Profesor Titular de Universidad)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Francisco Javier Almendros",
+          "role": "Giáo sư (Catedrático de Universidad)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Jesús María Ibañez Godoy",
+          "role": "Giáo sư (Catedrático de Universidad)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "María Araceli García Yeguas",
+          "role": "Giảng viên (Profesora Contratada Doctora)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Flor de Lis Mancilla Pérez",
+          "role": "Giảng viên (Profesora Contratada Doctora; Secretaria)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "José Morales Soto",
+          "role": "Giáo sư (Catedrático de Universidad)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "José Vicente Pérez Peña",
+          "role": "Phó giáo sư (Profesor Titular de Universidad)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Janire Prudencio Soñora",
+          "role": "Giảng viên (Profesora Contratada Doctora)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Inmaculada Serrano Bermejo",
+          "role": "Phó giáo sư (Profesora Titular de Universidad; Directora)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Daniel Stich",
+          "role": "Giáo sư (Catedrático de Universidad)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "José Angel López Comino",
+          "role": "Nghiên cứu viên hợp đồng (Personal Investigador de Proyectos Internacionales)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Vanessa Jiménez Morales",
+          "role": "Nghiên cứu viên hợp đồng (Contrato de investigación)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         },
+         {
+          "name": "Joan Parera Portell",
+          "role": "Nghiên cứu viên hợp đồng (Contrato de investigación)",
+          "url": "https://iagpds.ugr.es/print/pdf/node/328"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://iagpds.ugr.es/print/pdf/node/328"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "barcelona",
    "city": "Barcelona",
    "coordinates": [
@@ -199,6 +419,446 @@
         "external": [],
         "sources": [
          "https://geo3bcn.csic.es/people"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universitat de Barcelona — Facultat de Ciències de la Terra",
+     "type": "university",
+     "research": "Địa chất biển và hải dương học, địa động lực, địa vật lý (điện từ), trầm tích và địa tầng, cổ sinh, khoáng vật, thạch học, địa chất ứng dụng, thủy văn địa chất.",
+     "url": "https://www.ub.edu/portal/web/ciencies-terra",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html",
+     "scopeNote": "Danh mục nhân sự của khoa trên GREC (gồm hai khoa: Dinàmica de la Terra i de l'Oceà và Mineralogia, Petrologia i Geologia Aplicada). Bỏ: emeritus, giảng viên bán thời gian (adjunct part-time, profesor asociado), nhân viên hợp đồng lao động.",
+     "units": [
+      {
+       "name": "Ciències de la Terra UB — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Clàudia Abancó Martínez de Arenzana",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Carmen Maria Aguilar Gil",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Helena Albert Minguez",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Gemma Alias Lopez",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "David Amblas Novellas",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Meritxell Aulinas Junca",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Vinyet Baques Almirall",
+          "role": "Giảng viên tạm thời (Profesora sustituta)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Sietske Josefien Batenburg",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Laura Bayes Garcia",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Zain Belaustegui Barahona",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jaume Bordonau Ibern",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Telm Bover Arnal",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Patricia Cabello Lopez",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Luis Cabrera Perez",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Eva Isabel Cacho Lascorz",
+          "role": "Giáo sư (University Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Antonio Miguel Calafat Frau",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Maria Teresa Calvet Pallas",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Miquel Canals Artigas",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Maria Angels Canals Sabate",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Chiara Cappelli",
+          "role": "Nghiên cứu sau tiến sĩ (Investigadora postdoc. Maria Zambrano)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "José María Carmona Pérez",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Eloi Carola Molas",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jose Luis Casamor Bermudez",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Montgarri Castillo Oliver",
+          "role": "Nghiên cứu sau tiến sĩ (Investigadora postdoc. Maria Zambrano)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Guillem Corbera Pascual",
+          "role": "Nghiên cứu sau tiến sĩ (Investigador postdoc. Margarita Salas)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Xavier Delclos Martinez",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Cristina Domenech Orti",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Dimitrios Evangelinos",
+          "role": "Nghiên cứu sau tiến sĩ (Invest. Prog. Juan de la Cierva Formació)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Carlos Ferrandez Cañadell",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jose Oriol Ferrer Garcia",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jaime Ignacio Frigola Ferrer",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Miguel Garces Crespo",
+          "role": "Giáo sư (University Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Maria Teresa Garcia Valles",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Luis Gibert Beotas",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Domingo Gimeno Torrente",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Guillem Gisbert Pinto",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Enrique Gomez Rivas",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Oscar Gratacos Torra",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Marta Guinau Selles",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Mahjoub Himi Benomar",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Philemon Jean Juvany",
+          "role": "Nghiên cứu sau tiến sĩ (Marie Curie Researcher)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Giorgi Khazaradze Tsilosani",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Galderic Lastras Membrive",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Miguel Lopez Blanco",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Alejandro Marcuello Pascual",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Olga Margalef Marrasé",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Rosanna Margalef Marti",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Anna Marti Castells",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Carles Martin Closas",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Juan Diego Martin Martin",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jacobo Martin de Nascimento",
+          "role": "Nghiên cứu sau tiến sĩ (Investigador postdoc. Maria Zambrano)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Pablo Martinez Granado",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Eulalia Masana Closa",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Joan Carles Melgarejo Draper",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Josep Antoni Muñoz de la Fuente",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Carolina Olid Garcia",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Maria Ortuño Candela",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Maria Nieves Otero Perez",
+          "role": "Giáo sư (University Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jordi Palau Capdevila",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Raimon Pallas Serra",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Leopoldo David Pena Gonzalez",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Victor Manuel Pinto Miguel",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Maria Perla Piña Varas",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Elisabet Playa Pous",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Joaquin Antonio Proenza Fernandez",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Diana Puigserver Cuerda",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Pilar Neus Queralt Capdevila",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Luis Rivero Marginedas",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Eduard Roca Abella",
+          "role": "Phó giáo sư (Associate professor — Profesor titular)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Josep Roque Rosell",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Monica Rosell Linares",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Alberto Saez Ruiz",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Anna Sanchez Vidal",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Josep Sanjuan Girbau",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Alexandre Sendros Brea-Iglesias",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Jordi Sole Olle",
+          "role": "Giảng viên cao cấp (Senior lecturer — Professor agregat)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Albert Soler Gil",
+          "role": "Giáo sư (Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Clara Torrentó Aguerri",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Aixa Tosal Alcobe",
+          "role": "Nghiên cứu sau tiến sĩ (Investigadora postdoc. Margarita Salas)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Anna Trave Herrero",
+          "role": "Giáo sư (University Full professor)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Luis Valero Montesa",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         },
+         {
+          "name": "Cristina Villanova de Benavent",
+          "role": "Giảng viên (Lecturer Professor — Professor lector)",
+          "url": "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://webgrec.ub.edu/webpages/000009/ang/indexos/index.html"
         ],
         "note": "",
         "checked": "2026-12-27"
