@@ -121,3 +121,10 @@ Không lấy được: danh sách nghiên cứu sinh Utrecht hiện trống; IPG
 - **Reading Meteorology** (197): danh bạ theo 2 tòa nhà. Giữ cả nhà khoa học Met Office làm việc tại khoa (ghi rõ). Người chỉ ghi đề tài để "Chưa rõ".
 - **UCL Earth Sciences** (49): Academic staff (Prof → giáo sư, Dr → giảng viên) và Research staff.
 - Trình duyệt bị treo khi mở trang mới, nên các trang cần JavaScript (Copenhagen IGN, Reading đầy đủ) chưa lấy được.
+
+## Đợt 11 (27/12/2026) — Stockholm, Aarhus
+
+- **Stockholm Naturgeografi** (72): trang liên hệ của khoa, đủ chức danh và trang cá nhân. Bỏ kỹ thuật, hành chính, 1 giáo sư quản lý tài nguyên (không thuộc khoa học Trái Đất). Nhánh chưa gán.
+- **Stockholm IGV** (+36, tổng 48): mở rộng từ nhóm Geology ra toàn bộ danh sách nhân sự của IGV; đổi tên viện cho đúng phạm vi. Bỏ emeritus, khách mời, kỹ sư, hành chính, trợ giảng.
+- **Aarhus Geoscience** (+27): danh sách nghiên cứu sinh trên cùng trang nhân sự (đợt trước chỉ lấy nhân sự khoa học). 1 người không ghi chức danh để "Chưa rõ".
+- Không dùng được: Helsinki Geosciences & Geography (trang chỉ cho địa chỉ email, đoán tên từ email sẽ sai dấu), Geneva DST và Innsbruck ACINN (trang tải bằng JavaScript), Gothenburg (không có danh sách), Ghent (cổng nghiên cứu chỉ ghi "Member", không có chức danh).

@@ -213,22 +213,22 @@ p: Harry Lankreijer | Phó giáo sư (Senior lecturer) | https://www.lundunivers
 p: Vaughan Phillips | Phó giáo sư (Senior lecturer) | https://www.lunduniversity.lu.se/lucat/group/v1000639
 p: Marko Scholze | Phó giáo sư (Senior lecturer) | https://www.lunduniversity.lu.se/lucat/group/v1000639
 
-@inst Stockholms universitet — Institutionen för geologiska vetenskaper (IGV), Geology group
+@inst Stockholms universitet — Institutionen för geologiska vetenskaper (IGV)
 city: stockholm
 type: university
 url: https://www.su.se/department-of-geological-sciences
-research: Kiến tạo và magma, địa hóa và thạch học, địa thời học, địa chất quặng, địa chất cấu trúc.
-coverage: partial
+research: Kiến tạo và magma, địa hóa và thạch học, địa thời học, địa chất quặng, địa chất cấu trúc, địa chất biển và địa vật lý biển, cổ hải dương học, sinh địa hóa.
+coverage: full
 structure: 
-structureUrl: https://www.su.se/english/research/research-groups/igv-s-geology-group
-scope: Chỉ nhóm Geology của IGV; bỏ giáo sư danh dự, khách mời và trợ lý nghiên cứu.
+structureUrl: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+scope: Danh sách nhân sự của IGV (trang liên hệ) cộng nghiên cứu sinh của nhóm Geology. Bỏ: emeritus, khách mời, kỹ sư, kỹ thuật, hành chính, trợ lý giảng dạy. Trang liên hệ không liệt kê nghiên cứu sinh của các nhóm khác.
 
 #unit Geology group — Địa hóa học, chu trình sinh địa hóa & địa môi trường
 kind: Nhóm nghiên cứu
 topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường
 url: https://www.su.se/english/research/research-groups/igv-s-geology-group
 src: https://www.su.se/english/research/research-groups/igv-s-geology-group
-p: Alasdair Skelton | Giáo sư (Professor of Geochemistry and petrology) | https://www.su.se/english/research/research-groups/igv-s-geology-group
+p: Alasdair Skelton | Giáo sư (Professor of Geochemistry and petrology) | https://www.su.se/english/profiles/s/skelt
 
 #unit Geology group — Địa chất học, khoáng vật & kiến tạo mảng
 kind: Nhóm nghiên cứu
@@ -238,14 +238,74 @@ src: https://www.su.se/english/research/research-groups/igv-s-geology-group
 p: Robert Dunst | Nghiên cứu sinh (PhD student) | https://www.su.se/english/research/research-groups/igv-s-geology-group
 p: Yangbaihe Hong | Nghiên cứu sinh (PhD student) | https://www.su.se/english/research/research-groups/igv-s-geology-group
 p: Joakim Mansfeld | Chưa rõ — trang nhóm chỉ ghi "PhD" | https://www.su.se/english/research/research-groups/igv-s-geology-group
-p: Paola Manzotti | Phó giáo sư (Associate Professor of Geochronology and tectonics) | https://www.su.se/english/research/research-groups/igv-s-geology-group
+p: Paola Manzotti | Phó giáo sư (Associate Professor of Geochronology and tectonics) | https://www.su.se/profiles/p/pama8085
 p: Paulina Nordfeldt | Nghiên cứu sinh (PhD student) | https://www.su.se/english/research/research-groups/igv-s-geology-group
-p: Victoria Pease | Giáo sư (Professor of Tectonics and magmatism) | https://www.su.se/english/research/research-groups/igv-s-geology-group
-p: Iain Pitcairn | Phó giáo sư (Associate professor of Ore geology) | https://www.su.se/english/research/research-groups/igv-s-geology-group
+p: Victoria Pease | Giáo sư (Professor of Tectonics and magmatism) | https://www.su.se/english/profiles/p/pease
+p: Iain Pitcairn | Phó giáo sư (Associate professor of Ore geology) | https://www.su.se/english/profiles/i/ipitc
 p: Bogdana Radu | Nhà nghiên cứu (Researcher) | https://www.su.se/english/research/research-groups/igv-s-geology-group
-p: Uwe Ring | Giáo sư (Professor of Structural geology) | https://www.su.se/english/research/research-groups/igv-s-geology-group
+p: Uwe Ring | Giáo sư (Professor of Structural geology) | https://www.su.se/english/profiles/u/uring
 p: Simone Seminara | Nghiên cứu sinh (PhD student) | https://www.su.se/english/research/research-groups/igv-s-geology-group
 p: Laurentius Jacobus Jozef Tromp | Nghiên cứu sinh (PhD student) | https://www.su.se/english/research/research-groups/igv-s-geology-group
+
+#unit IGV — Hải dương học, băng quyển & thủy văn lục địa
+kind: Nhóm nghiên cứu
+topics: Nhánh: Hải dương học, băng quyển & thủy văn lục địa
+url: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+src: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+p: Helen Coxall | Giáo sư (Professor of Marine Micropaleontology; Head of Department) | https://www.su.se/english/profiles/h/hcoxa
+p: Agatha de Boer | Giáo sư (Professor of Physical Paleoceanography; Deputy Head of Department) | https://www.su.se/english/profiles/a/adebo
+p: Martin Jakobsson | Giáo sư (Professor of Marine Geology and Geophysics) | https://www.su.se/english/profiles/m/mjako
+p: Matt O'Regan | Giáo sư (Professor of Marine Geology) | https://www.su.se/english/profiles/m/more
+p: Christoph Böttner | Trợ lý giáo sư (Assistant Professor of Marine Seismic Sedimentology) | https://www.su.se/english/profiles/c/chbo5045
+p: Sarah Greenwood | Phó giáo sư (Associate Professor of Marine Geoscience) | https://www.su.se/english/profiles/s/sgree
+p: Richard Gyllencreutz | Phó giáo sư (Associate Professor of Marine Geophysics) | https://www.su.se/english/profiles/g/gylle
+p: Christian Stranne | Phó giáo sư (Associate Professor of Marine Geophysical Mapping and Modelling) | https://www.su.se/english/profiles/c/chstr
+p: Camille Akhoudas | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/c/caak0434
+p: Claire Ansberque | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/c/clan1092
+
+#unit IGV — Địa hóa học, chu trình sinh địa hóa & địa môi trường
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường
+url: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+src: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+p: Malin Kylander | Giáo sư (Professor of Sediment Geochemistry) | https://www.su.se/english/profiles/m/mkyla
+p: Carl-Magnus Mörth | Giáo sư (Professor of Environmental Geochemistry) | https://www.su.se/english/profiles/m/morth
+p: Madeleine Bohlin | Trợ lý giáo sư (Assistant Professor of Geochemistry) | https://www.su.se/english/profiles/m/mabo6685
+p: Volker Brüchert | Phó giáo sư (Associate Professor of Biogeochemistry) | https://www.su.se/english/profiles/v/vbruc
+p: Christophe Dupraz | Phó giáo sư (Associate Professor of Geomicrobiology) | https://www.su.se/english/profiles/c/cdupr
+p: Wei-Li Hong | Phó giáo sư (Associate professor of Geochemistry) | https://www.su.se/english/profiles/w/weho1955
+
+#unit IGV — Địa chất học, khoáng vật & kiến tạo mảng
+kind: Nhóm nghiên cứu
+topics: Nhánh: Địa chất học, khoáng vật & kiến tạo mảng
+url: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+src: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+p: Otto Hermelin | Phó giáo sư (Associate Professor of Geology) | https://www.su.se/english/profiles/h/herme
+p: Sascha Zertani | Trợ lý giáo sư (Assistant Professor) | https://www.su.se/english/profiles/s/saze0538
+
+#unit IGV — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+src: https://www.su.se/english/divisions/department-of-geological-sciences/about-the-department/contact
+p: Inda Brinkmann | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/i/inbr5480
+p: Tim Cutler | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/t/ticu2545
+p: Matthew Danielson | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/m/mada2953
+p: Lucas Demaret | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/l/lude7379
+p: Robyn Granger | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/r/rogr1162
+p: Anna Linderholm | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/a/alinde
+p: Rebecca Pickering | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/r/repi9965
+p: Sarath Pullyottum Kavil | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/s/saka8410
+p: Mohammad Razmjooei | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/m/moja8316
+p: Frederik Schenk | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/f/fsche
+p: Lukas Taenzer | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/l/luta6555
+p: Sophie ten Hietbrink | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/s/sote9351
+p: Tam Truong | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/t/tatr4589
+p: Tim van den Akker | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/t/tiva2713
+p: Flor Vermassen | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/f/flve1732
+p: Henriette Wilckens | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/c/chwi4375
+p: Yvonne Yau | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/y/yuya1087
+p: Peter Heintzman | Nghiên cứu viên (Researcher in Palaeogenetics) | https://www.su.se/english/profiles/p/pehe3213
 
 @inst Stockholms universitet — Meteorologiska institutionen (MISU)
 city: stockholm
@@ -323,3 +383,91 @@ url: https://www.su.se/department-of-meteorology/research/contact
 src: https://www.su.se/department-of-meteorology/research/contact
 p: Johan Nilsson | Giáo sư (Professor of Physical oceanography) | https://www.su.se/department-of-meteorology/research/contact
 p: Jonas Nycander | Giáo sư (Professor of Physical oceanography) | https://www.su.se/department-of-meteorology/research/contact
+
+@inst Stockholms universitet — Institutionen för naturgeografi (Department of Physical Geography)
+city: stockholm
+type: university
+url: https://www.su.se/english/divisions/department-of-physical-geography
+research: Thủy văn, địa mạo băng hà, địa chất Đệ tứ, cổ khí hậu, băng quyển và băng vĩnh cửu, sinh thái thủy văn, GIS.
+coverage: full
+structure: 
+structureUrl: https://www.su.se/english/divisions/department-of-physical-geography/about-the-department/contact
+scope: Trang liên hệ của khoa, danh sách nhân sự đầy đủ. Bỏ: kỹ thuật, kỹ sư nghiên cứu, hành chính, giáo vụ, 1 giáo sư ngành quản lý tài nguyên (khoa học xã hội–sinh thái). Nhánh chưa gán.
+
+#unit Naturgeografi — Chưa phân nhánh
+kind: Nhóm nghiên cứu
+topics: Nhánh: Chưa phân nhánh
+url: https://www.su.se/english/divisions/department-of-physical-geography/about-the-department/contact
+src: https://www.su.se/english/divisions/department-of-physical-geography/about-the-department/contact
+p: Sara Cousins | Giáo sư (Professor of Physical Geography; Head of Department) | https://www.su.se/english/profiles/scous
+p: Georgia Destouni | Giáo sư (Professor of Hydrology) | https://www.su.se/english/profiles/gdest
+p: Margareta Hansson | Giáo sư (Professor of Environmental Science) | https://www.su.se/english/profiles/hansso
+p: Gustaf Hugelius | Giáo sư (Professor of Geographic Information Systems (GIS) and Geomatics; Deputy Head) | https://www.su.se/english/profiles/chuge
+p: Clas Hättestrand | Giáo sư (Professor of Physical Geography) | https://www.su.se/english/profiles/classe
+p: Peter Jansson | Giáo sư (Professor of Physical Geography) | https://www.su.se/english/profiles/pjans
+p: Jerker Jarsjö | Giáo sư (Professor of Hydrology) | https://www.su.se/english/profiles/jjars
+p: Regina Lindborg | Giáo sư (Professor of Geography) | https://www.su.se/english/profiles/rlind
+p: Stefano Manzoni | Giáo sư (Professor of Ecohydrology) | https://www.su.se/english/profiles/smanz
+p: Gunhild Rosqvist | Giáo sư (Professor of Geography, specialisation in Physical Geography) | https://www.su.se/english/profiles/ninis
+p: Arjen Stroeven | Giáo sư (Professor of Physical Geography) | https://www.su.se/english/profiles/stroe
+p: Stefan Wastegård | Giáo sư (Professor of Quaternary Geology with a specialisation in Quaternary Stratigraphy) | https://www.su.se/english/profiles/waste
+p: Qiong Zhang | Giáo sư (Professor of Paleoclimate Modelling) | https://www.su.se/english/profiles/qzhan
+p: Salim Belyazid | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/sbely
+p: Håkan Berg | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/hkbe9707
+p: Ian Brown | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/brown
+p: Annika Dahlberg | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/adahl
+p: Andrew Frampton | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/afram
+p: Steffen Holzkämper | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/sholz
+p: Fernando Jaramillo | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/fjara
+p: Simon Larsson | Phó giáo sư (Associate Professor) | https://www.su.se/english/profiles/sila9968
+p: Florian Mekhaldi | Trợ lý giáo sư (Assistant Professor) | https://www.su.se/english/profiles/flme4245
+p: Anders Moberg | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/amobe
+p: Jan Risberg | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/risbe
+p: Britta Sannel | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/bsann
+p: Anna Scaini | Phó giáo sư (Associate Professor) | https://www.su.se/english/profiles/ansc5516
+p: Mark Skidmore | Phó giáo sư (Associate Professor) | https://www.su.se/english/profiles/mask9255
+p: Helle Skånes | Phó giáo sư (Associate Professor) | https://www.su.se/english/profiles/skane
+p: Anna Treydte | Phó giáo sư (Associate Professor, Docent) | https://www.su.se/english/profiles/antr2806
+p: Lars-Ove Westerberg | Phó giáo sư (Associate Professor) | https://www.su.se/english/profiles/low
+p: Ryan Wilson | Phó giáo sư (Associate Professor) | https://www.su.se/english/profiles/r/rywi9702
+p: Saeid Aminjafari | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/s/saam7695
+p: Christopher Cosgrove | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/c/chco6456
+p: Daniel Escobar Carbonari | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/d/daes7753
+p: Maria Faticov | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/m/mfati
+p: Caroline Greiser | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/cgrei
+p: Thomas Gumbricht | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/thgu7640
+p: Björn Gunnarson | Nghiên cứu viên (Researcher, Docent) | https://www.su.se/english/profiles/bgunn
+p: Fatemeh Hateffard | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/faha6654
+p: Silvano Lodetti | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/s/silo2941
+p: Eirini Makopoulou | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/e/eima7143
+p: Ran Mo | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/ramo2996
+p: Gabriel Narváez Campo | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/g/gana0827
+p: Chiara Paleari | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/chpa8959
+p: Marleen Pallandt | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/mapa7208
+p: Justine Ramage | Nghiên cứu viên (Researcher) | https://www.su.se/english/profiles/jura6825
+p: Erik Schwarz | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/e/ersc9116
+p: Marianne Stoessel | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/m/mast9448
+p: Rebecca Varney | Nghiên cứu sau tiến sĩ (Postdoctoral Researcher) | https://www.su.se/english/profiles/reva4589
+p: Mikael Ács | Nghiên cứu sinh (PhD student) | https://www.su.se/english/profiles/miho3715
+p: Marianne Dorothea Böhm | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/mabo6137
+p: Ida Carlsson | Nghiên cứu sinh (PhD Student/Research Assistant) | https://www.su.se/english/profiles/i/idca8815
+p: Liliana Andreia Dos Santos Ferreira | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/life9765
+p: Victor Eriksson | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/vier2855
+p: Hsiang-Ju Fan | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/hsfa0259
+p: Malin Forsberg | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/mafo1848
+p: Maare Heene | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/m/mahe8289
+p: Clara Hübinger | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/clhu5763
+p: Dan Jansson | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/daja7397
+p: Ronja Alexandra Kraus | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/rokr4514
+p: David Lindao Caizaguano | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/dali6613
+p: Jesus Marañon Eguivar | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/jema7516
+p: Katherine Elizabeth Power | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/kapo1081
+p: Valérie Raas | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/v/vara9338
+p: Franco Esteban Retamal Ramírez | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/frre9931
+p: Lukas Rimondini Giorgini | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/lust0876
+p: Abigail Elizabeth Robinson | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/abro3569
+p: Brandon James Stock | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/brst3639
+p: Anna Strekalovskaya | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/anst7699
+p: Jonatan Uusitalo | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/jouu1716
+p: Johanna Wallström | Nghiên cứu sinh (PhD Student) | https://www.su.se/english/profiles/jowa0392
+p: Jenny Marika Wennbom | Nghiên cứu sinh (PhD Student/Research Engineer) | https://www.su.se/english/profiles/jewe6300
