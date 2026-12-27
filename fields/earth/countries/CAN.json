@@ -1,6 +1,166 @@
 {
  "cities": [
   {
+   "id": "antigonish",
+   "city": "Antigonish",
+   "coordinates": [
+    -61.9986,
+    45.6219
+   ],
+   "institutions": [
+    {
+     "name": "St. Francis Xavier University (StFX)",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất và Môi trường tại StFX nghiên cứu về khoa học khí hậu, địa vật lý nhiệt, kiến tạo mảng và sinh địa hóa học môi trường.",
+     "url": "https://www.stfx.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.stfx.ca",
+     "scopeNote": "Các giáo sư thuộc Khoa Khoa học Trái Đất và Môi trường tại StFX.",
+     "units": [
+      {
+       "name": "Department of Earth and Environmental Sciences",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Khí quyển, khí tượng & khoa học khí hậu; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://www.stfx.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "James Braid",
+          "role": "Phó giáo sư, Trưởng bộ môn (địa chất học, kiến tạo)",
+          "url": "https://www.stfx.ca"
+         },
+         {
+          "name": "Hugo Beltrami",
+          "role": "Giáo sư (khoa học khí hậu, địa vật lý nhiệt)",
+          "url": "https://www.stfx.ca"
+         },
+         {
+          "name": "Graham Clark",
+          "role": "Trợ lý giáo sư (khoa học Trái Đất)",
+          "url": "https://www.stfx.ca"
+         },
+         {
+          "name": "Celeste Cunningham",
+          "role": "Trợ lý giáo sư (khoa học Trái Đất)",
+          "url": "https://www.stfx.ca"
+         },
+         {
+          "name": "Lisa Kellman",
+          "role": "Giáo sư (sinh địa hóa học môi trường)",
+          "url": "https://www.stfx.ca"
+         },
+         {
+          "name": "Andrew MacDougall",
+          "role": "Phó giáo sư (mô hình hóa khí hậu và chu trình carbon)",
+          "url": "https://www.stfx.ca"
+         },
+         {
+          "name": "Travis McCarron",
+          "role": "Trợ lý giáo sư (khoa học Trái Đất)",
+          "url": "https://www.stfx.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.stfx.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    1,
+    -1
+   ]
+  },
+  {
+   "id": "brandon",
+   "city": "Brandon",
+   "coordinates": [
+    -99.9501,
+    49.8485
+   ],
+   "institutions": [
+    {
+     "name": "Brandon University",
+     "type": "university",
+     "research": "Khoa Địa chất tại Đại học Brandon nghiên cứu về địa chất kinh tế, trầm tích học, cổ sinh vật học và khoáng vật học tại vùng đồng bằng Canada.",
+     "url": "https://www.brandonu.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.brandonu.ca",
+     "scopeNote": "Các giáo sư và giáo sư danh dự thuộc Khoa Địa chất tại Đại học Brandon.",
+     "units": [
+      {
+       "name": "Department of Geology",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.brandonu.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Paul Alexandre",
+          "role": "Trưởng bộ môn, giảng viên nghiên cứu (địa chất kinh tế, địa hóa học)",
+          "url": "https://www.brandonu.ca"
+         },
+         {
+          "name": "Rong-Yu Li",
+          "role": "Giáo sư (cổ sinh vật học)",
+          "url": "https://www.brandonu.ca"
+         },
+         {
+          "name": "A. Hamid Mumin",
+          "role": "Giáo sư (địa chất kinh tế)",
+          "url": "https://www.brandonu.ca"
+         },
+         {
+          "name": "Simon Pattison",
+          "role": "Giáo sư (trầm tích học, địa tầng phân tự)",
+          "url": "https://www.brandonu.ca"
+         },
+         {
+          "name": "Alireza Somarin",
+          "role": "Giáo sư (địa chất kinh tế, khoáng vật học)",
+          "url": "https://www.brandonu.ca"
+         },
+         {
+          "name": "Ayat Baig",
+          "role": "Giảng viên (địa chất học)",
+          "url": "https://www.brandonu.ca"
+         },
+         {
+          "name": "Shuo Sun",
+          "role": "Giảng viên (địa chất học)",
+          "url": "https://www.brandonu.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "David Greenwood",
+          "role": "Danh dự (emeritus) (cổ sinh thái học, cổ thực vật học)",
+          "url": "https://www.brandonu.ca"
+         }
+        ],
+        "sources": [
+         "https://www.brandonu.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "burnaby",
    "city": "Burnaby",
    "coordinates": [
@@ -60,6 +220,51 @@
           "name": "Xinyue Xu",
           "role": "Trợ lý giáo sư (khoa học Trái Đất)",
           "url": "https://www.sfu.ca"
+         },
+         {
+          "name": "Sergio Celis",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Rodrigo De Negri Leiva",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Princess Sharlynne Cosalan",
+          "role": "Học viên thạc sĩ (THS) (núi lửa học, địa vật lý)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Audra Evalina Tessman",
+          "role": "Học viên cao học (Khoa Khoa học Trái Đất)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Ana Lorenzetti Fortes",
+          "role": "Học viên cao học (Khoa Khoa học Trái Đất)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Haoyu Wang",
+          "role": "Học viên cao học (Khoa Khoa học Trái Đất)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Eric Ludwig",
+          "role": "Học viên cao học (Khoa Khoa học Trái Đất)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Maziyar Nazemi",
+          "role": "Học viên cao học (Khoa Khoa học Trái Đất)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
+         },
+         {
+          "name": "Oluwapelumi Shotayo",
+          "role": "Học viên cao học (Khoa Khoa học Trái Đất)",
+          "url": "https://www.sfu.ca/earth-sciences/people.html"
          }
         ],
         "external": [
@@ -91,8 +296,8 @@
     }
    ],
    "offset": [
-    3,
-    3
+    6,
+    1
    ]
   },
   {
@@ -222,6 +427,162 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Mount Royal University",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất và Môi trường tại Đại học Mount Royal đào tạo và nghiên cứu về địa chất học, thạch học, địa hóa học đồng vị, khoa học lưu vực nước và khoa học không gian địa lý.",
+     "url": "https://www.mtroyal.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.mtroyal.ca",
+     "scopeNote": "Các giáo sư, giảng viên chính quy và giáo sư danh dự thuộc Khoa Khoa học Trái Đất và Môi trường.",
+     "units": [
+      {
+       "name": "Department of Earth and Environmental Sciences",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường; Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.mtroyal.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jeff Pollock",
+          "role": "Giáo sư, Trưởng bộ môn (địa hóa học đồng vị, thạch học)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Katherine Boggs",
+          "role": "Giáo sư (khoa học Trái Đất)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Shweta Chugh",
+          "role": "Giảng viên (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Ken Cummins",
+          "role": "Giáo sư (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Benjamin Daniels",
+          "role": "Giáo sư (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Michelle DeWolfe",
+          "role": "Giáo sư (địa chất học)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Israel Dunmade",
+          "role": "Giáo sư (khoa học môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Kevin Hayes",
+          "role": "Giáo sư (khoa học môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Jian Huang",
+          "role": "Giáo sư (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Paul Johnston",
+          "role": "Giáo sư (địa chất học, cổ sinh vật học)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Avneet Kaur",
+          "role": "Giảng viên (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Pam MacQuarrie",
+          "role": "Giảng viên (địa chất học)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Matthew Minnett",
+          "role": "Giảng viên (địa chất đá cứng, địa hóa học)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Lynn Moorman",
+          "role": "Giáo sư (khoa học địa không gian)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Lan Nguyen",
+          "role": "Giáo sư (khoa học không gian địa lý, giám sát môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Felix Nwaishi",
+          "role": "Giáo sư (khoa học môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Ademola Omoegun",
+          "role": "Giáo sư (khoa học môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Kyle Plotsky",
+          "role": "Giáo sư (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Roger Saint-Fort",
+          "role": "Giáo sư (khoa học môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Jennifer Scott",
+          "role": "Giáo sư (địa chất học)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Brian Sevick",
+          "role": "Giảng viên (quản lý lưu vực nước)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Margaret Stewart",
+          "role": "Giáo sư (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "Mathew Swallow",
+          "role": "Giáo sư (khoa học đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         },
+         {
+          "name": "David Terrill",
+          "role": "Giáo sư (khoa học Trái Đất và môi trường)",
+          "url": "https://www.mtroyal.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Wayne Haglund",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.mtroyal.ca"
+         }
+        ],
+        "sources": [
+         "https://www.mtroyal.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
    ]
   },
@@ -289,6 +650,10 @@
      ],
      "networks": []
     }
+   ],
+   "offset": [
+    -1,
+    -1
    ]
   },
   {
@@ -347,8 +712,8 @@
     }
    ],
    "offset": [
-    1,
-    -5
+    3,
+    -4
    ]
   },
   {
@@ -431,6 +796,166 @@
           "name": "Monireh Faramarzi",
           "role": "Phó giáo sư (khoa học lưu vực nước, thủy văn)",
           "url": "https://www.ualberta.ca/en/earth-sciences/about/people/faculty.html"
+         },
+         {
+          "name": "Bushra Alarbeed",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Agrawal)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Yuge Bai",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Alessi/Konhauser)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Robin Chang",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Collins)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Luísa de Carvalho",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Stachel)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Inge Deschepper",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Myers)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Qingsong Du",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Froese)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Arif Hussain",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Wilson)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Issac Jacques",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Steele-MacInnis)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Areej Jamal",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Agrawal)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Mei Yan Lai",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Stachel)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Annah Moyo",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Wilson)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Benjamin Neil",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Pearson)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Chad Jordan Peel",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Herd)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Aneeshma Peter",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Alessi)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Enrico Pochini",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Myers)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Pradeep Sangapala",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Agrawal)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Soumendu Sarkar",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Pearson)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Xiuqi Shang",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Li)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Yong Xu",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Pearson)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Xiaoxing Zhang",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Faramarzi)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/post-doctoral-research-fellows.html"
+         },
+         {
+          "name": "Jilu Feng",
+          "role": "Nghiên cứu viên (Research Associate; hướng dẫn: Rivard)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/research-associates.html"
+         },
+         {
+          "name": "Andrew Hamilton",
+          "role": "Nghiên cứu viên (Research Associate; hướng dẫn: Gingras)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/research-associates.html"
+         },
+         {
+          "name": "Cody Lazowski",
+          "role": "Nghiên cứu viên (Research Associate; hướng dẫn: Konhauser)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/research-associates.html"
+         },
+         {
+          "name": "Meagan Miller",
+          "role": "Nghiên cứu viên (Research Associate; hướng dẫn: Collins/Evans)",
+          "url": "https://www.ualberta.ca/en/earth-sciences/people/research-associates.html"
+         },
+         {
+          "name": "Arzu Acikelli",
+          "role": "Học viên cao học (hướng dẫn: Gingras/Konhauser)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Alejandro Alvarez",
+          "role": "Học viên cao học (hướng dẫn: Froese)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Sevgi Bozdogan",
+          "role": "Học viên cao học (hướng dẫn: Gingras)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Emma Braun",
+          "role": "Học viên cao học (hướng dẫn: Froese)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Jeffrey Campbell",
+          "role": "Học viên cao học (hướng dẫn: Froese)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Erika Castro",
+          "role": "Học viên cao học (hướng dẫn: Alessi)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Veira Cedeno Quiros",
+          "role": "Học viên cao học (hướng dẫn: Agrawal)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
+         },
+         {
+          "name": "Rohini Chatterjee",
+          "role": "Học viên cao học (hướng dẫn: Agrawal)",
+          "url": "https://www.ualberta.ca/en/earth-and-atmospheric-sciences/people/graduate-students.html"
          }
         ],
         "external": [],
@@ -521,6 +1046,36 @@
           "name": "Kynan Hughson",
           "role": "Trợ lý giáo sư (địa chất hành tinh)",
           "url": "https://www.unb.ca"
+         },
+         {
+          "name": "Tiia Luostarine",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.unb.ca"
+         },
+         {
+          "name": "Claude Nambaje",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.unb.ca"
+         },
+         {
+          "name": "Manju Sati",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.unb.ca"
+         },
+         {
+          "name": "Fazilat Yousefi",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.unb.ca"
+         },
+         {
+          "name": "Catherine O'Connell-Cooper",
+          "role": "Trợ lý nghiên cứu (RA)",
+          "url": "https://www.unb.ca"
+         },
+         {
+          "name": "Nicolas Van Nieuwenhove",
+          "role": "Trợ lý nghiên cứu (RA)",
+          "url": "https://www.unb.ca"
          }
         ],
         "external": [
@@ -545,6 +1100,125 @@
      ],
      "networks": []
     }
+   ]
+  },
+  {
+   "id": "guelph",
+   "city": "Guelph",
+   "coordinates": [
+    -80.2482,
+    43.5448
+   ],
+   "institutions": [
+    {
+     "name": "University of Guelph",
+     "type": "university",
+     "research": "Trường Khoa học Môi trường tại Đại học Guelph tập trung vào địa chất thủy văn, địa chất băng hà, khí tượng học và vi khí hậu, thủy văn lưu vực và sinh địa hóa học đất.",
+     "url": "https://www.uoguelph.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uoguelph.ca",
+     "scopeNote": "Các giáo sư thuộc mảng khoa học Trái Đất, thủy văn, khí quyển và khoa học đất tại Trường Khoa học Môi trường.",
+     "units": [
+      {
+       "name": "School of Environmental Sciences",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa; Khí quyển, khí tượng & khoa học khí hậu; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://www.uoguelph.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emmanuelle Arnaud",
+          "role": "Phó giáo sư (địa chất băng hà, trầm tích học, môi trường)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Richard Heck",
+          "role": "Giáo sư (thổ nhưỡng học, hình thái đất)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Genevieve Ali",
+          "role": "Giáo sư (thủy văn quá trình, khoa học lưu vực)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Asim Biswas",
+          "role": "Giáo sư (vật lý đất, thủy văn đới thông khí)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Beth L. Parker",
+          "role": "Giáo sư (địa chất thủy văn, tài nguyên nước)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Gary Parkin",
+          "role": "Phó giáo sư (thủy văn đất và nước)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Scott Krayenhoff",
+          "role": "Phó giáo sư (mô hình hóa khí hậu đô thị, vi khí hậu)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Claudia Wagner-Riddle",
+          "role": "Giáo sư (khí tượng nông nghiệp, khí nhà kính)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Kari Dunfield",
+          "role": "Giáo sư (vi sinh vật học đất)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Adam Gillespie",
+          "role": "Trợ lý giáo sư (sinh hóa đất, chất hữu cơ)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Susan Glasauer",
+          "role": "Phó giáo sư (hóa học đất, sinh địa hóa học)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Beverley Hale",
+          "role": "Giáo sư (địa hóa học ô nhiễm đất)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "John Lauzon",
+          "role": "Phó giáo sư (khoa học đất)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "James Longstaffe",
+          "role": "Trợ lý giáo sư (hóa học đất và môi trường)",
+          "url": "https://www.uoguelph.ca"
+         },
+         {
+          "name": "Laura Van Eerd",
+          "role": "Giáo sư (chu trình nitơ, quản lý đất bền vững)",
+          "url": "https://www.uoguelph.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uoguelph.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    0,
+    1
    ]
   },
   {
@@ -652,6 +1326,101 @@
           "name": "Melissa Schwab",
           "role": "Trợ lý giáo sư (địa hóa học, khoa học Trái Đất)",
           "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/faculty-staff/faculty.html"
+         },
+         {
+          "name": "Alex Bevilacqua",
+          "role": "Học viên cao học (hướng dẫn: Miao Zhang)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Kathleen Clark",
+          "role": "Học viên cao học (hướng dẫn: James Brenan)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Fernando Cordoba Ramirez",
+          "role": "Học viên cao học (hướng dẫn: Vittorio Maselli, Mladen Nedimović)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Alexandra Del Favero-Campbell",
+          "role": "Học viên cao học (hướng dẫn: Kelvin Fong)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Tessa Giacoppo",
+          "role": "Học viên cao học (hướng dẫn: Owen Sherwood)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Lauren Gover",
+          "role": "Học viên cao học (hướng dẫn: Sian Kou-Giesbrecht)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Cameron Greaves",
+          "role": "Học viên cao học (hướng dẫn: Vittorio Maselli)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Lauren MacLellan",
+          "role": "Học viên cao học (hướng dẫn: John Gosse)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Izabel Marques",
+          "role": "Học viên cao học (hướng dẫn: Yana Fedortchouk)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Kathryn Murray",
+          "role": "Học viên cao học (hướng dẫn: Owen Sherwood)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Rifkhan Nayeem",
+          "role": "Học viên cao học (hướng dẫn: Yana Fedortchouk)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Zahra Nazarinezhad",
+          "role": "Học viên cao học (hướng dẫn: Alexandre Plourde, Mladen Nedimović)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Alireza Niksejel",
+          "role": "Học viên cao học (hướng dẫn: Miao Zhang)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Michael Powell",
+          "role": "Học viên cao học (hướng dẫn: James Brenan)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Cameron Richardson",
+          "role": "Học viên cao học (hướng dẫn: Shannon Sterling)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Peteris Rozenbaks",
+          "role": "Học viên cao học (hướng dẫn: James Brenan)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Nelene Silva",
+          "role": "Học viên cao học (hướng dẫn: Owen Sherwood)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Elahe Sirati",
+          "role": "Học viên cao học (hướng dẫn: Alexandre Plourde, Mladen Nedimović)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
+         },
+         {
+          "name": "Alisa Yakimenko",
+          "role": "Học viên cao học (hướng dẫn: Yana Fedortchouk)",
+          "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/who-we-are/graduate-students.html"
          }
         ],
         "external": [
@@ -770,6 +1539,101 @@
           "name": "Laura deGelleke",
           "role": "Giảng viên (cổ hải dương học, vận chuyển trầm tích)",
           "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Mohammad Al-Mamun",
+          "role": "Học viên thạc sĩ (THS) (Marine Microbial Macroecology Lab)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Sam Aucoin",
+          "role": "Nghiên cứu sinh (NCS) (Dalhousie Ocean Dynamics Group)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Eva Goblot",
+          "role": "Học viên cao học (hải dương học)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Gopika Gopakumar",
+          "role": "Học viên cao học (hải dương học)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Molly Gunn",
+          "role": "Học viên cao học (hải dương học)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Mehdi Heidari",
+          "role": "Học viên cao học (hải dương học)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Hana Hourston",
+          "role": "Học viên thạc sĩ (THS) (Dalhousie Ocean Dynamics Group)",
+          "url": "https://www.dal.ca/faculty/science/oceanography/people/graduate-students.html"
+         },
+         {
+          "name": "Teala Chambers",
+          "role": "Học viên thạc sĩ (THS) (CERC.OCEAN)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Allison Chua",
+          "role": "Nghiên cứu sinh (NCS) (CERC.OCEAN)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Caroline Fradette",
+          "role": "Học viên thạc sĩ (THS) (CERC.OCEAN)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Kitty Kam",
+          "role": "Nghiên cứu sinh (NCS) (CERC.OCEAN)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Will Nesbitt",
+          "role": "Nghiên cứu sinh (NCS) (CERC.OCEAN)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Ricardo Arruda Monteiro da Silva",
+          "role": "Nghiên cứu sinh (NCS) (CERC.OCEAN)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Bin Wang",
+          "role": "Nghiên cứu sinh (NCS) (NWA-BCP)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Britton Dempsey",
+          "role": "Học viên thạc sĩ (THS) (NWA-BCP)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Melina Mehlmann",
+          "role": "Nghiên cứu sinh (NCS) (NWA-BCP)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "May Wang",
+          "role": "Học viên cao học (NWA-BCP)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Mich De La Cruz",
+          "role": "Nghiên cứu sinh (NCS) (Marine Microbial Macroecology Lab)",
+          "url": "https://www.dal.ca"
+         },
+         {
+          "name": "Ella Vivian",
+          "role": "Học viên thạc sĩ (THS) (Marine Microbial Macroecology Lab)",
+          "url": "https://www.dal.ca"
          }
         ],
         "external": [],
@@ -782,10 +1646,91 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Saint Mary's University",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất (Địa chất) tại Đại học Saint Mary's tập trung vào địa chất kinh tế, bao thể chất lỏng, thạch học biến chất, địa hóa học hữu cơ và địa tầng học vùng Đại Tây Dương.",
+     "url": "https://www.smu.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.smu.ca",
+     "scopeNote": "Các giáo sư, giảng viên và thành viên liên kết thuộc Khoa Khoa học Trái Đất.",
+     "units": [
+      {
+       "name": "Department of Earth Sciences (Geology)",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://www.smu.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Erin Adlakha",
+          "role": "Phó giáo sư, Trưởng bộ môn (khoáng vật học, địa chất kinh tế)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Jacob Hanley",
+          "role": "Giáo sư (địa chất kinh tế, bao thể chất lỏng)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Jillian Kendrick",
+          "role": "Trợ lý giáo sư (địa chất học)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Carson Kinney",
+          "role": "Trợ lý giáo sư giảng dạy (địa chất học)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Andrew MacRae",
+          "role": "Trợ lý giáo sư (địa tầng học, cổ sinh vật học)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Todd Ventura",
+          "role": "Phó giáo sư (địa hóa học hữu cơ)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Shawna White",
+          "role": "Phó giáo sư (địa chất cấu trúc)",
+          "url": "https://www.smu.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Simone Booker",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "John Calder",
+          "role": "Giảng viên thỉnh giảng (địa chất)",
+          "url": "https://www.smu.ca"
+         },
+         {
+          "name": "Mitchell Kerr",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://www.smu.ca"
+         }
+        ],
+        "sources": [
+         "https://www.smu.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
-    -1,
+    -3,
     5
    ]
   },
@@ -879,6 +1824,131 @@
           "name": "Luc Bernier",
           "role": "Giảng viên (giảng dạy khoa học Trái Đất)",
           "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Daorui Han",
+          "role": "Sau tiến sĩ (PD) (nhóm viễn thám Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Zilong Zhong",
+          "role": "Sau tiến sĩ (PD) (nhóm viễn thám Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Tenaw Geremew Workie",
+          "role": "Sau tiến sĩ (PD) (nhóm viễn thám Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Owen Sutton",
+          "role": "Sau tiến sĩ (PD) (McMaster Ecohydrology Lab)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Aneesa Ijaz Rabbani",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Janok Bhattacharya)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Katelyn Mountjoy",
+          "role": "Học viên thạc sĩ (THS) (SEES)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Zara Zaman",
+          "role": "Học viên thạc sĩ (THS) (khoa học Trái Đất và sinh học vũ trụ)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Gagan Josan",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Greg Slater)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Anastasia Soukhov",
+          "role": "Nghiên cứu sinh (NCS) (SEES)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Chinyere Ottah",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Sara Hesse",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Jun Tan",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Yihao Xin",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Tessa Forth",
+          "role": "Học viên thạc sĩ (THS) (nhóm Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Ben Betteto",
+          "role": "Học viên thạc sĩ (THS) (nhóm Alemu Gonsamo)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Priyanka Hire",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Elli Papangelakis)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Cailey McCutcheon",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Elli Papangelakis)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Alex Furukawa",
+          "role": "Nghiên cứu sinh (NCS) (McMaster Ecohydrology Lab)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Kyra Simone",
+          "role": "Nghiên cứu sinh (NCS) (McMaster Ecohydrology Lab)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Greg Verkaik",
+          "role": "Nghiên cứu sinh (NCS) (McMaster Ecohydrology Lab)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Ugi Kurnia Gusti",
+          "role": "Nghiên cứu sinh (NCS) (nhóm địa chất cấu trúc Alexander Peace)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Ai Gusti Guna",
+          "role": "Nghiên cứu sinh (NCS) (nhóm địa chất cấu trúc Alexander Peace)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Egor Koptev",
+          "role": "Nghiên cứu sinh (NCS) (nhóm địa chất cấu trúc Alexander Peace)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Justiina Devries",
+          "role": "Học viên thạc sĩ (THS) (nhóm địa chất cấu trúc Alexander Peace)",
+          "url": "https://www.mcmaster.ca"
+         },
+         {
+          "name": "Catherine Kupiec",
+          "role": "Học viên thạc sĩ (THS) (nhóm địa chất cấu trúc Alexander Peace)",
+          "url": "https://www.mcmaster.ca"
          }
         ],
         "external": [],
@@ -894,8 +1964,69 @@
     }
    ],
    "offset": [
-    0,
-    4
+    1,
+    9
+   ]
+  },
+  {
+   "id": "kamloops",
+   "city": "Kamloops",
+   "coordinates": [
+    -120.3273,
+    50.6745
+   ],
+   "institutions": [
+    {
+     "name": "Thompson Rivers University (TRU)",
+     "type": "university",
+     "research": "Chương trình Địa chất và Khoa học Trái Đất tại Đại học Thompson Rivers nghiên cứu và giảng dạy về núi lửa học, địa mạo học và địa chất vùng Cordillera British Columbia.",
+     "url": "https://www.tru.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.tru.ca",
+     "scopeNote": "Các giáo sư, giảng viên và thành viên liên kết giảng dạy địa chất và khoa học Trái Đất tại TRU.",
+     "units": [
+      {
+       "name": "Geology & Earth Systems",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.tru.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nancy Van Wagoner",
+          "role": "Giáo sư (địa chất học, núi lửa học)",
+          "url": "https://www.tru.ca"
+         },
+         {
+          "name": "Crystal Huscroft",
+          "role": "Phó giáo sư giảng dạy (địa mạo học, hệ thống Trái Đất)",
+          "url": "https://www.tru.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Shreya Roy",
+          "role": "Giảng viên thỉnh giảng (địa chất học)",
+          "url": "https://www.tru.ca"
+         },
+         {
+          "name": "Mahmud Muhammad",
+          "role": "Thành viên liên kết (adjunct) (địa chất học)",
+          "url": "https://www.tru.ca"
+         }
+        ],
+        "sources": [
+         "https://www.tru.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
    ]
   },
   {
@@ -968,6 +2099,56 @@
           "name": "Laurent Godin",
           "role": "Giáo sư (địa chất cấu trúc, kiến tạo mảng)",
           "url": "https://www.queensu.ca/geol/faculty-research/faculty"
+         },
+         {
+          "name": "Gideon Asomani-Darko",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Spencer)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Fadhli Atarita",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Braun)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Vanessa Bateman",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Hutchinson, Diederichs)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Emmanuel Boahen",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Gharti)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Matthew Bodnar",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Leybourne, Layton-Matthews)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Trevor Bond",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Vriens)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Ross Campbell",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Pufahl)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Olivia Clay",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Vriens)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Sara Craig",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Layton-Matthews)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
+         },
+         {
+          "name": "Lilly Cybulski",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Godin)",
+          "url": "https://www.queensu.ca/geol/graduate-students"
          }
         ],
         "external": [],
@@ -1063,6 +2244,156 @@
           "name": "Sean Shieh",
           "role": "Giáo sư (vật lý khoáng vật áp suất cao)",
           "url": "https://www.uwo.ca"
+         },
+         {
+          "name": "Nova Roosmawati",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Katsu Goda)",
+          "url": "https://www.uwo.ca/earth/people/postdoctoral.html"
+         },
+         {
+          "name": "Koami Hayibo",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Patricia Corcoran)",
+          "url": "https://www.uwo.ca/earth/people/postdoctoral.html"
+         },
+         {
+          "name": "Annika Kjerulf",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Bruce Hart, Robert Shcherbakov)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Katie Kosche",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Gordon Osinski)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Alexandra Kosmides",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Patricia Corcoran)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Sarah Kup",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Cam Tsujita, Jisuo Jin)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Joshua Labrie",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Roberta Flemming, Mariek Schmidt)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Tessa Lacasse",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Elizabeth Webb)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Emilie Landry",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Des Moser)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Floyd Mautle",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Des Moser)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Julia Meeson",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Catherine Neish)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Charlotte Motuzas",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Sheri Molnar)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Fereshteh Najafi",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Fred Longstaffe)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Deep Patel",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Gordon Osinski)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Kevin Potoczny",
+          "role": "Nghiên cứu sinh (NCS) (địa vật lý; hướng dẫn: Katsu Goda)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Kyran Punch",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Roberta Flemming, Gordon Osinski)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Lindsay Richards",
+          "role": "Học viên thạc sĩ (THS) (địa chất; hướng dẫn: Wyatt Bain)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Ricardo Rodriguez",
+          "role": "Học viên thạc sĩ (THS) (địa vật lý; hướng dẫn: Sean Shieh)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Sorcha Rountree",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Nigel Blamey)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Mackenzie Russell",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Gordon Osinski)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Shahba Sharifi",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Fred Longstaffe)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Bishwas Sharma",
+          "role": "Nghiên cứu sinh (NCS) (địa vật lý; hướng dẫn: Yanping Li)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Robert Silber",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Patricia Corcoran)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Ananya Srivastava",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Gordon Osinski)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Lauren Stone",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Gordon Osinski)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Sashank Vanga",
+          "role": "Nghiên cứu sinh (NCS) (địa chất; hướng dẫn: Catherine Neish)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Natasha Vassell",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Elizabeth Webb)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Ching-Pao Wang",
+          "role": "Nghiên cứu sinh (NCS) (địa vật lý; hướng dẫn: Sean Shieh)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Qi Zhao",
+          "role": "Nghiên cứu sinh (NCS) (địa vật lý; hướng dẫn: Yanping Li)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
+         },
+         {
+          "name": "Bohan Zhu",
+          "role": "Nghiên cứu sinh (NCS) (địa vật lý; hướng dẫn: Dazhi Jiang)",
+          "url": "https://www.uwo.ca/earth/people/graduate_students.html"
          }
         ],
         "external": [],
@@ -1079,7 +2410,7 @@
    ],
    "offset": [
     -1,
-    1
+    2
    ]
   },
   {
@@ -1151,6 +2482,10 @@
      ],
      "networks": []
     }
+   ],
+   "offset": [
+    4,
+    -2
    ]
   },
   {
@@ -1228,9 +2563,65 @@
           "name": "Natalya Gomez",
           "role": "Phó giáo sư (địa vật lý, tương tác băng quyển-mực nước biển)",
           "url": "https://www.mcgill.ca/eps/people/profiles"
+         },
+         {
+          "name": "Jeanne Paquette",
+          "role": "Giáo sư (khoáng vật học, địa hóa học carbonat)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Christie Rowe",
+          "role": "Giáo sư (địa chất cấu trúc, cơ học đứt gãy)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Vincent van Hinsberg",
+          "role": "Giáo sư (thạch học biến chất, địa hóa học)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Rebecca Harrington",
+          "role": "Phó giáo sư (địa chấn học)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Jamie Kirkpatrick",
+          "role": "Phó giáo sư (địa chất cấu trúc)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "John Stix",
+          "role": "Giáo sư (núi lửa học)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "William Minarik",
+          "role": "Giảng viên cao cấp (thạch học thực nghiệm, địa hóa học)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Thi Hao Bui",
+          "role": "Nghiên cứu viên (Research Associate; phòng đồng vị ổn định)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Jim Clark",
+          "role": "Nghiên cứu viên (Research Associate; địa chất kinh tế)",
+          "url": "https://www.mcgill.ca/eps/people"
+         },
+         {
+          "name": "Estelle Allan",
+          "role": "Sau tiến sĩ (PD) (nhóm Peter Douglas)",
+          "url": "https://www.mcgill.ca/eps/people"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Jafar Arkani-Hamed",
+          "role": "Danh dự (emeritus) (địa vật lý hành tinh)",
+          "url": "https://www.mcgill.ca/eps/people"
+         }
+        ],
         "sources": [
          "https://www.mcgill.ca/eps/people/profiles"
         ],
@@ -1285,6 +2676,41 @@
           "name": "Robert Fajber",
           "role": "Trợ lý giáo sư (động lực học khí quyển và khí hậu)",
           "url": "https://www.mcgill.ca/meteo/people/faculty"
+         },
+         {
+          "name": "Devendra Pal",
+          "role": "Sau tiến sĩ (PD) (nhóm Parisa Ariya)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
+         },
+         {
+          "name": "Véronique Meunier",
+          "role": "Trợ lý nghiên cứu (RA; nhóm John Gyakum / radar)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
+         },
+         {
+          "name": "Shiwei Ouyang",
+          "role": "Trợ lý nghiên cứu (RA; nhóm Yi Huang)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
+         },
+         {
+          "name": "Emina Hafiz",
+          "role": "Trợ lý nghiên cứu (RA; nhóm Pavlos Kollias)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
+         },
+         {
+          "name": "Simone Châtelier",
+          "role": "Trợ lý nghiên cứu (RA; nhóm Thomas Fajber)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
+         },
+         {
+          "name": "Svitlana Malashevych",
+          "role": "Trợ lý nghiên cứu (RA; nhóm Thomas Preston)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
+         },
+         {
+          "name": "Jan Klaus Rieck",
+          "role": "Trợ lý nghiên cứu (RA)",
+          "url": "https://www.mcgill.ca/meteo/people/research-staff"
          }
         ],
         "external": [],
@@ -1385,6 +2811,96 @@
           "name": "Julie Thériault",
           "role": "Giáo sư (khí tượng học vùng lạnh, giáng thủy)",
           "url": "https://uqam.ca"
+         },
+         {
+          "name": "Étienne Boucher",
+          "role": "Giáo sư, Giám đốc GEOTOP (địa lý, cổ khí hậu)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Michelle Garneau",
+          "role": "Giáo sư (GEOTOP, cổ môi trường đầm lầy than bùn)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Marie Larocque",
+          "role": "Giáo sư (địa chất thủy văn, thủy văn học)",
+          "url": "https://uqam.ca"
+         },
+         {
+          "name": "Daniele Pinti",
+          "role": "Giáo sư (địa hóa học khí hiếm, GEOTOP)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Ross Stevenson",
+          "role": "Giáo sư (địa hóa học đồng vị, GEOTOP)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "David Widory",
+          "role": "Giáo sư (địa hóa học đồng vị, GEOTOP)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Tiina Kolari",
+          "role": "Sau tiến sĩ (PD) (GEOTOP)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "April Sue Dalton",
+          "role": "Sau tiến sĩ (PD) (GEOTOP)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Adina Bogatu",
+          "role": "Nghiên cứu viên (GEOTOP)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Emmanuel Dubois",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Bianca Fréchette",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Jean-François Hélie",
+          "role": "Nghiên cứu viên (phòng đồng vị GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Gabriel Magnan",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Christin Müller",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Léonie Perrier",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "André Poirier",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Antonin Prijac",
+          "role": "Nghiên cứu viên (GEOTOP / UQAM)",
+          "url": "https://www.geotop.ca"
+         },
+         {
+          "name": "Sandrine Solignac",
+          "role": "Điều phối viên (GEOTOP)",
+          "url": "https://www.geotop.ca"
          }
         ],
         "external": [
@@ -1483,7 +2999,122 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Concordia University",
+     "type": "university",
+     "research": "Khoa Địa lý, Quy hoạch và Môi trường tại Đại học Concordia có các nhóm nghiên cứu về thủy địa mạo học sông ngòi, thủy văn khu vực, cổ khí hậu học và thích ứng biến đổi khí hậu.",
+     "url": "https://www.concordia.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.concordia.ca",
+     "scopeNote": "Các giáo sư mảng thủy văn học, địa mạo và khí hậu tại Concordia.",
+     "units": [
+      {
+       "name": "Department of Geography, Planning and Environment",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa; Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.concordia.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Pascale Biron",
+          "role": "Giáo sư (thủy địa mạo học, động lực học sông ngòi)",
+          "url": "https://www.concordia.ca"
+         },
+         {
+          "name": "Craig Townsend",
+          "role": "Phó giáo sư (thủy văn khu vực, cổ khí hậu học)",
+          "url": "https://www.concordia.ca"
+         },
+         {
+          "name": "Alexandra Lesnikowski",
+          "role": "Trợ lý giáo sư (thích ứng biến đổi khí hậu)",
+          "url": "https://www.concordia.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.concordia.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
+   ]
+  },
+  {
+   "id": "nanaimo",
+   "city": "Nanaimo",
+   "coordinates": [
+    -123.9401,
+    49.1659
+   ],
+   "institutions": [
+    {
+     "name": "Vancouver Island University (VIU)",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất (Địa chất) tại Đại học Vancouver Island đào tạo và nghiên cứu về địa chất học vùng đảo Vancouver, địa chất băng hà và thủy văn đá nứt nẻ.",
+     "url": "https://www.viu.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.viu.ca",
+     "scopeNote": "Các giáo sư, giảng viên và giáo sư danh dự thuộc Khoa Khoa học Trái Đất tại VIU.",
+     "units": [
+      {
+       "name": "Department of Earth Science (Geology)",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.viu.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Sandra Johnstone",
+          "role": "Giáo sư, Trưởng bộ môn (địa chất học)",
+          "url": "https://www.viu.ca"
+         },
+         {
+          "name": "Jerome Lesemann",
+          "role": "Giáo sư (địa chất băng hà, địa mạo học)",
+          "url": "https://www.viu.ca"
+         },
+         {
+          "name": "Tim Stokes",
+          "role": "Giáo sư (địa chất học, karst)",
+          "url": "https://www.viu.ca"
+         },
+         {
+          "name": "Gerri McEwen",
+          "role": "Kỹ thuật viên, giảng viên (khoa học Trái Đất)",
+          "url": "https://www.viu.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Steven Earle",
+          "role": "Danh dự (emeritus) (địa chất học)",
+          "url": "https://www.viu.ca"
+         }
+        ],
+        "sources": [
+         "https://www.viu.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -3,
+    -1
    ]
   },
   {
@@ -1667,6 +3298,46 @@
           "name": "Oliver Warr",
           "role": "Giáo sư (địa hóa học khí hiếm, khoa học địa môi trường)",
           "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Lihai Hu",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Josué Jules Jautzy",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Hamed Mozafarishamsi",
+          "role": "Nghiên cứu sinh (NCS)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Soran Parang",
+          "role": "Nghiên cứu sinh (NCS)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Alexander Edward Dewar",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Ria Perrault",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Nabeeha Salman",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
+         },
+         {
+          "name": "Prunthusa Vanithasan",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.uottawa.ca/faculty-science/en/earth-environmental-sciences"
          }
         ],
         "external": [
@@ -1773,11 +3444,277 @@
           "name": "Xiaohui Zhou",
           "role": "Trợ lý giáo sư (giảng dạy khoa học Trái Đất)",
           "url": "https://carleton.ca"
+         },
+         {
+          "name": "Reza Maghdour-Mashour",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Matthew Nadeau",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Daniel Stepner",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Ichiko Sugiyama",
+          "role": "Sau tiến sĩ (PD) (nhóm Hanika Rizo)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Imogen Addis",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Rizo)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Evita Akiki",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Patterson)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Taylor Belansky",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Skierszkan)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Mohamed Ben Marzoug",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Ernst, El Bilali)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Teanna Burnie",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Lawley)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Natasha Cavanaugh",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Patterson)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Brynja Chleirich",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Crockford)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Johnathan Clarke",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Lawley)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Nathaniel Cochran",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Maddin)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Joseph Duggan",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Patterson)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Erin Duxbury",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Ernst, El Bilali)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Karim El Ghawi",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Mungall)",
+          "url": "https://carleton.ca/earth/people/"
+         },
+         {
+          "name": "Adam Eliezer",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Maddin, Miyashita)",
+          "url": "https://carleton.ca/earth/people/"
          }
         ],
         "external": [],
         "sources": [
          "https://carleton.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "peterborough",
+   "city": "Peterborough",
+   "coordinates": [
+    -78.3197,
+    44.3091
+   ],
+   "institutions": [
+    {
+     "name": "Trent University",
+     "type": "university",
+     "research": "Trường Môi trường Trent (TSE) tại Đại học Trent nghiên cứu chuyên sâu về địa hóa học môi trường và khoáng vật hóa CO2, sinh địa hóa học hệ sinh thái, thủy văn học và chất lượng nước.",
+     "url": "https://www.trentu.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.trentu.ca",
+     "scopeNote": "Các giáo sư mảng địa hóa học, thủy văn học và sinh địa hóa học tại TSE.",
+     "units": [
+      {
+       "name": "Trent School of the Environment (TSE)",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường; Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.trentu.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ian Power",
+          "role": "Phó giáo sư (địa hóa học và khoáng vật học môi trường, loại bỏ CO2)",
+          "url": "https://www.trentu.ca"
+         },
+         {
+          "name": "Julian Aherne",
+          "role": "Giáo sư (sinh địa hóa học hệ sinh thái, mô hình hóa ô nhiễm)",
+          "url": "https://www.trentu.ca"
+         },
+         {
+          "name": "Catherine Eimers",
+          "role": "Giáo sư (thủy văn học, quá trình đất, chất lượng nước)",
+          "url": "https://www.trentu.ca"
+         },
+         {
+          "name": "Shaun Watmough",
+          "role": "Giáo sư (sinh địa hóa học, tác động khí hậu)",
+          "url": "https://www.trentu.ca"
+         },
+         {
+          "name": "Kira Borden",
+          "role": "Trợ lý giáo sư (chu trình carbon và nitơ đất)",
+          "url": "https://www.trentu.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Ken Lyon",
+          "role": "Giảng viên thỉnh giảng (địa chất thủy văn, xử lý ô nhiễm)",
+          "url": "https://www.trentu.ca"
+         }
+        ],
+        "sources": [
+         "https://www.trentu.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    4,
+    0
+   ]
+  },
+  {
+   "id": "princegeorge",
+   "city": "Prince George",
+   "coordinates": [
+    -122.7497,
+    53.9171
+   ],
+   "institutions": [
+    {
+     "name": "University of Northern British Columbia (UNBC)",
+     "type": "university",
+     "research": "Khoa Địa lý, Trái Đất và Khoa học Môi trường tại UNBC nổi bật về khí tượng thủy văn phương Bắc, dự báo khí hậu, khoa học khí quyển và biến đổi môi trường.",
+     "url": "https://www.unbc.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.unbc.ca",
+     "scopeNote": "Các giáo sư, giáo sư danh dự và thành viên liên kết thuộc Khoa Địa lý, Trái Đất và Khoa học Môi trường.",
+     "units": [
+      {
+       "name": "Department of Geography, Earth and Environmental Sciences",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu; Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.unbc.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tristan Pearce",
+          "role": "Giáo sư (biến đổi môi trường và khí hậu)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Catherine Nolin",
+          "role": "Giáo sư, điều phối viên khoa (địa lý, khoa học môi trường)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Youmin Tang",
+          "role": "Giáo sư (dự báo và khả năng dự đoán khí hậu)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Peter Jackson",
+          "role": "Giáo sư (khoa học khí quyển)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Stephen Déry",
+          "role": "Giáo sư (khí tượng thủy văn phương Bắc)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Hossein Kazemian",
+          "role": "Giáo sư (khoa học môi trường)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Adam Hawkins",
+          "role": "Trợ lý giáo sư (địa lý tự nhiên)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Chris Jackson",
+          "role": "Giảng viên phòng thí nghiệm cao cấp",
+          "url": "https://www.unbc.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Gail Fondahl",
+          "role": "Danh dự (emeritus) (địa lý học)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Anthony Jjumba",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Daniel Selbie",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Aseem Raj Sharma",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://www.unbc.ca"
+         },
+         {
+          "name": "Brendan Miller",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://www.unbc.ca"
+         }
+        ],
+        "sources": [
+         "https://www.unbc.ca"
         ],
         "note": "",
         "checked": "2026-12-27"
@@ -1913,6 +3850,56 @@
           "name": "Valérie Langlois",
           "role": "Giáo sư (độc học môi trường thủy vực)",
           "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Alain N. Rousseau",
+          "role": "Giáo sư (thủy văn học và mô hình hóa)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Isabelle Laurion",
+          "role": "Giáo sư (hồ học, sinh lý sinh thái thủy vực)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "André St-Hilaire",
+          "role": "Giáo sư (thủy văn môi trường và chế độ nhiệt sông ngòi)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Jacob Stolle",
+          "role": "Phó giáo sư (thủy động lực học ven biển và sông ngòi)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Geneviève Bordeleau",
+          "role": "Giáo sư (địa hóa học và nước ngầm)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Richard Martel",
+          "role": "Giáo sư (địa chất thủy văn, địa chất)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Vincent Taillard",
+          "role": "Giáo sư (địa chất thủy văn, công nghệ môi trường)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Jean-François Blais",
+          "role": "Giáo sư (thủy luyện kim, xử lý nước thải và bùn)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Patrick Drogui",
+          "role": "Giáo sư (công nghệ điện hóa và môi trường)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+         },
+         {
+          "name": "Satinder K. Brar",
+          "role": "Giáo sư (công nghệ sinh học môi trường)",
+          "url": "https://inrs.ca/la-recherche/professeures-et-professeurs/"
          }
         ],
         "external": [
@@ -1929,6 +3916,321 @@
         ],
         "sources": [
          "https://inrs.ca/la-recherche/professeures-et-professeurs/"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "regina",
+   "city": "Regina",
+   "coordinates": [
+    -104.6189,
+    50.4452
+   ],
+   "institutions": [
+    {
+     "name": "University of Regina",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất (trước đây là Khoa Địa chất) tại Đại học Regina nghiên cứu về địa chất kinh tế và khoáng sản chiến lược, địa sinh học, địa hóa học nước, trầm tích học carbonat và kiến tạo Tiền Cambri.",
+     "url": "https://www.uregina.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uregina.ca",
+     "scopeNote": "Các giáo sư và giáo sư danh dự thuộc Khoa Khoa học Trái Đất tại Đại học Regina.",
+     "units": [
+      {
+       "name": "Department of Earth Sciences",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://www.uregina.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Leslie Robbins",
+          "role": "Phó giáo sư, Trưởng bộ môn (địa sinh học, địa hóa học nước)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Kathryn Bethune",
+          "role": "Giáo sư (kiến tạo mảng, địa chất cấu trúc)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Guoxiang Chi",
+          "role": "Giáo sư (địa chất kinh tế, bao thể chất lỏng)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Ian Coulson",
+          "role": "Giáo sư (thạch học mácma, núi lửa học)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Derek D.V. Leung",
+          "role": "Trợ lý giáo sư (khoáng sản chiến lược, khoáng vật học)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Joyce McBeth",
+          "role": "Phó giáo sư (địa vi sinh vật học môi trường)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Tsilavo Raharimahefa",
+          "role": "Phó giáo sư (địa chất cấu trúc, viễn thám)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Osman Salad Hersi",
+          "role": "Phó giáo sư (trầm tích học, địa tầng học)",
+          "url": "https://www.uregina.ca"
+         },
+         {
+          "name": "Maria Velez",
+          "role": "Giáo sư (cổ môi trường, cổ khí hậu)",
+          "url": "https://www.uregina.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Hairuo Qing",
+          "role": "Danh dự (emeritus) (địa chất trầm tích carbonat)",
+          "url": "https://www.uregina.ca"
+         }
+        ],
+        "sources": [
+         "https://www.uregina.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rimouski",
+   "city": "Rimouski",
+   "coordinates": [
+    -68.524,
+    48.449
+   ],
+   "institutions": [
+    {
+     "name": "Université du Québec à Rimouski (UQAR) — ISMER",
+     "type": "institute",
+     "research": "Viện Khoa học Biển Rimouski (ISMER) thuộc UQAR là trung tâm hải dương học nói tiếng Pháp hàng đầu tại Canada, nghiên cứu địa chất biển, cổ hải dương học, địa hóa học hữu cơ biển, hải dương học vật lý và sinh thái biển.",
+     "url": "https://www.uqar.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uqar.ca",
+     "scopeNote": "Các giáo sư và nhà nghiên cứu chính thuộc ISMER.",
+     "units": [
+      {
+       "name": "Institut des sciences de la mer de Rimouski (ISMER)",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường; Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.uqar.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jean-Carlos Montero-Serrano",
+          "role": "Giáo sư (địa chất biển, địa hóa học biển, cổ hải dương học)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Guillaume St-Onge",
+          "role": "Giáo sư (cổ từ trường, trầm tích học biển)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "André Rochon",
+          "role": "Giáo sư (phấn hoa biển, cổ môi trường biển)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "André Pellerin",
+          "role": "Giáo sư (hải dương học địa chất, địa hóa học đồng vị)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Urs Neumeier",
+          "role": "Giáo sư (vận chuyển trầm tích và sóng ven bờ)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Stephanie Kusch",
+          "role": "Giáo sư (sinh địa hóa học chất hữu cơ thủy vực, cổ hải dương học)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Mathilde Jutras",
+          "role": "Giáo sư (sinh địa hóa học biển, hải dương học hóa-lý)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Dany Dumont",
+          "role": "Giáo sư (hải dương học vật lý, băng biển)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Dominique Robert",
+          "role": "Giáo sư (sinh thái biển)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "El Mahdi Bendif",
+          "role": "Giáo sư (sinh thái thực vật phù du)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Déborah Benkort",
+          "role": "Giáo sư (sinh thái sinh vật phù du)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "David Deslauriers",
+          "role": "Giáo sư (sinh thái biển)",
+          "url": "https://www.uqar.ca"
+         },
+         {
+          "name": "Michel Gosselin",
+          "role": "Giáo sư (sinh thái thực vật phù du và vi tảo băng)",
+          "url": "https://www.uqar.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uqar.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -4,
+    2
+   ]
+  },
+  {
+   "id": "rouynnoranda",
+   "city": "Rouyn-Noranda",
+   "coordinates": [
+    -79.0231,
+    48.2366
+   ],
+   "institutions": [
+    {
+     "name": "Université du Québec en Abitibi-Témiscamingue (UQAT) — IRME",
+     "type": "institute",
+     "research": "Viện Nghiên cứu Mỏ và Môi trường (IRME) tại UQAT là trung tâm hàng đầu về sinh khoáng học, địa chất thủy văn, địa hóa học môi trường mỏ, khoáng vật học ứng dụng và địa kỹ thuật mỏ.",
+     "url": "https://www.uqat.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uqat.ca",
+     "scopeNote": "Các giáo sư nghiên cứu thuộc IRME tại UQAT.",
+     "units": [
+      {
+       "name": "Institut de recherche en mines et en environnement (IRME)",
+       "kind": "Viện nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường; Địa chất học, khoáng vật & kiến tạo mảng; Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.uqat.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tikou Belem",
+          "role": "Giáo sư (địa kỹ thuật mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Vincent Boulanger-Martel",
+          "role": "Trợ lý giáo sư (môi trường mỏ, địa kỹ thuật)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Hassan Bouzahzah",
+          "role": "Giáo sư (khoáng vật học ứng dụng cho môi trường mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Bruno Bussière",
+          "role": "Giáo sư (địa kỹ thuật và quản lý chất thải mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Vincent Cloutier",
+          "role": "Giáo sư (địa chất thủy văn, địa hóa học thủy văn)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Lucie Coudert",
+          "role": "Giáo sư (xử lý và tái chế chất thải mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Isabelle Demers",
+          "role": "Giáo sư (môi trường mỏ, quản lý đuôi quặng)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Marie Guittonny",
+          "role": "Giáo sư (phục hồi sinh thái bãi thải mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Mehrez Hermassi",
+          "role": "Giáo sư (IRME)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Marc Legault",
+          "role": "Giáo sư (sinh khoáng học, địa chất thăm dò, địa chất cấu trúc)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Abdelkabir Maqsoud",
+          "role": "Giáo sư (địa chất thủy văn, thủy văn học)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Mamert Mbonimpa",
+          "role": "Giáo sư (địa kỹ thuật, địa chất thủy văn môi trường xốp)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Carmen Mihaela Neculita",
+          "role": "Giáo sư (sinh địa hóa học môi trường, xử lý nước mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Thomas Pabst",
+          "role": "Giáo sư (địa kỹ thuật và môi trường mỏ)",
+          "url": "https://www.uqat.ca"
+         },
+         {
+          "name": "Benoît Plante",
+          "role": "Giáo sư (địa hóa học môi trường, khoáng sản chiến lược)",
+          "url": "https://www.uqat.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uqat.ca"
         ],
         "note": "",
         "checked": "2026-12-27"
@@ -2009,6 +4311,121 @@
           "name": "Maxime Claprood",
           "role": "Giáo sư (địa vật lý)",
           "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Adoubi Vincent De Paul Adombi",
+          "role": "Giáo sư (trí tuệ nhân tạo, học máy địa chất)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Silvain Rafini",
+          "role": "Giáo sư nghiên cứu (CONSOREM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Morgane Gigoux",
+          "role": "Giáo sư nghiên cứu (CONSOREM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Dany Savard",
+          "role": "Chuyên viên quản lý phòng thí nghiệm (CERM-LabMaTer)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Pape Doudou Tague",
+          "role": "Chuyên viên quản lý phòng thí nghiệm (CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Mikael Block",
+          "role": "Chuyên viên nghiên cứu (CERM-TRCM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Audrey Lavoie",
+          "role": "Kỹ thuật viên (LabMaTer)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "David Noel",
+          "role": "Kỹ thuật viên địa chất thủy văn và địa vật lý (CERM-R2Eau)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Arnaud Back",
+          "role": "Học viên cao học (học máy ứng dụng địa chất; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Donovan Desjardins",
+          "role": "Học viên cao học (thạch học và địa hóa học; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Gauthier D'Harlingue",
+          "role": "Học viên cao học (sinh khoáng học; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Maxime Dour",
+          "role": "Học viên cao học (khoáng hóa Cu-Au; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Aboubacar Sidiki Koulibaly",
+          "role": "Học viên cao học (mô hình vật lý khối đá nứt nẻ; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Baptiste Madon",
+          "role": "Học viên cao học (mácma học vành đai đá xanh Abitibi; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Randolph Maier",
+          "role": "Học viên cao học (khoáng hóa Fe-Ti-V; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Elaheh Motahari Mogha",
+          "role": "Học viên cao học (thông số thủy lực; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Rémi Naulot",
+          "role": "Học viên cao học (sulfua khối núi lửa SMV; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Josu Otaeigi-Alcaide",
+          "role": "Học viên cao học (CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Laura-Pier Perron-Desmeules",
+          "role": "Học viên cao học (địa hóa học nước ngầm; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Pierre Saint-Hilaire",
+          "role": "Học viên cao học (địa chất thủy văn; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Charles Saint-Laurent",
+          "role": "Học viên cao học (niobium và đất hiếm; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Taylor Wasuita",
+          "role": "Học viên cao học (sinh khoáng học vàng; CERM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Marie-Hélène Wisse",
+          "role": "Học viên cao học (thông số hình học đá; CERM)",
+          "url": "https://www.uqac.ca"
          }
         ],
         "external": [
@@ -2020,6 +4437,31 @@
          {
           "name": "Benoit Lafrance",
           "role": "Thành viên liên kết (adjunct) (giám đốc CONSOREM)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Pierre Cousineau",
+          "role": "Danh dự (emeritus) (trầm tích học)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Michael Higgins",
+          "role": "Danh dự (emeritus) (thạch học, địa hóa học)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Alain Rouleau",
+          "role": "Danh dự (emeritus) (địa chất thủy văn)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Denis W. Roy",
+          "role": "Danh dự (emeritus) (kiến tạo mảng)",
+          "url": "https://www.uqac.ca"
+         },
+         {
+          "name": "Edward W. Sawyer",
+          "role": "Danh dự (emeritus) (thạch học biến chất)",
           "url": "https://www.uqac.ca"
          }
         ],
@@ -2163,6 +4605,71 @@
           "name": "Alan Barr",
           "role": "Nghiên cứu viên (biến đổi khí hậu, chu trình nước và carbon rừng phương Bắc)",
           "url": "https://water.usask.ca"
+         },
+         {
+          "name": "John Pomeroy",
+          "role": "Giáo sư, Giám đốc Trung tâm Thủy văn (thủy văn vùng lạnh, biến đổi khí hậu)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Martyn Clark",
+          "role": "Giáo sư, Giám đốc GIWS (mô hình hóa thủy văn)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Andrew Ireson",
+          "role": "Giáo sư (thủy văn vùng lạnh, cơ học ẩm đất)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Grant Ferguson",
+          "role": "Giáo sư (địa chất thủy văn, kỹ thuật địa chất)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Markus Hecker",
+          "role": "Giáo sư (độc học môi trường thủy vực)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Phillip Harder",
+          "role": "Nghiên cứu viên (Research Associate; Centre for Hydrology / GIWS)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Yohanne Larissa Gavasso Rita",
+          "role": "Sau tiến sĩ (PD) (kỹ thuật địa chất và môi trường)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Richa Sudhan Dhawale",
+          "role": "Sau tiến sĩ (PD) (GIWS)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Zhihua He",
+          "role": "Sau tiến sĩ (PD) (GIWS)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Wouter Knoben",
+          "role": "Sau tiến sĩ (PD) (Coldwater Laboratory / GIWS)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Marysa Laguë",
+          "role": "Sau tiến sĩ (PD) (Centre for Hydrology)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Lintao Li",
+          "role": "Sau tiến sĩ (PD) (GIWS)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Diogo Pinho da Costa",
+          "role": "Sau tiến sĩ (PD) (GIWS)",
+          "url": "https://water.usask.ca"
          }
         ],
         "external": [
@@ -2170,10 +4677,100 @@
           "name": "Amin Elshorbagy",
           "role": "Danh dự (emeritus) (thủy văn học, quản lý tài nguyên nước)",
           "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Howard Wheater",
+          "role": "Danh dự (emeritus) (Giám đốc sáng lập GIWS, an ninh nguồn nước)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Elaine Wheaton",
+          "role": "Danh dự (emeritus) (khoa học khí hậu)",
+          "url": "https://water.usask.ca"
+         },
+         {
+          "name": "Yanping Li",
+          "role": "Thành viên liên kết (adjunct) (mô hình hóa khí hậu khu vực)",
+          "url": "https://water.usask.ca"
          }
         ],
         "sources": [
          "https://water.usask.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sherbrooke",
+   "city": "Sherbrooke",
+   "coordinates": [
+    -71.8929,
+    45.4042
+   ],
+   "institutions": [
+    {
+     "name": "Université de Sherbrooke",
+     "type": "university",
+     "research": "Khoa Địa tin học Ứng dụng và Trung tâm Nghiên cứu Viễn thám (CARTEL) tại Đại học Sherbrooke dẫn đầu về viễn thám băng quyển, thủy văn học, quang học thủy vực và địa chất hành tinh.",
+     "url": "https://www.usherbrooke.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.usherbrooke.ca",
+     "scopeNote": "Các giáo sư mảng băng quyển, thủy văn, khí hậu và viễn thám Trái Đất tại CARTEL / Sherbrooke.",
+     "units": [
+      {
+       "name": "Département de géomatique appliquée (CARTEL)",
+       "kind": "Khoa / Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa; Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.usherbrooke.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre Langlois",
+          "role": "Giáo sư (băng quyển, tuyết và băng Bắc Cực, biến đổi khí hậu)",
+          "url": "https://www.usherbrooke.ca"
+         },
+         {
+          "name": "Ramata Magagi",
+          "role": "Giáo sư (thủy văn học, đồng hóa dữ liệu viễn thám)",
+          "url": "https://www.usherbrooke.ca"
+         },
+         {
+          "name": "Yannick Huot",
+          "role": "Giáo sư (quang học thủy vực, sinh địa hóa học nước)",
+          "url": "https://www.usherbrooke.ca"
+         },
+         {
+          "name": "Kalifa Goïta",
+          "role": "Giáo sư (viễn thám bề mặt lục địa, tương tác khí quyển-bề mặt)",
+          "url": "https://www.usherbrooke.ca"
+         },
+         {
+          "name": "Samuel Foucher",
+          "role": "Giáo sư (viễn thám, học sâu quan sát Trái Đất)",
+          "url": "https://www.usherbrooke.ca"
+         },
+         {
+          "name": "Jérôme Théau",
+          "role": "Giáo sư (viễn thám độ phân giải cao, động lực môi trường)",
+          "url": "https://www.usherbrooke.ca"
+         },
+         {
+          "name": "Myriam Lemelin",
+          "role": "Giáo sư (viễn thám phổ, địa chất hành tinh và Trái Đất)",
+          "url": "https://www.usherbrooke.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.usherbrooke.ca"
         ],
         "note": "",
         "checked": "2026-12-27"
@@ -2259,8 +4856,138 @@
     }
    ],
    "offset": [
-    -4,
-    -2
+    -7,
+    5
+   ]
+  },
+  {
+   "id": "stcatharines",
+   "city": "St. Catharines",
+   "coordinates": [
+    -79.2469,
+    43.1594
+   ],
+   "institutions": [
+    {
+     "name": "Brock University",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất tại Đại học Brock nghiên cứu về cổ sinh vật học và phấn hoa biển, thạch học và núi lửa học hành tinh, địa hóa học đồng vị, thủy văn học và địa chất Đệ Tứ.",
+     "url": "https://brocku.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://brocku.ca",
+     "scopeNote": "Các giáo sư, giảng viên, giáo sư danh dự và thành viên liên kết thuộc Khoa Khoa học Trái Đất tại Đại học Brock.",
+     "units": [
+      {
+       "name": "Department of Earth Sciences",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường; Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://brocku.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mariek E. Schmidt",
+          "role": "Giáo sư, Trưởng bộ môn (thạch học, núi lửa học, Sao Hỏa)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Uwe Brand",
+          "role": "Giáo sư (địa hóa học đồng vị, cổ khí quyển)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Martin J. Head",
+          "role": "Giáo sư (phấn hoa biển Đệ Tam-Đệ Tứ, địa tầng học)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Francine M.G. McCarthy",
+          "role": "Giáo sư (phấn hoa học, cổ sinh thái học Đệ Tứ)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Michael Pisaric",
+          "role": "Giáo sư (địa lý tự nhiên, Đệ Tứ)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Kevin Turner",
+          "role": "Phó giáo sư (thủy văn học, địa tin học)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Kelly Biagi",
+          "role": "Trợ lý giáo sư (thủy văn học, sinh địa hóa học, đất ngập nước)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Tanya Kizovski",
+          "role": "Trợ lý giáo sư (thạch học thiên thạch, khoáng vật học, hành tinh)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Astride Silis",
+          "role": "Giảng viên, điều phối viên phòng thí nghiệm",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Justin Pentesco",
+          "role": "Giảng viên, quản trị đào tạo",
+          "url": "https://brocku.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Richard Cheel",
+          "role": "Danh dự (emeritus) (trầm tích học thực nghiệm)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Frank Fueten",
+          "role": "Danh dự (emeritus) (địa chất cấu trúc, lập bản đồ Sao Hỏa)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "John Menzies",
+          "role": "Danh dự (emeritus) (địa chất băng hà, địa mạo học)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Nigel Blamey",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Joseph Boyce",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Roberta Flemming",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://brocku.ca"
+         },
+         {
+          "name": "Phil McCausland",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://brocku.ca"
+         }
+        ],
+        "sources": [
+         "https://brocku.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    3,
+    -1
    ]
   },
   {
@@ -2363,6 +5090,76 @@
           "name": "Ben Misiuk",
           "role": "Trợ lý giáo sư (địa chất biển, lập bản đồ đáy biển)",
           "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Susan Ziegler",
+          "role": "Giáo sư (sinh địa hóa học hệ sinh thái phương Bắc)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Karem Azmy",
+          "role": "Giáo sư (địa hóa học)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Wei Chen",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Iren Darijani",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Christopher Galley",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Brette Harris",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Mahdi Jafarzadeh",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Xingda Jiang",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Mitra Kangazian",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Sixiu Liu",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Louise Mercer",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Sarah Speight",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Kate Waghorn",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
+         },
+         {
+          "name": "Zhengguang Liu",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.mun.ca/earthsciences/our-people/faculty/"
          }
         ],
         "external": [
@@ -2426,6 +5223,218 @@
         "external": [],
         "sources": [
          "https://www.mun.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "sudbury",
+   "city": "Sudbury",
+   "coordinates": [
+    -80.993,
+    46.4917
+   ],
+   "institutions": [
+    {
+     "name": "Laurentian University",
+     "type": "university",
+     "research": "Trường Khoa học Trái Đất Harquail (HES) và Trung tâm Nghiên cứu Thăm dò Khoáng sản (MERC / Metal Earth) tại Đại học Laurentian là trung tâm hàng đầu thế giới về địa chất Tiền Cambri, sinh khoáng học, thạch học và địa vật lý thăm dò khoáng sản.",
+     "url": "https://laurentian.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://laurentian.ca",
+     "scopeNote": "Các giáo sư và giáo sư danh dự thuộc Trường Harquail (HES) và trung tâm MERC.",
+     "units": [
+      {
+       "name": "Harquail School of Earth Sciences (HES) & MERC",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa vật lý & cấu trúc sâu Trái Đất; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://laurentian.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stéphane Perrouty",
+          "role": "Giáo sư, Giám đốc (địa chất Tiền Cambri)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Ross Sherlock",
+          "role": "Giáo sư, Giám đốc MERC và Metal Earth (thăm dò khoáng sản)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Bruno Lafrance",
+          "role": "Giáo sư (địa chất cấu trúc, Phó giám đốc Metal Earth)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Andrew M. McDonald",
+          "role": "Giáo sư (khoáng vật học, Giám đốc Trung tâm Vi phân tích)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Pedro J. Jugo",
+          "role": "Giáo sư (thạch học mácma)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Richard S. Smith",
+          "role": "Giáo sư (địa vật lý thăm dò)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Douglas K. Tinkham",
+          "role": "Phó giáo sư (thạch học biến chất)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Stefanie Brueckner",
+          "role": "Trợ lý giáo sư (địa chất khoáng sản, điều phối viên chương trình tiến sĩ)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Nabil Shawwa",
+          "role": "Trợ lý giáo sư (địa chất trầm tích và địa tầng)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Lisa Gibson",
+          "role": "Giám đốc chương trình thạc sĩ thăm dò khoáng sản ứng dụng",
+          "url": "https://laurentian.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Harold L. Gibson",
+          "role": "Danh dự (emeritus) (núi lửa học, mỏ quặng)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Daniel J. Kontak",
+          "role": "Danh dự (emeritus) (địa chất mỏ quặng)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "C. Michael Lesher",
+          "role": "Danh dự (emeritus) (địa chất kinh tế)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Anthony E. Beswick",
+          "role": "Danh dự (emeritus) (thạch học mácma)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Paul Copper",
+          "role": "Danh dự (emeritus) (cổ sinh học)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Reid R. Keays",
+          "role": "Danh dự (emeritus)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Darrel G.F. Long",
+          "role": "Danh dự (emeritus)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Don H. Rousell",
+          "role": "Danh dự (emeritus) (địa chất cấu trúc)",
+          "url": "https://laurentian.ca"
+         },
+         {
+          "name": "Robert E. Whitehead",
+          "role": "Danh dự (emeritus) (địa hóa học thăm dò)",
+          "url": "https://laurentian.ca"
+         }
+        ],
+        "sources": [
+         "https://laurentian.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "thunderbay",
+   "city": "Thunder Bay",
+   "coordinates": [
+    -89.2477,
+    48.3809
+   ],
+   "institutions": [
+    {
+     "name": "Lakehead University",
+     "type": "university",
+     "research": "Khoa Địa chất tại Đại học Lakehead nghiên cứu chuyên sâu về thăm dò khoáng sản, thạch học mácma, địa chất cấu trúc, địa hóa học Tiền Cambri và trầm tích học.",
+     "url": "https://www.lakeheadu.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.lakeheadu.ca",
+     "scopeNote": "Các giáo sư và giáo sư danh dự thuộc Khoa Địa chất tại Đại học Lakehead.",
+     "units": [
+      {
+       "name": "Department of Geology",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://www.lakeheadu.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Andrew Conly",
+          "role": "Phó giáo sư, Trưởng bộ môn (địa chất học)",
+          "url": "https://www.lakeheadu.ca"
+         },
+         {
+          "name": "Peter Hollings",
+          "role": "Giáo sư (thăm dò khoáng sản)",
+          "url": "https://www.lakeheadu.ca"
+         },
+         {
+          "name": "Amanda Diochon",
+          "role": "Phó giáo sư (địa hóa học, khoa học đất)",
+          "url": "https://www.lakeheadu.ca"
+         },
+         {
+          "name": "Shannon Zurevinski",
+          "role": "Phó giáo sư (khoáng vật học, thạch học)",
+          "url": "https://www.lakeheadu.ca"
+         },
+         {
+          "name": "Tobias Stephan",
+          "role": "Trợ lý giáo sư (địa chất cấu trúc)",
+          "url": "https://www.lakeheadu.ca"
+         },
+         {
+          "name": "Zhiquan Li",
+          "role": "Trợ lý giáo sư (địa chất học)",
+          "url": "https://www.lakeheadu.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Philip Fralick",
+          "role": "Danh dự (emeritus) (trầm tích học)",
+          "url": "https://www.lakeheadu.ca"
+         }
+        ],
+        "sources": [
+         "https://www.lakeheadu.ca"
         ],
         "note": "",
         "checked": "2026-12-27"
@@ -2532,6 +5541,26 @@
           "name": "Jiangnan Li",
           "role": "Nghiên cứu viên (truyền bức xạ khí quyển)",
           "url": "https://geds-sage.gc.ca"
+         },
+         {
+          "name": "Ayodeji Akingunola",
+          "role": "Trưởng nhóm hệ thống mô hình hóa tích hợp (CCCma)",
+          "url": "https://geds-sage.gc.ca"
+         },
+         {
+          "name": "Paul A. Bartlett",
+          "role": "Nghiên cứu viên (CCCma)",
+          "url": "https://geds-sage.gc.ca"
+         },
+         {
+          "name": "Barrie Bonsal",
+          "role": "Nghiên cứu viên (thủy văn lưu vực, thủy khí hậu)",
+          "url": "https://www.canada.ca"
+         },
+         {
+          "name": "Elizabeth Bush",
+          "role": "Nhà khoa học, biên tập viên khoa học (CRD)",
+          "url": "https://www.canada.ca"
          }
         ],
         "external": [],
@@ -2656,6 +5685,71 @@
           "name": "Rodrigo Correa Rangel",
           "role": "Trợ lý giáo sư (địa vật lý)",
           "url": "https://www.es.utoronto.ca/people/faculty"
+         },
+         {
+          "name": "Tara Hayden",
+          "role": "Sau tiến sĩ (PD) (nhóm K. Tait)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Sam Mark",
+          "role": "Sau tiến sĩ (PD) (nhóm K. Wendt)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Yeganeh Mirzaei",
+          "role": "Sau tiến sĩ (PD) (nhóm B. Sherwood Lollar)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Mimmi Nilsson",
+          "role": "Sau tiến sĩ (PD) (nhóm S. Kamo)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Afeez Popoola",
+          "role": "Sau tiến sĩ (PD) (nhóm A. Swidinsky)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Heriberto Rochin Banaga",
+          "role": "Sau tiến sĩ (PD) (nhóm S. Kamo)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Matthew Shaw",
+          "role": "Sau tiến sĩ (PD) (nhóm M. Chazan)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Zohra Zahir",
+          "role": "Sau tiến sĩ (PD) (nhóm B. Sherwood Lollar)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Yating Zhong",
+          "role": "Sau tiến sĩ (PD) (nhóm X. Chu)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Kyubo Noh",
+          "role": "Nghiên cứu viên (Research Associate; nhóm A. Swidinsky)",
+          "url": "https://www.es.utoronto.ca"
+         },
+         {
+          "name": "Dana Z. Adhis",
+          "role": "Học viên cao học (hướng dẫn: Lui/Grasselli)",
+          "url": "https://www.es.utoronto.ca/people/directories/graduate-students/"
+         },
+         {
+          "name": "Oya Ak",
+          "role": "Học viên cao học (hướng dẫn: D. Gregory)",
+          "url": "https://www.es.utoronto.ca/people/directories/graduate-students/"
+         },
+         {
+          "name": "Saif Al-Silwadi",
+          "role": "Học viên cao học (hướng dẫn: M. Head)",
+          "url": "https://www.es.utoronto.ca/people/directories/graduate-students/"
          }
         ],
         "external": [],
@@ -2708,6 +5802,126 @@
           "name": "Kaley Walker",
           "role": "Giáo sư (viễn thám khí quyển)",
           "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Feng Deng",
+          "role": "Nghiên cứu viên (Research Associate; nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Charles McLandress",
+          "role": "Nghiên cứu viên (Research Associate; nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Orfeo Colebatch",
+          "role": "Nghiên cứu viên (Research Officer; TAO / Strong Lab)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Vikram Khade",
+          "role": "Sau tiến sĩ (PD) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Heba Marey",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Jim Drummond)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Doyeon Kim",
+          "role": "Sau tiến sĩ (PD) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Geon-Il Kim",
+          "role": "Sau tiến sĩ (PD) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Ellen Eckert",
+          "role": "Sau tiến sĩ (PD) (TAO / Strong Lab)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Yuan You",
+          "role": "Sau tiến sĩ (PD) (TAO / Strong Lab)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Christian DiMaria",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Tailong He",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Kunna Li",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Harry Li",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Erik Lutsch",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones / Kim Strong)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Charlie White",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Xuesong Zhang",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Dylan Jones)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Aleksandra Elias Chereque",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Anson Cheung",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Luke Fraser-Leach",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Lucas Prates",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Eylon Vakrat",
+          "role": "Nghiên cứu sinh (NCS) (nhóm Paul Kushner)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Shoma Yamanouchi",
+          "role": "Nghiên cứu sinh (NCS) (TAO / Strong Lab)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Tyler Wizenberg",
+          "role": "Nghiên cứu sinh (NCS) (TAO / Strong Lab)",
+          "url": "https://www.physics.utoronto.ca"
+         },
+         {
+          "name": "Sebastien Roche",
+          "role": "Nghiên cứu sinh (NCS) (TAO / Strong Lab)",
+          "url": "https://www.physics.utoronto.ca"
          }
         ],
         "external": [
@@ -2726,11 +5940,92 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "York University",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất, Không gian và Kỹ thuật (ESSE) thuộc Trường Kỹ thuật Lassonde tại Đại học York nổi bật về khoa học khí quyển, khí tượng lớp biên, động lực học khí hậu, viễn thám lidar và khí quyển hành tinh.",
+     "url": "https://www.yorku.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.yorku.ca",
+     "scopeNote": "Các giáo sư và giáo sư danh dự mảng khoa học khí quyển và không gian thuộc Khoa ESSE.",
+     "units": [
+      {
+       "name": "Department of Earth and Space Science and Engineering (ESSE)",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu; Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.yorku.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "James Whiteway",
+          "role": "Giáo sư, Trưởng bộ môn (viễn thám lidar khí quyển)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Gary Klaassen",
+          "role": "Phó giáo sư (khoa học khí quyển)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Yongsheng Chen",
+          "role": "Phó giáo sư (khoa học khí quyển)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Mark Gordon",
+          "role": "Phó giáo sư (khoa học khí quyển)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Peter Taylor",
+          "role": "Giáo sư (khí tượng học lớp biên khí quyển)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Neil Tandon",
+          "role": "Phó giáo sư (động lực học khí hậu và khí quyển)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "John Moores",
+          "role": "Giáo sư (khí quyển hành tinh)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Isaac Smith",
+          "role": "Phó giáo sư (khí quyển và băng hành tinh)",
+          "url": "https://www.yorku.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Tom McElroy",
+          "role": "Danh dự (emeritus) (viễn thám khí quyển từ không gian)",
+          "url": "https://www.yorku.ca"
+         },
+         {
+          "name": "Gordon Shepherd",
+          "role": "Danh dự (emeritus) (khí quyển tầng cao)",
+          "url": "https://www.yorku.ca"
+         }
+        ],
+        "sources": [
+         "https://www.yorku.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
     1,
-    -2
+    -6
    ]
   },
   {
@@ -2813,9 +6108,175 @@
           "name": "Rachel White",
           "role": "Trợ lý giáo sư (khoa học khí quyển, động lực học khí hậu)",
           "url": "https://www.eoas.ubc.ca/people/faculty"
+         },
+         {
+          "name": "Amy Chan",
+          "role": "Nhà khoa học nghiên cứu (EOAS)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Kelsey Duncan",
+          "role": "Nhà khoa học nghiên cứu (EOAS)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Lan Kato",
+          "role": "Nhà khoa học nghiên cứu (EOAS)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Bethany Ladd",
+          "role": "Nhà khoa học nghiên cứu (EOAS)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Jenny Lai",
+          "role": "Nhà khoa học nghiên cứu (EOAS)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Cole Mauws",
+          "role": "Nhà khoa học nghiên cứu (EOAS)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Marghaleray Amini",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Scott Blumenthal",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Amanda Bustin",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Jian Guo",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Hildebrando Leal-Mejía",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Matthew Manor",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Ross McCulloch",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Anna McLaskey",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Henryk Modzelewski",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Roger Pieters",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Mana Rahimi",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Kevin (Xu) Zhong",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Nikola Denisova",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Foteini Drakou",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Mostafa Gorjian",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Haruna Grema",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Max Hohl",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Cajetan Iferobia",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Alex Kunert",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Elise Legarth",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Nichole Moerhuis",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Jason G. Muhlbauer",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Santiago Soler",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Abdoul Wahab Tall",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Tim Whittaker",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         },
+         {
+          "name": "Nicole Williamson",
+          "role": "Sau tiến sĩ (PD)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Robert Lee",
+          "role": "Danh dự (emeritus) (Honorary Research Associate)",
+          "url": "https://www.eoas.ubc.ca/people/researchers"
+         }
+        ],
         "sources": [
          "https://www.eoas.ubc.ca/people/faculty"
         ],
@@ -2885,8 +6346,8 @@
     }
    ],
    "offset": [
-    -2,
-    -6
+    -1,
+    -7
    ]
   },
   {
@@ -3019,6 +6480,136 @@
           "name": "Casey Brant",
           "role": "Giảng viên (địa chất biển, địa hóa học)",
           "url": "https://www.uvic.ca/science/seos/index.php"
+         },
+         {
+          "name": "Tia Anderlini",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: J. Cullen)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Giuliana Berden",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: J. Klymak)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Keyi Cheng",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: A. Ahm)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Enrique Antonio Fernandez Torres",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: E. Nissen)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Louise Gall",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: E. Nissen)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Daniel Garduño Ruíz",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: A. Weaver)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Johannes Gemmrich",
+          "role": "Nghiên cứu viên (Research Associate; hướng dẫn: J. Klymak)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Antoine Haddon",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: A. Monahan, N. Steiner)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Elizabeth Houghton",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: A. Monahan)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Ray Lett",
+          "role": "Nghiên cứu viên (Research Associate)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Laura Moore",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: L. Coogan)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Rebecca Morris",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: D. Canil)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Argelia Silva Fragoso",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: L. Coogan)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Guy Salomon",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: E. Nissen)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Louis-Philippe Saumier Demers",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: C. Goldblatt, J. Melton)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Kristen Sora",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: A. Monahan, N. Steiner)",
+          "url": "https://www.uvic.ca/science/seos/people/postdocs/index.php"
+         },
+         {
+          "name": "Hayden Amidon",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Roberta Hamme)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Rizzieri Balestra",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Jon Husson, Anne-Sofie Ahm)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Lauren Bannerman-Maxwell",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Roberta Hamme, Diana Varela)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Jasmine Davidson-Harden",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Adam Monahan)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Kristina Disney",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Tom Gleeson)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Alexander Dolcimascolo",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Tian Sun, Lucinda Leonard)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Tommy Duong",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Adam Monahan, Carsten Abraham)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Stacey Edmonsond",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Blake Dyer)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Kota Endo",
+          "role": "Nghiên cứu sinh (NCS) (hướng dẫn: Adam Monahan)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
+         },
+         {
+          "name": "Karen Garcia Perdomo",
+          "role": "Học viên thạc sĩ (THS) (hướng dẫn: Colin Goldblatt, Landon Rieger)",
+          "url": "https://www.uvic.ca/science/seos/graduate/student-directory/index.php"
          }
         ],
         "external": [],
@@ -3034,8 +6625,8 @@
     }
    ],
    "offset": [
-    2,
-    5
+    5,
+    3
    ]
   },
   {
@@ -3118,6 +6709,91 @@
           "name": "Tonya DelSontro",
           "role": "Trợ lý giáo sư (sinh địa hóa học thủy vực, phát thải khí nhà kính)",
           "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Manuel Alvarez-Chabes",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Nandita Basu)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Md Abdullah Asad",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: David Blowes)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Xiaochuang Bu",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Philippe Van Cappellen)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "In-Gyu Cho",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: David Blowes)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Hasti Firoozmand",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Maurice Dusseault)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Libby George",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Chris Houser)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Liu Kai",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Brian Kendall)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Kyungjin Lee",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Andrea Brookfield)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Ning Luo",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Walter Illman)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Enoch Ofosu",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Yuri Leonko)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Paula Reis",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Tonya DelSontro)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Yoni Ryuh",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Andrea Brookfield)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Reem Safira",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Dave Blowes)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Boyao Tian",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Andrea Brookfield)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Wenxin Wu",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Philippe Van Cappellen)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "Ali Yaghoubi",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Maurice Dusseault)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
+         },
+         {
+          "name": "YiZhi Yuan",
+          "role": "Sau tiến sĩ (PD) (hướng dẫn: Carol Ptacek)",
+          "url": "https://uwaterloo.ca/earth-environmental-sciences/about/our-people"
          }
         ],
         "external": [
@@ -3151,11 +6827,132 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Wilfrid Laurier University",
+     "type": "university",
+     "research": "Khoa Địa lý và Nghiên cứu Môi trường cùng Trung tâm Nghiên cứu Vùng Lạnh (Cold Regions Research Centre) tại Đại học Wilfrid Laurier dẫn đầu nghiên cứu về thủy văn băng vĩnh cửu, băng quyển, thủy văn đồng vị và biến đổi khí hậu Bắc Cực.",
+     "url": "https://www.wlu.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.wlu.ca",
+     "scopeNote": "Các giáo sư mảng thủy văn học, băng vĩnh cửu và khoa học khí hậu tại WLU.",
+     "units": [
+      {
+       "name": "Department of Geography & Environmental Studies / Cold Regions Research Centre",
+       "kind": "Khoa / Trung tâm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa; Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://www.wlu.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Philip Marsh",
+          "role": "Giáo sư (thủy văn tuyết và băng vĩnh cửu Bắc Cực, mô hình hóa thủy văn)",
+          "url": "https://www.wlu.ca"
+         },
+         {
+          "name": "William L. Quinton",
+          "role": "Giáo sư (tan băng vĩnh cửu, thủy văn vùng lạnh)",
+          "url": "https://www.wlu.ca"
+         },
+         {
+          "name": "Homa Kheyrollah Pour",
+          "role": "Phó giáo sư (viễn thám băng quyển và hồ vùng lạnh)",
+          "url": "https://www.wlu.ca"
+         },
+         {
+          "name": "Brent Wolfe",
+          "role": "Giáo sư (thủy văn đồng vị, cổ hồ học)",
+          "url": "https://www.wlu.ca"
+         },
+         {
+          "name": "Jennifer Baltzer",
+          "role": "Phó giáo sư (hệ sinh thái băng vĩnh cửu, biến đổi khí hậu)",
+          "url": "https://www.wlu.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.wlu.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
-    -1,
-    -3
+    -7,
+    -5
+   ]
+  },
+  {
+   "id": "windsor",
+   "city": "Windsor",
+   "coordinates": [
+    -83.0364,
+    42.3149
+   ],
+   "institutions": [
+    {
+     "name": "University of Windsor",
+     "type": "university",
+     "research": "Trường Môi trường tại Đại học Windsor quy tụ nhóm nghiên cứu địa chất, địa chất thủy văn, địa vật lý, địa hóa học phân tích và cổ từ trường.",
+     "url": "https://www.uwindsor.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uwindsor.ca",
+     "scopeNote": "Các giáo sư thuộc lĩnh vực khoa học Trái Đất, địa chất và thủy văn tại Trường Môi trường.",
+     "units": [
+      {
+       "name": "School of the Environment (Earth Sciences)",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa vật lý & cấu trúc sâu Trái Đất; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường",
+       "url": "https://www.uwindsor.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jianwen Yang",
+          "role": "Giáo sư (địa chất thủy văn, địa vật lý, mô hình dòng chảy ngầm)",
+          "url": "https://www.uwindsor.ca"
+         },
+         {
+          "name": "Ali Polat",
+          "role": "Giáo sư (địa chất, địa hóa học đồng vị, địa động lực học)",
+          "url": "https://www.uwindsor.ca"
+         },
+         {
+          "name": "Joel Gagnon",
+          "role": "Giáo sư (địa hóa học phân tích, địa chất)",
+          "url": "https://www.uwindsor.ca"
+         },
+         {
+          "name": "Maria Cioppa",
+          "role": "Phó giáo sư (cổ từ trường, từ trường môi trường)",
+          "url": "https://www.uwindsor.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Frank Simpson",
+          "role": "Danh dự (emeritus) (trầm tích học, địa tầng học, tài nguyên nước)",
+          "url": "https://www.uwindsor.ca"
+         }
+        ],
+        "sources": [
+         "https://www.uwindsor.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
    ]
   },
   {
@@ -3285,6 +7082,56 @@
           "name": "Alex Crawford",
           "role": "Trợ lý giáo sư (khí hậu học Bắc Cực, băng biển)",
           "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Dorthe Dahl-Jensen",
+          "role": "Giáo sư (băng hà học, CERC)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Philip Ferguson",
+          "role": "Phó giáo sư (CEOS)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "John Hanesiak",
+          "role": "Giáo sư (khí tượng học, bão và đối lưu Bắc Cực)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Juliana Marini Marson",
+          "role": "Trợ lý giáo sư (hải dương học vật lý, mô hình băng biển)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "CJ Mundy",
+          "role": "Giáo sư (hải dương học sinh học, hệ sinh thái băng biển)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Tim Papakyriakou",
+          "role": "Giáo sư (trao đổi khí-biển, băng biển Bắc Cực)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Feiyue Wang",
+          "role": "Giáo sư, Phó trưởng khoa (hóa học môi trường Bắc Cực)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Nicole J. Wilson",
+          "role": "Phó giáo sư (CEOS)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Igor Polyakov",
+          "role": "Giáo sư nghiên cứu (hải dương học vật lý Bắc Cực)",
+          "url": "https://umanitoba.ca/earth-observation-science"
+         },
+         {
+          "name": "Agoston Fischer",
+          "role": "Điều phối viên nghiên cứu và truyền thông (CEOS)",
+          "url": "https://umanitoba.ca/earth-observation-science"
          }
         ],
         "external": [],
@@ -3298,6 +7145,106 @@
      ],
      "networks": []
     }
+   ]
+  },
+  {
+   "id": "wolfville",
+   "city": "Wolfville",
+   "coordinates": [
+    -64.3645,
+    45.0912
+   ],
+   "institutions": [
+    {
+     "name": "Acadia University",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất và Môi trường tại Đại học Acadia nghiên cứu về địa chất biến chất, kiến tạo mảng, sinh địa hóa học môi trường, thủy văn học và thạch học.",
+     "url": "https://acadiau.ca",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://acadiau.ca",
+     "scopeNote": "Các giáo sư, giảng viên và giáo sư danh dự thuộc Khoa Khoa học Trái Đất và Môi trường.",
+     "units": [
+      {
+       "name": "Department of Earth and Environmental Science",
+       "kind": "Khoa / Bộ môn",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng; Địa hóa học, chu trình sinh địa hóa & khoa học địa môi trường; Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://acadiau.ca",
+       "researchers": {
+        "people": [
+         {
+          "name": "Deanne van Rooyen",
+          "role": "Giáo sư, Trưởng bộ môn (địa chất biến chất, kiến tạo mảng)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Nelson O'Driscoll",
+          "role": "Giáo sư, Phó trưởng bộ môn (sinh địa hóa học)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Alice Cohen",
+          "role": "Giáo sư (chính sách môi trường và tài nguyên nước)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Brette Harris",
+          "role": "Giảng viên (trầm tích học, dấu tích sinh vật, địa hóa học)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Guowei Li",
+          "role": "Trợ lý giáo sư (thủy văn học, địa khoa học môi trường, GIS)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Celine Porter",
+          "role": "Giảng viên (phòng thí nghiệm khoa học Trái Đất)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Mo Snyder",
+          "role": "Giảng viên (địa chất trầm tích và cấu trúc)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Zhenhao Zhou",
+          "role": "Trợ lý giáo sư (thạch học mácma và biến chất, địa chất kinh tế)",
+          "url": "https://acadiau.ca"
+         }
+        ],
+        "external": [
+         {
+          "name": "Sandra M. Barr",
+          "role": "Danh dự (emeritus) (thạch học, kiến tạo mảng)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Ian Spooner",
+          "role": "Danh dự (emeritus) (địa chất môi trường và Đệ Tứ)",
+          "url": "https://acadiau.ca"
+         },
+         {
+          "name": "Chris White",
+          "role": "Thành viên liên kết (adjunct)",
+          "url": "https://acadiau.ca"
+         }
+        ],
+        "sources": [
+         "https://acadiau.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -1,
+    0
    ]
   }
  ],
