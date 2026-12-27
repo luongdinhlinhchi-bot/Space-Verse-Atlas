@@ -1,6 +1,230 @@
 {
  "cities": [
   {
+   "id": "trondheim",
+   "city": "Trondheim",
+   "coordinates": [
+    10.4,
+    63.43
+   ],
+   "institutions": [
+    {
+     "name": "NTNU — Department of Geoscience (IGV)",
+     "type": "university",
+     "research": "Địa chất và địa vật lý, địa chất công trình và cơ học đá, khai thác khoáng sản, giếng và vỉa chứa.",
+     "url": "https://www.ntnu.edu/igv",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ntnu.edu/igv/employees",
+     "scopeNote": "Danh sách nhân viên A–Z của khoa. Giữ giáo sư, phó/trợ lý giáo sư, nhà nghiên cứu, trưởng khoa. Bỏ: kỹ sư, hành chính, điều phối, người liên kết (tilknyttet), và giáo sư có chuyên ngành ghi rõ là kỹ thuật mỏ/khoáng sản hoặc điều khiển dầu khí. Trang không ghi chuyên ngành của đa số người nên phần lớn chưa phân nhánh.",
+     "units": [
+      {
+       "name": "IGV — Chưa phân nhánh",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Chưa phân nhánh",
+       "url": "https://www.ntnu.edu/igv/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kurt Aasly",
+          "role": "Trưởng khoa (Head of Department)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Knut Reitan Backe",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Carl Fredrik Berg",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Rune Berg-Edland Larsen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Nathan Church",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Behzad Elahifar",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Steinar Løve Ellefmo",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Karl Fabian",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Hans Ola Fredin",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Bjørn Syvert Frengstad",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Kristin Hilde Holmøy",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Karl Gunnar Holter",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Sigve Hovda",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Ashkan Jahanbani Ghahfarokhi",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Pshem Kowalczuk",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Alexandre Lavrov",
+          "role": "Giáo sư (Professor in numerical modelling)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Jess McBeck",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Arve Næss",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Per Terje Osmundsen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Krishna Kanta Panthi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Erik Skogen",
+          "role": "Trợ lý giáo sư (Assistant Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Aleksandra Anna Smyrak-Sikora",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Alexei Stovas",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Bjørn Eske Sørensen",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Maria Thornhill",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Egil Tjåland",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Antje van der Net",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         },
+         {
+          "name": "Curtis Hays Whitson",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntnu.edu/igv/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IGV — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.ntnu.edu/igv/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Børge Arntsen",
+          "role": "Giáo sư (Professor Geophysics)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntnu.edu/igv/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "IGV — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.ntnu.edu/igv/employees",
+       "researchers": {
+        "people": [
+         {
+          "name": "Gwenn Peron",
+          "role": "Giáo sư (Professor Structural Geology)",
+          "url": "https://www.ntnu.edu/igv/employees"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ntnu.edu/igv/employees"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "bergen",
    "city": "Bergen",
    "coordinates": [
@@ -424,6 +648,736 @@
         "external": [],
         "sources": [
          "https://mn.uio.no/geo/english/people/aca/geohyd"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universitetet i Oslo — Department of Geosciences, Section for Crustal Processes",
+     "type": "university",
+     "research": "Quá trình vỏ Trái Đất: biến dạng đá, thạch học, địa thời học, núi lửa và magma, địa cơ học.",
+     "url": "https://www.mn.uio.no/geo/english/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.mn.uio.no/geo/english/people/aca/crust",
+     "scopeNote": "Danh sách nhân sự học thuật của section. Bỏ: giáo sư danh dự (Emeritus/Emerita), nhà nghiên cứu khách mời (Guest Researcher), cố vấn (Adviser). Người không ghi chức danh để Chưa rõ.",
+     "units": [
+      {
+       "name": "Section for Crustal Processes — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.mn.uio.no/geo/english/people/aca/crust",
+       "researchers": {
+        "people": [
+         {
+          "name": "John Mark Aiken",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Gard Lilledal Andersen",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Lars Eivind Augland",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Uddalak Biswas",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Flavio Clivet",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Bjørgunn Heggem Dalslåen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Syadhisy Dhanapal",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Kristina Dunkel",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Olivier Galland",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Theo Häußler",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Rakul Maria Johannesen",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Agnes Kiraly",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Anders Mattias Lundmark",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Luca Menegon",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Gabriel Meyer",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "John Millett",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Helge Nipen",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Erina Prastyani",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "François Renard",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Marija Plahter Rosenqvist",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Tommaso Sanguettoli",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Anton Sednev-Lugovets",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Freja Cecilie Sjølin Storey",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Henrik Hovland Svensen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Jack Whattam",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Yu Zhang",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         },
+         {
+          "name": "Sigbjørn Økland",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/crust"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/geo/english/people/aca/crust"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universitetet i Oslo — Department of Geosciences, Centre for Planetary Habitability (PHAB)",
+     "type": "university",
+     "research": "Khả năng sinh sống của hành tinh: địa động lực, cổ địa từ, kiến tạo mảng, khoa học hành tinh.",
+     "url": "https://www.mn.uio.no/geo/english/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.mn.uio.no/geo/english/people/aca/phab",
+     "scopeNote": "Danh sách nhân sự học thuật của section. Bỏ: giáo sư danh dự (Emeritus/Emerita), nhà nghiên cứu khách mời (Guest Researcher), cố vấn (Adviser). Người không ghi chức danh để Chưa rõ.",
+     "units": [
+      {
+       "name": "Centre for Planetary Habitability (PHAB) — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.mn.uio.no/geo/english/people/aca/phab",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ramon Brasser",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "John Peter Brodholt",
+          "role": "Giáo sư kiêm nhiệm (Professor II)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Marine Ciocco",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Clinton Phillips Conrad",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Lucie Degott",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Mathew Michael Domeier",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Pavel Dubrovin",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Dag Evensberget",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Carmen Gaina",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Leandro Cesar Gallo",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Sacha Gavino",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Petr Gromov",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Jay Haley",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Petra Hatalova",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Konstantin Herbst",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Björn Holger Heyn",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Jaganmoy Jodder",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Christopher Thomas Jones",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Vincent Kofman",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Timmu Kreitsmann",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Agata Magdalena Krzesinska",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Amando Lasabuda",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Jane Luu",
+          "role": "Giáo sư kiêm nhiệm (Professor II)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Elena Mamonova",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Thomas Meier",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Nicole Obren",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Jyotirmoy Paul",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Trond Reitan",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Sofie Hildegard Ryen",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Hannah Sanderson",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Johannes Schweitzer",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Leon Sereinig",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Grace Shephard",
+          "role": "Nhà nghiên cứu (Senior Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Yutong Shi",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Eivind Olavson Straume",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Justin Tonti-Filippini",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Trond Helge Torsvik",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Miriam Varding",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Stephanie Werner",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Yi Xue",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         },
+         {
+          "name": "Li Zeng",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/phab"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/geo/english/people/aca/phab"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universitetet i Oslo — Department of Geosciences, Section for Environmental Geosciences",
+     "type": "university",
+     "research": "Địa chất môi trường, địa hóa, lưu trữ CO2, thủy địa chất, cổ sinh vật vi mô.",
+     "url": "https://www.mn.uio.no/geo/english/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.mn.uio.no/geo/english/people/aca/miljogeo",
+     "scopeNote": "Danh sách nhân sự học thuật của section. Bỏ: giáo sư danh dự (Emeritus/Emerita), nhà nghiên cứu khách mời (Guest Researcher), cố vấn (Adviser). Người không ghi chức danh để Chưa rõ.",
+     "units": [
+      {
+       "name": "Section for Environmental Geosciences — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo",
+       "researchers": {
+        "people": [
+         {
+          "name": "Victor Darkwah-Owusu",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Beyene Girma Haile",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Henrik Nygaard Hansen",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Helge Hellevang",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Silvia Hess",
+          "role": "Giảng viên (Senior Lecturer)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Mats Rouven Ippach",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Jens Jahren",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Dag Arild Karlsen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Wolfram Michael Kürschner",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Mohammad Nooraiepour",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Frans-Jan Parmentier",
+          "role": "Nhà nghiên cứu (Senior Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Elena Popova",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Thaise Ricardo de Freitas",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Monika Shukla",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Anja Sundal",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         },
+         {
+          "name": "Christoph West",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/geo/english/people/aca/miljogeo"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universitetet i Oslo — Department of Geosciences, Section for the Study of Sedimentary Basins",
+     "type": "university",
+     "research": "Bồn trầm tích: địa chất cấu trúc, trầm tích học, địa vật lý thăm dò, lưu trữ CO2.",
+     "url": "https://www.mn.uio.no/geo/english/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.mn.uio.no/geo/english/people/aca/basins",
+     "scopeNote": "Danh sách nhân sự học thuật của section. Bỏ: giáo sư danh dự (Emeritus/Emerita), nhà nghiên cứu khách mời (Guest Researcher), cố vấn (Adviser). Người không ghi chức danh để Chưa rõ.",
+     "units": [
+      {
+       "name": "Section for the Study of Sedimentary Basins — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.mn.uio.no/geo/english/people/aca/basins",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mohamed Mansour Abdelmalak",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Behzad Alaei",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Ingrid Anell",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Abhisek Basa",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Alvar Braathen",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Ufuk Durmus",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Jarl Erlend Espelund",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Owen Rohwer Huff",
+          "role": "Nghiên cứu sinh (PhD Fellow (Industry))",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Morgan Thomas Jones",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Januaris Frewin Karubun",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Khoirrashif Khoirrashif",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Hans Jørgen Kjøll",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Aurora Kvamsdal",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Adriano Mazzini",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Gregoire Eugene Philippe Messager",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Ivar Midtkandal",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Weronika Mikolajewska",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Alexander Minakov",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Md Nazmul Haque Mondol",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Tereza Mosociova",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Jhon-Meyer Munoz",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Madeleine Skov Nygaard",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Johnathon Osmond",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Volker Oye",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Sverre Planke",
+          "role": "Giáo sư kiêm nhiệm (Professor II)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Izabel Maria Rajsel",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Leticia Rodriguez-Blanco Irusta",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Ofelia Soledad Silio",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Elin Skurtveit",
+          "role": "Phó giáo sư (Associate Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Magnus Soldal",
+          "role": "Chưa rõ — trang nhân sự không ghi chức danh",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Marit Stokke Bauck",
+          "role": "Nghiên cứu sinh (PhD Fellow (Industry))",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Anita Torabi",
+          "role": "Giáo sư (Professor)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Filippos Tsikalas",
+          "role": "Giáo sư kiêm nhiệm (Professor II)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Annique van der Boon",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Anna van Yperen",
+          "role": "Nhà nghiên cứu (Researcher)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Venil Volla",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Jan David Wagner",
+          "role": "Nghiên cứu sinh (Doctoral Research Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         },
+         {
+          "name": "Dmitrii Zastrozhnov",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Fellow)",
+          "url": "https://www.mn.uio.no/geo/english/people/aca/basins"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.mn.uio.no/geo/english/people/aca/basins"
         ],
         "note": "",
         "checked": "2026-12-27"

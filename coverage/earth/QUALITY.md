@@ -79,3 +79,15 @@ Manchester bỏ: giảng viên mảng sinh thái, di truyền, bảo tồn, vi s
 
 Đã bỏ ra: Durham bỏ kỹ sư, cán bộ GIS, cán bộ thực nghiệm trưởng; Bristol bỏ thành viên danh dự, kỹ thuật viên và học viên MScR; Liverpool bỏ mảng Sinh thái & Sinh học biển và lập trình viên; St Andrews bỏ danh dự, đã nghỉ hưu, khách mời. 30 người cuối trang St Andrews không ghi chức danh nên để Chưa rõ.
 Sửa trùng: Matthew Varnam (Bristol) xuất hiện ở 2 trang nhóm với 2 vai trò, giữ vai trò postdoc theo trang Volcanology; chèn lại Lottie Robinson bị gộp nhầm với Laura Robinson.
+
+## Đợt 7 (27/12/2026)
+
+| Nước | Viện / đơn vị | Số người thêm | Ghi chú |
+|---|---|---|---|
+| FRA | CEREGE (Aix-en-Provence) | 171 | danh bạ có mã chức danh (PR, MCF, DR, CR, PD, DC, ATER) và nhóm |
+| FRA | ISTerre (Grenoble) — 4 nhóm | 89 | Rủi ro địa chấn & trượt lở, Cơ học đứt gãy, TACTIS, Geodynamo |
+| NOR | Universitetet i Oslo — 4 section còn lại của Institutt for geofag | 122 | Crustal Processes, PHAB, Environmental Geosciences, Sedimentary Basins |
+| NOR | NTNU — Department of Geoscience | 30 | giảng viên và nhà nghiên cứu |
+
+Đã bỏ ra: CEREGE bỏ nhân viên hỗ trợ (PAR), hành chính, thực tập sinh, emeritus; ISTerre bỏ kỹ thuật, thực tập sinh, emeritus, thành viên liên kết của nhóm khác; UiO bỏ emeritus, khách mời, cố vấn; NTNU bỏ kỹ sư, hành chính, người liên kết, giáo sư chuyên ngành kỹ thuật mỏ/khoáng sản và điều khiển dầu khí.
+Không lấy được: danh bạ ISTerre không ghi chức danh nên chỉ lấy theo trang nhóm; trang nhóm Waves & Structures và Mineralogy lỗi/hiển thị bằng JavaScript; danh bạ IPGP, UiB (GEO, GFI), Utrecht PhD hiển thị bằng JavaScript.
