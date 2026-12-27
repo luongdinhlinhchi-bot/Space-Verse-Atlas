@@ -13,10 +13,10 @@
      "type": "university",
      "research": "Khoa Địa lý SFU: Phòng thí nghiệm Viễn thám Biến đổi Môi trường (ReSEC Lab) tập trung vào UAV, dữ liệu lớn và giám sát đất ngập nước/đồng cỏ/ven biển; kết hợp với nhóm GIScience và mô hình hóa không gian (SAM Lab).",
      "url": "https://www.sfu.ca/geography.html",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.sfu.ca/geography.html",
-     "scopeNote": "Giảng viên chủ chốt về viễn thám, GIScience và phân tích không gian tại Khoa Địa lý.",
+     "scopeNote": "Giảng viên chủ chốt về viễn thám, GIScience và phân tích không gian cùng các thành viên sau tiến sĩ và nghiên cứu sinh ReSEC Lab.",
      "units": [
       {
        "name": "Viễn thám và GIScience",
@@ -28,22 +28,37 @@
         "people": [
          {
           "name": "Bing Lu",
-          "role": "PGS (Trưởng ReSEC Lab, viễn thám UAV và môi trường)",
+          "role": "Phó giáo sư (Trưởng ReSEC Lab, viễn thám UAV và môi trường)",
           "url": "https://www.sfu.ca/geography.html"
          },
          {
           "name": "Suzana Dragicevic",
-          "role": "GS (Trưởng SAM Lab, GIScience và mô hình hóa không gian)",
+          "role": "Giáo sư (Trưởng SAM Lab, GIScience và mô hình hóa không gian)",
           "url": "https://www.sfu.ca/geography.html"
          },
          {
           "name": "Nadine Schuurman",
-          "role": "GS (GIScience và phân tích không gian)",
+          "role": "Giáo sư (GIScience và phân tích không gian)",
           "url": "https://www.sfu.ca/geography.html"
          },
          {
           "name": "Margaret Schmidt",
-          "role": "PGS (lập bản đồ đất dự báo và phân tích cảnh quan)",
+          "role": "Phó giáo sư (lập bản đồ đất dự báo và phân tích cảnh quan)",
+          "url": "https://www.sfu.ca/geography.html"
+         },
+         {
+          "name": "Ali Jamali",
+          "role": "Nghiên cứu sau tiến sĩ (ReSEC Lab, địa tin học, học máy, đất ngập nước)",
+          "url": "https://www.sfu.ca/geography.html"
+         },
+         {
+          "name": "Lilian Yang",
+          "role": "Nghiên cứu sinh (ReSEC Lab, viễn thám môi trường, cháy rừng và UAV đa phổ)",
+          "url": "https://www.sfu.ca/geography.html"
+         },
+         {
+          "name": "Doris Obodoefuna",
+          "role": "Nghiên cứu sinh (ReSEC Lab, động lực đầm lầy ven biển sông Fraser)",
           "url": "https://www.sfu.ca/geography.html"
          }
         ],
@@ -81,7 +96,7 @@
      "coverage": "partial",
      "structure": "",
      "structureUrl": "https://schulich.ucalgary.ca/geomatics",
-     "scopeNote": "Giảng viên chính, giáo sư danh dự Khoa Kỹ thuật Địa tin học, thành viên phòng GSIL và các giáo sư viễn thám Khoa Địa lý.",
+     "scopeNote": "Giảng viên chính, giáo sư danh dự Khoa Kỹ thuật Địa tin học, thành viên GSIL, AppliedGRG, Geovation và phòng thí nghiệm waterSHED (InSAR/ICESat-2 địa tai biến).",
      "units": [
       {
        "name": "Khoa Kỹ thuật Địa tin học và GSIL",
@@ -93,47 +108,47 @@
         "people": [
          {
           "name": "Emmanuel Stefanakis",
-          "role": "TBP, GS (Web GIS, khai phá dữ liệu không gian)",
+          "role": "Trưởng bộ phận, GS (Web GIS, khai phá dữ liệu không gian)",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Naser El-Sheimy",
-          "role": "GS, Ghế Nghiên cứu Canada bậc 1 (lập bản đồ di động đa cảm biến)",
+          "role": "Giáo sư, Ghế Nghiên cứu Canada bậc 1 (lập bản đồ di động đa cảm biến)",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Derek Lichti",
-          "role": "GS (LiDAR mặt đất/hàng không, đo ảnh 3D)",
+          "role": "Giáo sư (LiDAR mặt đất/hàng không, đo ảnh 3D)",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Yang Gao",
-          "role": "GS (GNSS và định vị chính xác)",
+          "role": "Giáo sư (GNSS và định vị chính xác)",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Xin Wang",
-          "role": "GS (hệ thống thông tin không gian)",
+          "role": "Giáo sư (hệ thống thông tin không gian)",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Lincoln (Linlin) Xu",
-          "role": "TrGS (Trưởng GSIL, AI cho SAR/siêu phổ/LiDAR)",
+          "role": "Trợ lý giáo sư (Trưởng GSIL, AI cho SAR/siêu phổ/LiDAR)",
           "url": "https://gsilab.ca/"
          },
          {
           "name": "Saeid Taleghani",
-          "role": "PD (GSIL)",
+          "role": "Nghiên cứu sau tiến sĩ (GSIL)",
           "url": "https://gsilab.ca/"
          },
          {
           "name": "Ju Hyoung Lee",
-          "role": "PD NSERC Impact+ (GSIL, AI vật lý cho viễn thám đa cảm biến)",
+          "role": "Nghiên cứu sau tiến sĩ NSERC Impact+ (GSIL, AI vật lý cho viễn thám đa cảm biến)",
           "url": "https://gsilab.ca/"
          },
          {
           "name": "Mabel Heffring",
-          "role": "NCS (GSIL)",
+          "role": "Nghiên cứu sinh (GSIL)",
           "url": "https://gsilab.ca/"
          },
          {
@@ -152,33 +167,53 @@
           "url": "https://gsilab.ca/"
          },
          {
+          "name": "Md Samiu Hossain",
+          "role": "Sinh viên nghiên cứu (GSIL, PURE Award)",
+          "url": "https://gsilab.ca/"
+         },
+         {
+          "name": "Jarren Trent",
+          "role": "Sinh viên nghiên cứu (GSIL)",
+          "url": "https://gsilab.ca/"
+         },
+         {
+          "name": "Mahmood Elahi",
+          "role": "Sinh viên nghiên cứu (GSIL)",
+          "url": "https://gsilab.ca/"
+         },
+         {
+          "name": "Jacob Hailemariam",
+          "role": "Sinh viên nghiên cứu (GSIL)",
+          "url": "https://gsilab.ca/"
+         },
+         {
           "name": "Elizabeth Cannon",
-          "role": "GS danh dự, cựu Hiệu trưởng",
+          "role": "Giáo sư danh dự, cựu Hiệu trưởng",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Edward Julian Krakiwsky",
-          "role": "GS danh dự",
+          "role": "Giáo sư danh dự",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Gérard Lachapelle",
-          "role": "GS danh dự",
+          "role": "Giáo sư danh dự",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Michael Sideris",
-          "role": "GS danh dự (trắc địa vật lý và vệ tinh)",
+          "role": "Giáo sư danh dự (trắc địa vật lý và vệ tinh)",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Michael Brendan Barry",
-          "role": "GS danh dự",
+          "role": "Giáo sư danh dự",
           "url": "https://schulich.ucalgary.ca/geomatics"
          },
          {
           "name": "Michael Collins",
-          "role": "GS danh dự",
+          "role": "Giáo sư danh dự",
           "url": "https://schulich.ucalgary.ca/geomatics"
          }
         ],
@@ -200,21 +235,129 @@
         "people": [
          {
           "name": "Gregory McDermid",
-          "role": "GS (Trưởng AppliedGRG, viễn thám sinh thái, UAV)",
-          "url": "https://www.ucalgary.ca/"
+          "role": "Giáo sư (Trưởng AppliedGRG, viễn thám sinh thái, UAV)",
+          "url": "https://appliedgrg.ca/"
+         },
+         {
+          "name": "Scott Ketcheson",
+          "role": "Trợ lý giáo sư LK (AppliedGRG, thủy văn thực địa)",
+          "url": "https://appliedgrg.ca/"
+         },
+         {
+          "name": "Irina Terenteva",
+          "role": "Nghiên cứu sau tiến sĩ (AppliedGRG, đất than bùn, khí nhà kính và viễn thám)",
+          "url": "https://appliedgrg.ca/"
          },
          {
           "name": "Geoffrey J. Hay",
-          "role": "GS (Trưởng Geovation Group, GEOBIA, ảnh nhiệt đô thị)",
+          "role": "Giáo sư (Trưởng Geovation Group, GEOBIA, ảnh nhiệt đô thị)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Salar Ghaffarian",
+          "role": "Học viên thạc sĩ (THS, Geovation, học máy và ảnh nhiệt)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Corey Hughes",
+          "role": "Học viên thạc sĩ GIS (Geovation)",
           "url": "https://www.ucalgary.ca/"
          },
          {
           "name": "R. Daniel Jacobson",
-          "role": "PGS (GIScience, bản đồ học và trực quan hóa)",
+          "role": "Phó giáo sư (GIScience, bản đồ học và trực quan hóa)",
           "url": "https://www.ucalgary.ca/"
          }
         ],
         "external": [],
+        "sources": [
+         "https://www.ucalgary.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "waterSHED Lab (Department of Earth, Energy, and Environment)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "University of Calgary",
+       "topics": "InSAR, ICESat-2, địa tai biến núi cao, sạt lở đất, băng học, địa vật lý.",
+       "url": "https://www.ucalgary.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Dan Shugar",
+          "role": "Giám đốc waterSHED Lab, PGS (địa tai biến, sông băng, viễn thám)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Lewis Bailey",
+          "role": "Nghiên cứu sau tiến sĩ (dòng chảy trầm tích, đồng hướng dẫn cùng Steve Hubbard)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Aram Fathian",
+          "role": "Nghiên cứu sau tiến sĩ (địa tai biến núi cao, InSAR, ảnh quang học, ICESat-2)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Annika Richardson",
+          "role": "Học viên thạc sĩ (THS, địa vật lý và DAS)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Emily Ballon",
+          "role": "Học viên thạc sĩ (THS, sạt lở đất và trầm tích)",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Ava Keerak",
+          "role": "Sinh viên nghiên cứu (địa vật lý và khoa học dữ liệu)",
+          "url": "https://www.ucalgary.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Michael Thiel",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Holly Basiuk",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Parke Fontaine",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Tek Kshetri",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Celeste Labedz",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Luc van Dijk",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Jackson Bodtker",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         },
+         {
+          "name": "Mike Tilston",
+          "role": "Cựu thành viên waterSHED Lab",
+          "url": "https://www.ucalgary.ca/"
+         }
+        ],
         "sources": [
          "https://www.ucalgary.ca/"
         ],
@@ -256,7 +399,7 @@
         "people": [
          {
           "name": "Arturo Sánchez-Azofeifa",
-          "role": "GD CEOS, GS (viễn thám sinh thái, Tropi-Dry)",
+          "role": "Giám đốc CEOS, GS (viễn thám sinh thái, Tropi-Dry)",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          },
          {
@@ -271,7 +414,7 @@
          },
          {
           "name": "Thian Yew Gan",
-          "role": "GS CEOS (Kỹ thuật Dân dụng và Môi trường)",
+          "role": "Giáo sư CEOS (Kỹ thuật Dân dụng và Môi trường)",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          },
          {
@@ -291,33 +434,88 @@
          },
          {
           "name": "Birgitta Putzenlechner",
-          "role": "NCV nhóm EOSL/CEOS",
+          "role": "Nghiên cứu viên nhóm EOSL/CEOS",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          },
          {
           "name": "Iain Sharp",
-          "role": "NCV nhóm EOSL/CEOS",
+          "role": "Nghiên cứu viên nhóm EOSL/CEOS",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          },
          {
           "name": "Saulo Manuel Castro",
-          "role": "NCV nhóm EOSL/CEOS",
+          "role": "Nghiên cứu viên nhóm EOSL/CEOS",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          },
          {
           "name": "Sofia Calvo-Rodriguez",
-          "role": "NCV nhóm EOSL/CEOS",
+          "role": "Nghiên cứu viên nhóm EOSL/CEOS",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          },
          {
           "name": "Jilu Feng",
-          "role": "NCV nhóm EOSL/CEOS",
+          "role": "Nghiên cứu viên nhóm EOSL/CEOS",
+          "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
+         },
+         {
+          "name": "Yuanqiang Duan",
+          "role": "Nghiên cứu sinh thỉnh giảng (nhóm GS Arturo Sánchez-Azofeifa, EOSL/CEOS)",
           "url": "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
          }
         ],
         "external": [],
         "sources": [
          "https://www.ualberta.ca/en/centre-for-earth-observation-sciences/index.html"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Wyvern — Hyperspectral Earth Observation",
+     "type": "institute",
+     "research": "Wyvern (Edmonton, AB, thành lập năm 2018 bởi cựu sinh viên AlbertaSat/Đại học Alberta): vận hành chòm sao vệ tinh Dragonette sử dụng quang học triển khai để cung cấp dữ liệu viễn thám siêu phổ độ phân giải cao cho nông nghiệp, lâm nghiệp và giám sát môi trường.",
+     "url": "https://wyvern.space/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://wyvern.space/",
+     "scopeNote": "Nhóm đồng sáng lập và ban điều hành chủ chốt.",
+     "units": [
+      {
+       "name": "Đồng sáng lập và ban điều hành",
+       "kind": "Doanh nghiệp công nghệ quan sát Trái Đất",
+       "parent": "Wyvern",
+       "topics": "Siêu phổ không gian, quang học triển khai, chòm sao Dragonette.",
+       "url": "https://wyvern.space/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chris Robson",
+          "role": "Đồng sáng lập & CEO",
+          "url": "https://wyvern.space/"
+         },
+         {
+          "name": "Callie Lissinna",
+          "role": "Đồng sáng lập & VP Quan hệ chiến lược",
+          "url": "https://wyvern.space/"
+         },
+         {
+          "name": "Kristen Cote",
+          "role": "Đồng sáng lập & CTO",
+          "url": "https://wyvern.space/"
+         },
+         {
+          "name": "Kurtis Broda",
+          "role": "Đồng sáng lập & COO",
+          "url": "https://wyvern.space/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://wyvern.space/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -356,52 +554,52 @@
         "people": [
          {
           "name": "Robert Kingdon",
-          "role": "TBP, PGS giảng dạy",
+          "role": "Trưởng bộ phận, PGS giảng dạy",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Yun Zhang",
-          "role": "GS (viễn thám, thị giác máy tính, trộn ảnh vệ tinh)",
+          "role": "Giáo sư (viễn thám, thị giác máy tính, trộn ảnh vệ tinh)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Shabnam Jabari",
-          "role": "PGS (đo ảnh, GIS 3D, phát hiện biến động đô thị)",
+          "role": "Phó giáo sư (đo ảnh, GIS 3D, phát hiện biến động đô thị)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Richard B. Langley",
-          "role": "GS (GNSS, viễn thám tầng điện ly)",
+          "role": "Giáo sư (GNSS, viễn thám tầng điện ly)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Marcelo C. Santos",
-          "role": "GS / GS nghiên cứu danh dự (trắc địa, GNSS, khí quyển)",
+          "role": "Giáo sư / GS nghiên cứu danh dự (trắc địa, GNSS, khí quyển)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Ian Church",
-          "role": "PGS (lập bản đồ đại dương)",
+          "role": "Phó giáo sư (lập bản đồ đại dương)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Kevin Wilcox",
-          "role": "TrGS (lập bản đồ đại dương, mô hình thủy động lực)",
+          "role": "Trợ lý giáo sư (lập bản đồ đại dương, mô hình thủy động lực)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Ge Cui",
-          "role": "TrGS (khai phá dữ liệu không gian, đô thị)",
+          "role": "Trợ lý giáo sư (khai phá dữ liệu không gian, đô thị)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Michael Sheng",
-          "role": "TrGS giảng dạy",
+          "role": "Trợ lý giáo sư giảng dạy",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Anna Szostak-Chrzanowski",
-          "role": "GS titular",
+          "role": "Giáo sư titular",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
@@ -416,12 +614,12 @@
          },
          {
           "name": "Adam Chrzanowski",
-          "role": "GS danh dự",
+          "role": "Giáo sư danh dự",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "David J. Coleman",
-          "role": "GS danh dự (GIS, hạ tầng dữ liệu không gian)",
+          "role": "Giáo sư danh dự (GIS, hạ tầng dữ liệu không gian)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
@@ -436,7 +634,7 @@
          },
          {
           "name": "Petr Vaníček",
-          "role": "GS danh dự",
+          "role": "Giáo sư danh dự",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          }
         ],
@@ -458,42 +656,42 @@
         "people": [
          {
           "name": "Brian Ballantyne",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Maciej Bazanowski",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Ismael Foroughi",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "John Hughes Clarke",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Attila Komjathy",
-          "role": "GS thỉnh giảng (GNSS viễn thám tầng điện ly)",
+          "role": "Giáo sư thỉnh giảng (GNSS viễn thám tầng điện ly)",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Heather McGrath",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Rakesh Mishra",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
           "name": "Michael Sutherland",
-          "role": "GS thỉnh giảng",
+          "role": "Giáo sư thỉnh giảng",
           "url": "https://www.unb.ca/fredericton/engineering/depts/gge/"
          },
          {
@@ -536,6 +734,60 @@
    ]
   },
   {
+   "id": "guelph",
+   "city": "Guelph",
+   "coordinates": [
+    -80.25,
+    43.55
+   ],
+   "institutions": [
+    {
+     "name": "University of Guelph — Hydrology & Remote Sensing Lab (HRSL) & GHRG",
+     "type": "university",
+     "research": "Khoa Địa lý, Môi trường và Địa tin học, Đại học Guelph: nổi bật với Nhóm Địa hình học và Thủy địa tin học (GHRG, phần mềm mã nguồn mở WhiteboxTools và LiDAR) cùng Phòng thí nghiệm Thủy văn và Viễn thám (HRSL, độ ẩm đất và vi sóng vệ tinh SMAP/SMOS/RADARSAT).",
+     "url": "https://www.uoguelph.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.uoguelph.ca/",
+     "scopeNote": "Các giáo sư trưởng phòng thí nghiệm chính về địa tin học, LiDAR và viễn thám thủy văn.",
+     "units": [
+      {
+       "name": "Giảng viên HRSL và GHRG",
+       "kind": "Khoa đại học",
+       "parent": "University of Guelph",
+       "topics": "Địa hình số, LiDAR, WhiteboxTools, độ ẩm đất, SMAP/SMOS/RADARSAT, thủy văn.",
+       "url": "https://www.uoguelph.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "John B. Lindsay",
+          "role": "Giáo sư, GD GHRG (địa hình số, LiDAR, sáng lập WhiteboxTools)",
+          "url": "https://www.uoguelph.ca/"
+         },
+         {
+          "name": "Aaron Berg",
+          "role": "Giáo sư, GD HRSL (độ ẩm đất, viễn thám vi sóng, thủy văn)",
+          "url": "https://www.uoguelph.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uoguelph.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    1,
+    -7
+   ]
+  },
+  {
    "id": "halifax",
    "city": "Halifax",
    "coordinates": [
@@ -563,102 +815,102 @@
         "people": [
          {
           "name": "Marlon Lewis",
-          "role": "GS (quang học biển, màu nước đại dương, sáng lập Satlantic)",
+          "role": "Giáo sư (quang học biển, màu nước đại dương, sáng lập Satlantic)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Katja Fennel",
-          "role": "GS (mô hình sinh địa hóa biển, BGC-Argo)",
+          "role": "Giáo sư (mô hình sinh địa hóa biển, BGC-Argo)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Zoe Finkel",
-          "role": "GS (thực vật phù du và chu trình carbon đại dương)",
+          "role": "Giáo sư (thực vật phù du và chu trình carbon đại dương)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Hugh MacIntyre",
-          "role": "GS (sinh lý thực vật phù du, quang học sinh học)",
+          "role": "Giáo sư (sinh lý thực vật phù du, quang học sinh học)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Eric Oliver",
-          "role": "PGS (hải dương học vật lý và biến đổi khí hậu)",
+          "role": "Phó giáo sư (hải dương học vật lý và biến đổi khí hậu)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Craig Brown",
-          "role": "GS (lập bản đồ sinh cảnh đáy biển)",
+          "role": "Giáo sư (lập bản đồ sinh cảnh đáy biển)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Christopher Algar",
-          "role": "PGS (sinh địa hóa trầm tích)",
+          "role": "Phó giáo sư (sinh địa hóa trầm tích)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "David Barclay",
-          "role": "GS (hải dương học âm thanh)",
+          "role": "Giáo sư (hải dương học âm thanh)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Carolyn Buchwald",
-          "role": "PGS (sinh địa hóa và hóa học biển)",
+          "role": "Phó giáo sư (sinh địa hóa và hóa học biển)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Laura deGelleke",
-          "role": "GV (vận chuyển trầm tích, cổ hải dương học)",
+          "role": "Giảng viên (vận chuyển trầm tích, cổ hải dương học)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Natalya Evans",
-          "role": "TrGS, Ghế Nghiên cứu Canada bậc 2",
+          "role": "Trợ lý giáo sư, Ghế Nghiên cứu Canada bậc 2",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Sarah Fortune",
-          "role": "GS (sinh thái biển)",
+          "role": "Giáo sư (sinh thái biển)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Alexander E. Hay",
-          "role": "GS (hải dương học âm thanh và trầm tích)",
+          "role": "Giáo sư (hải dương học âm thanh và trầm tích)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Paul S. Hill",
-          "role": "GS (vận chuyển trầm tích)",
+          "role": "Giáo sư (vận chuyển trầm tích)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Daniel E. Kelley",
-          "role": "GS (động lực học đại dương)",
+          "role": "Giáo sư (động lực học đại dương)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Stephanie Kienast",
-          "role": "PGS (cổ hải dương học)",
+          "role": "Phó giáo sư (cổ hải dương học)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Anna Metaxas",
-          "role": "GS (sinh thái đáy biển)",
+          "role": "Giáo sư (sinh thái đáy biển)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Ruth Musgrave",
-          "role": "PGS, Ghế Nghiên cứu Canada bậc 2 (vật lý đại dương)",
+          "role": "Phó giáo sư, Ghế Nghiên cứu Canada bậc 2 (vật lý đại dương)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Jinyu Sheng",
-          "role": "GS (mô hình hóa và dự báo đại dương)",
+          "role": "Giáo sư (mô hình hóa và dự báo đại dương)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          },
          {
           "name": "Douglas Wallace",
-          "role": "GS, Ghế CERC (hải dương học hóa học)",
+          "role": "Giáo sư, Ghế CERC (hải dương học hóa học)",
           "url": "https://www.dal.ca/faculty/science/oceanography.html"
          }
         ],
@@ -672,7 +924,178 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "Fisheries and Oceans Canada (DFO) — Bedford Institute of Oceanography (Ocean Colour & Remote Sensing)",
+     "type": "institute",
+     "research": "Viện Hải dương học Bedford (Dartmouth/Halifax, NS) thuộc Bộ Thủy sản và Đại dương Canada (DFO): nghiên cứu viễn thám màu nước đại dương, quang học biển, thực vật phù du, năng suất sơ cấp và chu trình carbon vùng Tây Bắc Đại Tây Dương và Bắc Cực (AZMP, OC-CCI).",
+     "url": "https://www.bio.gc.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.bio.gc.ca/",
+     "scopeNote": "Các nhà khoa học và chuyên viên phân tích dữ liệu viễn thám màu nước đại dương chủ chốt tại BIO.",
+     "units": [
+      {
+       "name": "Nhóm màu nước đại dương và quang học biển (BIO)",
+       "kind": "Viện nghiên cứu liên bang",
+       "parent": "Fisheries and Oceans Canada (DFO)",
+       "topics": "Màu nước đại dương, quang học biển, thực vật phù du, DINEOF, AZMP.",
+       "url": "https://www.bio.gc.ca/",
+       "location": "Dartmouth, NS",
+       "researchers": {
+        "people": [
+         {
+          "name": "Emmanuel Devred",
+          "role": "Nghiên cứu viên (màu nước đại dương, quang học biển, thực vật phù du)",
+          "url": "https://www.bio.gc.ca/"
+         },
+         {
+          "name": "César Fuentes-Yaco",
+          "role": "Nghiên cứu viên (hải dương học vật lý-sinh học, biến thiên diệp lục-a)",
+          "url": "https://www.bio.gc.ca/"
+         },
+         {
+          "name": "Andrea Hilborn",
+          "role": "Chuyên viên phân tích dữ liệu (quan sát đại dương vệ tinh, DINEOF)",
+          "url": "https://www.bio.gc.ca/"
+         },
+         {
+          "name": "Stephanie Clay",
+          "role": "Nghiên cứu viên (hiệu chuẩn liên vệ tinh màu nước đại dương)",
+          "url": "https://www.bio.gc.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.bio.gc.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
     }
+   ]
+  },
+  {
+   "id": "hamilton",
+   "city": "Hamilton",
+   "coordinates": [
+    -79.87,
+    43.26
+   ],
+   "institutions": [
+    {
+     "name": "McMaster University — The Gonsamo Group (Remote Sensing Laboratory)",
+     "type": "university",
+     "research": "Phòng thí nghiệm Viễn thám (The Gonsamo Group) thuộc Khoa Trái Đất, Môi trường và Xã hội, Đại học McMaster: viễn thám quang học, SAR và LiDAR không gian (GEDI) kết hợp học máy/học sâu để nghiên cứu chiều cao tán rừng, sinh khối, cháy rừng, vật hậu học và chu trình carbon lục địa.",
+     "url": "https://remotesensing-mcmaster.org/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://remotesensing-mcmaster.org/",
+     "scopeNote": "Toàn bộ thành viên hiện tại và cựu thành viên trên trang chính thức của The Gonsamo Group.",
+     "units": [
+      {
+       "name": "Thành viên The Gonsamo Group",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "McMaster University (School of Earth, Environment & Society)",
+       "topics": "GEDI/LiDAR, SAR đa băng, sinh khối rừng, cháy rừng, vật hậu học, chu trình carbon.",
+       "url": "https://remotesensing-mcmaster.org/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alemu Gonsamo",
+          "role": "Phó giáo sư, GD McMaster Centre for Climate Change (viễn thám hệ sinh thái lục địa)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Daorui Han",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Zilong Zhong",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Tenaw Geremew Workie",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Chinyere Ottah",
+          "role": "Nghiên cứu sinh (cháy rừng và phát thải carbon)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Sara Hesse",
+          "role": "Nghiên cứu sinh (phục hồi rừng boreal sau cháy)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Jun Tan",
+          "role": "Nghiên cứu sinh (sinh khối cây ngoài rừng)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Yihao Xin",
+          "role": "Nghiên cứu sinh (ước tính sinh khối rừng từ SAR đa băng)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Ben Betteto",
+          "role": "Học viên thạc sĩ (THS, ước tính sinh khối cấp cây)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Tessa Forth",
+          "role": "Học viên thạc sĩ (THS, phục hồi rừng nhiệt đới)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Amber Chanthavong",
+          "role": "Trợ lý nghiên cứu bậc cử nhân (phục hồi rừng sau cháy)",
+          "url": "https://remotesensing-mcmaster.org/"
+         }
+        ],
+        "external": [
+         {
+          "name": "José Bermúdez",
+          "role": "Cựu PD (2022–2026)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Amanda Sullivan",
+          "role": "Cựu trợ lý nghiên cứu bậc cử nhân (2026)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Xinran Gao",
+          "role": "Cựu NCS (2020–2025)",
+          "url": "https://remotesensing-mcmaster.org/"
+         },
+         {
+          "name": "Wen Zhuo",
+          "role": "Cựu PD (2023–2025)",
+          "url": "https://remotesensing-mcmaster.org/"
+         }
+        ],
+        "sources": [
+         "https://remotesensing-mcmaster.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    -2,
+    1
    ]
   },
   {
@@ -703,63 +1126,195 @@
         "people": [
          {
           "name": "Paul Treitz",
-          "role": "GS danh dự (Trưởng LaRSEES, viễn thám rừng và Bắc Cực)",
+          "role": "Giáo sư danh dự (Trưởng LaRSEES, viễn thám rừng và Bắc Cực)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Dongmei Chen",
-          "role": "GS (GIS, viễn thám, học máy không gian)",
+          "role": "Giáo sư (GIS, viễn thám, học máy không gian)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "George Bevan",
-          "role": "PGS (GIS, đo ảnh, viễn thám)",
+          "role": "Phó giáo sư (GIS, đo ảnh, viễn thám)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Melissa Lafrenière",
-          "role": "TBP, GS (thủy văn tầng đất đóng băng vĩnh cửu)",
+          "role": "Trưởng bộ phận, GS (thủy văn tầng đất đóng băng vĩnh cửu)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Ryan Danby",
-          "role": "GS (sinh thái cảnh quan và biến đổi môi trường)",
+          "role": "Giáo sư (sinh thái cảnh quan và biến đổi môi trường)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Neal Scott",
-          "role": "GS (sinh địa hóa và chu trình carbon)",
+          "role": "Giáo sư (sinh địa hóa và chu trình carbon)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Ian Strachan",
-          "role": "GS (khí tượng sinh thái)",
+          "role": "Giáo sư (khí tượng sinh thái)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Laura Thomson",
-          "role": "GS (băng học và sông băng)",
+          "role": "Giáo sư (băng học và sông băng)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Robert Way",
-          "role": "GS (tầng đất đóng băng vĩnh cửu và khí hậu)",
+          "role": "Giáo sư (tầng đất đóng băng vĩnh cửu và khí hậu)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Warren Mabee",
-          "role": "GS (năng lượng sinh học và môi trường)",
+          "role": "Giáo sư (năng lượng sinh học và môi trường)",
           "url": "https://www.queensu.ca/geographyandplanning/people"
          },
          {
           "name": "Christopher Omelon",
           "role": "Giáo sư",
           "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Rachel Kuzmich",
+          "role": "Nghiên cứu sinh (LaRSEES, LiDAR ALS và cấu trúc rừng)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Sandra Yaacoub",
+          "role": "Nghiên cứu sinh (LaRSEES, siêu phổ/LiDAR/SAR vùng chuyển tiếp rừng – đài nguyên)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Jacqueline Hung",
+          "role": "Cựu NCS (TS 2021, chu trình carbon tầng đất đóng băng)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Christina Braybrook",
+          "role": "Cựu học viên thạc sĩ (2020, đài nguyên Bắc Cực)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Greg Robson",
+          "role": "Cựu học viên thạc sĩ (2020, DInSAR Melville Island)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Chen Shang",
+          "role": "Cựu NCS (TS 2018, kiểm kê rừng đa nguồn)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Paulina Marczak",
+          "role": "Cựu học viên thạc sĩ (2019, LiDAR và carbon rừng)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Valerie Freemantle",
+          "role": "Cựu học viên thạc sĩ (2019, chuỗi thời gian ảnh vệ tinh)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Mitchell Bonney",
+          "role": "Cựu học viên thạc sĩ (2017, LaRSEES)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Nanfeng Liu",
+          "role": "Cựu NCS (LaRSEES)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         },
+         {
+          "name": "Fiona Gregory",
+          "role": "Cựu thành viên (LaRSEES, IKONOS Bắc Cực)",
+          "url": "https://www.queensu.ca/geographyandplanning/people"
+         }
+        ],
         "sources": [
          "https://www.queensu.ca/geographyandplanning/people"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lawrencetown",
+   "city": "Lawrencetown",
+   "coordinates": [
+    -65.16,
+    44.88
+   ],
+   "institutions": [
+    {
+     "name": "NSCC — Applied Geomatics Research Group (AGRG, COGS)",
+     "type": "institute",
+     "research": "Nhóm Nghiên cứu Địa tin học Ứng dụng (AGRG) gắn với Centre of Geographic Sciences (COGS) của Nova Scotia Community College: tiên phong về LiDAR địa hình – đo sâu ven biển (topo-bathymetric LiDAR), drone, mô hình hóa ngập lụt, nước biển dâng và xói mòn bờ biển vùng Đại Tây Dương.",
+     "url": "https://www.nscc.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.nscc.ca/",
+     "scopeNote": "Nhà khoa học nghiên cứu chính, nghiên cứu viên và các đồng sáng lập AGRG.",
+     "units": [
+      {
+       "name": "Nhóm nghiên cứu LiDAR ven biển và địa tin học (AGRG)",
+       "kind": "Viện nghiên cứu ứng dụng",
+       "parent": "Nova Scotia Community College (COGS)",
+       "topics": "LiDAR địa hình – đo sâu, ngập lụt ven biển, nước biển dâng, GIS, drone.",
+       "url": "https://www.nscc.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tim Webster",
+          "role": "Nghiên cứu viên cao cấp (LiDAR địa hình – đo sâu ven biển, mô hình hóa ngập lụt)",
+          "url": "https://www.nscc.ca/"
+         },
+         {
+          "name": "Nathan Crowell",
+          "role": "Nghiên cứu viên / Chuyên viên kỹ thuật",
+          "url": "https://www.nscc.ca/"
+         },
+         {
+          "name": "Rene Mendoza",
+          "role": "Nghiên cứu viên AGRG",
+          "url": "https://www.nscc.ca/"
+         },
+         {
+          "name": "Kevin McGuigan",
+          "role": "Nghiên cứu viên (mô hình hóa ven biển và thủy động lực)",
+          "url": "https://www.nscc.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "David Colville",
+          "role": "Đồng sáng lập AGRG",
+          "url": "https://www.nscc.ca/"
+         },
+         {
+          "name": "David Raymond",
+          "role": "Đồng sáng lập AGRG",
+          "url": "https://www.nscc.ca/"
+         },
+         {
+          "name": "David Woolnough",
+          "role": "Cựu hiệu trưởng / đồng sáng lập AGRG",
+          "url": "https://www.nscc.ca/"
+         }
+        ],
+        "sources": [
+         "https://www.nscc.ca/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -783,10 +1338,10 @@
      "type": "university",
      "research": "Trung tâm Hình ảnh Mặt đất Alberta (ATIC) và Phòng thí nghiệm ARTeMiS thuộc Khoa Địa lý và Môi trường: viễn thám sinh lý thực vật, BRDF, LiDAR hàng không đa phổ, thủy văn tuyết, đất đóng băng vĩnh cửu và nông nghiệp.",
      "url": "https://www.ulethbridge.ca/",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.ulethbridge.ca/",
-     "scopeNote": "Các giáo sư chủ chốt thuộc ATIC, ARTeMiS Lab và Khoa Địa lý & Môi trường.",
+     "scopeNote": "Các giáo sư chủ chốt thuộc ATIC, ARTeMiS Lab và các nghiên cứu sinh, sau tiến sĩ, học viên, kỹ thuật viên cùng cựu thành viên ARTeMiS Lab.",
      "units": [
       {
        "name": "Giảng viên viễn thám, LiDAR và thủy văn",
@@ -798,31 +1353,119 @@
         "people": [
          {
           "name": "Derek Peddle",
-          "role": "GD ATIC, GS (viễn thám sinh lý và tính toán)",
+          "role": "Giám đốc ATIC, GS (viễn thám sinh lý và tính toán)",
           "url": "https://www.ulethbridge.ca/"
          },
          {
           "name": "Craig Coburn",
-          "role": "TBP, GS (BRDF, hệ thống ảnh hàng không)",
+          "role": "Trưởng bộ phận, GS (BRDF, hệ thống ảnh hàng không)",
           "url": "https://www.ulethbridge.ca/"
          },
          {
           "name": "Chris Hopkinson",
-          "role": "GD ARTeMiS Lab, GS (LiDAR hàng không/mặt đất, băng tuyết)",
+          "role": "Giám đốc ARTeMiS Lab, GS (LiDAR hàng không/mặt đất, băng tuyết)",
           "url": "https://www.ulethbridge.ca/"
          },
          {
           "name": "Laura Chasmer",
-          "role": "GS (thủy văn sinh thái, LiDAR, than bùn, cháy rừng)",
+          "role": "Giáo sư (thủy văn sinh thái, LiDAR, than bùn, cháy rừng)",
           "url": "https://www.ulethbridge.ca/"
          },
          {
           "name": "Stefan Kienzle",
-          "role": "GS (mô hình hóa thủy văn và GIS)",
+          "role": "Giáo sư (mô hình hóa thủy văn và GIS)",
           "url": "https://www.ulethbridge.ca/"
          }
         ],
         "external": [],
+        "sources": [
+         "https://www.ulethbridge.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "ARTeMiS Lab (Thành viên, sau tiến sĩ và học viên)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "University of Lethbridge",
+       "topics": "LiDAR hàng không, giám sát tuyết miền núi, sinh khối đất ngập nước, thủy văn sinh thái.",
+       "url": "https://www.ulethbridge.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Craig Mahoney",
+          "role": "Nghiên cứu sau tiến sĩ (Amethyst Postdoctoral Fellow)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Celeste Barnes",
+          "role": "Nghiên cứu sau tiến sĩ (giám sát và mô phỏng tuyết đầu nguồn miền núi)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Linda Flade",
+          "role": "Nghiên cứu sau tiến sĩ (sinh khối vùng chuyển tiếp đất ngập nước – rừng)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Italo Rodrigues",
+          "role": "Nghiên cứu sau tiến sĩ (cựu NCS Khoa học Trái Đất/Vật lý, 2025)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Husam Ali",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Zhouxin Xi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Dave McCaffrey",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Josh Montgomery",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Reed Parsons",
+          "role": "Kỹ thuật viên ARTeMiS Lab / sinh viên khóa luận",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Ike Allred",
+          "role": "Sinh viên nghiên cứu",
+          "url": "https://www.ulethbridge.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Mark Ednie",
+          "role": "Cựu NCS (hiện là NCV tại GSC)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Tristan Goulden",
+          "role": "Cựu NCS (Dalhousie University)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Heather Morrison",
+          "role": "Cựu học viên thạc sĩ (Acadia University)",
+          "url": "https://www.ulethbridge.ca/"
+         },
+         {
+          "name": "Kayla Noble",
+          "role": "Cựu học viên thạc sĩ (Wilfrid Laurier University)",
+          "url": "https://www.ulethbridge.ca/"
+         }
+        ],
         "sources": [
          "https://www.ulethbridge.ca/"
         ],
@@ -863,22 +1506,22 @@
         "people": [
          {
           "name": "Jinfei Wang",
-          "role": "GS (viễn thám và GIS, UAV, viễn thám hành tinh)",
+          "role": "Giáo sư (viễn thám và GIS, UAV, viễn thám hành tinh)",
           "url": "https://www.uwo.ca/"
          },
          {
           "name": "Jed Long",
-          "role": "PGS (GD Geospatial Lab, GIScience)",
+          "role": "Phó giáo sư (GD Geospatial Lab, GIScience)",
           "url": "https://www.uwo.ca/"
          },
          {
           "name": "Katrina Moser",
-          "role": "GS (địa lý vật lý và biến đổi môi trường)",
+          "role": "Giáo sư (địa lý vật lý và biến đổi môi trường)",
           "url": "https://www.uwo.ca/"
          },
          {
           "name": "Gordon Osinski",
-          "role": "GS (Khoa học Trái Đất, địa chất và viễn thám hành tinh)",
+          "role": "Giáo sư (Khoa học Trái Đất, địa chất và viễn thám hành tinh)",
           "url": "https://www.uwo.ca/"
          }
         ],
@@ -895,8 +1538,8 @@
     }
    ],
    "offset": [
-    -1,
-    2
+    0,
+    5
    ]
   },
   {
@@ -927,12 +1570,12 @@
         "people": [
          {
           "name": "Margaret Kalacska",
-          "role": "GD ARSL, GS (siêu phổ, LiDAR, UAV)",
+          "role": "Giám đốc ARSL, GS (siêu phổ, LiDAR, UAV)",
           "url": "https://www.mcgill.ca/"
          },
          {
           "name": "J. Pablo Arroyo-Mora",
-          "role": "NCV cộng tác (siêu phổ và LiDAR hàng không/UAV)",
+          "role": "Nghiên cứu viên cộng tác (siêu phổ và LiDAR hàng không/UAV)",
           "url": "https://www.mcgill.ca/"
          },
          {
@@ -942,21 +1585,47 @@
          },
          {
           "name": "Patrick Osei Darko",
-          "role": "NCS (viễn thám siêu phổ lâm nghiệp)",
+          "role": "Nghiên cứu sinh (viễn thám siêu phổ lâm nghiệp)",
           "url": "https://www.mcgill.ca/"
          },
          {
           "name": "Nathalie Cadieux",
-          "role": "NCS (GIS, DEM, dung hợp LiDAR)",
+          "role": "Nghiên cứu sinh (GIS, DEM, dung hợp LiDAR)",
+          "url": "https://www.mcgill.ca/"
+         },
+         {
+          "name": "Brendan Cottrell",
+          "role": "Học viên thạc sĩ (THS, UAV, LiDAR và tái dựng 3D)",
+          "url": "https://www.mcgill.ca/"
+         },
+         {
+          "name": "Gillian Rowan",
+          "role": "Nghiên cứu sinh (viễn thám thảm thực vật thủy sinh)",
           "url": "https://www.mcgill.ca/"
          },
          {
           "name": "Mallik Mahmud",
-          "role": "GD Polar Remote Sensing Group (SAR băng biển Bắc Cực)",
+          "role": "Giám đốc Polar Remote Sensing Group (SAR băng biển Bắc Cực)",
           "url": "https://www.mcgill.ca/"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Deep Inamdar",
+          "role": "Cựu NCS (CABO, xử lý ảnh siêu phổ)",
+          "url": "https://www.mcgill.ca/"
+         },
+         {
+          "name": "Kathryn Elmer",
+          "role": "Cựu học viên thạc sĩ (siêu phổ UAV/hàng không)",
+          "url": "https://www.mcgill.ca/"
+         },
+         {
+          "name": "Molly Urquhart",
+          "role": "Cựu học viên (ảnh nhiệt drone núi lửa)",
+          "url": "https://www.mcgill.ca/"
+         }
+        ],
         "sources": [
          "https://www.mcgill.ca/"
         ],
@@ -974,17 +1643,17 @@
         "people": [
          {
           "name": "Yi Huang",
-          "role": "TBP, GS (bức xạ khí quyển và quan sát vệ tinh)",
+          "role": "Trưởng bộ phận, GS (bức xạ khí quyển và quan sát vệ tinh)",
           "url": "https://www.mcgill.ca/"
          },
          {
           "name": "Frédéric Fabry",
-          "role": "PGS (viễn thám và radar thời tiết)",
+          "role": "Phó giáo sư (viễn thám và radar thời tiết)",
           "url": "https://www.mcgill.ca/"
          },
          {
           "name": "John Gyakum",
-          "role": "GS (khí tượng synop và động lực)",
+          "role": "Giáo sư (khí tượng synop và động lực)",
           "url": "https://www.mcgill.ca/"
          }
         ],
@@ -1019,23 +1688,234 @@
         "people": [
          {
           "name": "Julie Thériault",
-          "role": "GS (thời tiết cực đoan mùa đông, tuyết)",
+          "role": "Giáo sư (thời tiết cực đoan mùa đông, tuyết)",
           "url": "https://geotop.ca/"
          },
          {
           "name": "Philippe Gachon",
-          "role": "GS (thủy khí hậu học, GD RIISQ, GEOTOP)",
+          "role": "Giáo sư (thủy khí hậu học, GD RIISQ, GEOTOP)",
           "url": "https://geotop.ca/"
          },
          {
           "name": "Francesco S. R. Pausata",
-          "role": "GS (mô hình hóa khí hậu, GEOTOP)",
+          "role": "Giáo sư (mô hình hóa khí hậu, GEOTOP)",
           "url": "https://geotop.ca/"
          }
         ],
         "external": [],
         "sources": [
          "https://geotop.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Canadian Space Agency (CSA) — Earth Observation & Space Utilization",
+     "type": "agency",
+     "research": "Cơ quan Vũ trụ Canada (trụ sở tại Saint-Hubert, gần Montréal): điều phối các sứ mệnh quan sát Trái Đất quốc gia gồm RADARSAT-1/2, chòm sao RADARSAT Constellation Mission (RCM), kế tiếp chủ quyền EO, siêu phổ, khí quyển (SCISAT, HAWC) và các dịch vụ dữ liệu vệ tinh.",
+     "url": "https://www.asc-csa.gc.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.asc-csa.gc.ca/",
+     "scopeNote": "Ban lãnh đạo khối Space Utilization và các giám đốc/chuyên viên chương trình Quan sát Trái Đất được xác minh qua GEDS và CSA.",
+     "units": [
+      {
+       "name": "Khai thác và Dịch vụ Quan sát Trái Đất (Space Utilization)",
+       "kind": "Cơ quan vũ trụ quốc gia",
+       "parent": "Canadian Space Agency (CSA)",
+       "topics": "RADARSAT, RCM, quan sát Trái Đất, siêu phổ, màu nước đại dương, hợp tác quốc tế SAR.",
+       "url": "https://www.asc-csa.gc.ca/",
+       "location": "Saint-Hubert, QC",
+       "researchers": {
+        "people": [
+         {
+          "name": "Guennadi Kroupnik",
+          "role": "Giám đốc tổng quát (Space Utilization, RADARSAT/RCM)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Éric Martin",
+          "role": "Giám đốc Khai thác và Dịch vụ Quan sát Trái Đất",
+          "url": "https://geds-sage.gc.ca"
+         },
+         {
+          "name": "Isabelle Tremblay",
+          "role": "Giám đốc điều hành Hạ tầng Vũ trụ",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Martin Bergeron",
+          "role": "Quản lý dự án Quan sát Trái Đất (siêu phổ, màu nước đại dương)",
+          "url": "https://www.asc-csa.gc.ca/"
+         },
+         {
+          "name": "Stéphane Chalifoux",
+          "role": "Chuyên viên chương trình cao cấp (EO Utilization & Services, SAR)",
+          "url": "https://geds-sage.gc.ca"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geds-sage.gc.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ÉTS & Polytechnique Montréal — Télédétection, Géophysique et LiDAR",
+     "type": "university",
+     "research": "Cụm kỹ thuật tại Montréal gồm Trường Công nghệ Cao cấp (ÉTS — viễn thám drone, địa vật lý ứng dụng, LiDAR 3D, thủy văn băng hà) và Polytechnique Montréal (cảm biến sợi quang, LiDAR, thị giác máy tính 3D và học sâu).",
+     "url": "https://www.etsmtl.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.etsmtl.ca/",
+     "scopeNote": "Các giáo sư tiêu biểu về viễn thám drone, địa vật lý, LiDAR và cảm biến quang học.",
+     "units": [
+      {
+       "name": "Viễn thám, địa vật lý ứng dụng và LiDAR (ÉTS & Polytechnique)",
+       "kind": "Nhóm nghiên cứu liên trường",
+       "parent": "ÉTS / Polytechnique Montréal",
+       "topics": "Viễn thám drone, địa vật lý ứng dụng, LiDAR 3D, cảm biến quang học, thị giác 3D.",
+       "url": "https://www.etsmtl.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Michel Baraër",
+          "role": "Giáo sư, ÉTS (thủy văn, băng học, viễn thám bằng drone)",
+          "url": "https://www.etsmtl.ca/"
+         },
+         {
+          "name": "Adrien Dimech",
+          "role": "Giáo sư, ÉTS (địa vật lý ứng dụng và khảo sát drone đa tỉ lệ)",
+          "url": "https://www.etsmtl.ca/"
+         },
+         {
+          "name": "Jonathan D. Aubertin",
+          "role": "Giáo sư, ÉTS (LiDAR 3D và địa tin học công trình)",
+          "url": "https://www.etsmtl.ca/"
+         },
+         {
+          "name": "Waël Jaafar",
+          "role": "Giáo sư, ÉTS (LiDAR và đội bay drone UAV)",
+          "url": "https://www.etsmtl.ca/"
+         },
+         {
+          "name": "François Blanchard",
+          "role": "Giáo sư, ÉTS (quang điện tử THz và viễn thám công nghiệp)",
+          "url": "https://www.etsmtl.ca/"
+         },
+         {
+          "name": "Caroline Boudoux",
+          "role": "Giáo sư, Polytechnique Montréal (ảnh quang học và cảm biến sợi quang)",
+          "url": "https://www.polymtl.ca/"
+         },
+         {
+          "name": "Sébastien Loranger",
+          "role": "Giáo sư, Polytechnique Montréal (cảm biến sợi quang và LiDAR)",
+          "url": "https://www.polymtl.ca/"
+         },
+         {
+          "name": "Lama Seoud",
+          "role": "Giáo sư, Polytechnique Montréal (thị giác máy tính, phân tích 3D và học sâu)",
+          "url": "https://www.polymtl.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.etsmtl.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Université de Montréal — Département de géographie (Télédétection)",
+     "type": "university",
+     "research": "Khoa Địa lý Đại học Montréal: phòng thí nghiệm viễn thám thành lập năm 1986, nghiên cứu hiệu chỉnh bức xạ ảnh vệ tinh, radar đô thị, tự động trích xuất đối tượng bản đồ và biến đổi môi trường đất than bùn.",
+     "url": "https://www.umontreal.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.umontreal.ca/",
+     "scopeNote": "Giáo sư danh dự sáng lập nhóm viễn thám và giáo sư địa lý môi trường tiêu biểu.",
+     "units": [
+      {
+       "name": "Viễn thám và Địa lý môi trường",
+       "kind": "Khoa đại học",
+       "parent": "Université de Montréal",
+       "topics": "Hiệu chỉnh bức xạ, radar đô thị, trích xuất bản đồ, đất than bùn.",
+       "url": "https://www.umontreal.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "François Cavayas",
+          "role": "Giáo sư danh dự / LK (đồng sáng lập lab viễn thám 1986, radar đô thị)",
+          "url": "https://www.umontreal.ca/"
+         },
+         {
+          "name": "Julie Talbot",
+          "role": "Giáo sư (Khoa Địa lý, biến đổi môi trường và đất than bùn)",
+          "url": "https://www.umontreal.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.umontreal.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "GHGSat — Satellite Greenhouse Gas Monitoring",
+     "type": "institute",
+     "research": "GHGSat (trụ sở tại Montréal, QC, thành lập năm 2011): tiên phong toàn cầu về quan sát Trái Đất độ phân giải cao từ chòm sao vệ tinh và cảm biến hàng không để phát hiện và định lượng phát thải khí nhà kính (CH4, CO2) ở cấp độ từng cơ sở công nghiệp.",
+     "url": "https://www.ghgsat.com/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.ghgsat.com/",
+     "scopeNote": "Nhà sáng lập và ban điều hành kỹ thuật chủ chốt (tổng nhân sự trên 300 người).",
+     "units": [
+      {
+       "name": "Ban điều hành và lãnh đạo kỹ thuật",
+       "kind": "Doanh nghiệp công nghệ quan sát Trái Đất",
+       "parent": "GHGSat",
+       "topics": "Viễn thám khí nhà kính, CH4, CO2, chòm sao vệ tinh, phổ học quang học.",
+       "url": "https://www.ghgsat.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Stéphane Germain",
+          "role": "Nhà sáng lập, Chủ tịch & CEO",
+          "url": "https://www.ghgsat.com/"
+         },
+         {
+          "name": "Emilie Hamel",
+          "role": "Giám đốc vận hành (COO)",
+          "url": "https://www.ghgsat.com/"
+         },
+         {
+          "name": "Eric Edwards",
+          "role": "Giám đốc công nghệ (CTO)",
+          "url": "https://www.ghgsat.com/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ghgsat.com/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -1074,96 +1954,106 @@
         "people": [
          {
           "name": "Hugo Drouin",
-          "role": "TBP, Nhà khoa học vật lý viễn thám",
+          "role": "Trưởng bộ phận, Nhà khoa học vật lý viễn thám",
           "url": "https://geds-sage.gc.ca"
          },
          {
+          "name": "Hieu Vu",
+          "role": "Giám đốc tổng quát (Tổng giám đốc CCMEO)",
+          "url": "https://natural-resources.canada.ca"
+         },
+         {
           "name": "François Charbonneau",
-          "role": "NCV (Research Scientist)",
+          "role": "Nghiên cứu viên (Research Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Richard Fernandes",
-          "role": "NCV (Research Scientist)",
+          "role": "Nghiên cứu viên (Research Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Robert Fraser",
-          "role": "NCV (Research Scientist)",
+          "role": "Nghiên cứu viên (Research Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Liming He",
-          "role": "NCV viễn thám (Remote Sensing Scientist)",
+          "role": "Nghiên cứu viên viễn thám (Remote Sensing Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Gang Hong",
-          "role": "NCV (Research Scientist)",
+          "role": "Nghiên cứu viên (Research Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Sergey Samsonov",
-          "role": "NCV (Research Scientist, InSAR)",
+          "role": "Nghiên cứu viên (Research Scientist, InSAR)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Wenjun Chen",
-          "role": "NCV (Research Scientist)",
+          "role": "Nghiên cứu viên (Research Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Jonathan Dudley",
-          "role": "NCV vật lý (Physical Scientist)",
+          "role": "Nghiên cứu viên vật lý (Physical Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Sylvain Leblanc",
-          "role": "NCV môi trường (Environmental Scientist)",
+          "role": "Nghiên cứu viên môi trường (Environmental Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Junhua Li",
-          "role": "NCV môi trường (Environmental Scientist)",
+          "role": "Nghiên cứu viên môi trường (Environmental Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Kevin Murnaghan",
-          "role": "NCV môi trường (Environmental Scientist)",
+          "role": "Nghiên cứu viên môi trường (Environmental Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Naomi Short",
-          "role": "NCV môi trường (Environmental Scientist)",
+          "role": "Nghiên cứu viên môi trường (Environmental Scientist)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Brian Brisco",
-          "role": "NCV cao cấp (SAR, đất ngập nước, thủy văn)",
+          "role": "Nghiên cứu viên cao cấp (SAR, đất ngập nước, thủy văn)",
           "url": "https://natural-resources.canada.ca"
          },
          {
           "name": "Rasim Latifovic",
-          "role": "NCV (viễn thám quang học, lớp phủ đất 30 m)",
+          "role": "Nghiên cứu viên (viễn thám quang học, lớp phủ đất 30 m)",
           "url": "https://natural-resources.canada.ca"
          },
          {
           "name": "Alexander Trishchenko",
-          "role": "NCV cao cấp (bức xạ khí quyển, ảnh quang học/nhiệt)",
+          "role": "Nghiên cứu viên cao cấp (bức xạ khí quyển, ảnh quang học/nhiệt)",
           "url": "https://natural-resources.canada.ca"
          },
          {
           "name": "Shusen Wang",
-          "role": "NCV (mô hình hệ sinh thái, chu trình carbon)",
+          "role": "Nghiên cứu viên (mô hình hệ sinh thái, chu trình carbon)",
           "url": "https://natural-resources.canada.ca"
          },
          {
           "name": "Mozhdeh Shahbazi",
-          "role": "NCV đo ảnh và thị giác máy tính (CCMEO)",
+          "role": "Nghiên cứu viên đo ảnh và thị giác máy tính (CCMEO)",
           "url": "https://natural-resources.canada.ca"
          }
         ],
         "external": [
+         {
+          "name": "Eric Loubier",
+          "role": "Cựu Tổng giám đốc CCMEO",
+          "url": "https://natural-resources.canada.ca"
+         },
          {
           "name": "Vern Singhroy",
           "role": "Cựu NCV cao cấp (RADARSAT, InSAR, địa tai biến)",
@@ -1201,56 +2091,102 @@
         "people": [
          {
           "name": "Murray Richardson",
-          "role": "TBP, GS (GIS, viễn thám, LiDAR, UAV, thủy văn)",
+          "role": "Trưởng bộ phận, GS (GIS, viễn thám, LiDAR, UAV, thủy văn)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Koreen Millard",
-          "role": "PGS (dung hợp dữ liệu, học máy, đất ngập nước)",
+          "role": "Phó giáo sư (dung hợp dữ liệu, học máy, đất ngập nước)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Peter Pulsifer",
-          "role": "PGS, Phó GD GCRC (GIS, viễn thám, trực quan hóa)",
+          "role": "Phó giáo sư, Phó GD GCRC (GIS, viễn thám, trực quan hóa)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Scott Mitchell",
-          "role": "PGS, Đồng GD GLEL (GIS, viễn thám nông nghiệp và sinh thái)",
+          "role": "Phó giáo sư, Đồng GD GLEL (GIS, viễn thám nông nghiệp và sinh thái)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Derek Mueller",
-          "role": "GS (khoa học Bắc Cực, thềm băng và viễn thám vùng cực)",
+          "role": "Giáo sư (khoa học Bắc Cực, thềm băng và viễn thám vùng cực)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Stephan Gruber",
-          "role": "GS (tầng đất đóng băng vĩnh cửu và địa tai biến vùng lạnh)",
+          "role": "Giáo sư (tầng đất đóng băng vĩnh cửu và địa tai biến vùng lạnh)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Kevin Hamdan",
-          "role": "PGS (địa lý vật lý và địa tin học)",
+          "role": "Phó giáo sư (địa lý vật lý và địa tin học)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Elyn Humphreys",
-          "role": "GS (khí tượng sinh thái, thông lượng carbon)",
+          "role": "Giáo sư (khí tượng sinh thái, thông lượng carbon)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Douglas King",
-          "role": "GS nghiên cứu xuất sắc (nghỉ hưu, viễn thám thảm thực vật)",
+          "role": "Giáo sư nghiên cứu xuất sắc (nghỉ hưu, viễn thám thảm thực vật)",
           "url": "https://carleton.ca/geography/"
          },
          {
           "name": "Shawn Donaldson",
-          "role": "GS nghiên cứu LK (môi trường và sức khỏe phương Bắc)",
+          "role": "Giáo sư nghiên cứu LK (môi trường và sức khỏe phương Bắc)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Greg Crocker",
+          "role": "Giáo sư nghiên cứu LK (băng biển và băng trôi)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Samantha Darling",
+          "role": "Nghiên cứu sau tiến sĩ (viễn thám và địa lý phương Bắc)",
+          "url": "https://koreenmillard.ca/"
+         },
+         {
+          "name": "Nick Pontone",
+          "role": "Nghiên cứu sinh (đất than bùn boreal và nguy cơ cháy rừng)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Mike Palmer",
+          "role": "Nghiên cứu sinh (WIRL, thủy văn hồ cận Bắc Cực)",
           "url": "https://carleton.ca/geography/"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Anna Crawford",
+          "role": "Cựu NCS / PD (WIRL, suy giảm đảo băng Bắc Cực)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Jérémie Bonneau",
+          "role": "Cựu NCS (WIRL, tuần hoàn vịnh hẹp Milne Fiord)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Gregory Lewis-Paley",
+          "role": "Cựu học viên thạc sĩ (WIRL)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Miriam Richer-McCallum",
+          "role": "Cựu học viên thạc sĩ (WIRL)",
+          "url": "https://carleton.ca/geography/"
+         },
+         {
+          "name": "Adrienne White",
+          "role": "Cựu học viên thạc sĩ (WIRL)",
+          "url": "https://carleton.ca/geography/"
+         }
+        ],
         "sources": [
          "https://carleton.ca/geography/"
         ],
@@ -1266,10 +2202,10 @@
      "type": "university",
      "research": "Đại học Ottawa sở hữu Phòng thí nghiệm Quan sát Trái Đất vùng Nước nông (SWEOL) chuyên sâu về viễn thám quang học ven biển/độ sâu, và Phòng thí nghiệm Nghiên cứu Băng quyển theo dõi sông băng, thềm băng và băng biển Bắc Cực.",
      "url": "https://www.uottawa.ca/",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.uottawa.ca/",
-     "scopeNote": "Các giáo sư chủ chốt trong lĩnh vực viễn thám quang học, băng học và địa tin học Bắc Cực.",
+     "scopeNote": "Các giáo sư chủ chốt cùng đội ngũ nghiên cứu sinh, học viên thạc sĩ và sau tiến sĩ thuộc SWEOL và Phòng thí nghiệm Nghiên cứu Băng quyển.",
      "units": [
       {
        "name": "Viễn thám và Nghiên cứu Băng quyển",
@@ -1281,28 +2217,277 @@
         "people": [
          {
           "name": "Anders Knudby",
-          "role": "GS (GD SWEOL, viễn thám quang học nước nông và địa tin học)",
-          "url": "https://www.uottawa.ca/"
+          "role": "Giáo sư (GD SWEOL, viễn thám quang học nước nông và địa tin học)",
+          "url": "https://shallowwaterlab.com/"
          },
          {
           "name": "Luke Copland",
-          "role": "GS (Trưởng Phòng thí nghiệm Băng quyển, viễn thám sông băng)",
-          "url": "https://www.uottawa.ca/"
+          "role": "Giáo sư (Trưởng Phòng thí nghiệm Băng quyển, viễn thám sông băng)",
+          "url": "https://cryospheric.org/"
          },
          {
           "name": "Jackie Dawson",
-          "role": "GS, Ghế Nghiên cứu Canada (Arctic Research Hub, băng biển và giao thông)",
+          "role": "Giáo sư, Ghế Nghiên cứu Canada (Arctic Research Hub, băng biển và giao thông)",
           "url": "https://www.uottawa.ca/"
          },
          {
           "name": "Antoni Lewkowicz",
-          "role": "GS (tầng đất đóng băng vĩnh cửu và địa mạo vùng cực)",
+          "role": "Giáo sư (tầng đất đóng băng vĩnh cửu và địa mạo vùng cực)",
           "url": "https://www.uottawa.ca/"
          }
         ],
         "external": [],
         "sources": [
          "https://www.uottawa.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Shallow Water Earth Observation Laboratory (SWEOL)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "University of Ottawa",
+       "topics": "Quang học ven biển, đo sâu nước nông, ICESat-2, học sâu địa không gian, UAV nhiệt.",
+       "url": "https://shallowwaterlab.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Galen Richardson",
+          "role": "Nghiên cứu sinh (đồng bộ hóa cảm biến Landsat, địa y)",
+          "url": "https://shallowwaterlab.com/"
+         },
+         {
+          "name": "Mohsen Ansari",
+          "role": "Nghiên cứu sinh (chất lượng nước ven biển/nội địa, học máy)",
+          "url": "https://shallowwaterlab.com/"
+         },
+         {
+          "name": "Lakmal Nawarathnage",
+          "role": "Nghiên cứu sinh (học sâu không gian, tiền huấn luyện tự giám sát EO)",
+          "url": "https://shallowwaterlab.com/"
+         },
+         {
+          "name": "Gabrielle Ednie",
+          "role": "Nghiên cứu sinh (UAV và viễn thám nhiệt vi khí hậu)",
+          "url": "https://shallowwaterlab.com/"
+         },
+         {
+          "name": "Kaiqi Jiang",
+          "role": "Học viên thạc sĩ (THS, đo sâu ICESat-2 vùng Bắc Cực Canada)",
+          "url": "https://shallowwaterlab.com/"
+         },
+         {
+          "name": "Kyle Kuthe",
+          "role": "Học viên thạc sĩ (THS, phát hiện cá voi từ ảnh vệ tinh)",
+          "url": "https://shallowwaterlab.com/"
+         },
+         {
+          "name": "Carla Goncalves",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://shallowwaterlab.com/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://shallowwaterlab.com/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      },
+      {
+       "name": "Laboratory for Cryospheric Research",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "University of Ottawa",
+       "topics": "Sông băng kiểu trào, băng trôi, đảo băng biển Beaufort, thủy văn sông băng.",
+       "url": "https://cryospheric.org/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Brittany Main",
+          "role": "Nghiên cứu sau tiến sĩ (tài nguyên nước băng hà dãy St. Elias, Yukon)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Benoit Lauzon",
+          "role": "Nghiên cứu sinh (sông băng kiểu trào Bắc Cực Canada)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Pénélope Gervais",
+          "role": "Nghiên cứu sinh (động lực sông băng và vịnh hẹp Nunavut)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Adam Garbo",
+          "role": "Nghiên cứu sinh (vòng đời băng trôi và độ dày sông băng)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Jaime Dubé",
+          "role": "Nghiên cứu sinh (tương tác thủy văn và động lực sông băng)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Erika Brummell",
+          "role": "Học viên thạc sĩ (THS, đảo băng biển Beaufort)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Cassie Ferrante",
+          "role": "Học viên thạc sĩ (THS, địa mạo sông băng đảo Baffin)",
+          "url": "https://cryospheric.org/"
+         },
+         {
+          "name": "Tatiana Solfjell Huard",
+          "role": "Học viên thạc sĩ (THS, khí tượng nhiệt độ vùng núi)",
+          "url": "https://cryospheric.org/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cryospheric.org/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Agriculture and Agri-Food Canada (AAFC) — AgroClimate, Geomatics and Earth Observation (ACGEO)",
+     "type": "institute",
+     "research": "Trung tâm Khí hậu Nông nghiệp, Địa tin học và Quan sát Trái Đất (ACGEO) thuộc Bộ Nông nghiệp và Thực phẩm Canada (AAFC): viễn thám SAR phân cực (RADARSAT-2, RCM) và quang học cho giám sát mùa vụ, kiểm kê cây trồng hàng năm, sinh khối, LAI, hạn hán và độ ẩm đất (SMAP, CanEx-SM, JECAM).",
+     "url": "https://agriculture.canada.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://agriculture.canada.ca/",
+     "scopeNote": "Các nhà khoa học và quản lý viễn thám nông nghiệp chủ chốt tại Ottawa Research and Development Centre.",
+     "units": [
+      {
+       "name": "Nhóm Quan sát Trái Đất Nông nghiệp (ACGEO)",
+       "kind": "Trung tâm nghiên cứu liên bang",
+       "parent": "Agriculture and Agri-Food Canada (AAFC)",
+       "topics": "SAR phân cực, độ ẩm đất, kiểm kê cây trồng, sinh khối, LAI, hạn hán, JECAM.",
+       "url": "https://agriculture.canada.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Heather McNairn",
+          "role": "Nghiên cứu viên cao cấp (SAR phân cực, độ ẩm đất, nông nghiệp)",
+          "url": "https://agriculture.canada.ca/"
+         },
+         {
+          "name": "Jiali Shang",
+          "role": "Nghiên cứu viên (viễn thám quang học/SAR, LAI, sinh khối cây trồng)",
+          "url": "https://agriculture.canada.ca/"
+         },
+         {
+          "name": "Andrew Davidson",
+          "role": "Quản lý nhóm Quan sát Trái Đất (giám sát mùa vụ vệ tinh, JECAM)",
+          "url": "https://agriculture.canada.ca/"
+         },
+         {
+          "name": "Catherine Champagne",
+          "role": "Nghiên cứu viên vật lý (hạn hán, vi sóng và quang học nông nghiệp)",
+          "url": "https://agriculture.canada.ca/"
+         },
+         {
+          "name": "Xianfeng Jiao",
+          "role": "Nghiên cứu viên (viễn thám vi sóng, SAR/RCM)",
+          "url": "https://agriculture.canada.ca/"
+         },
+         {
+          "name": "Jarrett Powers",
+          "role": "Nghiên cứu viên / Quản lý (mô hình bề mặt đất, độ ẩm đất)",
+          "url": "https://agriculture.canada.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geds-sage.gc.ca"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "prince_george",
+   "city": "Prince George",
+   "coordinates": [
+    -122.75,
+    53.92
+   ],
+   "institutions": [
+    {
+     "name": "University of Northern British Columbia (UNBC) — Watershed Remote Sensing Lab (WatRS)",
+     "type": "university",
+     "research": "Phòng thí nghiệm Viễn thám Lưu vực (WatRS Lab) thuộc Khoa Địa lý, Khoa học Trái Đất và Môi trường, UNBC (Prince George, BC): quan sát Trái Đất, UAV/drone, LiDAR, GIS, băng học và giám sát thủy văn/địa mạo lưu vực.",
+     "url": "https://watershedlab.ca/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://watershedlab.ca/",
+     "scopeNote": "Toàn bộ thành viên hiện tại trên trang nhân sự của WatRS Lab.",
+     "units": [
+      {
+       "name": "Thành viên WatRS Lab",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "University of Northern British Columbia (UNBC)",
+       "topics": "Viễn thám lưu vực, LiDAR, UAV/drone, băng học, thủy văn, GIS.",
+       "url": "https://watershedlab.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre R. Bevington",
+          "role": "Trợ lý giáo sư, GD WatRS Lab (viễn thám lưu vực, LiDAR, băng học)",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "Kristen Kieta",
+          "role": "Nghiên cứu sau tiến sĩ (đồng hướng dẫn cùng Philip Owens)",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "Chelton van Geloven",
+          "role": "Học viên thạc sĩ (THS, Tài nguyên thiên nhiên và Môi trường)",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "Krishna Kaffle",
+          "role": "Trợ lý nghiên cứu cao học (đồng hướng dẫn cùng Siraj ul Islam)",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "Siobhan Klassen",
+          "role": "Trợ lý nghiên cứu bậc cử nhân",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "James Laing",
+          "role": "Trợ lý nghiên cứu bậc cử nhân",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "Tehseen Shahbaz",
+          "role": "Trợ lý nghiên cứu bậc cử nhân",
+          "url": "https://watershedlab.ca/"
+         },
+         {
+          "name": "Rachel Pagdin",
+          "role": "Trợ lý nghiên cứu bậc cử nhân",
+          "url": "https://watershedlab.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://watershedlab.ca/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -1341,27 +2526,27 @@
         "people": [
          {
           "name": "Sylvie Daniel",
-          "role": "TBP, GS (LiDAR, ảnh, AI và mô hình hóa 3D)",
+          "role": "Trưởng bộ phận, GS (LiDAR, ảnh, AI và mô hình hóa 3D)",
           "url": "https://www.ulaval.ca/"
          },
          {
           "name": "Mir Abolfazl Mostafavi",
-          "role": "GS (GIS 3D, thành phố thông minh)",
+          "role": "Giáo sư (GIS 3D, thành phố thông minh)",
           "url": "https://www.ulaval.ca/"
          },
          {
           "name": "Yvan Bédard",
-          "role": "GS danh dự (cơ sở dữ liệu không gian, SOLAP)",
+          "role": "Giáo sư danh dự (cơ sở dữ liệu không gian, SOLAP)",
           "url": "https://www.ulaval.ca/"
          },
          {
           "name": "Stéphane Roche",
-          "role": "GS (GIS, chuyển đổi số đô thị)",
+          "role": "Giáo sư (GIS, chuyển đổi số đô thị)",
           "url": "https://www.ulaval.ca/"
          },
          {
           "name": "Jacynthe Pouliot",
-          "role": "GS (cadastre 3D, chất lượng dữ liệu không gian)",
+          "role": "Giáo sư (cadastre 3D, chất lượng dữ liệu không gian)",
           "url": "https://www.ulaval.ca/"
          }
         ],
@@ -1383,27 +2568,27 @@
         "people": [
          {
           "name": "Richard Fortier",
-          "role": "GS (vật lý và nhiệt tầng đất đóng băng vĩnh cửu)",
+          "role": "Giáo sư (vật lý và nhiệt tầng đất đóng băng vĩnh cửu)",
           "url": "https://www.cen.ulaval.ca/"
          },
          {
           "name": "Jean-Pascal Bilodeau",
-          "role": "NCV / GS (kỹ thuật nền đất vùng lạnh)",
+          "role": "Nghiên cứu viên / GS (kỹ thuật nền đất vùng lạnh)",
           "url": "https://www.cen.ulaval.ca/"
          },
          {
           "name": "Simon Dumais",
-          "role": "NCV / GS (địa kỹ thuật tầng đất đóng băng)",
+          "role": "Nghiên cứu viên / GS (địa kỹ thuật tầng đất đóng băng)",
           "url": "https://www.cen.ulaval.ca/"
          },
          {
           "name": "Pascale Roy-Léveillée",
-          "role": "GS (địa mạo và thủy văn vùng đóng băng)",
+          "role": "Giáo sư (địa mạo và thủy văn vùng đóng băng)",
           "url": "https://www.cen.ulaval.ca/"
          },
          {
           "name": "Jean-Michel Lemieux",
-          "role": "GS (thủy văn dưới đất vùng đóng băng)",
+          "role": "Giáo sư (thủy văn dưới đất vùng đóng băng)",
           "url": "https://www.cen.ulaval.ca/"
          }
         ],
@@ -1425,7 +2610,7 @@
         "people": [
          {
           "name": "Philippe Archambault",
-          "role": "GD Takuvik (Trưởng lab)",
+          "role": "Giám đốc Takuvik (Trưởng lab)",
           "url": "https://www.takuvik.ulaval.ca/"
          },
          {
@@ -1511,10 +2696,10 @@
      "type": "institute",
      "research": "Trung tâm Nước, Trái Đất và Môi trường (INRS) và đội ngũ TENOR: viễn thám radar và quang học ứng dụng cho băng sông/băng biển, tuyết, tài nguyên nước, đô thị, nông-môi trường và AI trong quan sát Trái Đất.",
      "url": "https://inrs.ca/",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://inrs.ca/",
-     "scopeNote": "Các giáo sư và chuyên gia nghiên cứu chủ chốt mảng viễn thám, địa tin học và thủy văn.",
+     "scopeNote": "Các giáo sư, chuyên gia nghiên cứu, sau tiến sĩ và nghiên cứu sinh mảng viễn thám, địa tin học và thủy văn (TENOR).",
      "units": [
       {
        "name": "Nhóm viễn thám môi trường và phương Bắc (TENOR)",
@@ -1526,17 +2711,17 @@
         "people": [
          {
           "name": "Karem Chokmani",
-          "role": "GS (viễn thám thủy văn, băng sông và ngập lụt)",
+          "role": "Giáo sư (viễn thám thủy văn, băng sông và ngập lụt)",
           "url": "https://inrs.ca/"
          },
          {
           "name": "Saeid Homayouni",
-          "role": "GS (viễn thám quang học/radar, AI, siêu phổ)",
+          "role": "Giáo sư (viễn thám quang học/radar, AI, siêu phổ)",
           "url": "https://inrs.ca/"
          },
          {
           "name": "Monique Bernier",
-          "role": "GS danh dự (viễn thám radar tuyết và băng phương Bắc)",
+          "role": "Giáo sư danh dự (viễn thám radar tuyết và băng phương Bắc)",
           "url": "https://inrs.ca/"
          },
          {
@@ -1546,18 +2731,148 @@
          },
          {
           "name": "Alain Rousseau",
-          "role": "GS (mô hình hóa thủy văn và khí tượng thủy văn)",
+          "role": "Giáo sư (mô hình hóa thủy văn và khí tượng thủy văn)",
           "url": "https://inrs.ca/"
          },
          {
           "name": "Jimmy Poulin",
           "role": "Chuyên viên nghiên cứu (viễn thám băng bờ Nunavik)",
           "url": "https://inrs.ca/"
+         },
+         {
+          "name": "Mozhgan Zahribanhesari",
+          "role": "Nghiên cứu sau tiến sĩ (nhóm GS Saeid Homayouni)",
+          "url": "https://inrs.ca/"
+         },
+         {
+          "name": "Chayma Chaabani",
+          "role": "Nghiên cứu sau tiến sĩ (nhóm Chokmani / Homayouni)",
+          "url": "https://inrs.ca/"
+         },
+         {
+          "name": "Constanza Sofía Salvó",
+          "role": "Nghiên cứu sinh (nhóm GS Saeid Homayouni)",
+          "url": "https://inrs.ca/"
+         },
+         {
+          "name": "Fatemehalsadat Madaeni",
+          "role": "Nghiên cứu sinh (băng sông và AI, đồng hướng dẫn Homayouni / Chokmani)",
+          "url": "https://inrs.ca/"
+         },
+         {
+          "name": "Elnaz Mirzaei",
+          "role": "Nghiên cứu sinh (đồng hướng dẫn Homayouni / Chokmani)",
+          "url": "https://inrs.ca/"
+         },
+         {
+          "name": "Ibrahim Ghassen",
+          "role": "Nghiên cứu sinh (nhóm GS Karem Chokmani)",
+          "url": "https://inrs.ca/"
          }
         ],
         "external": [],
         "sources": [
          "https://inrs.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "regina",
+   "city": "Regina",
+   "coordinates": [
+    -104.62,
+    50.45
+   ],
+   "institutions": [
+    {
+     "name": "University of Regina — Department of Earth Sciences (Remote Sensing & GIS)",
+     "type": "university",
+     "research": "Khoa Khoa học Trái Đất Đại học Regina: ứng dụng viễn thám và GIS cho lập bản đồ địa chất, phân tích cấu trúc, thăm dò khoáng sản và địa mạo kiến tạo.",
+     "url": "https://www.uregina.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.uregina.ca/",
+     "scopeNote": "Giảng viên chủ chốt mảng viễn thám địa chất và GIS.",
+     "units": [
+      {
+       "name": "Viễn thám và GIS địa chất",
+       "kind": "Khoa đại học",
+       "parent": "University of Regina",
+       "topics": "Viễn thám địa chất, GIS, phân tích cấu trúc, địa mạo kiến tạo.",
+       "url": "https://www.uregina.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Tsilavo Raharimahefa",
+          "role": "Giáo sư (viễn thám và GIS địa chất, kiến tạo địa mạo)",
+          "url": "https://www.uregina.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uregina.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rimouski",
+   "city": "Rimouski",
+   "coordinates": [
+    -68.52,
+    48.45
+   ],
+   "institutions": [
+    {
+     "name": "UQAR / ISMER — Optique marine et télédétection",
+     "type": "university",
+     "research": "Viện Khoa học Biển Rimouski (ISMER) thuộc Đại học Québec tại Rimouski (UQAR): chuyên sâu về viễn thám quang học đại dương, màu nước đại dương, sinh địa hóa biển, thực vật phù du và năng suất sơ cấp vùng Bắc Cực và cận Bắc Cực (Québec-Océan, Arctus).",
+     "url": "https://www.uqar.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://www.uqar.ca/",
+     "scopeNote": "Giáo sư chủ chốt mảng quang học biển và viễn thám cùng cộng sự sau tiến sĩ và học viên thạc sĩ.",
+     "units": [
+      {
+       "name": "Nhóm quang học biển và màu nước đại dương",
+       "kind": "Viện nghiên cứu đại học",
+       "parent": "Université du Québec à Rimouski (UQAR / ISMER)",
+       "topics": "Quang học biển, màu nước đại dương, thực vật phù du, sinh địa hóa Bắc Cực.",
+       "url": "https://www.uqar.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Simon Bélanger",
+          "role": "Giáo sư (quang học biển, màu nước đại dương, sinh địa hóa Bắc Cực)",
+          "url": "https://www.uqar.ca/"
+         },
+         {
+          "name": "Rakesh K. Singh",
+          "role": "Nghiên cứu sau tiến sĩ (năng suất sơ cấp đại dương Bắc Cực)",
+          "url": "https://www.uqar.ca/"
+         },
+         {
+          "name": "Jennyfer Beaulieu-Gagnon",
+          "role": "Học viên thạc sĩ (THS, hải dương học)",
+          "url": "https://www.uqar.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uqar.ca/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -1596,27 +2911,37 @@
         "people": [
          {
           "name": "Doug Degenstein",
-          "role": "GS, PI sứ mệnh Odin-OSIRIS",
+          "role": "Giáo sư, PI sứ mệnh Odin-OSIRIS",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Adam Bourassa",
-          "role": "GS (viễn thám khí quyển, HAWC, cảm biến vệ tinh)",
+          "role": "Giáo sư (viễn thám khí quyển, HAWC, cảm biến vệ tinh)",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Landon A. Rieger",
-          "role": "NCV (thuật toán sol khí OSIRIS, SASKTRAN)",
+          "role": "Nghiên cứu viên (thuật toán sol khí OSIRIS, SASKTRAN)",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Daniel J. Zawada",
-          "role": "NCV (mô hình khí quyển, chụp cắt lớp, SASKTRAN)",
+          "role": "Nghiên cứu viên (mô hình khí quyển, chụp cắt lớp, SASKTRAN)",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Nicholas D. Lloyd",
-          "role": "NCV (xử lý phổ và dữ liệu OSIRIS)",
+          "role": "Nghiên cứu viên (xử lý phổ và dữ liệu OSIRIS)",
+          "url": "https://www.usask.ca/"
+         },
+         {
+          "name": "Paul Loewen",
+          "role": "Kỹ sư nghiên cứu (phần cứng, thử nghiệm khinh khí cầu Bắc Cực)",
+          "url": "https://www.usask.ca/"
+         },
+         {
+          "name": "Isaac Nichols",
+          "role": "Nghiên cứu sinh (nguyên mẫu thiết bị viễn thám khí quyển)",
           "url": "https://www.usask.ca/"
          }
         ],
@@ -1638,7 +2963,7 @@
         "people": [
          {
           "name": "John Pomeroy",
-          "role": "GD Centre for Hydrology, GS xuất sắc (tuyết, Global Water Futures)",
+          "role": "Giám đốc Centre for Hydrology, GS xuất sắc (tuyết, Global Water Futures)",
           "url": "https://www.usask.ca/"
          },
          {
@@ -1648,12 +2973,12 @@
          },
          {
           "name": "Chris DeBeer",
-          "role": "GD Khoa học/Vận hành GWFO",
+          "role": "Giám đốc Khoa học/Vận hành GWFO",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Kevin Shook",
-          "role": "NCV danh dự (thủy văn thảo nguyên, tuyết tan)",
+          "role": "Nghiên cứu viên danh dự (thủy văn thảo nguyên, tuyết tan)",
           "url": "https://www.usask.ca/"
          },
          {
@@ -1663,22 +2988,22 @@
          },
          {
           "name": "Martyn Clark",
-          "role": "GS (mô hình hóa thủy văn)",
+          "role": "Giáo sư (mô hình hóa thủy văn)",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Xulin Guo",
-          "role": "GS (Địa lý và Quy hoạch, viễn thám đồng cỏ và GIS)",
+          "role": "Giáo sư (Địa lý và Quy hoạch, viễn thám đồng cỏ và GIS)",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Alain Pietroniro",
-          "role": "NCV / GS liên kết (thủy văn vùng lạnh)",
+          "role": "Nghiên cứu viên / GS liên kết (thủy văn vùng lạnh)",
           "url": "https://www.usask.ca/"
          },
          {
           "name": "Philip Marsh",
-          "role": "NCV / GS liên kết (mạng quan trắc tuyết và băng vùng lạnh)",
+          "role": "Nghiên cứu viên / GS liên kết (mạng quan trắc tuyết và băng vùng lạnh)",
           "url": "https://www.usask.ca/"
          }
         ],
@@ -1723,82 +3048,82 @@
         "people": [
          {
           "name": "Alexandre Langlois",
-          "role": "GD, GS (viễn thám băng quyển, tuyết)",
+          "role": "Giám đốc, GS (viễn thám băng quyển, tuyết)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Yacine Bouroubi",
-          "role": "NCV chính thức (viễn thám và AI)",
+          "role": "Nghiên cứu viên chính thức (viễn thám và AI)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Mickaël Germain",
-          "role": "NCV chính thức (xử lý ảnh viễn thám, dữ liệu đa nguồn)",
+          "role": "Nghiên cứu viên chính thức (xử lý ảnh viễn thám, dữ liệu đa nguồn)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Myriam Lemelin",
-          "role": "NCV chính thức (viễn thám quang phổ hành tinh)",
+          "role": "Nghiên cứu viên chính thức (viễn thám quang phổ hành tinh)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Mathiew Peros",
-          "role": "NCV chính thức (biến đổi môi trường)",
+          "role": "Nghiên cứu viên chính thức (biến đổi môi trường)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Philippe Apparicio",
-          "role": "NCV chính thức (địa tin học và phân tích không gian)",
+          "role": "Nghiên cứu viên chính thức (địa tin học và phân tích không gian)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Samuel Foucher",
-          "role": "NCV chính thức (AI cho quan sát Trái Đất và lập bản đồ)",
+          "role": "Nghiên cứu viên chính thức (AI cho quan sát Trái Đất và lập bản đồ)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Kalifa Goïta",
-          "role": "NCV chính thức (viễn thám vi sóng, đất và rừng)",
+          "role": "Nghiên cứu viên chính thức (viễn thám vi sóng, đất và rừng)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Elisabeth Levac",
-          "role": "NCV chính thức (môi trường và khí hậu)",
+          "role": "Nghiên cứu viên chính thức (môi trường và khí hậu)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Jason Rowe",
-          "role": "NCV chính thức (vật lý và quang phổ thiên văn/hành tinh)",
+          "role": "Nghiên cứu viên chính thức (vật lý và quang phổ thiên văn/hành tinh)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Frédéric Bouchard",
-          "role": "NCV chính thức (tầng đất đóng băng vĩnh cửu, hồ thermokarst)",
+          "role": "Nghiên cứu viên chính thức (tầng đất đóng băng vĩnh cửu, hồ thermokarst)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Richard Fournier",
-          "role": "NCV chính thức (viễn thám lâm nghiệp, LiDAR)",
+          "role": "Nghiên cứu viên chính thức (viễn thám lâm nghiệp, LiDAR)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Yannick Huot",
-          "role": "NCV chính thức (quang học biển, màu nước đại dương)",
+          "role": "Nghiên cứu viên chính thức (quang học biển, màu nước đại dương)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Ramata Magagi",
-          "role": "NCV chính thức (viễn thám vi sóng, độ ẩm đất)",
+          "role": "Nghiên cứu viên chính thức (viễn thám vi sóng, độ ẩm đất)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Jérôme Théau",
-          "role": "NCV chính thức (viễn thám cảnh quan, đa dạng sinh học)",
+          "role": "Nghiên cứu viên chính thức (viễn thám cảnh quan, đa dạng sinh học)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
           "name": "Alain Royer",
-          "role": "GS danh dự (băng quyển, khí quyển, AEROCAN)",
+          "role": "Giáo sư danh dự (băng quyển, khí quyển, AEROCAN)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          },
          {
@@ -1808,7 +3133,7 @@
          },
          {
           "name": "Alexandre Roy",
-          "role": "NCV liên kết (viễn thám vi sóng phủ tuyết, UQTR)",
+          "role": "Nghiên cứu viên liên kết (viễn thám vi sóng phủ tuyết, UQTR)",
           "url": "https://cartel.recherche.usherbrooke.ca/"
          }
         ],
@@ -1826,6 +3151,55 @@
    ]
   },
   {
+   "id": "st_catharines",
+   "city": "St. Catharines",
+   "coordinates": [
+    -79.25,
+    43.16
+   ],
+   "institutions": [
+    {
+     "name": "Brock University — Geography & Earth Sciences Remote Sensing",
+     "type": "university",
+     "research": "Đại học Brock (St. Catharines, ON): nghiên cứu địa lý vật lý, thủy văn, viễn thám RPAS/drone và ảnh đa phổ ứng dụng cho tầng đất đóng băng vĩnh cửu, sạt lở tan băng và biến đổi môi trường phương Bắc.",
+     "url": "https://brocku.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://brocku.ca/",
+     "scopeNote": "Giảng viên chủ chốt về viễn thám RPAS và địa tin học môi trường.",
+     "units": [
+      {
+       "name": "Viễn thám và Địa lý vật lý",
+       "kind": "Khoa đại học",
+       "parent": "Brock University",
+       "topics": "RPAS/drone, đa phổ, tầng đất đóng băng vĩnh cửu, thủy văn vùng lạnh.",
+       "url": "https://brocku.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Kevin Turner",
+          "role": "Phó giáo sư (viễn thám RPAS/drone, đa phổ, tầng đất đóng băng vĩnh cửu)",
+          "url": "https://brocku.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://brocku.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ],
+   "offset": [
+    3,
+    5
+   ]
+  },
+  {
    "id": "stjohns",
    "city": "St. John's",
    "coordinates": [
@@ -1838,10 +3212,10 @@
      "type": "university",
      "research": "Đại học Memorial (St. John's, NL): hợp tác chặt chẽ với C-CORE trong sứ mệnh CubeSat Killick-1, chuyên sâu về radar sóng bề mặt cao tần (HF), radar biển, SAR/PolSAR, GNSS-R, phân tích ảnh băng ven bờ và địa tin học biển.",
      "url": "https://www.mun.ca/",
-     "coverage": "leaders",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://www.mun.ca/",
-     "scopeNote": "Các giáo sư và nhà nghiên cứu chính mảng radar viễn thám, SAR và địa tin học.",
+     "scopeNote": "Các giáo sư, nhà nghiên cứu chính mảng radar viễn thám, SAR, địa tin học cùng nghiên cứu sinh và cựu thành viên nhóm Ocean Remote Sensing.",
      "units": [
       {
        "name": "Radar, GNSS-R và Địa tin học (Engineering & Geography)",
@@ -1853,32 +3227,42 @@
         "people": [
          {
           "name": "Weimin Huang",
-          "role": "GS (radar HF, radar biển, GNSS-R, đồng dẫn dắt Killick-1)",
+          "role": "Giáo sư (radar HF, radar biển, GNSS-R, đồng dẫn dắt Killick-1)",
           "url": "https://www.mun.ca/"
          },
          {
           "name": "Eric W. Gill",
-          "role": "GS danh dự (tán xạ bề mặt gồ ghề, radar viễn thám)",
+          "role": "Giáo sư danh dự (tán xạ bề mặt gồ ghề, radar viễn thám)",
           "url": "https://www.mun.ca/"
          },
          {
           "name": "Masoud Mahdianpari",
-          "role": "GS LK / Trưởng kỹ thuật AI tại C-CORE (SAR, đất ngập nước)",
+          "role": "Giáo sư LK / Trưởng kỹ thuật AI tại C-CORE (SAR, đất ngập nước)",
           "url": "https://www.mun.ca/"
          },
          {
           "name": "Elizabeth L. Simms",
-          "role": "PGS (Địa lý, phân tích ảnh radar và băng ven bờ)",
+          "role": "Phó giáo sư (Địa lý, phân tích ảnh radar và băng ven bờ)",
           "url": "https://www.mun.ca/"
          },
          {
           "name": "Christopher Cogan",
-          "role": "GS LK (GIS và viễn thám sinh thái)",
+          "role": "Giáo sư LK (GIS và viễn thám sinh thái)",
           "url": "https://www.mun.ca/"
          },
          {
           "name": "Rodolphe Devillers",
-          "role": "GS (địa tin học biển và lập bản đồ sinh cảnh)",
+          "role": "Giáo sư (địa tin học biển và lập bản đồ sinh cảnh)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Zhiding Yang",
+          "role": "Nghiên cứu sinh (radar biển/HF, nhóm GS Weimin Huang)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Jesse Chen",
+          "role": "Nghiên cứu sinh (radar viễn thám, hợp tác C-CORE)",
           "url": "https://www.mun.ca/"
          }
         ],
@@ -1886,6 +3270,81 @@
          {
           "name": "Bahram Salehi",
           "role": "Cựu GS / NCV (PolSAR, học máy; hiện tại SUNY-ESF)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Yue Ma",
+          "role": "Cựu NCS (TS 2017, nhóm Ocean Remote Sensing)",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Xinlong Liu",
+          "role": "Cựu thành viên nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Jian Cui",
+          "role": "Cựu thành viên nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Wei Wang",
+          "role": "Cựu thành viên nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Yali Wang",
+          "role": "Cựu thành viên nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Qingyun Yan",
+          "role": "Cựu thành viên nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Jiaqi An",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Joe Ryan",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Bernard Ryan",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Shuyan Chen",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Chengxi Shen",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Supeng Chen",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Ying Liu",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Chen Li",
+          "role": "Cựu sinh viên nghiên cứu nhóm Ocean Remote Sensing",
+          "url": "https://www.mun.ca/"
+         },
+         {
+          "name": "Peter McGuire",
+          "role": "Cựu thành viên nhóm Ocean Remote Sensing",
           "url": "https://www.mun.ca/"
          }
         ],
@@ -1962,6 +3421,56 @@
    ]
   },
   {
+   "id": "thunder_bay",
+   "city": "Thunder Bay",
+   "coordinates": [
+    -89.25,
+    48.38
+   ],
+   "institutions": [
+    {
+     "name": "Lakehead University — Lakehead Applied Geomatics Research Laboratory (LAGRL)",
+     "type": "university",
+     "research": "Phòng thí nghiệm Nghiên cứu Địa tin học Ứng dụng Lakehead (LAGRL) và Trung tâm Dữ liệu Địa không gian LU: ứng dụng viễn thám, học máy/học sâu, UAS/drone cho giám sát cháy rừng, rừng boreal và nông nghiệp.",
+     "url": "https://lakeheadgeomaticsresearch.ca/",
+     "coverage": "leaders",
+     "structure": "",
+     "structureUrl": "https://lakeheadgeomaticsresearch.ca/",
+     "scopeNote": "Giám đốc phòng thí nghiệm và quản lý trung tâm dữ liệu địa không gian.",
+     "units": [
+      {
+       "name": "LAGRL và LU Geospatial Data Centre",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "Lakehead University",
+       "topics": "Viễn thám, học máy, UAS/drone, cháy rừng, rừng boreal.",
+       "url": "https://lakeheadgeomaticsresearch.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Muditha Heenkenda",
+          "role": "Giám đốc LAGRL (viễn thám, học máy, UAS/drone, cháy rừng)",
+          "url": "https://lakeheadgeomaticsresearch.ca/"
+         },
+         {
+          "name": "Reg Nelson",
+          "role": "Quản lý LU Geospatial Data Centre",
+          "url": "https://lakeheadgeomaticsresearch.ca/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://lakeheadgeomaticsresearch.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "toronto",
    "city": "Toronto",
    "coordinates": [
@@ -1990,42 +3499,42 @@
         "people": [
          {
           "name": "Chris Derksen",
-          "role": "NCV cao cấp (băng quyển, tuyết và băng biển)",
+          "role": "Nghiên cứu viên cao cấp (băng quyển, tuyết và băng biển)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Lawrence Mudryk",
-          "role": "NCV (biến thiên tuyết, Snow_cci)",
+          "role": "Nghiên cứu viên (biến thiên tuyết, Snow_cci)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Anne Walker",
-          "role": "NCV vật lý (vi sóng thụ động/chủ động, tuyết và băng)",
+          "role": "Nghiên cứu viên vật lý (vi sóng thụ động/chủ động, tuyết và băng)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Stephen E. L. Howell",
-          "role": "NCV (băng biển Bắc Cực, SAR)",
+          "role": "Nghiên cứu viên (băng biển Bắc Cực, SAR)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Mike Brady",
-          "role": "NCV (theo dõi chuyển động băng biển, SAR)",
+          "role": "Nghiên cứu viên (theo dõi chuyển động băng biển, SAR)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Joshua King",
-          "role": "NCV (viễn thám tuyết trên băng biển và đất liền)",
+          "role": "Nghiên cứu viên (viễn thám tuyết trên băng biển và đất liền)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Benoît Montpetit",
-          "role": "NCV (bức xạ vi sóng và mật độ tuyết)",
+          "role": "Nghiên cứu viên (bức xạ vi sóng và mật độ tuyết)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Peter Rodriguez",
-          "role": "NCV vật lý (radar thời tiết, CloudSat/GPM)",
+          "role": "Nghiên cứu viên vật lý (radar thời tiết, CloudSat/GPM)",
           "url": "https://geds-sage.gc.ca"
          }
         ],
@@ -2048,27 +3557,27 @@
         "people": [
          {
           "name": "Chris McLinden",
-          "role": "NCV cao cấp (viễn thám khí vết và chất lượng không khí)",
+          "role": "Nghiên cứu viên cao cấp (viễn thám khí vết và chất lượng không khí)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Vitali Fioletov",
-          "role": "NCV cao cấp (tầng ozone, UV, phát thải công nghiệp)",
+          "role": "Nghiên cứu viên cao cấp (tầng ozone, UV, phát thải công nghiệp)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Ray Nassar",
-          "role": "NCV (giám sát CO2/CH4/NO2 từ vệ tinh)",
+          "role": "Nghiên cứu viên (giám sát CO2/CH4/NO2 từ vệ tinh)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Debora Griffin",
-          "role": "NCV (TROPOMI, TEMPO, định lượng phát thải)",
+          "role": "Nghiên cứu viên (TROPOMI, TEMPO, định lượng phát thải)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Xiaoyi Zhao",
-          "role": "NCV (kiểm định vệ tinh khí vết, Pandora)",
+          "role": "Nghiên cứu viên (kiểm định vệ tinh khí vết, Pandora)",
           "url": "https://geds-sage.gc.ca"
          }
         ],
@@ -2091,47 +3600,47 @@
         "people": [
          {
           "name": "Richard Ménard",
-          "role": "NCV cao cấp (đồng hóa dữ liệu, Dorval)",
+          "role": "Nghiên cứu viên cao cấp (đồng hóa dữ liệu, Dorval)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Jean-François Lemieux",
-          "role": "NCV (mô hình băng biển và băng quyển)",
+          "role": "Nghiên cứu viên (mô hình băng biển và băng quyển)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Ashu Dastoor",
-          "role": "NCV (mô hình hóa chất lượng không khí)",
+          "role": "Nghiên cứu viên (mô hình hóa chất lượng không khí)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Craig Stroud",
-          "role": "NCV (mô hình hóa chất lượng không khí)",
+          "role": "Nghiên cứu viên (mô hình hóa chất lượng không khí)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Sepehr Fathi",
-          "role": "NCV (mô hình hóa khí quyển)",
+          "role": "Nghiên cứu viên (mô hình hóa khí quyển)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Slava Kharin",
-          "role": "NCV (mô hình khí hậu CCCma)",
+          "role": "Nghiên cứu viên (mô hình khí hậu CCCma)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Bill J. Merryfield",
-          "role": "NCV (dự báo khí hậu CCCma)",
+          "role": "Nghiên cứu viên (dự báo khí hậu CCCma)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Jiangnan Li",
-          "role": "NCV (truyền bức xạ khí quyển CCCma)",
+          "role": "Nghiên cứu viên (truyền bức xạ khí quyển CCCma)",
           "url": "https://geds-sage.gc.ca"
          },
          {
           "name": "Colin J. Hughes",
-          "role": "NCV (mô hình khí hậu)",
+          "role": "Nghiên cứu viên (mô hình khí hậu)",
           "url": "https://geds-sage.gc.ca"
          }
         ],
@@ -2166,66 +3675,142 @@
         "people": [
          {
           "name": "Kimberly Strong",
-          "role": "GS (GD TAO, phổ học và viễn thám khí quyển)",
+          "role": "Giáo sư (GD TAO, phổ học và viễn thám khí quyển)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Kaley Walker",
-          "role": "GS (Phó nhà khoa học sứ mệnh SCISAT/ACE, đồng dẫn dắt HAWC)",
+          "role": "Giáo sư (Phó nhà khoa học sứ mệnh SCISAT/ACE, đồng dẫn dắt HAWC)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "James R. Drummond",
-          "role": "GS danh dự (cựu PI MOPITT, PEARL)",
+          "role": "Giáo sư danh dự (cựu PI MOPITT, PEARL)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Dylan Jones",
-          "role": "GS (mô hình thành phần khí quyển và đồng hóa vệ tinh)",
+          "role": "Giáo sư (mô hình thành phần khí quyển và đồng hóa vệ tinh)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Paul Kushner",
-          "role": "GS (động lực khí hậu)",
+          "role": "Giáo sư (động lực khí hậu)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "G.W. Kent Moore",
-          "role": "GS (động lực chất lưu khí quyển và khí hậu)",
+          "role": "Giáo sư (động lực chất lưu khí quyển và khí hậu)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "W. Richard Peltier",
-          "role": "GS (vật lý khí hậu và Trái Đất)",
+          "role": "Giáo sư (vật lý khí hậu và Trái Đất)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Ted Shepherd",
-          "role": "GS (động lực khí hậu và khí quyển)",
+          "role": "Giáo sư (động lực khí hậu và khí quyển)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Rodica Lindenmaier",
-          "role": "NCV / cựu NCS nhóm Strong (TAO/PEARL)",
+          "role": "Nghiên cứu viên / cựu NCS nhóm Strong (TAO/PEARL)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Sébastien Roche",
-          "role": "NCV / cựu NCS nhóm Strong (TAO/PEARL)",
+          "role": "Nghiên cứu viên / cựu NCS nhóm Strong (TAO/PEARL)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Tyler Wizenberg",
-          "role": "NCV / cựu NCS nhóm Strong (TAO/PEARL)",
+          "role": "Nghiên cứu viên / cựu NCS nhóm Strong (TAO/PEARL)",
           "url": "https://www.physics.utoronto.ca/"
          },
          {
           "name": "Beatriz Herrera",
-          "role": "NCV / cựu NCS nhóm Strong (TAO/PEARL)",
+          "role": "Nghiên cứu viên / cựu NCS nhóm Strong (TAO/PEARL)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Ellen Eckert",
+          "role": "Nghiên cứu sau tiến sĩ (chiến dịch đo đạc khí quyển Bắc Cực)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Ali Jalali",
+          "role": "Nghiên cứu sau tiến sĩ (chiến dịch đo đạc khí quyển Bắc Cực)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Ramina Alwarda",
+          "role": "Nghiên cứu sinh (TS 2026, phổ UV-Vis đo khí vết Bắc Cực/đô thị)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Joseph Hung",
+          "role": "Nghiên cứu sinh (TS 2026, bức xạ hồng ngoại khí quyển vùng cực)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Erin McGee",
+          "role": "Nghiên cứu sinh (TS 2026)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Kristof Bognar",
+          "role": "Nghiên cứu sinh (chiến dịch PEARL Bắc Cực)",
           "url": "https://www.physics.utoronto.ca/"
          }
         ],
-        "external": [],
+        "external": [
+         {
+          "name": "Jinwoong Kim",
+          "role": "Cựu NCV (2020–2023, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Yuan You",
+          "role": "Cựu PD (2019–2021, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Lei Liu",
+          "role": "Cựu PD (2017–2020, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Whitney Bader",
+          "role": "Cựu PD (2016–2018, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Stephanie Conway",
+          "role": "Cựu thành viên (2012–2017, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Sophie Tran",
+          "role": "Cựu thành viên (2014–2017, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Patrick Sheese",
+          "role": "Cựu PD (2010–2013, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Rebecca Batchelor",
+          "role": "Cựu PD (2006–2009, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         },
+         {
+          "name": "Tobias Kerzenmacher",
+          "role": "Cựu PD (2004–2008, nhóm Strong)",
+          "url": "https://www.physics.utoronto.ca/"
+         }
+        ],
         "sources": [
          "https://www.physics.utoronto.ca/"
         ],
@@ -2243,12 +3828,12 @@
         "people": [
          {
           "name": "Jing Chen",
-          "role": "GS (viễn thám thảm thực vật, chu trình carbon, Tổng biên tập RSE)",
+          "role": "Giáo sư (viễn thám thảm thực vật, chu trình carbon, Tổng biên tập RSE)",
           "url": "https://www.utoronto.ca/"
          },
          {
           "name": "Jane Liu",
-          "role": "GS (viễn thám khí quyển – sinh quyển, chất lượng không khí)",
+          "role": "Giáo sư (viễn thám khí quyển – sinh quyển, chất lượng không khí)",
           "url": "https://www.utoronto.ca/"
          }
         ],
@@ -2271,7 +3856,7 @@
         "people": [
          {
           "name": "Yuhong He",
-          "role": "GD, GS (Trưởng RSSEM Lab)",
+          "role": "Giám đốc, GS (Trưởng RSSEM Lab)",
           "url": "https://yuhonghelab.com/"
          },
          {
@@ -2296,7 +3881,7 @@
          },
          {
           "name": "Peter Ge",
-          "role": "NCS / phi công UAV",
+          "role": "Nghiên cứu sinh / phi công UAV",
           "url": "https://yuhonghelab.com/"
          },
          {
@@ -2357,10 +3942,10 @@
      "type": "university",
      "research": "Khoa Khoa học & Kỹ thuật Trái Đất và Vũ trụ (Lassonde School of Engineering): hội tụ địa tin học (LiDAR, siêu phổ, đo ảnh UAV, mô hình đô thị 3D, GNSS), khoa học khí quyển và thiết bị quang học vũ trụ (WINDII, CRESS).",
      "url": "https://lassonde.yorku.ca/",
-     "coverage": "full",
+     "coverage": "partial",
      "structure": "",
      "structureUrl": "https://lassonde.yorku.ca/",
-     "scopeNote": "Danh sách giảng viên ESSE cùng các giáo sư đo ảnh/viễn thám và khoa học vũ trụ chủ chốt.",
+     "scopeNote": "Toàn bộ giảng viên cơ hữu ESSE cùng một số nghiên cứu sinh và sau tiến sĩ từ AUSMLab/MOVE, EOL và GNSS Lab.",
      "units": [
       {
        "name": "Giảng viên Địa tin học, Khí quyển và Vũ trụ (ESSE)",
@@ -2372,67 +3957,67 @@
         "people": [
          {
           "name": "James Whiteway",
-          "role": "TBP lâm thời, GS (khoa học khí quyển/LiDAR)",
+          "role": "Trưởng bộ phận lâm thời, GS (khoa học khí quyển/LiDAR)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Baoxin Hu",
-          "role": "GS (địa tin học, LiDAR hàng không, siêu phổ, tán rừng)",
+          "role": "Giáo sư (địa tin học, LiDAR hàng không, siêu phổ, tán rừng)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Costas Armenakis",
-          "role": "GS (đo ảnh UAV, lập bản đồ di động, viễn thám thiên tai)",
+          "role": "Giáo sư (đo ảnh UAV, lập bản đồ di động, viễn thám thiên tai)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Gunho Sohn",
-          "role": "GS, GD sáng lập MOVE (đo ảnh, mô hình đô thị 3D, AI không gian)",
+          "role": "Giáo sư, GD sáng lập MOVE (đo ảnh, mô hình đô thị 3D, AI không gian)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Sunil Bisnath",
-          "role": "GS (địa tin học, GNSS)",
+          "role": "Giáo sư (địa tin học, GNSS)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Spiros Pagiatakis",
-          "role": "GS (địa tin học, trắc địa vệ tinh)",
+          "role": "Giáo sư (địa tin học, trắc địa vệ tinh)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Jianguo Wang",
-          "role": "GS giảng dạy (địa tin học)",
+          "role": "Giáo sư giảng dạy (địa tin học)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Zahra Arjmandi",
-          "role": "TrGS thỉnh giảng",
+          "role": "Trợ lý giáo sư thỉnh giảng",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Yongsheng Chen",
-          "role": "PGS (khoa học khí quyển)",
+          "role": "Phó giáo sư (khoa học khí quyển)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Mark Gordon",
-          "role": "PGS (khoa học khí quyển)",
+          "role": "Phó giáo sư (khoa học khí quyển)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Neil Tandon",
-          "role": "PGS (khoa học khí quyển)",
+          "role": "Phó giáo sư (khoa học khí quyển)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Peter Taylor",
-          "role": "GS (khí tượng lớp biên)",
+          "role": "Giáo sư (khí tượng lớp biên)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Michael Bazzocchi",
-          "role": "PGS (kỹ thuật vũ trụ)",
+          "role": "Phó giáo sư (kỹ thuật vũ trụ)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
@@ -2442,12 +4027,12 @@
          },
          {
           "name": "Regina Lee",
-          "role": "GS (kỹ thuật vũ trụ, nano-satellite)",
+          "role": "Giáo sư (kỹ thuật vũ trụ, nano-satellite)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "John Moores",
-          "role": "GS (khoa học hành tinh/khí quyển)",
+          "role": "Giáo sư (khoa học hành tinh/khí quyển)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
@@ -2462,12 +4047,12 @@
          },
          {
           "name": "Isaac Smith",
-          "role": "PGS (khoa học hành tinh/băng)",
+          "role": "Phó giáo sư (khoa học hành tinh/băng)",
           "url": "https://lassonde.yorku.ca/"
          },
          {
           "name": "Gordon Shepherd",
-          "role": "GS danh dự xuất sắc (WINDII, CRESS)",
+          "role": "Giáo sư danh dự xuất sắc (WINDII, CRESS)",
           "url": "https://lassonde.yorku.ca/"
          }
         ],
@@ -2484,15 +4069,318 @@
         "note": "",
         "checked": "2026-12-19"
        }
+      },
+      {
+       "name": "Nghiên cứu sinh và sau tiến sĩ (AUSMLab / MOVE, EOL & GNSS Lab)",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "York University (Lassonde School of Engineering)",
+       "topics": "Thị giác máy tính 3D, GeoAI giao thông, GNSS PPP, LiDAR và siêu phổ.",
+       "url": "https://ausmlab.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mohammadjavad Ghorbanalivakili",
+          "role": "Nghiên cứu sau tiến sĩ (AUSMLab, AI nhận thức cho đường sắt tự hành)",
+          "url": "https://ausmlab.com/"
+         },
+         {
+          "name": "Ali Baligh Jahromi",
+          "role": "Nghiên cứu sau tiến sĩ (AUSMLab, GeoAI cho hạ tầng giao thông)",
+          "url": "https://ausmlab.com/"
+         },
+         {
+          "name": "Sunghwan (Jacob) Yoo",
+          "role": "Nghiên cứu sinh (AUSMLab)",
+          "url": "https://ausmlab.com/"
+         },
+         {
+          "name": "Jiahuan Hu",
+          "role": "Nghiên cứu sinh (GNSS Lab)",
+          "url": "https://lassonde.yorku.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Sudha Vana",
+          "role": "Cựu thành viên GNSS Lab",
+          "url": "https://lassonde.yorku.ca/"
+         },
+         {
+          "name": "Kongwen (Frank) Zhang",
+          "role": "Cựu thành viên EOL (GS Baoxin Hu)",
+          "url": "https://lassonde.yorku.ca/"
+         }
+        ],
+        "sources": [
+         "https://ausmlab.com/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
       }
      ],
      "networks": [],
      "note": "John C. McConnell (1945–2013) là cựu GS xuất sắc về mô hình hóa khí quyển tại York."
+    },
+    {
+     "name": "Toronto Metropolitan University — RSIL, GeoColab & Geography Spatial Labs",
+     "type": "university",
+     "research": "Đại học Toronto Metropolitan (trước đây là Ryerson University): Phòng thí nghiệm Đổi mới Viễn thám (RSIL — LiDAR, đo ảnh vệ tinh/UAV), GeoColab (GIS, dữ liệu địa không gian lớn, bản sao số) và các nhóm phân tích không gian/Bắc Cực tại Khoa Địa lý.",
+     "url": "https://www.torontomu.ca/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.torontomu.ca/",
+     "scopeNote": "Các giáo sư trưởng phòng thí nghiệm về viễn thám, địa tin học và GIS cùng các cựu thành viên GeoColab.",
+     "units": [
+      {
+       "name": "RSIL, GeoColab và Các nhóm phân tích không gian",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "Toronto Metropolitan University",
+       "topics": "LiDAR, đo ảnh UAV, GeoAI, bản sao số đô thị, dữ liệu lớn không gian, Bắc Cực.",
+       "url": "https://www.torontomu.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Ahmed Shaker",
+          "role": "Giáo sư, GD RSIL (đo ảnh vệ tinh, LiDAR, UAV, Tổng thư ký ISPRS 2026–2030)",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Songnian Li",
+          "role": "Giáo sư, GD GeoColab (GIS, dữ liệu địa không gian lớn, bản sao số)",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Eric Vaz",
+          "role": "Giáo sư, GD Complexity Spatial Analysis Lab (GeoAI, mô phỏng hệ phức tạp)",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Claus Rinner",
+          "role": "Giáo sư, GD GIS2 Group (trực quan hóa địa không gian, MCDA)",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "David Atkinson",
+          "role": "Giáo sư, GD POLAR SEAL (viễn thám drone, LiDAR, đa phổ vùng Bắc Cực)",
+          "url": "https://www.torontomu.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Peyman Azari",
+          "role": "Cựu thành viên GeoColab",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Danya Qutaishat",
+          "role": "Cựu thành viên GeoColab",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Richard Wen",
+          "role": "Cựu thành viên GeoColab",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Shishuo Xu",
+          "role": "Cựu PD GeoColab",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Xintao Liu",
+          "role": "Cựu PD GeoColab",
+          "url": "https://www.torontomu.ca/"
+         },
+         {
+          "name": "Daniel Almuina Pica",
+          "role": "Cựu học viên GeoColab",
+          "url": "https://www.torontomu.ca/"
+         }
+        ],
+        "sources": [
+         "https://www.torontomu.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "MDA Space — Geointelligence (RADARSAT & MDA CHORUS)",
+     "type": "institute",
+     "research": "MDA Space (trụ sở tại Brampton, ON, cùng các cơ sở tại Montréal/Québec và Richmond): nhà tiên phong hàng đầu thế giới về vệ tinh radar khẩu độ tổng hợp (RADARSAT-1/2, RCM) và chòm sao thương mại băng C thế hệ mới MDA CHORUS phục vụ giám sát hàng hải, quốc phòng và môi trường.",
+     "url": "https://mda.space/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://mda.space/",
+     "scopeNote": "Ban điều hành và lãnh đạo khối Geointelligence (RADARSAT / MDA CHORUS).",
+     "units": [
+      {
+       "name": "Lãnh đạo và khối Geointelligence",
+       "kind": "Doanh nghiệp công nghệ quan sát Trái Đất",
+       "parent": "MDA Space",
+       "topics": "SAR, RADARSAT, MDA CHORUS, địa tình báo, giám sát hàng hải.",
+       "url": "https://mda.space/",
+       "location": "Brampton, ON",
+       "researchers": {
+        "people": [
+         {
+          "name": "Mike Greenley",
+          "role": "Giám đốc điều hành (CEO)",
+          "url": "https://mda.space/"
+         },
+         {
+          "name": "Stéphanie Limouzin",
+          "role": "Chủ tịch khối Geointelligence (RADARSAT, MDA CHORUS)",
+          "url": "https://mda.space/"
+         },
+         {
+          "name": "Cameron Ower",
+          "role": "Giám đốc công nghệ (CTO)",
+          "url": "https://mda.space/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://mda.space/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "PCI Geomatics / CATALYST Earth",
+     "type": "institute",
+     "research": "PCI Geomatics (thương hiệu thương mại CATALYST Earth, vùng Toronto/Markham, ON; được Intermap Technologies mua lại năm 2026): hãng phát triển phần mềm xử lý ảnh viễn thám, đo ảnh và phân tích vệ tinh lâu đời của Canada.",
+     "url": "https://catalyst.earth/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://catalyst.earth/",
+     "scopeNote": "Lãnh đạo điều hành và cựu lãnh đạo công nghệ chính.",
+     "units": [
+      {
+       "name": "Lãnh đạo CATALYST / PCI Geomatics",
+       "kind": "Doanh nghiệp công nghệ quan sát Trái Đất",
+       "parent": "PCI Geomatics / Intermap Technologies",
+       "topics": "Phần mềm viễn thám, đo ảnh, SAR/InSAR, xử lý ảnh vệ tinh.",
+       "url": "https://catalyst.earth/",
+       "location": "Markham, ON",
+       "researchers": {
+        "people": [
+         {
+          "name": "June McAlarey",
+          "role": "Chủ tịch & CEO (kiêm EVP tại Intermap)",
+          "url": "https://catalyst.earth/"
+         }
+        ],
+        "external": [
+         {
+          "name": "David Stanley",
+          "role": "Cựu GD công nghệ (CTO) & VP R&D",
+          "url": "https://catalyst.earth/"
+         }
+        ],
+        "sources": [
+         "https://catalyst.earth/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
-    2,
-    0
+    4,
+    -2
+   ]
+  },
+  {
+   "id": "trois_rivieres",
+   "city": "Trois-Rivières",
+   "coordinates": [
+    -72.55,
+    46.34
+   ],
+   "institutions": [
+    {
+     "name": "Université du Québec à Trois-Rivières (UQTR) — Chaire Tnord (Télédétection nordique)",
+     "type": "university",
+     "research": "Ghế Nghiên cứu UQTR về Viễn thám Phương Bắc (Tnord, thuộc RIVE, ReMoTE-Nord và liên kết CEN/CARTEL): viễn thám vi sóng chủ động và thụ động, tuyết, tầng đất đóng băng vĩnh cửu, tương tác đất-tuyết-thực vật và thông lượng carbon vùng cực.",
+     "url": "https://www.uqtr.ca/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.uqtr.ca/",
+     "scopeNote": "Chủ nhiệm ghế nghiên cứu, nghiên cứu sinh, học viên thạc sĩ và cựu thành viên được xác minh qua UQTR/CEN.",
+     "units": [
+      {
+       "name": "Thành viên Chaire Tnord",
+       "kind": "Phòng thí nghiệm nghiên cứu",
+       "parent": "Université du Québec à Trois-Rivières (UQTR)",
+       "topics": "Viễn thám vi sóng, tuyết, tầng đất đóng băng vĩnh cửu, thông lượng carbon phương Bắc.",
+       "url": "https://www.uqtr.ca/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre Roy",
+          "role": "Giáo sư, Chủ nhiệm Chaire Tnord (viễn thám vi sóng, băng quyển)",
+          "url": "https://www.uqtr.ca/"
+         },
+         {
+          "name": "Alex Gélinas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ulaval.ca/"
+         },
+         {
+          "name": "Hesam Salmabadi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ulaval.ca/"
+         },
+         {
+          "name": "Estéban Hamel Jomphe",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ulaval.ca/"
+         },
+         {
+          "name": "Rémi Madelon",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.ulaval.ca/"
+         },
+         {
+          "name": "Philippe Aubichon",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://www.ulaval.ca/"
+         }
+        ],
+        "external": [
+         {
+          "name": "Alex Mavrovic",
+          "role": "Cựu thành viên nhóm Tnord",
+          "url": "https://www.ulaval.ca/"
+         },
+         {
+          "name": "Juliette Ortet",
+          "role": "Cựu thành viên nhóm Tnord",
+          "url": "https://www.ulaval.ca/"
+         }
+        ],
+        "sources": [
+         "https://www.ulaval.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    }
    ]
   },
   {
@@ -2523,32 +4411,37 @@
         "people": [
          {
           "name": "Nicholas Coops",
-          "role": "GS, Ghế Nghiên cứu Canada (Trưởng IRSS)",
+          "role": "Giáo sư, Ghế Nghiên cứu Canada (Trưởng IRSS)",
           "url": "https://irss.forestry.ubc.ca/people/"
          },
          {
           "name": "Amy Wotherspoon",
-          "role": "PD (dự án Silva21)",
+          "role": "Nghiên cứu sau tiến sĩ (dự án Silva21)",
+          "url": "https://irss.forestry.ubc.ca/people/"
+         },
+         {
+          "name": "Harry Seely",
+          "role": "Nghiên cứu sau tiến sĩ (mạng nơ-ron sâu ước tính sinh khối rừng từ ALS)",
           "url": "https://irss.forestry.ubc.ca/people/"
          },
          {
           "name": "Juan Pedro Carbonell-Rivera",
-          "role": "PD (địa tin học, lập bản đồ nhiên liệu rừng)",
+          "role": "Nghiên cứu sau tiến sĩ (địa tin học, lập bản đồ nhiên liệu rừng)",
           "url": "https://irss.forestry.ubc.ca/people/"
          },
          {
           "name": "Ramon Melser",
-          "role": "PD / NCS (viễn thám và GIS)",
+          "role": "Nghiên cứu sau tiến sĩ / NCS (viễn thám và GIS)",
           "url": "https://irss.forestry.ubc.ca/people/"
          },
          {
           "name": "Brent Murray",
-          "role": "PD (kiểm kê rừng đa nguồn, học sâu)",
+          "role": "Nghiên cứu sau tiến sĩ (kiểm kê rừng đa nguồn, học sâu)",
           "url": "https://irss.forestry.ubc.ca/people/"
          },
          {
           "name": "Eliceo Ruiz Guzman",
-          "role": "NCS (viễn thám nhiên liệu cháy rừng)",
+          "role": "Nghiên cứu sinh (viễn thám nhiên liệu cháy rừng)",
           "url": "https://irss.forestry.ubc.ca/people/"
          },
          {
@@ -2612,22 +4505,22 @@
         "people": [
          {
           "name": "Michael Wulder",
-          "role": "NCV cao cấp (viễn thám rừng, NTEMS)",
+          "role": "Nghiên cứu viên cao cấp (viễn thám rừng, NTEMS)",
           "url": "https://nfis.org"
          },
          {
           "name": "Joanne White",
-          "role": "NCV cao cấp (kiểm kê rừng, chuỗi thời gian vệ tinh)",
+          "role": "Nghiên cứu viên cao cấp (kiểm kê rừng, chuỗi thời gian vệ tinh)",
           "url": "https://nfis.org"
          },
          {
           "name": "Txomin Hermosilla",
-          "role": "NCV (Composite-2-Change, bản đồ lớp phủ rừng)",
+          "role": "Nghiên cứu viên (Composite-2-Change, bản đồ lớp phủ rừng)",
           "url": "https://nfis.org"
          },
          {
           "name": "Piotr Tompalski",
-          "role": "NCV (LiDAR và viễn thám lâm nghiệp)",
+          "role": "Nghiên cứu viên (LiDAR và viễn thám lâm nghiệp)",
           "url": "https://nfis.org"
          }
         ],
@@ -2662,7 +4555,7 @@
         "people": [
          {
           "name": "Maycira Costa",
-          "role": "GD, GS (Ghế Lãnh đạo BC về Viễn thám Môi trường)",
+          "role": "Giám đốc, GS (Ghế Lãnh đạo BC về Viễn thám Môi trường)",
           "url": "https://uvicspectral.com/"
          },
          {
@@ -2682,7 +4575,7 @@
          },
          {
           "name": "Mohsen Ghanbari",
-          "role": "PD (học máy, phần mềm SKeMa)",
+          "role": "Nghiên cứu sau tiến sĩ (học máy, phần mềm SKeMa)",
           "url": "https://uvicspectral.com/"
          },
          {
@@ -2750,12 +4643,12 @@
         "people": [
          {
           "name": "Randall Scharien",
-          "role": "GD, PGS (viễn thám vi sóng, băng biển)",
+          "role": "Giám đốc, PGS (viễn thám vi sóng, băng biển)",
           "url": "https://icelab.ca/"
          },
          {
           "name": "Chimira Andres",
-          "role": "PD (địa vật lý, SAR độ nhám băng biển)",
+          "role": "Nghiên cứu sau tiến sĩ (địa vật lý, SAR độ nhám băng biển)",
           "url": "https://icelab.ca/"
          },
          {
@@ -2765,12 +4658,12 @@
          },
          {
           "name": "Maeva Gauthier",
-          "role": "NCS (địa lý cộng đồng và khí hậu Bắc Cực)",
+          "role": "Nghiên cứu sinh (địa lý cộng đồng và khí hậu Bắc Cực)",
           "url": "https://icelab.ca/"
          },
          {
           "name": "Chris Bone",
-          "role": "PGS, TBP Địa lý (GIS, mô phỏng không gian)",
+          "role": "Phó giáo sư, TBP Địa lý (GIS, mô phỏng không gian)",
           "url": "https://www.uvic.ca/socialsciences/geography/"
          }
         ],
@@ -2783,6 +4676,52 @@
         ],
         "sources": [
          "https://icelab.ca/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "ASL Environmental Sciences",
+     "type": "institute",
+     "research": "ASL Environmental Sciences (Sidney/Victoria, BC): công ty Canada chuyên về hải dương học vật lý, viễn thám biển, âm học dưới nước và giám sát băng/môi trường biển.",
+     "url": "https://aslenv.com/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://aslenv.com/",
+     "scopeNote": "Lãnh đạo và các nhà khoa học hải dương học chủ chốt.",
+     "units": [
+      {
+       "name": "Lãnh đạo và khoa học biển",
+       "kind": "Doanh nghiệp công nghệ quan sát Trái Đất",
+       "parent": "ASL Environmental Sciences",
+       "topics": "Viễn thám biển, hải dương học vật lý, âm học dưới nước, băng biển.",
+       "url": "https://aslenv.com/",
+       "location": "Sidney, BC",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jan Buermans",
+          "role": "Chủ tịch & CEO (ASL AQFlow / ASL Environmental Sciences)",
+          "url": "https://aslenv.com/"
+         },
+         {
+          "name": "David Fissel",
+          "role": "Nghiên cứu viên cao cấp (hải dương học và viễn thám biển)",
+          "url": "https://aslenv.com/"
+         },
+         {
+          "name": "Matthew Asplin",
+          "role": "Chuyên gia / NCV (hải dương học và băng biển)",
+          "url": "https://aslenv.com/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://aslenv.com/"
         ],
         "note": "",
         "checked": "2026-12-19"
@@ -2821,12 +4760,12 @@
         "people": [
          {
           "name": "Claude Duguay",
-          "role": "GS (viễn thám quang học/vi sóng, băng hồ, tuyết)",
+          "role": "Giáo sư (viễn thám quang học/vi sóng, băng hồ, tuyết)",
           "url": "https://uwaterloo.ca/geography-environmental-management/"
          },
          {
           "name": "Richard Kelly",
-          "role": "GS (viễn thám băng quyển và thủy văn tuyết)",
+          "role": "Giáo sư (viễn thám băng quyển và thủy văn tuyết)",
           "url": "https://uwaterloo.ca/geography-environmental-management/"
          },
          {
@@ -2841,12 +4780,12 @@
          },
          {
           "name": "Su-Yin Tan",
-          "role": "GD AGRL (địa tin học, phân tích dữ liệu không gian)",
+          "role": "Giám đốc AGRL (địa tin học, phân tích dữ liệu không gian)",
           "url": "https://uwaterloo.ca/geography-environmental-management/"
          },
          {
           "name": "Ellsworth LeDrew",
-          "role": "GS danh dự xuất sắc (băng quyển, vi sóng thụ động)",
+          "role": "Giáo sư danh dự xuất sắc (băng quyển, vi sóng thụ động)",
           "url": "https://uwaterloo.ca/geography-environmental-management/"
          },
          {
@@ -2862,6 +4801,36 @@
          {
           "name": "Derek Robinson",
           "role": "Giảng viên (GIS, mô hình sử dụng đất và carbon)",
+          "url": "https://uwaterloo.ca/geography-environmental-management/"
+         },
+         {
+          "name": "Justin Murfitt",
+          "role": "Nghiên cứu sau tiến sĩ (nhóm GS Claude Duguay, viễn thám băng hồ)",
+          "url": "https://uwaterloo.ca/geography-environmental-management/"
+         },
+         {
+          "name": "Kiana Zolfaghari",
+          "role": "Nghiên cứu sau tiến sĩ (nhóm GS Claude Duguay, viễn thám băng hồ)",
+          "url": "https://uwaterloo.ca/geography-environmental-management/"
+         },
+         {
+          "name": "Maria Shaposhnikova",
+          "role": "Nghiên cứu sinh (nhóm GS Claude Duguay, băng hồ)",
+          "url": "https://uwaterloo.ca/geography-environmental-management/"
+         },
+         {
+          "name": "Jaya Sree Mugunthan",
+          "role": "Nghiên cứu sinh (nhóm GS Claude Duguay)",
+          "url": "https://uwaterloo.ca/geography-environmental-management/"
+         },
+         {
+          "name": "Samuel J. Johnston",
+          "role": "Nghiên cứu sinh (nhóm GS Claude Duguay)",
+          "url": "https://uwaterloo.ca/geography-environmental-management/"
+         },
+         {
+          "name": "Hayley Kavanagh",
+          "role": "Nghiên cứu sinh (nhóm GS Claude Duguay)",
           "url": "https://uwaterloo.ca/geography-environmental-management/"
          }
         ],
@@ -2893,42 +4862,42 @@
          },
          {
           "name": "Lanying (Bella) Wang",
-          "role": "TrGS nghiên cứu (GeoAI, lập bản đồ carbon trên mặt đất)",
+          "role": "Trợ lý giáo sư nghiên cứu (GeoAI, lập bản đồ carbon trên mặt đất)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Michael A. Chapman",
-          "role": "GS / cộng tác viên (ảnh, LiDAR di động)",
+          "role": "Giáo sư / cộng tác viên (ảnh, LiDAR di động)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Saied Pirasteh",
-          "role": "GS thỉnh giảng (GeoAI, quan sát Trái Đất)",
+          "role": "Giáo sư thỉnh giảng (GeoAI, quan sát Trái Đất)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Hongjie He",
-          "role": "NCV / PD (thị giác máy tính và GeoAI)",
+          "role": "Nghiên cứu viên / PD (thị giác máy tính và GeoAI)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Kyle Gao",
-          "role": "NCV / PD (thị giác máy tính và GeoAI)",
+          "role": "Nghiên cứu viên / PD (thị giác máy tính và GeoAI)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Hongzhang Xu",
-          "role": "NCS / học viên",
+          "role": "Nghiên cứu sinh / học viên",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Dening Lu",
-          "role": "NCS / học viên",
+          "role": "Nghiên cứu sinh / học viên",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Wentao Sun",
-          "role": "NCS / học viên",
+          "role": "Nghiên cứu sinh / học viên",
           "url": "https://uwaterloo.ca/"
          }
         ],
@@ -2971,22 +4940,22 @@
          },
          {
           "name": "K. Andrea Scott",
-          "role": "PGS (SAR băng biển, học sâu, đồng hóa dữ liệu)",
+          "role": "Phó giáo sư (SAR băng biển, học sâu, đồng hóa dữ liệu)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Youssef Nafea",
-          "role": "NCS (phân loại băng biển và phát hiện mây)",
+          "role": "Nghiên cứu sinh (phân loại băng biển và phát hiện mây)",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Quanyun (Daniel) Wu",
-          "role": "NCV / học viên",
+          "role": "Nghiên cứu viên / học viên",
           "url": "https://uwaterloo.ca/"
          },
          {
           "name": "Niloofar Azad",
-          "role": "NCV / học viên",
+          "role": "Nghiên cứu viên / học viên",
           "url": "https://uwaterloo.ca/"
          },
          {
@@ -3001,7 +4970,12 @@
          },
          {
           "name": "Jayden Hsiao",
-          "role": "NCV (phân đoạn băng biển từ SAR và vi sóng thụ động)",
+          "role": "Nghiên cứu viên (phân đoạn băng biển từ SAR và vi sóng thụ động)",
+          "url": "https://uwaterloo.ca/"
+         },
+         {
+          "name": "Fernando J. Pena Cantu",
+          "role": "Nghiên cứu sinh (SAR băng biển, dung hợp dữ liệu đa phương thức)",
           "url": "https://uwaterloo.ca/"
          }
         ],
@@ -3053,10 +5027,10 @@
      "type": "university",
      "research": "Nhóm nghiên cứu Viễn thám Biến đổi Môi trường (ReSEC) tại Đại học Wilfrid Laurier: thủy văn vùng lạnh, động lực băng hồ, tương tác khí hậu và mô hình số.",
      "url": "https://reseclab.ca/",
-     "coverage": "partial",
+     "coverage": "full",
      "structure": "",
      "structureUrl": "https://reseclab.ca/",
-     "scopeNote": "Các thành viên cốt lõi trên trang web của ReSEC Lab.",
+     "scopeNote": "Toàn bộ thành viên chính thức trên trang nhân sự của ReSEC Lab (bao gồm giảng viên, nghiên cứu viên, học viên cao học, trợ lý và kỹ thuật viên).",
      "units": [
       {
        "name": "Thành viên ReSEC Lab",
@@ -3068,12 +5042,12 @@
         "people": [
          {
           "name": "Homa Kheyrollah Pour",
-          "role": "GD, PGS, Ghế Nghiên cứu Canada",
+          "role": "Giám đốc, PGS, Ghế Nghiên cứu Canada",
           "url": "https://reseclab.ca/"
          },
          {
           "name": "Gifty Attiah",
-          "role": "NCV (Research Scientist)",
+          "role": "Nghiên cứu viên (Research Scientist)",
           "url": "https://reseclab.ca/"
          },
          {
@@ -3083,7 +5057,47 @@
          },
          {
           "name": "Andy Sekoh",
-          "role": "Học viên thạc sĩ",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Alyssa Scheifele",
+          "role": "Học viên thạc sĩ (THS)",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Christian Cameron",
+          "role": "Học viên thạc sĩ (THS, Toán/Địa lý)",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Lan Yi",
+          "role": "Trợ lý nghiên cứu bậc cử nhân",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Kirin Lorente",
+          "role": "Trợ lý nghiên cứu",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Stefanie Miklosovic",
+          "role": "Kỹ thuật viên thực địa và dữ liệu",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Dwayne Wohlgemuth",
+          "role": "Kỹ thuật viên thực địa mùa đông",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Branden Walker",
+          "role": "Kỹ thuật viên phòng thí nghiệm địa lý vật lý",
+          "url": "https://reseclab.ca/"
+         },
+         {
+          "name": "Moulik Budhiraja",
+          "role": "Kỹ sư phát triển hệ thống và quản trị web",
           "url": "https://reseclab.ca/"
          }
         ],
@@ -3097,10 +5111,55 @@
       }
      ],
      "networks": []
+    },
+    {
+     "name": "SkyWatch — Earth Observation Data Infrastructure",
+     "type": "institute",
+     "research": "SkyWatch (Waterloo, ON): công ty hạ tầng dữ liệu không gian cung cấp các nền tảng EarthCache, TerraStream và EXPLORE kết nối dữ liệu ảnh vệ tinh viễn thám toàn cầu cho doanh nghiệp, nhà nghiên cứu và nhà phát triển GIS.",
+     "url": "https://www.skywatch.com/",
+     "coverage": "limited",
+     "structure": "",
+     "structureUrl": "https://www.skywatch.com/",
+     "scopeNote": "Nhóm đồng sáng lập và lãnh đạo kỹ thuật chủ chốt.",
+     "units": [
+      {
+       "name": "Đồng sáng lập và ban điều hành",
+       "kind": "Doanh nghiệp công nghệ quan sát Trái Đất",
+       "parent": "SkyWatch",
+       "topics": "Hạ tầng dữ liệu EO, API ảnh vệ tinh, EarthCache, TerraStream.",
+       "url": "https://www.skywatch.com/",
+       "researchers": {
+        "people": [
+         {
+          "name": "James Slifierz",
+          "role": "Đồng sáng lập & CEO",
+          "url": "https://www.skywatch.com/"
+         },
+         {
+          "name": "Joel Cumming",
+          "role": "Giám đốc công nghệ (CTO)",
+          "url": "https://www.skywatch.com/"
+         },
+         {
+          "name": "Dexter Jagula",
+          "role": "Đồng sáng lập & Trưởng ban Quan hệ chính phủ",
+          "url": "https://www.skywatch.com/"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.skywatch.com/"
+        ],
+        "note": "",
+        "checked": "2026-12-19"
+       }
+      }
+     ],
+     "networks": []
     }
    ],
    "offset": [
-    0,
+    -6,
     -2
    ]
   },
@@ -3132,57 +5191,57 @@
         "people": [
          {
           "name": "Dustin Isleifson",
-          "role": "GD CEOS, PGS (viễn thám SAR băng biển)",
+          "role": "Giám đốc CEOS, PGS (viễn thám SAR băng biển)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Julienne Stroeve",
-          "role": "GS, Ghế Nghiên cứu Canada-150 (băng biển và viễn thám)",
+          "role": "Giáo sư, Ghế Nghiên cứu Canada-150 (băng biển và viễn thám)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Dorthe Dahl-Jensen",
-          "role": "GS, Ghế CERC (băng Bắc Cực và biến đổi khí hậu)",
+          "role": "Giáo sư, Ghế CERC (băng Bắc Cực và biến đổi khí hậu)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Karen Alley",
-          "role": "PGS (băng học và sông băng)",
+          "role": "Phó giáo sư (băng học và sông băng)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Kristina Brown",
-          "role": "TrGS, Ghế Nghiên cứu Canada bậc 2",
+          "role": "Trợ lý giáo sư, Ghế Nghiên cứu Canada bậc 2",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Eric Collins",
-          "role": "PGS, Ghế Nghiên cứu Canada bậc 2",
+          "role": "Phó giáo sư, Ghế Nghiên cứu Canada bậc 2",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Alex Crawford",
-          "role": "TrGS (khí hậu học vĩ độ cao)",
+          "role": "Trợ lý giáo sư (khí hậu học vĩ độ cao)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Jens Ehn",
-          "role": "PGS (vật lý biển Bắc Cực và quang học băng)",
+          "role": "Phó giáo sư (vật lý biển Bắc Cực và quang học băng)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Mostafa Fayek",
-          "role": "GS xuất sắc",
+          "role": "Giáo sư xuất sắc",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Philip Ferguson",
-          "role": "PGS (hệ thống không gian)",
+          "role": "Phó giáo sư (hệ thống không gian)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "John Hanesiak",
-          "role": "GS (khí quyển và tương tác băng biển)",
+          "role": "Giáo sư (khí quyển và tương tác băng biển)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
@@ -3207,7 +5266,7 @@
          },
          {
           "name": "Feiyue Wang",
-          "role": "GS, Phó trưởng khoa, Ghế Nghiên cứu Canada bậc 1",
+          "role": "Giáo sư, Phó trưởng khoa, Ghế Nghiên cứu Canada bậc 1",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
@@ -3217,12 +5276,12 @@
          },
          {
           "name": "David Babb",
-          "role": "NCV (băng biển và viễn thám Bắc Cực)",
+          "role": "Nghiên cứu viên (băng biển và viễn thám Bắc Cực)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          },
          {
           "name": "Vishnu Nandan",
-          "role": "NCV (viễn thám radar băng biển và tuyết)",
+          "role": "Nghiên cứu viên (viễn thám radar băng biển và tuyết)",
           "url": "https://umanitoba.ca/centre-for-earth-observation-science/"
          }
         ],

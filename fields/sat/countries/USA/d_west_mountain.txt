@@ -1,4 +1,5 @@
 
+
 @inst Stanford University — Dept. of Aeronautics & Astronautics (SLAB & Space Systems)
 city: stanford
 type: university
@@ -45,6 +46,49 @@ p: Antonio Rizza | PD | https://slab.stanford.edu/people
 p: Shane Lowe | NCS | https://slab.stanford.edu/people
 p: Yuji Takubo | NCS | https://slab.stanford.edu/people
 
+#unit Phòng thí nghiệm Hệ thống Tự hành (ASL)
+kind: Phòng thí nghiệm
+parent: Stanford University — Dept. of Aeronautics & Astronautics
+topics: Điều khiển tối ưu và học máy cho hệ thống tự hành, robot không gian, mô hình thế giới tin cậy và tự hành an toàn.
+url: https://stanfordasl.github.io/team/
+src: https://stanfordasl.github.io/team/
+p: Zhe Fu | PD | https://stanfordasl.github.io/team/
+p: Daniele Gammelli | PD | https://stanfordasl.github.io/team/
+p: Erik Bauer | NCS | https://stanfordasl.github.io/team/
+p: Hugo Buurmeijer | NCS | https://stanfordasl.github.io/team/
+p: Jadelynn Dao | NCS | https://stanfordasl.github.io/team/
+p: Matt Foutter | NCS | https://stanfordasl.github.io/team/
+p: Milan Ganai | NCS | https://stanfordasl.github.io/team/
+p: Jacky Kwok | NCS | https://stanfordasl.github.io/team/
+p: Yousef Liang | NCS | https://stanfordasl.github.io/team/
+p: Pranit Mohnot | NCS | https://stanfordasl.github.io/team/
+p: Daniel Morton | NCS | https://stanfordasl.github.io/team/
+p: Luis A. Pabon | NCS | https://stanfordasl.github.io/team/
+p: Xilun Zhang | NCS | https://stanfordasl.github.io/team/
+
+#unit Phòng thí nghiệm Định vị & Phương tiện Tự hành (NAV Lab)
+kind: Phòng thí nghiệm
+parent: Stanford University — Dept. of Aeronautics & Astronautics
+topics: Định vị, dẫn đường và đồng bộ thời gian trên Mặt Trăng (Lunar PNT), GNSS, định vị tự hành dựa trên thị giác máy tính và học máy.
+url: https://navlab.stanford.edu/people
+src: https://navlab.stanford.edu/people
+p: Guillem Casadesus Vila | NCS | https://navlab.stanford.edu/people
+p: Kaila Coimbra | NCS | https://navlab.stanford.edu/people
+p: Sri Aditya Deevi | NCS | https://navlab.stanford.edu/people
+p: Lyla Dong | NCS | https://navlab.stanford.edu/people
+p: Sitan Huang | NCS | https://navlab.stanford.edu/people
+p: Daniel Neamati | NCS | https://navlab.stanford.edu/people
+p: Asta Wu | NCS | https://navlab.stanford.edu/people
+p: Mira Partha | NCS | https://navlab.stanford.edu/people
+
+#unit Phòng thí nghiệm Môi trường Vũ trụ & Va chạm (ECLIPSE / SESS)
+kind: Phòng thí nghiệm
+parent: Stanford University — Dept. of Aeronautics & Astronautics
+topics: Tương tác tàu vũ trụ – môi trường, va chạm bụi/rác vũ trụ siêu tốc, vật lý plasma tái nhập và nhận thức miền không gian (SSA/SDA).
+url: https://eclipse.stanford.edu/people
+src: https://eclipse.stanford.edu/people
+p: Raymond Lau | NCS | https://eclipse.stanford.edu/people
+
 @inst California Institute of Technology (Caltech) — GALCIT / Aerospace
 city: pasadena
 type: university
@@ -78,6 +122,52 @@ p: Anthony Leonard | EM | https://aerospace.caltech.edu/people
 p: Harry Atwater | GS | https://eas.caltech.edu/
 p: Christina Cohen | NCV | https://eas.caltech.edu/
 
+#unit Phòng thí nghiệm Kết cấu Vũ trụ (Space Structures Laboratory)
+kind: Phòng thí nghiệm
+parent: California Institute of Technology — Dept. of Aerospace
+topics: Kết cấu không gian siêu nhẹ tự triển khai, điện mặt trời không gian (SSPP/DOLCE), cơ học vật liệu mỏng trên quỹ đạo.
+url: https://eas.caltech.edu/people/sergio-pellegrino
+src: https://eas.caltech.edu/people/sergio-pellegrino
+p: Flavia Palmeri | PD | https://eas.caltech.edu/people/sergio-pellegrino
+p: Divesh Soni | PD | https://eas.caltech.edu/people/sergio-pellegrino
+p: Federico Benazzo | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Michael Hwang | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Maria Kechri | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Tamar Levin Alperin | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Ashwin Manur | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Afonso Mesquita | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Tara Venkatadri | NCS | https://eas.caltech.edu/people/sergio-pellegrino
+p: Charles Sommer | Kỹ sư | https://eas.caltech.edu/people/sergio-pellegrino
+p: Alan Truong | Kỹ sư | https://eas.caltech.edu/people/sergio-pellegrino
+p: Terry Gdoutos | LK | https://eas.caltech.edu/people/sergio-pellegrino
+
+#unit Phòng thí nghiệm Robot & Điều khiển Tự hành (ARCL)
+kind: Phòng thí nghiệm
+parent: California Institute of Technology — Dept. of Aerospace
+topics: Điều khiển tự hành và bầy đàn tàu vũ trụ, định vị và dẫn đường đa tác tử, học máy cho động lực học không gian.
+url: https://aerospacerobotics.caltech.edu/people
+src: https://aerospacerobotics.caltech.edu/people
+p: Thomas Berrueta | PD | https://aerospacerobotics.caltech.edu/people
+p: Mahdi Taheri | PD | https://aerospacerobotics.caltech.edu/people
+p: Xiaohui Chen | Giáo sư thỉnh giảng | https://aerospacerobotics.caltech.edu/people
+p: Nikhil Ranganathan | NCS | https://aerospacerobotics.caltech.edu/people
+p: Fengze Xie | NCS | https://aerospacerobotics.caltech.edu/people
+p: Joshua Ibrahim | NCS | https://aerospacerobotics.caltech.edu/people
+p: Yujin An | NCS | https://aerospacerobotics.caltech.edu/people
+p: Joudi Hajar | NCS | https://aerospacerobotics.caltech.edu/people
+p: Satvik Kumar | NCS | https://aerospacerobotics.caltech.edu/people
+p: Haeyoon Han | NCS | https://aerospacerobotics.caltech.edu/people
+p: Deemo Chen | NCS | https://aerospacerobotics.caltech.edu/people
+p: Jedidiah D. Alindogan | NCS | https://aerospacerobotics.caltech.edu/people
+p: Gilchrist X Johnson | NCS | https://aerospacerobotics.caltech.edu/people
+p: Jose Leonardo Brenes Calderon | NCS | https://aerospacerobotics.caltech.edu/people
+p: Anahita Eshghetorki | NCS | https://aerospacerobotics.caltech.edu/people
+p: Min Kim | NCS | https://aerospacerobotics.caltech.edu/people
+p: Joshua Ramos | NCS | https://aerospacerobotics.caltech.edu/people
+p: Adrian Boedtker Ghansah | NCS | https://aerospacerobotics.caltech.edu/people
+p: Tara Saxena | NCS | https://aerospacerobotics.caltech.edu/people
+p: Nathalie Bieri | Học viên thạc sĩ thỉnh giảng | https://aerospacerobotics.caltech.edu/people
+
 @inst University of Southern California (USC) — Astronautical Engineering & SERC
 city: los_angeles
 type: university
@@ -105,7 +195,7 @@ p: Gerald Hintz | Giáo sư thỉnh giảng | https://astronautics.usc.edu/direc
 p: Michael Kezirian | Giáo sư thỉnh giảng | https://astronautics.usc.edu/directory
 p: Ryan S. Park | Giáo sư thực hành thỉnh giảng | https://astronautics.usc.edu/directory
 p: Ghanshyam Purshottamdas Purohit | Giáo sư thỉnh giảng | https://astronautics.usc.edu/directory
-p: Anita Sengupta | PGS thỉnh giảng | https://astronautics.usc.edu/directory
+p: Anita Sengupta | Phó giáo sư thỉnh giảng | https://astronautics.usc.edu/directory
 p: James Richard Wertz | Giáo sư thỉnh giảng | https://astronautics.usc.edu/directory
 p: Jim Chase | GV | https://astronautics.usc.edu/directory
 p: David Lee | GV | https://astronautics.usc.edu/directory
@@ -118,6 +208,7 @@ p: Edwin Ordoukhanian | GV | https://astronautics.usc.edu/directory
 p: David Reese | GV | https://astronautics.usc.edu/directory
 p: Madhu Thangavelu | GV | https://astronautics.usc.edu/directory
 p: Robert Brett Williams | GV | https://astronautics.usc.edu/directory
+p: Parisa Pouya | NCS | https://astronautics.usc.edu/directory
 
 @inst UC Berkeley — Space Sciences Laboratory (SSL)
 city: berkeley
@@ -178,7 +269,7 @@ p: Xiaolin Zhong | GS | https://www.mae.ucla.edu/people
 p: Jason L. Speyer | EM | https://www.mae.ucla.edu/people
 p: Tsu-Chin Tsao | GS | https://www.mae.ucla.edu/people
 p: Veronica J. Santos | GS | https://www.mae.ucla.edu/people
-p: Christopher S. Lynch | GS thỉnh giảng | https://www.mae.ucla.edu/people
+p: Christopher S. Lynch | Giáo sư thỉnh giảng | https://www.mae.ucla.edu/people
 
 #unit Khoa Khoa học Trái đất, Hành tinh & Vũ trụ (EPSS) & Vật lý Vũ trụ
 kind: Khoa
@@ -217,8 +308,8 @@ p: Kalyanasundaram Seshadri | GS | https://mae.ucsd.edu/faculty
 p: Antonio Sanchez | GS | https://mae.ucsd.edu/faculty
 p: Oliver Schmidt | PGS | https://mae.ucsd.edu/faculty
 p: Abhishek Saha | PGS | https://mae.ucsd.edu/faculty
-p: Mark Anderson | PGS giảng dạy | https://mae.ucsd.edu/faculty
-p: Zahra Sadeghizadeh | TrGS giảng dạy | https://mae.ucsd.edu/faculty
+p: Mark Anderson | Phó giáo sư giảng dạy | https://mae.ucsd.edu/faculty
+p: Zahra Sadeghizadeh | Trợ lý giáo sư giảng dạy | https://mae.ucsd.edu/faculty
 p: Miroslav Krstic | GS | https://mae.ucsd.edu/faculty
 p: Boris Kramer | PGS | https://mae.ucsd.edu/faculty
 p: Mamadou Diagne | TrGS | https://mae.ucsd.edu/faculty
@@ -232,6 +323,17 @@ p: Carlos Coimbra | GS | https://mae.ucsd.edu/faculty
 p: Jan Kleissl | GS | https://mae.ucsd.edu/faculty
 p: Padmini Rangamani | GS | https://mae.ucsd.edu/faculty
 p: Sergei Krasheninnikov | GS | https://mae.ucsd.edu/faculty
+
+#unit Phòng thí nghiệm Tối ưu Thiết kế Quy mô lớn (LSDO) & Nhóm Astrodynamics
+kind: Phòng thí nghiệm
+parent: UC San Diego — Dept. of Mechanical and Aerospace Engineering
+topics: Tối ưu hóa thiết kế đa ngành (MDO/OpenMDAO) cho hệ thống bay và vệ tinh, cơ học quỹ đạo xGEO, rác vũ trụ và ước lượng trạng thái.
+url: https://lsdo.ucsd.edu/people
+src: https://lsdo.ucsd.edu/people ; https://mae.ucsd.edu/faculty
+p: Bingran Wang | PD | https://lsdo.ucsd.edu/people
+p: Andrew Fletcher | NCS | https://lsdo.ucsd.edu/people
+p: Anugrah Jo Joshy | NCS | https://lsdo.ucsd.edu/people
+p: Benjamin Hanson | NCS | https://mae.ucsd.edu/faculty
 
 @inst UC Davis — Dept. of Mechanical and Aerospace Engineering
 city: davis
@@ -258,6 +360,20 @@ p: Stephen K. Robinson | GS | https://mae.ucdavis.edu/directory
 p: Sanjay S. Joshi | GS | https://mae.ucdavis.edu/directory
 p: Rich Whittle | TrGS | https://mae.ucdavis.edu/directory
 p: Christina Harvey | TrGS | https://mae.ucdavis.edu/directory
+
+#unit Phòng thí nghiệm Tích hợp & Hiệu năng Người – Robot – Phương tiện (HRVIP)
+kind: Phòng thí nghiệm
+parent: UC Davis — Dept. of Mechanical and Aerospace Engineering
+topics: Du hành vũ trụ con người, y sinh không gian, điều khiển dự báo cho CubeSat, robot tự hành cho nông nghiệp không gian và an toàn hàng không vũ trụ.
+url: https://hrvip.ucdavis.edu/people
+src: https://hrvip.ucdavis.edu/people
+p: Sarah O'Meara | NCV | https://hrvip.ucdavis.edu/people
+p: Brian Huo | Quản lý phòng thí nghiệm | https://hrvip.ucdavis.edu/people
+p: Joe Morrison | NCS | https://hrvip.ucdavis.edu/people
+p: Russell Graf | THS | https://hrvip.ucdavis.edu/people
+p: Chris Andrade | THS | https://hrvip.ucdavis.edu/people
+p: Cameron Ricketts | THS | https://hrvip.ucdavis.edu/people
+p: Mahima Rudrapati | THS | https://hrvip.ucdavis.edu/people
 
 @inst UC Irvine — Dept. of Mechanical and Aerospace Engineering
 city: irvine
@@ -367,15 +483,46 @@ p: Mehran Mesbahi | GS | https://www.aa.washington.edu/people/faculty
 p: Bhuvana Srinivasan | GS | https://www.aa.washington.edu/people/faculty
 p: Justin Little | PGS | https://www.aa.washington.edu/people/faculty
 p: Alan Kaptanoglu | TrGS | https://www.aa.washington.edu/people/faculty
-p: Carl Knowlen | PGS nghiên cứu | https://www.aa.washington.edu/people/faculty
+p: Carl Knowlen | Phó giáo sư nghiên cứu | https://www.aa.washington.edu/people/faculty
 p: Kristi Morgansen | GS | https://www.aa.washington.edu/people/faculty
 p: Amir Taghvaei | TrGS | https://www.aa.washington.edu/people/faculty
 p: Karen Leung | TrGS | https://www.aa.washington.edu/people/faculty
 p: Eli Livne | GS | https://www.aa.washington.edu/people/faculty
 p: Uri Shumlak | GS | https://www.aa.washington.edu/people/faculty
-p: Owen Williams | PGS nghiên cứu | https://www.aa.washington.edu/people/faculty
+p: Owen Williams | Phó giáo sư nghiên cứu | https://www.aa.washington.edu/people/faculty
 p: Dana Dabiri | GS | https://www.aa.washington.edu/people/faculty
 p: Michael B. Bragg | EM | https://www.aa.washington.edu/people/faculty
+
+#unit Phòng thí nghiệm Đẩy Không gian (SPACE Lab) & Plasma (PLASMAWISE / Z-Pinch)
+kind: Phòng thí nghiệm
+parent: University of Washington — William E. Boeing Dept. of A&A
+topics: Động cơ đẩy điện/plasma (helicon, pulsed inductive thruster), chẩn đoán plasma, mô phỏng plasma không gian và hợp hạch Z-Pinch.
+url: https://www.uwspacelab.com
+src: https://www.uwspacelab.com ; https://www.aa.washington.edu/faculty/bhuvana-srinivasan ; https://www.aa.washington.edu/people/faculty
+p: Curtis Promislow | NCV | https://www.uwspacelab.com
+p: Bennett Diamond | Kỹ sư nghiên cứu | https://www.uwspacelab.com
+p: Daniel Alex | NCS | https://www.aa.washington.edu/faculty/bhuvana-srinivasan
+p: Asher Beck | NCS | https://www.aa.washington.edu/faculty/bhuvana-srinivasan
+p: Jeffrey Contri | NCS | https://www.aa.washington.edu/faculty/bhuvana-srinivasan
+p: Vignesh Krishna Kumar | NCS | https://www.aa.washington.edu/faculty/bhuvana-srinivasan
+p: Lucio Murillo | NCS | https://www.aa.washington.edu/faculty/bhuvana-srinivasan
+p: Kendall Trellue | NCS | https://www.aa.washington.edu/people/faculty
+
+#unit Phòng thí nghiệm Robot, Hàng không & Mạng Thông tin (RAIN Lab)
+kind: Phòng thí nghiệm
+parent: University of Washington — William E. Boeing Dept. of A&A
+topics: Lý thuyết điều khiển, hệ thống hàng không vũ trụ mạng lưới và tự hành, tối ưu hóa và GNC tàu vũ trụ đa tác tử.
+url: https://github.com/uw-rain-lab
+src: https://github.com/uw-rain-lab ; https://www.aa.washington.edu/people/faculty
+p: Qishi "Jackson" Zhou | NCS | https://github.com/uw-rain-lab
+p: Shiva Shakeri | NCS | https://github.com/uw-rain-lab
+p: Yifu Wang | NCS | https://github.com/uw-rain-lab
+p: Joseph Pinkston | NCS | https://github.com/uw-rain-lab
+p: Joalda Morancy | NCS | https://github.com/uw-rain-lab
+p: Cheng "Justin" Chang | NCS | https://github.com/uw-rain-lab
+p: Brendan Garwood | NCS | https://github.com/uw-rain-lab
+p: Justin Ganiban | NCS | https://github.com/uw-rain-lab
+p: Ruiqi Li | NCS | https://github.com/uw-rain-lab
 
 @inst University of Colorado Boulder — Smead Aerospace, CCAR, BioServe & LASP
 city: boulder
@@ -431,14 +578,35 @@ topics: Thiết bị bay vũ trụ, CubeSat (CIRBE, CSSWE), bức xạ cực tí
 url: https://lasp.colorado.edu/people
 src: https://lasp.colorado.edu/people
 p: Dan Baker | GS | https://lasp.colorado.edu/people
-p: Frank Eparvier | NCV cao cấp | https://lasp.colorado.edu/people
-p: Tom Woods | NCV cao cấp | https://lasp.colorado.edu/people
+p: Frank Eparvier | Nghiên cứu viên cao cấp | https://lasp.colorado.edu/people
+p: Tom Woods | Nghiên cứu viên cao cấp | https://lasp.colorado.edu/people
 p: Xinlin Li | GS | https://lasp.colorado.edu/people
 p: Lauren Blum | TrGS | https://lasp.colorado.edu/people
 p: Robert Ergun | GS | https://lasp.colorado.edu/people
 p: David Malaspina | PGS | https://lasp.colorado.edu/people
 p: Mark Rast | GS | https://lasp.colorado.edu/people
 p: Kevin France | GS | https://lasp.colorado.edu/people
+
+#unit Phòng thí nghiệm AVS, ORCCA & Cơ học Thiên thể (CCAR)
+kind: Phòng thí nghiệm
+parent: University of Colorado Boulder — Smead Aerospace & CCAR
+topics: Tự hành tàu vũ trụ và mô phỏng Basilisk (AVS Lab), GNC tiểu hành tinh và EDL (ORCCA Lab), động lực học thiên thể và vệ tinh nhỏ (CSML).
+url: https://www.colorado.edu/faculty/mcmahon/people
+src: https://hanspeterschaub.info ; https://hanspeterschaub.info/assoc.html ; https://www.colorado.edu/faculty/mcmahon/people ; https://www.colorado.edu/aerospace/daniel-scheeres
+p: Anaïs P. Cheval | NCS | https://hanspeterschaub.info
+p: Juan Garcia Bonilla | NCS | https://hanspeterschaub.info
+p: Amy Haft | NCS | https://hanspeterschaub.info
+p: Reece Humphreys | Trợ lý nghiên cứu | https://hanspeterschaub.info/assoc.html
+p: Maria Salvato | KM | https://hanspeterschaub.info/assoc.html
+p: Yuto Nakagawa | KM | https://hanspeterschaub.info/assoc.html
+p: Kristen Ahner | NCS | https://www.colorado.edu/faculty/mcmahon/people
+p: Grace Calkins | NCS | https://www.colorado.edu/faculty/mcmahon/people
+p: Zach Donovan | NCS | https://www.colorado.edu/faculty/mcmahon/people
+p: Zack Ellis | NCS | https://www.colorado.edu/faculty/mcmahon/people
+p: Giovanni Fereoli | NCS | https://www.colorado.edu/faculty/mcmahon/people
+p: Ashish Cavale | NCS | https://www.colorado.edu/aerospace/daniel-scheeres
+p: Ethan Dennis | NCS | https://www.colorado.edu/aerospace/daniel-scheeres
+p: Kristen Amarell | NCS | https://www.colorado.edu/aerospace/daniel-scheeres
 
 @inst Colorado School of Mines — Center for Space Resources
 city: golden
@@ -459,7 +627,7 @@ src: https://space.mines.edu/people
 p: Angel Abbud-Madrid | GD | https://space.mines.edu/people
 p: Christopher Dreyer | Giáo sư thực hành | https://space.mines.edu/people
 p: George Sowers | Giáo sư thực hành | https://space.mines.edu/people
-p: Ian Jehn | TrGS nghiên cứu | https://space.mines.edu/people
+p: Ian Jehn | Trợ lý giáo sư nghiên cứu | https://space.mines.edu/people
 p: Frankie Zhu | TrGS | https://space.mines.edu/people
 
 @inst Colorado State University — Mechanical Engineering (Space / Electric Propulsion)
@@ -483,7 +651,17 @@ p: Azer P. Yalin | GS | https://www.engr.colostate.edu/me/
 p: Ciprian Dumitrache | TrGS | https://www.engr.colostate.edu/me/
 p: Bret Windom | PGS | https://www.engr.colostate.edu/me/
 p: Bryan Willson | GS | https://www.engr.colostate.edu/me/
-p: Jide Williams | TrGS giảng dạy | https://www.engr.colostate.edu/me/
+p: Jide Williams | Trợ lý giáo sư giảng dạy | https://www.engr.colostate.edu/me/
+p: Casey Farnell | NCV | https://projects-web.engr.colostate.edu/ionstand/
+p: Cody Farnell | NCV | https://projects-web.engr.colostate.edu/ionstand/
+p: Seth Thompson | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Seth Antozzi | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Jacob Gottfried | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Jonathan Stienike | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Parneeth Lokini | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Evan Ronzone | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Seth Wilson | NCS | https://projects-web.engr.colostate.edu/ionstand/
+p: Emily Ku | NCS | https://projects-web.engr.colostate.edu/ionstand/
 
 @inst U.S. Air Force Academy (USAFA) — Dept. of Astronautics
 city: colorado_springs
@@ -601,6 +779,9 @@ p: Craig Hardgrove | PGS | https://sese.asu.edu/people/faculty
 p: Mark Robinson | GS | https://sese.asu.edu/people/faculty
 p: Maitrayee Bose | PGS | https://sese.asu.edu/people/faculty
 p: Sara Imari Walker | GS | https://sese.asu.edu/people/faculty
+p: Joe DuBois | Kỹ sư cơ khí trưởng (LunaH-Map) | https://lunahmap.asu.edu/
+p: Cristy Ladwig | Quản lý dự án (SPARCS) | https://sparcs.asu.edu/team
+p: Johnathan Gamaunt | NCS | https://sparcs.asu.edu/team
 
 @inst University of Arizona — AME & Space Mission Instruments (LPL)
 city: tucson
@@ -628,7 +809,7 @@ p: Daniel Larsson | TrGS | https://ame.engineering.arizona.edu/people/core-facul
 p: Christoph Mertens | TrGS | https://ame.engineering.arizona.edu/people/core-faculty
 p: Hossein Rastgoftar | TrGS | https://ame.engineering.arizona.edu/people/core-faculty
 p: Sergey V. Shkarayev | GS | https://ame.engineering.arizona.edu/people/core-faculty
-p: Richard Stehle | PGS thực hành | https://ame.engineering.arizona.edu/people/core-faculty
+p: Richard Stehle | Phó giáo sư thực hành | https://ame.engineering.arizona.edu/people/core-faculty
 p: James A. S. Threadgill | TrGS | https://ame.engineering.arizona.edu/people/core-faculty
 p: Xiaoyi Wu | PGS | https://ame.engineering.arizona.edu/people/core-faculty
 p: Vitaliy Yurkiv | TrGS | https://ame.engineering.arizona.edu/people/core-faculty
@@ -671,7 +852,7 @@ p: L. Wahyu Lestari | GS | https://prescott.erau.edu/college-engineering/aerospa
 p: Yabin Liao | PGS | https://prescott.erau.edu/college-engineering/aerospace-engineering
 p: M. Ron Madler | GS | https://prescott.erau.edu/college-engineering/aerospace-engineering
 p: Kaela Martin | GS | https://prescott.erau.edu/college-engineering/aerospace-engineering
-p: Dennis Moreno Ortega | TrGS thỉnh giảng | https://prescott.erau.edu/college-engineering/aerospace-engineering
+p: Dennis Moreno Ortega | Trợ lý giáo sư thỉnh giảng | https://prescott.erau.edu/college-engineering/aerospace-engineering
 p: S. Mark Sensmeier | GS | https://prescott.erau.edu/college-engineering/aerospace-engineering
 p: Joseph Smith | TrGS | https://prescott.erau.edu/college-engineering/aerospace-engineering
 p: Sarasija Sudharsan | TrGS | https://prescott.erau.edu/college-engineering/aerospace-engineering
@@ -697,7 +878,7 @@ p: Noel Richardson | PGS | https://erau.edu
 p: S. Darrel Smith | GS | https://erau.edu
 p: Sunil Thapa | TrGS | https://erau.edu
 p: Michele Zanolin | GS | https://erau.edu
-p: Brandon Hartfiel | GV thỉnh giảng | https://erau.edu
+p: Brandon Hartfiel | Giảng viên thỉnh giảng | https://erau.edu
 
 @inst New Mexico State University (NMSU) — MAE & ECE (Space Communications)
 city: las_cruces
@@ -787,13 +968,13 @@ p: Hollis Dinwiddie | GV | https://www.nmt.edu/academics/mecheng/faculty/
 p: Julie Ford | GS | https://www.nmt.edu/academics/mecheng/faculty/
 p: Ashok Ghosh | PGS | https://www.nmt.edu/academics/mecheng/faculty/
 p: Frank Austin Mier | TrGS | https://www.nmt.edu/academics/mecheng/faculty/
-p: Masoud Naghdi | TrGS thỉnh giảng | https://www.nmt.edu/academics/mecheng/faculty/
+p: Masoud Naghdi | Trợ lý giáo sư thỉnh giảng | https://www.nmt.edu/academics/mecheng/faculty/
 p: Curtis O'Malley | PGS | https://www.nmt.edu/academics/mecheng/faculty/
 p: Donghyeon Ryu | PGS | https://www.nmt.edu/academics/mecheng/faculty/
 p: Tie Wei | PGS | https://www.nmt.edu/academics/mecheng/faculty/
 p: Andrei Zagrai | GS | https://www.nmt.edu/academics/mecheng/faculty/
 p: David Grow | LK | https://www.nmt.edu/academics/mecheng/faculty/
-p: Laura Jacobs | PGS liên kết | https://www.nmt.edu/academics/mecheng/faculty/
+p: Laura Jacobs | Phó giáo sư liên kết | https://www.nmt.edu/academics/mecheng/faculty/
 p: Peter F. Gerity | EM | https://www.nmt.edu/academics/mecheng/faculty/
 p: Warren Ostergren | EM | https://www.nmt.edu/academics/mecheng/faculty/
 
@@ -872,10 +1053,294 @@ p: Wade Albright | GD | https://asf.alaska.edu/
 p: Robert McCoy | Giám đốc Viện Địa vật lý | https://asf.alaska.edu/
 p: Nettie La Belle-Hamer | Phó giám đốc Viện Địa vật lý | https://asf.alaska.edu/
 p: Franz J. Meyer | Nhà khoa học trưởng ASF | https://asf.alaska.edu/
-p: Ruediger Gens | NCV cao cấp | https://asf.alaska.edu/
+p: Ruediger Gens | Nghiên cứu viên cao cấp | https://asf.alaska.edu/
 p: Peter Delamere | GS | https://www.gi.alaska.edu/research/space-physics
 p: Mark Conde | GS | https://www.gi.alaska.edu/research/space-physics
 p: Hui Zhang | GS | https://www.gi.alaska.edu/research/space-physics
-p: Don Hampton | PGS nghiên cứu | https://www.gi.alaska.edu/research/space-physics
+p: Don Hampton | Phó giáo sư nghiên cứu | https://www.gi.alaska.edu/research/space-physics
 p: William Bristow | GS | https://www.gi.alaska.edu/research/space-physics
 p: Antonius Otto | EM | https://www.gi.alaska.edu/research/space-physics
+
+@inst Portland State University — Portland State Aerospace Society (PSAS) & OreSat
+city: portland_or
+type: university
+url: https://oresat.org/who-we-are
+research: Vệ tinh nhỏ mã nguồn mở OreSat (vệ tinh đầu tiên của bang Oregon), thiết kế hệ thống nhúng/bus CubeSat mô-đun, tên lửa nghiên cứu nhiên liệu lỏng và khoa học nhiệt – chất lỏng.
+coverage: partial
+structure: 
+structureUrl: https://psas.pdx.edu/teams/
+scope: Tổng hợp cố vấn giảng viên chính của PSAS/OreSat (ECE) và các giảng viên liên kết cơ học chất lỏng/nhiệt thuộc MME, Portland State University (12/2026).
+
+#unit Chương trình Vệ tinh OreSat / PSAS & Nhóm Nhiệt – Chất lỏng (ECE & MME)
+kind: Nhóm nghiên cứu
+parent: Portland State University — Maseeh College of Engineering & Computer Science
+topics: CubeSat mã nguồn mở OreSat, phần cứng bay và hệ thống nhúng vũ trụ, cơ học chất lỏng rối và mô phỏng CFD.
+url: https://oresat.org/who-we-are
+src: https://oresat.org/who-we-are ; https://psas.pdx.edu/teams/ ; https://www.pdx.edu/electrical-computer-engineering/faculty-staff
+p: Andrew Greenberg | GV | https://www.pdx.edu/electrical-computer-engineering/faculty-staff
+p: Raúl Bayoán Cal | GS | https://psas.pdx.edu/teams/
+p: Derek Tretheway | PGS | https://psas.pdx.edu/teams/
+p: Gerald Recktenwald | EM | https://psas.pdx.edu/teams/
+
+@inst Oregon State University — Aerospace Research Programs & School of MIME
+city: corvallis_or
+type: university
+url: https://engineering.oregonstate.edu/mime/people
+research: Động cơ đẩy điện và plasma cho tàu vũ trụ, tương tác plasma – vật liệu cực hạn, đẩy hóa học/nhiên liệu năng lượng cao và robot tự hành phối hợp (CoRIS).
+coverage: partial
+structure: 
+structureUrl: https://engineering.oregonstate.edu/mime/people
+scope: Tổng hợp lãnh đạo nghiên cứu hàng không vũ trụ, giảng viên đẩy/robot và nghiên cứu sinh sau tiến sĩ thuộc Trường MIME & Viện CoRIS, Oregon State University (12/2026).
+
+#unit Chương trình Nghiên cứu Hàng không Vũ trụ, Đẩy & Viện CoRIS (MIME)
+kind: Khoa
+parent: Oregon State University — College of Engineering
+topics: Động cơ đẩy điện và plasma, vi sóng plasma, đẩy hóa học (OSU Propulsion Lab), vật liệu chịu môi trường không gian và robot tự hành đa tác tử.
+url: https://engineering.oregonstate.edu/mime/people
+src: https://engineering.oregonstate.edu/mime/people ; https://engineering.oregonstate.edu/people/richard-wirz ; https://engineering.oregonstate.edu/people/david-blunck ; https://wirzresearch.com/
+p: Richard Wirz | GS | https://engineering.oregonstate.edu/people/richard-wirz
+p: David Blunck | GS | https://engineering.oregonstate.edu/people/david-blunck
+p: Ehsan Taghizadeh | PD | https://wirzresearch.com/
+p: Saptarshi Biswas | PD | https://wirzresearch.com/
+p: Geoff Hollinger | GS | https://engineering.oregonstate.edu/mime/people
+p: Ross Hatton | GS | https://engineering.oregonstate.edu/mime/people
+p: Kagan Tumer | GS | https://engineering.oregonstate.edu/mime/people
+p: Cindy Grimm | GS | https://engineering.oregonstate.edu/mime/people
+p: Cristina G. Wilson | GV | https://engineering.oregonstate.edu/mime/people
+
+@inst University of Nevada, Reno (UNR) — School of Mechanical, Aerospace, Industrial & Material Science Engineering
+city: reno_nv
+type: university
+url: https://www.unr.edu/me/people
+research: Cơ học quỹ đạo cislunar, dẫn đường – điều khiển tàu vũ trụ tự hành (GMARG Lab), điều khiển tối ưu/phân tán và hệ thống hàng không vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://www.unr.edu/me/people
+scope: Tổng hợp ban lãnh đạo, giảng viên hàng không vũ trụ/cơ khí và học viên cao học nhóm GMARG tại University of Nevada, Reno (12/2026).
+
+#unit Trường Kỹ thuật Cơ khí, Hàng không Vũ trụ, Công nghiệp & Vật liệu (GMARG Lab)
+kind: Khoa
+parent: University of Nevada, Reno
+topics: Astrodynamics cislunar, cơ học hình học trên nhóm Lie, GNC tàu vũ trụ, điều khiển bền vững và hệ thống tự hành đa tác tử.
+url: https://www.unr.edu/me/people
+src: https://www.unr.edu/me/people ; https://gmarg.org
+p: Petros Voulgaris | GS | https://www.unr.edu/me/people
+p: Morad Nazari | PGS | https://www.unr.edu/me/people
+p: Evan Aguirre | TrGS | https://www.unr.edu/me/people
+p: Facundo Booman | TrGS | https://www.unr.edu/me/people
+p: Matteo Aureli | PGS | https://www.unr.edu/me/people
+p: Lei Cao | PGS | https://www.unr.edu/me/people
+p: Yan Wang | PGS | https://www.unr.edu/me/people
+p: Ashish Avachat | TrGS | https://www.unr.edu/me/people
+p: Kshiteej Deshmukh | TrGS | https://www.unr.edu/me/people
+p: Aiden Baker | NCS | https://gmarg.org
+p: Sagar Sarkar | NCS | https://gmarg.org
+p: Marco Fagetti | NCS | https://gmarg.org
+
+@inst University of Nevada, Las Vegas (UNLV) — Dept. of Mechanical Engineering (Aerospace & Robotics)
+city: las_vegas_nv
+type: university
+url: https://www.unlv.edu/me/people/faculty
+research: Vật liệu composite hàng không vũ trụ và thử nghiệm linh kiện tàu NASA Orion, hệ thống bay không người lái/robot môi trường xa và vật liệu thông minh.
+coverage: partial
+structure: 
+structureUrl: https://www.unlv.edu/me/people/faculty
+scope: Tổng hợp giảng viên mảng hàng không vũ trụ, vật liệu composite (Orion) và robot thuộc Khoa Kỹ thuật Cơ khí, UNLV (12/2026).
+
+#unit Khoa Kỹ thuật Cơ khí (Hàng không Vũ trụ & Robot)
+kind: Khoa
+parent: University of Nevada, Las Vegas
+topics: Vật liệu composite và kiểm định cấu kiện NASA Orion, UAS/robot tự hành, vật liệu thông minh và bộ chấp hành.
+url: https://www.unlv.edu/me/people/faculty
+src: https://www.unlv.edu/me/people/faculty
+p: Brendan O'Toole | GS | https://www.unlv.edu/me/people/faculty
+p: Paul Y. Oh | GS | https://www.unlv.edu/me/people/faculty
+p: Kwang J. Kim | GS | https://www.unlv.edu/me/people/faculty
+p: Huang Chen | TrGS | https://www.unlv.edu/me/people/faculty
+
+@inst University of Wyoming — Atmospheric Science (Satellite Remote Sensing) & Mechanical Engineering
+city: laramie_wy
+type: university
+url: https://www.uwyo.edu/atsc/directory/faculty.html
+research: Viễn thám vệ tinh khí quyển và bức xạ, radar khí tượng và thiết bị đo trên tàu bay nghiên cứu (UWKA), khí động lực học hầm gió và vật liệu composite hàng không.
+coverage: partial
+structure: 
+structureUrl: https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+scope: Tổng hợp giảng viên Khoa Khoa học Khí quyển (viễn thám vệ tinh/radar) và Khoa Kỹ thuật Cơ khí tại University of Wyoming (12/2026).
+
+#unit Khoa Khoa học Khí quyển (Viễn thám Vệ tinh & Thiết bị Bay)
+kind: Khoa
+parent: University of Wyoming — College of Engineering and Physical Sciences
+topics: Viễn thám vệ tinh, bức xạ quang học khí quyển, radar khí tượng, tích hợp thiết bị bay nghiên cứu UWKA và hóa học khí quyển.
+url: https://www.uwyo.edu/atsc/directory/faculty.html
+src: https://www.uwyo.edu/atsc/directory/faculty.html
+p: Jeff French | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Masanori Saito | TrGS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Bart Geerts | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Dana Caulton | PGS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Daniel McCoy | TrGS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Shane Murphy | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+p: Stefan Rahimi | GS | https://www.uwyo.edu/atsc/directory/faculty.html
+
+#unit Khoa Kỹ thuật Cơ khí (Khí động lực học & Vật liệu)
+kind: Khoa
+parent: University of Wyoming — College of Engineering and Physical Sciences
+topics: Khí động lực học và thử nghiệm hầm gió, CFD, khoa học vật liệu composite và cơ học đa quy mô cho ứng dụng hàng không vũ trụ.
+url: https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+src: https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Ray Fertig | GS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Jonathan W. Naughton | GS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Erica L. Belmont | PGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Michael Stoellinger | PGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Xiang Zhang | PGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Koen Groot | TrGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Md. Nahid Hasan | TrGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Daniel Rau | TrGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Ankit Saxena | TrGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+p: Prince Sharma | TrGS | https://www.uwyo.edu/mechanical/faculty-staff/faculty/index.html
+
+@inst University of Idaho — Dept. of Mechanical Engineering & NASA Idaho Space Grant Consortium (ISGC)
+city: moscow_id
+type: university
+url: https://www.uidaho.edu/engr
+research: Đào tạo và nghiên cứu kỹ thuật hàng không vũ trụ (Chứng chỉ Aerospace), khinh khí cầu cận không gian, vật liệu chịu môi trường cực hạn và điều phối NASA Idaho Space Grant Consortium / EPSCoR.
+coverage: partial
+structure: 
+structureUrl: https://www.uidaho.edu/engr
+scope: Tổng hợp lãnh đạo NASA ISGC và giảng viên Khoa Kỹ thuật Cơ khí tại cơ sở Moscow, University of Idaho (12/2026).
+
+#unit Khoa Kỹ thuật Cơ khí & NASA Idaho Space Grant Consortium (ISGC)
+kind: Khoa
+parent: University of Idaho — College of Engineering
+topics: Khinh khí cầu cận không gian, cơ học vật liệu cho môi trường cực hạn, độ bền mỏi/phá hủy, chế tạo cộng tính và robot.
+url: https://www.uidaho.edu/engr
+src: https://www.uidaho.edu/engr
+p: Matthew Bernards | GD | https://www.uidaho.edu/engr
+p: Joseph Law | GD | https://www.uidaho.edu/engr
+p: Eric Wolbrecht | GS | https://www.uidaho.edu/engr
+p: Gabriel Potirniche | GS | https://www.uidaho.edu/engr
+p: John Crepeau | GS | https://www.uidaho.edu/engr
+p: Robert Stephens | GS | https://www.uidaho.edu/engr
+p: Christopher Bitikofer | TrGS | https://www.uidaho.edu/engr
+p: Gianluca Blois | TrGS | https://www.uidaho.edu/engr
+p: Mohammed H. Saffarini | TrGS | https://www.uidaho.edu/engr
+p: Daniel J. Robertson | GV | https://www.uidaho.edu/engr
+
+@inst University of Utah — Dept. of Mechanical Engineering (Aerospace Research Hub & Robotics)
+city: salt_lake_city_ut
+type: university
+url: https://www.mech.utah.edu/faculty-lab-directory/
+research: Kiến trúc hệ thống và thiết kế vệ tinh (MBSE), vật liệu composite gốm/polymer hàng không (Utah Composites Lab), động lực học chất lỏng/turbulence và robot (Utah Robotics Center).
+coverage: partial
+structure: 
+structureUrl: https://www.mech.utah.edu/faculty-lab-directory/
+scope: Tổng hợp lãnh đạo Aerospace Research Hub, Utah Composites Lab, Utah Robotics Center và giảng viên mảng chất lỏng/hàng không thuộc Khoa Kỹ thuật Cơ khí, University of Utah (12/2026).
+
+#unit Trung tâm Nghiên cứu Hàng không Vũ trụ, Vật liệu Composite & Robot (ME)
+kind: Khoa
+parent: University of Utah — Price College of Engineering
+topics: Thiết kế vệ tinh và kiến trúc hệ thống (MBSE), composite chịu nhiệt/phá hủy, cơ học chất lỏng rối, CFD và robot.
+url: https://www.mech.utah.edu/faculty-lab-directory/
+src: https://www.mech.utah.edu/faculty-lab-directory/
+p: Jacob Hochalter | GD | https://www.mech.utah.edu/faculty-lab-directory/
+p: Mark Maier | GS | https://www.mech.utah.edu/faculty-lab-directory/
+p: Mike Czabaj | Đồng giám đốc Utah Composites Lab | https://www.mech.utah.edu/faculty-lab-directory/
+p: Nelson Vieira de Carvalho | Đồng giám đốc Utah Composites Lab | https://www.mech.utah.edu/faculty-lab-directory/
+p: Agastya Balantrapu | TrGS | https://www.mech.utah.edu/faculty-lab-directory/
+p: Henry Fu | GV | https://www.mech.utah.edu/faculty-lab-directory/
+p: Marc Calaf | GV | https://www.mech.utah.edu/faculty-lab-directory/
+p: Amirhossein Arzani | GV | https://www.mech.utah.edu/faculty-lab-directory/
+p: Jake Abbott | GS | https://www.mech.utah.edu/faculty-lab-directory/
+p: Stephen Mascaro | PGS | https://www.mech.utah.edu/faculty-lab-directory/
+p: Edoardo Battaglia | TrGS | https://www.mech.utah.edu/faculty-lab-directory/
+
+@inst UC Santa Barbara (UCSB) — Experimental Cosmology & Space Systems Research Lab (Starlight / DEEP-IN)
+city: santa_barbara_ca
+type: university
+url: https://www.deepspace.ucsb.edu/people
+research: Động cơ đẩy năng lượng định hướng bằng mảng laser đồng pha (DEEP-IN / Starlight), tàu vũ trụ cỡ wafer, thiết bị quang – vi sóng vũ trụ học và phòng thủ hành tinh.
+coverage: partial
+structure: 
+structureUrl: https://www.deepspace.ucsb.edu/people
+scope: Tổng hợp lãnh đạo, nhà khoa học, kỹ sư trưởng, sau tiến sĩ và nghiên cứu sinh hiện tại thuộc nhóm Experimental Cosmology / Starlight tại UCSB (12/2026).
+
+#unit Nhóm Vũ trụ học Thực nghiệm & Hệ thống Không gian (Starlight / DEEP-IN)
+kind: Phòng thí nghiệm
+parent: University of California, Santa Barbara
+topics: Mảng laser đồng pha, đẩy liên sao năng lượng định hướng, vệ tinh nhỏ và tàu vũ trụ cỡ wafer, quang học lượng tử và thiết bị vũ trụ học.
+url: https://www.deepspace.ucsb.edu/people
+src: https://www.deepspace.ucsb.edu/people
+p: Philip Lubin | GS | https://www.deepspace.ucsb.edu/people
+p: Peter Meinhold | NCV | https://www.deepspace.ucsb.edu/people
+p: Jatila van der Veen | NCV | https://www.deepspace.ucsb.edu/people
+p: Prashant Srinivasan | PD | https://www.deepspace.ucsb.edu/people
+p: Ari Kaplan | NCS | https://www.deepspace.ucsb.edu/people
+p: Nic Rupert | Kỹ sư trưởng | https://www.deepspace.ucsb.edu/people
+
+@inst San Diego State University (SDSU) — Dept. of Aerospace Engineering
+city: san_diego
+type: university
+url: https://aerospace.sdsu.edu/
+research: Tối ưu hóa dẫn đường và tái nhập tàu vũ trụ, động lực học quỹ đạo, khí động lực học thực nghiệm/CFD, kết cấu composite và thiết kế hệ thống hàng không vũ trụ.
+coverage: partial
+structure: 
+structureUrl: https://aerospace.sdsu.edu/
+scope: Tổng hợp giảng viên cơ hữu và thỉnh giảng thuộc Khoa Kỹ thuật Hàng không Vũ trụ, SDSU (12/2026).
+
+#unit Khoa Kỹ thuật Hàng không Vũ trụ (AE)
+kind: Khoa
+parent: San Diego State University — College of Engineering
+topics: Dẫn đường và điều khiển tàu vũ trụ, cơ học quỹ đạo, khí động lực học, CFD, kết cấu composite và tối ưu hóa thiết kế.
+url: https://aerospace.sdsu.edu/
+src: https://aerospace.sdsu.edu/
+p: Ping Lu | GS | https://aerospace.sdsu.edu/
+p: Gustaaf Jacobs | GS | https://aerospace.sdsu.edu/
+p: Joseph Katz | GS | https://aerospace.sdsu.edu/
+p: Xiaofeng Liu | GS | https://aerospace.sdsu.edu/
+p: Satchi Venkataraman | GS | https://aerospace.sdsu.edu/
+p: Pavel Popov | PGS | https://aerospace.sdsu.edu/
+p: Roni Goldshmid | TrGS | https://aerospace.sdsu.edu/
+p: Pablo Machuca | TrGS | https://aerospace.sdsu.edu/
+p: Qi Wang | TrGS | https://aerospace.sdsu.edu/
+p: Gary Fogel | Giáo sư thỉnh giảng | https://aerospace.sdsu.edu/
+p: Rainer Kurz | Giáo sư thỉnh giảng | https://aerospace.sdsu.edu/
+
+@inst San José State University (SJSU) — Dept. of Aerospace Engineering
+city: san_jose_ca
+type: university
+url: https://www.sjsu.edu/ae/about/faculty-and-staff
+research: Khí động lực học siêu thanh/nhiệt tái nhập, kết cấu hàng không vũ trụ, thiết kế tàu bay và vệ tinh nhỏ (liên kết chặt chẽ NASA Ames).
+coverage: partial
+structure: 
+structureUrl: https://www.sjsu.edu/ae/about/faculty-and-staff
+scope: Tổng hợp giảng viên cơ hữu thuộc Khoa Kỹ thuật Hàng không Vũ trụ, San José State University (12/2026).
+
+#unit Khoa Kỹ thuật Hàng không Vũ trụ (AE)
+kind: Khoa
+parent: San José State University — Charles W. Davidson College of Engineering
+topics: Khí động lực học tính toán, nhiệt – khí động tái nhập, thiết kế hệ thống vũ trụ và cơ học kết cấu hàng không.
+url: https://www.sjsu.edu/ae/about/faculty-and-staff
+src: https://www.sjsu.edu/ae/about/faculty-and-staff
+p: Maria Chierichetti | PGS | https://www.sjsu.edu/ae/about/faculty-and-staff
+p: Nikos J. Mourtos | GS | https://www.sjsu.edu/ae/about/faculty-and-staff
+p: Periklis Papadopoulos | GS | https://www.sjsu.edu/ae/about/faculty-and-staff
+p: Yawo Ezunkpe | TrGS | https://www.sjsu.edu/ae/about/faculty-and-staff
+p: Edoardo Rubino | TrGS | https://www.sjsu.edu/ae/about/faculty-and-staff
+
+@inst Santa Clara University (SCU) — Robotic Systems Laboratory (RSL)
+city: santa_clara_ca
+type: university
+url: https://www.scu.edu/engineering/faculty/kitts-christopher/
+research: Vận hành sứ mệnh vệ tinh nhỏ NASA (GeneSat-1, O/OREOS, NanoSail-D), điều khiển từ xa và robot đa môi trường (hàng hải, trên không, mặt đất) hợp tác NASA Ames/MBARI/LLNL.
+coverage: partial
+structure: 
+structureUrl: https://www.scu.edu/engineering/faculty/kitts-christopher/
+scope: Tổng hợp lãnh đạo sáng lập Phòng thí nghiệm Hệ thống Robot (RSL), Santa Clara University (12/2026).
+
+#unit Phòng thí nghiệm Hệ thống Robot (RSL)
+kind: Phòng thí nghiệm
+parent: Santa Clara University — School of Engineering
+topics: Vận hành sứ mệnh vệ tinh nhỏ và CubeSat của NASA, điều khiển đa robot tự hành và cảm biến từ xa.
+url: https://www.scu.edu/engineering/faculty/kitts-christopher/
+src: https://www.scu.edu/engineering/faculty/kitts-christopher/
+p: Christopher Kitts | GS | https://www.scu.edu/engineering/faculty/kitts-christopher/

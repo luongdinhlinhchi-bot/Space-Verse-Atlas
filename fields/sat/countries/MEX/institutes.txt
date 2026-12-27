@@ -1,4 +1,5 @@
 
+
 @inst Agencia Espacial Mexicana (AEM)
 city: cdmx
 type: institute
@@ -46,8 +47,8 @@ parent: Instituto de Ciencias Nucleares (UNAM)
 topics: Sứ mệnh Mặt Trăng Colmena-1 (phóng đầu năm 2024) và Colmena-2; vệ tinh nano NanoConnect-2; thiết bị đo đạc không gian và bầy micro-robot bề mặt Mặt Trăng.
 url: https://linx.nucleares.unam.mx/
 src: https://linx.nucleares.unam.mx/
-p: Gustavo Adolfo Medina Tanco | NCV / nhà sáng lập và Trưởng LINX; trưởng dự án NanoConnect-2 và điều phối chính sứ mệnh Colmena | https://linx.nucleares.unam.mx/
-p: Miguel Alcubierre Moya | NCV / phụ trách kỹ thuật giai đoạn đề xuất ban đầu của dự án Colmena với AEM | https://linx.nucleares.unam.mx/
+p: Gustavo Adolfo Medina Tanco | Nghiên cứu viên / nhà sáng lập và Trưởng LINX; trưởng dự án NanoConnect-2 và điều phối chính sứ mệnh Colmena | https://linx.nucleares.unam.mx/
+p: Miguel Alcubierre Moya | Nghiên cứu viên / phụ trách kỹ thuật giai đoạn đề xuất ban đầu của dự án Colmena với AEM | https://linx.nucleares.unam.mx/
 
 @inst UNAM — Programa Espacial Universitario (PEU)
 city: cdmx
@@ -91,11 +92,11 @@ url: https://www.ingenieria.unam.mx/uat/
 src: https://www.ingenieria.unam.mx/uat/
 p: Rafael Guadalupe Chávez Moreno | Trưởng UAT; phụ trách liên kết Campus Juriquilla và chủ nhiệm dự án CubeSat K'OTO | https://www.ingenieria.unam.mx/uat/
 p: Bernardo Castillo Hernández | Trưởng Bộ môn Kỹ thuật Hàng không Vũ trụ | https://www.ingenieria.unam.mx/uat/
-p: José Alberto Ramírez Aguilar | PGS toàn thời gian; phụ trách Phòng thí nghiệm Hệ thống Không gian, Trạm Mặt đất và điều phối kỹ thuật KuauhtliSAT | https://www.ingenieria.unam.mx/uat/
+p: José Alberto Ramírez Aguilar | Phó giáo sư toàn thời gian; phụ trách Phòng thí nghiệm Hệ thống Không gian, Trạm Mặt đất và điều phối kỹ thuật KuauhtliSAT | https://www.ingenieria.unam.mx/uat/
 p: Jorge Alfredo Ferrer Pérez | Phụ trách chương trình Sau đại học cơ sở Juriquilla | https://www.ingenieria.unam.mx/uat/
-p: Kevin Axel Vargas Zamudio | GV chuyên đề Công nghệ Không gian I | https://www.ingenieria.unam.mx/uat/
-p: Carlos Romo Fuentes | GV Công nghệ Hàng không và Vũ trụ | https://www.ingenieria.unam.mx/uat/
-p: Gibrán Jalil Garnica Castro | GV Công nghệ Hàng không và Vũ trụ | https://www.ingenieria.unam.mx/uat/
+p: Kevin Axel Vargas Zamudio | Giảng viên chuyên đề Công nghệ Không gian I | https://www.ingenieria.unam.mx/uat/
+p: Carlos Romo Fuentes | Giảng viên Công nghệ Hàng không và Vũ trụ | https://www.ingenieria.unam.mx/uat/
+p: Gibrán Jalil Garnica Castro | Giảng viên Công nghệ Hàng không và Vũ trụ | https://www.ingenieria.unam.mx/uat/
 p: Alejandra Zenteno Sobrino | Trợ lý phụ trách Sau đại học cơ sở Juriquilla | https://www.ingenieria.unam.mx/uat/
 
 #unit Bộ môn Kỹ thuật Ô tô và giảng dạy liên ngành UAT
@@ -105,20 +106,31 @@ topics: Cơ khí chính xác, cơ điện tử và hỗ trợ giảng dạy liê
 url: https://www.ingenieria.unam.mx/uat/
 src: https://www.ingenieria.unam.mx/uat/
 p: Javier Ceballos Olivares | Trưởng Bộ môn Kỹ thuật Ô tô | https://www.ingenieria.unam.mx/uat/
-p: Marcelo López Parra | GS toàn thời gian (Titular C) | https://www.ingenieria.unam.mx/uat/
-p: Magdalena Trujillo Barragán | GS toàn thời gian (Titular C) | https://www.ingenieria.unam.mx/uat/
-p: Saúl Daniel Santillán Gutiérrez | GS toàn thời gian (Titular C) | https://www.ingenieria.unam.mx/uat/
-p: Jesús Manuel Dorador González | GS toàn thời gian (Titular C), kiêm giảng viên chuyên đề Công nghệ Không gian | https://www.ingenieria.unam.mx/uat/
+p: Marcelo López Parra | Giáo sư toàn thời gian (Titular C) | https://www.ingenieria.unam.mx/uat/
+p: Magdalena Trujillo Barragán | Giáo sư toàn thời gian (Titular C) | https://www.ingenieria.unam.mx/uat/
+p: Saúl Daniel Santillán Gutiérrez | Giáo sư toàn thời gian (Titular C) | https://www.ingenieria.unam.mx/uat/
+p: Jesús Manuel Dorador González | Giáo sư toàn thời gian (Titular C), kiêm giảng viên chuyên đề Công nghệ Không gian | https://www.ingenieria.unam.mx/uat/
+
+#unit Luận văn sinh viên CubeSat và hệ thống không gian (FI / UAT)
+kind: Nhóm luận văn sinh viên
+parent: Facultad de Ingeniería (UNAM)
+topics: Thiết kế kết cấu CubeSat 1U/2U/3U, pin mặt trời triển khai và động cơ đẩy cho CubeSat sứ mệnh Mặt Trăng.
+url: https://repositorio.unam.mx/
+src: https://repositorio.unam.mx/
+p: Cuitláhuac Azael Hernández Urrutia | Sinh viên cử nhân / luận văn CubeSat 1U theo chuẩn CanSat (FI, 2021) | https://repositorio.unam.mx/contenidos/3592979
+p: David Padilla Medina | Sinh viên cử nhân / luận văn thiết kế cấu trúc CubeSat 2U (FI, 2018) | https://repositorio.unam.mx/contenidos/147428
+p: Adrián Salvador Pérez Cruz | Sinh viên cử nhân / luận văn kết cấu CubeSat 3U và pin mặt trời triển khai (FI, 2019) | https://repositorio.unam.mx/contenidos/3622092
+p: Diego Armando Garfias Dávalos | Sinh viên cử nhân / luận văn phân tích động cơ đẩy CubeSat sứ mệnh Mặt Trăng (FI, 2015) | https://repositorio.unam.mx/contenidos/386684
 
 @inst UNAM — Instituto de Ingeniería (IIUNAM / GiiTraL)
 city: cdmx
 type: university
 url: https://giitral.iingen.unam.mx
 research: Xử lý ảnh vệ tinh tài nguyên thiên nhiên, viễn thám và hệ thống thông tin địa lý (GIS) phục vụ nghiên cứu đô thị, môi trường, giao thông và hậu cần.
-coverage: partial
+coverage: full
 structure: 
 structureUrl: https://giitral.iingen.unam.mx
-scope: Theo trang chính thức nhóm GiiTraL thuộc Viện Kỹ thuật UNAM (IIUNAM); tập trung vào các nhà nghiên cứu sử dụng dữ liệu ảnh vệ tinh và hệ thống thông tin địa lý.
+scope: Theo danh sách đầy đủ gồm 8 thành viên chính thức của nhóm GiiTraL thuộc Viện Kỹ thuật UNAM (IIUNAM) trên giitral.iingen.unam.mx.
 
 #unit Nhóm nghiên cứu GiiTraL (GIS và Ảnh vệ tinh)
 kind: Nhóm nghiên cứu
@@ -126,11 +138,14 @@ parent: Instituto de Ingeniería (UNAM)
 topics: Hệ thống thông tin địa lý (GIS), giải đoán ảnh vệ tinh, phân tích dữ liệu không gian cho đô thị, môi trường và hệ thống giao thông thông minh (ITS).
 url: https://giitral.iingen.unam.mx
 src: https://giitral.iingen.unam.mx
-p: Angélica del Rocío Lozano Cuevas | NCV chính; Trưởng nhóm GiiTraL (GIS và giải đoán ảnh vệ tinh) | https://giitral.iingen.unam.mx
-p: Alejandro Guzmán Castro | NCV (xử lý dữ liệu không gian lớn và GIS) | https://giitral.iingen.unam.mx
-p: Maribel Miranda Estrada | NCV (phân tích không gian và phần mềm dữ liệu địa lý) | https://giitral.iingen.unam.mx
-p: David López Flores | NCV (ITS và GIS) | https://giitral.iingen.unam.mx
-p: Francisco J. Granados Villafuerte | NCV (kỹ thuật giao thông và quy hoạch đô thị) | https://giitral.iingen.unam.mx
+p: Angélica del Rocío Lozano Cuevas | Nghiên cứu viên chính; Trưởng nhóm GiiTraL (GIS và giải đoán ảnh vệ tinh) | https://giitral.iingen.unam.mx
+p: Alejandro Guzmán Castro | Nghiên cứu viên (xử lý dữ liệu không gian lớn và GIS) | https://giitral.iingen.unam.mx
+p: Maribel Miranda Estrada | Nghiên cứu viên (phân tích không gian và phần mềm dữ liệu địa lý) | https://giitral.iingen.unam.mx
+p: David López Flores | Nghiên cứu viên (ITS và GIS) | https://giitral.iingen.unam.mx
+p: Francisco J. Granados Villafuerte | Nghiên cứu viên (kỹ thuật giao thông và quy hoạch đô thị) | https://giitral.iingen.unam.mx
+p: Roberto Magallanes Negrete | Nghiên cứu viên / ThS kỹ thuật (M.I.) GiiTraL | https://giitral.iingen.unam.mx
+p: Lizbeth Guarneros Avilés | Chuyên viên / thành viên GiiTraL | https://giitral.iingen.unam.mx
+p: Antonio Olvera Andrade | Kỹ sư (Ing.) GiiTraL | https://giitral.iingen.unam.mx
 
 @inst UNAM — Instituto de Geofísica / SCiESMEX & LANCE
 city: morelia
@@ -148,19 +163,40 @@ parent: Instituto de Geofísica (UNAM)
 topics: Quan trắc hoạt động Mặt Trời, phun trào khối lượng nhật hoa (CME), nhiễu loạn tầng điện ly, tia vũ trụ và cảnh báo sớm thời tiết không gian cho vệ tinh.
 url: https://www.sciesmex.unam.mx
 src: https://www.sciesmex.unam.mx
-p: J. Américo González Esparza | NCV chính; nhà sáng lập SCiESMEX và phụ trách kỹ thuật LANCE | https://www.sciesmex.unam.mx
-p: Pedro Corona Romero | NCV (từ trường Trái Đất, CME và quản lý chất lượng) | https://www.sciesmex.unam.mx
-p: Maria A. Sergeeva | NCV (tầng điện ly và phần mềm giám sát Solar Terminator) | https://www.sciesmex.unam.mx
-p: José Juan González Avilés | NCV (vật lý Mặt Trời, mô phỏng MHD 3D) | https://www.sciesmex.unam.mx
-p: Luis Xavier González Méndez | NCV (thời tiết không gian và detector tia vũ trụ) | https://www.sciesmex.unam.mx
-p: Julio C. Mejía Ambriz | NCV SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: J. Américo González Esparza | Nghiên cứu viên chính; nhà sáng lập SCiESMEX và phụ trách kỹ thuật LANCE | https://www.sciesmex.unam.mx
+p: Pedro Corona Romero | Nghiên cứu viên (từ trường Trái Đất, CME và quản lý chất lượng) | https://www.sciesmex.unam.mx
+p: Maria A. Sergeeva | Nghiên cứu viên (tầng điện ly và phần mềm giám sát Solar Terminator) | https://www.sciesmex.unam.mx
+p: José Juan González Avilés | Nghiên cứu viên (vật lý Mặt Trời, mô phỏng MHD 3D) | https://www.sciesmex.unam.mx
+p: Luis Xavier González Méndez | Nghiên cứu viên (thời tiết không gian và detector tia vũ trụ) | https://www.sciesmex.unam.mx
+p: Julio C. Mejía Ambriz | Nghiên cứu viên SCiESMEX/LANCE | https://www.sciesmex.unam.mx
 p: Ernesto Andrade Mascote | Kỹ sư SCiESMEX/LANCE | https://www.sciesmex.unam.mx
 p: Pablo Villanueva Hernández | ThS / chuyên viên SCiESMEX/LANCE | https://www.sciesmex.unam.mx
-p: Víctor José Gatica Acevedo | NCV / PD SCiESMEX/LANCE | https://www.sciesmex.unam.mx
-p: Elsa Sánchez García | NCV SCiESMEX/LANCE | https://www.sciesmex.unam.mx
-p: Carlos Arturo Pérez Alanis | NCV SCiESMEX/LANCE | https://www.sciesmex.unam.mx
-p: Raúl Gutiérrez Zalapa | NCV SCiESMEX/LANCE | https://www.sciesmex.unam.mx
-p: Verónica Ontiveros | NCV SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: Víctor José Gatica Acevedo | Nghiên cứu viên / PD SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: Elsa Sánchez García | Nghiên cứu viên SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: Carlos Arturo Pérez Alanis | Nghiên cứu viên SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: Raúl Gutiérrez Zalapa | Nghiên cứu viên SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: Verónica Ontiveros | Nghiên cứu viên SCiESMEX/LANCE | https://www.sciesmex.unam.mx
+p: Blanca Mendoza Ortega | Nghiên cứu viên Vật lý Mặt Trời và thời tiết không gian (SCiESMEX / LANCE) | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Román Pérez Enríquez | Nghiên cứu viên thời tiết không gian (SCiESMEX / LANCE) | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Víctor de la Luz Rodríguez | Nghiên cứu viên vật lý Mặt Trời và siêu tính toán (SCiESMEX / LANCE) | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Esmeralda Romero | Nghiên cứu viên SCiESMEX / LANCE | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Ernesto Aguilar Rodríguez | Nghiên cứu viên môi trường liên hành tinh và MEXART (SCiESMEX / LANCE) | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Mario Rodríguez | Nghiên cứu viên ENES Michoacán / SCiESMEX | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Esteban Hernández | Nghiên cứu viên / ThS (M.Sc.) địa từ và SCiESMEX | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Gerardo Cifuentes | Nghiên cứu viên / ThS (M.Sc.) địa từ và SCiESMEX | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+p: Armando Carrillo | Nghiên cứu viên SCiESMEX / LANCE | https://www.sciesmex.unam.mx/equipo-de-trabajo/
+
+#unit Ban Rủi ro Không gian (Viện Vật lý Địa cầu) và Học viên Sau đại học
+kind: Bộ môn / Học viên sau đại học
+parent: Instituto de Geofísica (UNAM)
+topics: Rủi ro không gian, địa vật lý hành tinh, lóe sáng Mặt Trời và tác động thời tiết không gian lên tầng điện ly / mạng GPS Mexico.
+url: https://www.geofisica.unam.mx/
+src: https://repositorio.unam.mx/
+p: María Guadalupe Cordero Tercero | Trưởng bộ phận / Trưởng Ban Rủi ro Không gian (Sección de Riesgos Espaciales) | https://www.geofisica.unam.mx/
+p: María Dolores Maravilla Meza | Nghiên cứu viên khoa học không gian và thời tiết không gian (Sección de Riesgos Espaciales) | https://www.geofisica.unam.mx/
+p: Elizandro Huipe Domratcheva | Học viên thạc sĩ / học viên thạc sĩ Khoa học Trái Đất (lóe sáng Mặt Trời và thời tiết không gian, 2022) | https://repositorio.unam.mx/
+p: Rebeca López Montes | Nghiên cứu sinh / tiến sĩ Khoa học Trái Đất (tác động thời tiết không gian lên tầng điện ly GPS, 2015) | https://repositorio.unam.mx/
+p: Julia Lénica Martínez Breton | Học viên thạc sĩ / học viên thạc sĩ (thời tiết không gian và bão địa từ, 2011) | https://repositorio.unam.mx/
 
 @inst UNAM — Laboratorio Nacional de Observación de la Tierra (LANOT), Instituto de Geografía
 city: cdmx
@@ -180,11 +216,11 @@ url: https://www.lanot.unam.mx/
 src: https://www.lanot.unam.mx/
 p: María Teresa Sánchez Salazar | Phụ trách kỹ thuật LANOT | https://www.lanot.unam.mx/
 p: Jorge Prado Molina | Điều phối viên LANOT | https://www.lanot.unam.mx/
-p: Raúl Aguirre Gómez | NCV LANOT | https://www.lanot.unam.mx/
-p: Stéphane André Pierre Couturier | NCV LANOT | https://www.lanot.unam.mx/
-p: Víctor Orlando Magaña Rueda | NCV LANOT | https://www.lanot.unam.mx/
-p: Jean-Francois Yves Pierre Parrot Faure | NCV LANOT | https://www.lanot.unam.mx/
-p: Ángel Emmanuel Zuñiga Tovar | NCV LANOT | https://www.lanot.unam.mx/
+p: Raúl Aguirre Gómez | Nghiên cứu viên LANOT | https://www.lanot.unam.mx/
+p: Stéphane André Pierre Couturier | Nghiên cứu viên LANOT | https://www.lanot.unam.mx/
+p: Víctor Orlando Magaña Rueda | Nghiên cứu viên LANOT | https://www.lanot.unam.mx/
+p: Jean-Francois Yves Pierre Parrot Faure | Nghiên cứu viên LANOT | https://www.lanot.unam.mx/
+p: Ángel Emmanuel Zuñiga Tovar | Nghiên cứu viên LANOT | https://www.lanot.unam.mx/
 
 #unit Cán bộ kỹ thuật học thuật LANOT
 kind: Đội ngũ kỹ thuật
@@ -220,12 +256,16 @@ topics: Thiết kế quang học, giao thoa kế, phân cực kế, quang học 
 url: https://www.icat.unam.mx
 src: https://www.icat.unam.mx
 p: Martha Rosete Aguilar | Điều phối nhóm Quang học và Quang tử (thiết kế và thiết bị quang học) | https://www.icat.unam.mx
-p: Rufino Díaz Uribe | NCV chính (quang học, đo lường quang học và bề mặt phi cầu) | https://www.icat.unam.mx
-p: Jesús Garduño Mejía | NCV chính; Điều phối nhóm Quang học phi tuyến (quang học thích ứng) | https://www.icat.unam.mx
-p: Daniel Aguirre Aguirre | NCV tại UNITA Apodaca; phụ trách LIMO (đo lường và chế tạo bề mặt quang học) | https://www.icat.unam.mx
-p: Manuel Campos García | NCV chính (đo lường và thiết bị quang học) | https://www.icat.unam.mx
-p: Claudio Narciso Ramírez | PGS / NCV (giao thoa kế, phân cực kế và mặt sóng quang) | https://www.icat.unam.mx
-p: Jesús Delgado Aguillón | PGS / NCV (quang học phi tuyến và xung femtosecond) | https://www.icat.unam.mx
+p: Rufino Díaz Uribe | Nghiên cứu viên chính (quang học, đo lường quang học và bề mặt phi cầu) | https://www.icat.unam.mx
+p: Jesús Garduño Mejía | Nghiên cứu viên chính; Điều phối nhóm Quang học phi tuyến (quang học thích ứng) | https://www.icat.unam.mx
+p: Daniel Aguirre Aguirre | Nghiên cứu viên tại UNITA Apodaca; phụ trách LIMO (đo lường và chế tạo bề mặt quang học) | https://www.icat.unam.mx
+p: Manuel Campos García | Nghiên cứu viên chính (đo lường và thiết bị quang học) | https://www.icat.unam.mx
+p: Claudio Narciso Ramírez | Phó giáo sư / NCV (giao thoa kế, phân cực kế và mặt sóng quang) | https://www.icat.unam.mx
+p: Jesús Delgado Aguillón | Phó giáo sư / NCV (quang học phi tuyến và xung femtosecond) | https://www.icat.unam.mx
+p: Maximino Avendaño Alejo | Nghiên cứu viên chính (Titular C, đo lường quang học) | https://www.icat.unam.mx
+p: Neil C. Bruce Davidson | Nghiên cứu viên chính (Titular C, thiết bị đo lường quang học) | https://www.icat.unam.mx
+p: Gabriel Eduardo Sandoval Romero | Nghiên cứu viên chính (Titular A, sợi quang và thiết bị đo) | https://www.icat.unam.mx
+p: Rafael Prieto Meléndez | Nghiên cứu viên ICAT (cộng tác phát triển nhiệm vụ tầng bình lưu EMIDSS) | https://www.icat.unam.mx
 
 @inst IPN — Centro de Desarrollo Aeroespacial (CDA)
 city: cdmx
@@ -243,18 +283,30 @@ parent: Instituto Politécnico Nacional (IPN)
 topics: Vệ tinh nano CubeSat quan sát Trái Đất và quản lý thiên tai, truyền thông laser vệ tinh, phân tích độ tin cậy hệ thống tới hạn và chuẩn hóa vũ trụ.
 url: https://www.ipn.mx/cda/
 src: https://www.ipn.mx/cda/
-p: Diego Alfredo Padilla Pérez | GD Trung tâm CDA (phân tích độ tin cậy và hệ thống tới hạn) | https://www.ipn.mx/cda/
+p: Diego Alfredo Padilla Pérez | Giám đốc Trung tâm CDA (phân tích độ tin cậy và hệ thống tới hạn) | https://www.ipn.mx/cda/
 p: Emilio Noé Jiménez Navarro | Phó giám đốc Chuẩn hóa và Dịch vụ Khoa học–Công nghệ | https://www.ipn.mx/cda/
 p: Jhonatan Fernando Eulopa Hernández | Điều phối Phát triển Công nghiệp; trưởng dự án cấu trúc, nguồn và máy tính bay CubeSat | https://www.ipn.mx/cda/
 p: José Carlos Ortiz Alemán | Phó giám đốc Dự án hợp tác (NCV SNII bậc 3 về Vật lý Địa cầu) | https://www.ipn.mx/cda/
 p: Mario Alberto Mendoza Bárcenas | Điều phối Hợp tác, Quy định và Truyền thông | https://www.ipn.mx/cda/
 p: Marco Antonio Adame González | Phó giám đốc Thúc đẩy Hợp tác | https://www.ipn.mx/cda/
 p: Jorge Guillermo Meléndez Franco | Phó giám đốc Quy định và Truyền thông | https://www.ipn.mx/cda/
-p: Carlos Couder Castañeda | NCV lĩnh vực hàng không vũ trụ (SNII bậc 2) | https://www.ipn.mx/cda/
-p: Isaac Medina Sánchez | NCV Khoa học Không gian (truyền thông quang/laser vệ tinh, SNII bậc 1) | https://www.ipn.mx/cda/
-p: Pablo Alejandro Arizpe Carreón | NCV liên kết CDA (ứng viên SNII) | https://www.ipn.mx/cda/
-p: Jesús Irán Grajeda Arellano | NCV tham gia kiểm chứng phân hệ và thử nghiệm kỹ thuật | https://www.ipn.mx/cda/
-p: Eusebio Eduardo Hernández Martínez | NCV tham gia kiểm chứng phân hệ và thử nghiệm kỹ thuật | https://www.ipn.mx/cda/
+p: Carlos Couder Castañeda | Nghiên cứu viên lĩnh vực hàng không vũ trụ (SNII bậc 2) | https://www.ipn.mx/cda/
+p: Isaac Medina Sánchez | Nghiên cứu viên Khoa học Không gian (truyền thông quang/laser vệ tinh, SNII bậc 1) | https://www.ipn.mx/cda/
+p: Pablo Alejandro Arizpe Carreón | Nghiên cứu viên liên kết CDA (ứng viên SNII) | https://www.ipn.mx/cda/
+p: Jesús Irán Grajeda Arellano | Nghiên cứu viên tham gia kiểm chứng phân hệ và thử nghiệm kỹ thuật | https://www.ipn.mx/cda/
+p: Eusebio Eduardo Hernández Martínez | Nghiên cứu viên tham gia kiểm chứng phân hệ và thử nghiệm kỹ thuật | https://www.ipn.mx/cda/
+
+#unit Cộng tác viên nghiên cứu nhiệm vụ tầng bình lưu EMIDSS (CECyT 19)
+kind: Nhóm cộng tác nghiên cứu
+parent: Instituto Politécnico Nacional (IPN)
+topics: Kiểm thử phân hệ vệ tinh và nhiệm vụ khinh khí cầu tầng bình lưu EMIDSS phối hợp với CDA–IPN và NASA.
+url: https://www.ipn.mx/cda/
+src: https://www.ipn.mx/cda/
+p: Martín Guzmán Baeza | Nghiên cứu viên / cộng tác viên EMIDSS (CECyT 19 Leona Vicario, IPN) | https://www.ipn.mx/cda/
+p: Alejandro Cuautle Estrada | Nghiên cứu viên / cộng tác viên EMIDSS (CECyT 19 Leona Vicario, IPN) | https://www.ipn.mx/cda/
+p: Bryan Ivan Quintanar Abarca | Nghiên cứu viên / cộng tác viên EMIDSS (CECyT 19 Leona Vicario, IPN) | https://www.ipn.mx/cda/
+p: Cuauhtémoc Rafael González García | Nghiên cứu viên / cộng tác viên EMIDSS (CECyT 19 Leona Vicario, IPN) | https://www.ipn.mx/cda/
+p: Félix Omar Soto Barrón | Nghiên cứu viên / cộng tác viên EMIDSS (CECyT 19 Leona Vicario, IPN) | https://www.ipn.mx/cda/
 
 @inst IPN — ESIME Ticomán (SEPI, Ingeniería Aeronáutica y Espacial)
 city: cdmx
@@ -272,14 +324,14 @@ parent: IPN ESIME Ticomán
 topics: Khoa học Trái Đất và Không gian (mô hình hóa vệ tinh, vi sóng), vật liệu/kết cấu hàng không vũ trụ, điều khiển tự động bền vững và thử nghiệm quang học kết cấu.
 url: https://sepi.esimetic.ipn.mx/
 src: https://sepi.esimetic.ipn.mx/
-p: Alejandro Monsiváis Huertero | NCV (Khoa học Trái Đất và Không gian, mô hình hóa vệ tinh và vi sóng) | https://sepi.esimetic.ipn.mx/
-p: Ángel Adalberto Durán Ledezma | NCV (vật liệu và kết cấu composite tiên tiến) | https://sepi.esimetic.ipn.mx/
-p: Jorge Ángel Dávila Montoya | NCV (điều khiển tự động, điều khiển bền vững và hệ đa tác tử) | https://sepi.esimetic.ipn.mx/
-p: Asur Cortés Gómez | NCV (toàn vẹn kết cấu máy bay, phân tích phá hủy và điều khiển chịu lỗi) | https://sepi.esimetic.ipn.mx/
-p: Marco Antonio García Bernal | NCV (vật liệu hàng không vũ trụ và hợp kim nhôm) | https://sepi.esimetic.ipn.mx/
-p: Hilario Hernández Moreno | NCV (thiết bị đo, thử nghiệm kết cấu và đo chuyển vị quang học) | https://sepi.esimetic.ipn.mx/
-p: Carlos José Jiménez Escalona | NCV (UAV, điều khiển hệ phi holonom và động lực học đường bay) | https://sepi.esimetic.ipn.mx/
-p: Manuel Leonardo Mera Hernández | NCV (kỹ thuật điều khiển hệ thống bay và robot di động) | https://sepi.esimetic.ipn.mx/
+p: Alejandro Monsiváis Huertero | Nghiên cứu viên (Khoa học Trái Đất và Không gian, mô hình hóa vệ tinh và vi sóng) | https://sepi.esimetic.ipn.mx/
+p: Ángel Adalberto Durán Ledezma | Nghiên cứu viên (vật liệu và kết cấu composite tiên tiến) | https://sepi.esimetic.ipn.mx/
+p: Jorge Ángel Dávila Montoya | Nghiên cứu viên (điều khiển tự động, điều khiển bền vững và hệ đa tác tử) | https://sepi.esimetic.ipn.mx/
+p: Asur Cortés Gómez | Nghiên cứu viên (toàn vẹn kết cấu máy bay, phân tích phá hủy và điều khiển chịu lỗi) | https://sepi.esimetic.ipn.mx/
+p: Marco Antonio García Bernal | Nghiên cứu viên (vật liệu hàng không vũ trụ và hợp kim nhôm) | https://sepi.esimetic.ipn.mx/
+p: Hilario Hernández Moreno | Nghiên cứu viên (thiết bị đo, thử nghiệm kết cấu và đo chuyển vị quang học) | https://sepi.esimetic.ipn.mx/
+p: Carlos José Jiménez Escalona | Nghiên cứu viên (UAV, điều khiển hệ phi holonom và động lực học đường bay) | https://sepi.esimetic.ipn.mx/
+p: Manuel Leonardo Mera Hernández | Nghiên cứu viên (kỹ thuật điều khiển hệ thống bay và robot di động) | https://sepi.esimetic.ipn.mx/
 
 @inst UPAEP — Ingeniería Aeroespacial (AzTechSat-1 & Gxiba-1)
 city: puebla
@@ -298,11 +350,16 @@ topics: Truyền thông liên vệ tinh Globalstar (AzTechSat-1); giám sát ph�
 url: https://upaep.mx
 src: https://upaep.mx
 p: Eugenio Urrutia Albisua | Giám đốc Dự án Hàng không Vũ trụ; Tổng giám đốc dự án AzTechSat-1 và Trưởng sứ mệnh Gxiba-1 | https://upaep.mx
-p: Héctor Simón Vargas Martínez | NCV Khoa Điện tử; Giám đốc Khoa học dự án AzTechSat-1 và Gxiba-1 | https://upaep.mx
-p: Charles Galindo Jr. | NCV (từng công tác tại NASA), Khối Kỹ thuật UPAEP | https://upaep.mx
+p: Héctor Simón Vargas Martínez | Nghiên cứu viên Khoa Điện tử; Giám đốc Khoa học dự án AzTechSat-1 và Gxiba-1 | https://upaep.mx
+p: Charles Galindo Jr. | Nghiên cứu viên (từng công tác tại NASA), Khối Kỹ thuật UPAEP | https://upaep.mx
 p: Alessia Sánchez Amezcua | Kỹ sư / thành viên đội ngũ sứ mệnh Gxiba-1 | https://upaep.mx
-p: Isaac García Sanabria | NCV / thành viên đội ngũ theo dõi quốc tế sứ mệnh Gxiba-1 | https://upaep.mx
+p: Isaac García Sanabria | Nghiên cứu viên / thành viên đội ngũ theo dõi quốc tế sứ mệnh Gxiba-1 | https://upaep.mx
 p: Enrique Sánchez | Phụ trách giấy phép pháp lý và tần số quốc tế dự án Gxiba-1 | https://upaep.mx
+p: Emilio José Baños Ardavín | Hiệu trưởng UPAEP (chỉ đạo thể chế dự án AzTechSat-1 và Gxiba-1) | https://upaep.mx
+p: Carlota García Campillo | Sinh viên / phụ trách Vận hành sứ mệnh Gxiba-1 | https://upaep.mx
+p: Lucio Emiliano Ruiz Sepúlveda | Sinh viên / phụ trách Trạm mặt đất Gxiba-1 | https://upaep.mx
+p: Sara Zayas Madrid | Sinh viên kỹ thuật hàng không vũ trụ (đội ngũ Gxiba-1) | https://upaep.mx
+p: Valeria Mona Ramírez | Sinh viên kỹ thuật hàng không vũ trụ (đội ngũ Gxiba-1) | https://upaep.mx
 
 @inst UNAQ — Universidad Aeronáutica en Querétaro
 city: queretaro
@@ -339,7 +396,7 @@ parent: CIDESI
 topics: Điều phối CENTA tại Khu Hàng không Vũ trụ Querétaro, thử nghiệm vật liệu composite/kim loại, thiết kế và chế tạo linh kiện hàng không vũ trụ.
 url: https://cidesi.com/
 src: https://cidesi.com/
-p: José Cruz Pineda Castillo | GD Tổng hợp CIDESI | https://cidesi.com/
+p: José Cruz Pineda Castillo | Giám đốc Tổng hợp CIDESI | https://cidesi.com/
 p: Jesús González Hernández | Cựu GD Tổng hợp CIDESI | https://cidesi.com/
 p: Ulises Sánchez Santana | Quản lý CENTA (Centro Nacional de Tecnologías Aeronáuticas) | https://cidesi.com/
 p: Leonardo Barriga Rodríguez | Giám đốc Công nghệ Mới nổi tại CENTA | https://cidesi.com/
@@ -352,8 +409,8 @@ topics: Lớp phủ bảo vệ, luyện kim, khoa học vật liệu và kỹ th
 url: https://cidesi.repositorioinstitucional.mx/
 src: https://cidesi.repositorioinstitucional.mx/
 p: Juan Manuel Alvarado Orozco | Giám đốc Kỹ thuật Bề mặt | https://cidesi.repositorioinstitucional.mx/
-p: Diego Germán Espinosa Arbeláez | NCV / Quản lý Kỹ thuật Bề mặt | https://cidesi.repositorioinstitucional.mx/
-p: Enrique Martínez Franco | NCV (Khoa học vật liệu và luyện kim) | https://cidesi.repositorioinstitucional.mx/
+p: Diego Germán Espinosa Arbeláez | Nghiên cứu viên / Quản lý Kỹ thuật Bề mặt | https://cidesi.repositorioinstitucional.mx/
+p: Enrique Martínez Franco | Nghiên cứu viên (Khoa học vật liệu và luyện kim) | https://cidesi.repositorioinstitucional.mx/
 
 @inst INAOE — Instituto Nacional de Astrofísica, Óptica y Electrónica
 city: tonantzintla
@@ -373,12 +430,15 @@ url: https://www.inaoep.mx
 src: https://astro.inaoep.mx
 p: Sergio Camacho Lara | Điều phối viên Hội đồng Học thuật (Vật lý thiên văn / CRECTEALC) | https://www.inaoep.mx
 p: Rogerio Adrián Enríquez Caldera | Đại diện giảng viên (Ban Điều phối Điện tử) | https://www.inaoep.mx
-p: Daniel Ferrusca Rodríguez | NCV (thiết bị đo, công nghệ hồng ngoại và nanosat) | https://www.inaoep.mx
-p: Roberto Murphy | NCV tham gia chương trình không gian và nghiên cứu vệ tinh | https://www.inaoep.mx
-p: Leopoldo Altamirano Robles | NCV (Ban Điều phối Khoa học Máy tính) | https://www.inaoep.mx
-p: Alberto Carramiñana Alonso | NCV (Ban Điều phối Vật lý Thiên văn) | https://astro.inaoep.mx
-p: Miguel Chávez Dagostino | NCV (Ban Điều phối Vật lý Thiên văn) | https://astro.inaoep.mx
-p: José S. Guichard Romero | NCV (Ban Điều phối Vật lý Thiên văn) | https://astro.inaoep.mx
+p: Daniel Ferrusca Rodríguez | Nghiên cứu viên (thiết bị đo, công nghệ hồng ngoại và nanosat) | https://www.inaoep.mx
+p: Roberto Murphy | Nghiên cứu viên tham gia chương trình không gian và nghiên cứu vệ tinh | https://www.inaoep.mx
+p: Leopoldo Altamirano Robles | Nghiên cứu viên (Ban Điều phối Khoa học Máy tính) | https://www.inaoep.mx
+p: Alberto Carramiñana Alonso | Nghiên cứu viên (Ban Điều phối Vật lý Thiên văn) | https://astro.inaoep.mx
+p: Miguel Chávez Dagostino | Nghiên cứu viên (Ban Điều phối Vật lý Thiên văn) | https://astro.inaoep.mx
+p: José S. Guichard Romero | Nghiên cứu viên (Ban Điều phối Vật lý Thiên văn) | https://astro.inaoep.mx
+p: Gustavo Rodríguez Gómez | Nghiên cứu viên chương trình Khoa học và Công nghệ Không gian | https://www.inaoep.mx
+p: Raquel Díaz Hernández | Nghiên cứu viên chương trình Khoa học và Công nghệ Không gian | https://www.inaoep.mx
+p: José Ramón Valdés Parra | Nghiên cứu viên chương trình Khoa học và Công nghệ Không gian | https://www.inaoep.mx
 
 #unit Ban Điều phối Quang học (Coordinación de Óptica)
 kind: Khoa / Ban điều phối
@@ -387,39 +447,102 @@ topics: Thiết bị quang học, quang tử, đo lường quang học, quang h�
 url: https://www.optica.inaoep.mx
 src: https://www.optica.inaoep.mx
 p: Fermín Salomón Granados Agustín | Điều phối viên Quang học | https://www.optica.inaoep.mx
-p: Félix Aguilar Valdez | NCV Quang học | https://www.optica.inaoep.mx
-p: Jorge Castro Ramos | NCV Quang học | https://www.optica.inaoep.mx
-p: Sabino Chávez Cerda | NCV Quang học | https://www.optica.inaoep.mx
-p: Alejandro Cornejo Rodríguez | NCV Quang học | https://www.optica.inaoep.mx
-p: Ismael Cosme Bolaños | NCV Quang học | https://www.optica.inaoep.mx
-p: Angel Sinue Cruz Félix | NCV Quang học | https://www.optica.inaoep.mx
-p: Manuel Durán Sánchez | NCV Quang học | https://www.optica.inaoep.mx
-p: Jesús Emmanuel Gómez Correa | NCV Quang học | https://www.optica.inaoep.mx
-p: Celso Gutiérrez Martínez | NCV Quang học | https://www.optica.inaoep.mx
-p: Baldemar Ibarra Escamilla | NCV Quang học | https://www.optica.inaoep.mx
-p: Marcelo David Iturbe Castillo | NCV Quang học | https://www.optica.inaoep.mx
-p: Alberto Jaramillo Núñez | NCV Quang học | https://www.optica.inaoep.mx
-p: Nikolai Korneev Zabello | NCV Quang học | https://www.optica.inaoep.mx
-p: Félix Humberto Maldonado Villamizar | NCV (Investigador por México) | https://www.optica.inaoep.mx
-p: Svetlana Mansurova | NCV Quang học | https://www.optica.inaoep.mx
-p: Gabriel Martínez Niconoff | NCV Quang học | https://www.optica.inaoep.mx
-p: Héctor Manuel Moya Cessa | NCV Quang học | https://www.optica.inaoep.mx
-p: Javier Muñoz López | NCV Quang học | https://www.optica.inaoep.mx
-p: Arturo Olivares Pérez | NCV Quang học | https://www.optica.inaoep.mx
-p: Julio César Ramírez San Juan | NCV Quang học | https://www.optica.inaoep.mx
-p: Rubén Ramos García | NCV Quang học | https://www.optica.inaoep.mx
-p: Irán Ramos Prieto | NCV Quang học; đại diện giảng viên | https://www.optica.inaoep.mx
-p: Francisco Javier Renero Carrillo | NCV Quang học | https://www.optica.inaoep.mx
-p: Bartolomé Reyes Ramírez | NCV Quang học | https://www.optica.inaoep.mx
-p: Ponciano Rodríguez Montero | NCV Quang học | https://www.optica.inaoep.mx
-p: Ulises Ruiz Corona | NCV Quang học | https://www.optica.inaoep.mx
-p: Anabel Socorro Sánchez Sánchez | NCV Quang học | https://www.optica.inaoep.mx
-p: José Javier Sánchez Mondragón | NCV Quang học | https://www.optica.inaoep.mx
-p: Francisco Soto Eguibar | NCV Quang học | https://www.optica.inaoep.mx
-p: Teresita Spezzia Mazzocco | NCV Quang học | https://www.optica.inaoep.mx
-p: Eduardo Tepichín Rodríguez | NCV Quang học | https://www.optica.inaoep.mx
-p: Carlos Gerardo Treviño Palacios | NCV Quang học | https://www.optica.inaoep.mx
-p: J. Gonzalo Urcid Serrano | NCV Quang học | https://www.optica.inaoep.mx
+p: Félix Aguilar Valdez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Jorge Castro Ramos | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Sabino Chávez Cerda | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Alejandro Cornejo Rodríguez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Ismael Cosme Bolaños | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Angel Sinue Cruz Félix | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Manuel Durán Sánchez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Jesús Emmanuel Gómez Correa | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Celso Gutiérrez Martínez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Baldemar Ibarra Escamilla | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Marcelo David Iturbe Castillo | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Alberto Jaramillo Núñez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Nikolai Korneev Zabello | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Félix Humberto Maldonado Villamizar | Nghiên cứu viên (Investigador por México) | https://www.optica.inaoep.mx
+p: Svetlana Mansurova | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Gabriel Martínez Niconoff | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Héctor Manuel Moya Cessa | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Javier Muñoz López | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Arturo Olivares Pérez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Julio César Ramírez San Juan | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Rubén Ramos García | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Irán Ramos Prieto | Nghiên cứu viên Quang học; đại diện giảng viên | https://www.optica.inaoep.mx
+p: Francisco Javier Renero Carrillo | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Bartolomé Reyes Ramírez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Ponciano Rodríguez Montero | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Ulises Ruiz Corona | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Anabel Socorro Sánchez Sánchez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: José Javier Sánchez Mondragón | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Francisco Soto Eguibar | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Teresita Spezzia Mazzocco | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Eduardo Tepichín Rodríguez | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: Carlos Gerardo Treviño Palacios | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+p: J. Gonzalo Urcid Serrano | Nghiên cứu viên Quang học | https://www.optica.inaoep.mx
+
+#unit Nghiên cứu sinh sau tiến sĩ (PD) — Ban Điều phối Quang học
+kind: Nhóm sau tiến sĩ
+parent: INAOE
+topics: Quang học, quang tử, laser, đo lường quang học và vật liệu quang chức năng phục vụ nghiên cứu và thiết bị quang học.
+url: https://www.optica.inaoep.mx
+src: https://www.optica.inaoep.mx
+p: Benito Canales Pacheco | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Cruz Elizabeth Pérez Corona | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Ernesto Espíndola Ramos | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Israel Julián Macias | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Iván Armas Rivera | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Joaquín García García | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Maribel Tello Bello | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Oliver Huerta Carranza | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Pedro Moreno Zárate | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Ricardo Lozano Rosas | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Samuel Cruz Vanegas | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+p: Sarai Vázquez Parraguirre | Nghiên cứu sau tiến sĩ / sau tiến sĩ (Quang học) | https://www.optica.inaoep.mx
+
+#unit Kỹ thuật viên nghiên cứu và Xưởng Quang học
+kind: Đội ngũ kỹ thuật
+parent: INAOE
+topics: Chế tạo, kiểm định bề mặt quang học tại Xưởng Quang học Dr. Alejandro Cornejo Rodríguez và hỗ trợ kỹ thuật phòng thí nghiệm quang học.
+url: https://www.optica.inaoep.mx
+src: https://www.optica.inaoep.mx
+p: Claudia Carballo Manuel | Kỹ thuật viên nghiên cứu / Kỹ sư (Xưởng Quang học) | https://www.optica.inaoep.mx
+p: Néstor Eduardo Cruz Ojeda | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Israel Fuentes Tapia | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Guadalupe Flores Serrano | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Gabriel Gordiano Alvarado | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Alejandro Landa Landa | Kỹ thuật viên nghiên cứu (Quang học / Khoa học hình ảnh) | https://www.optica.inaoep.mx
+p: Ma. Elizabeth Percino Zacarías | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Mayra Salazar Morales | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Rebeca Lugo Silva | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Gustavo Maní Varela | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Jacobo Meza Pérez | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Alfredo Torres Fortiz | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: Baruc Zago Mazzocco | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: José Alex Zenteno Hernández | Kỹ thuật viên nghiên cứu (Quang học) | https://www.optica.inaoep.mx
+p: José Gustavo Ramírez Zavaleta | Kỹ thuật viên nghiên cứu (Xưởng Quang học) | https://www.optica.inaoep.mx
+p: José Miguel Arroyo Hernández | Kỹ thuật viên (Xưởng Quang học) | https://www.optica.inaoep.mx
+p: Magdalena Hernández Ríos | Kỹ thuật viên cao đẳng (Xưởng Quang học) | https://www.optica.inaoep.mx
+p: Valentín López Cortez | Kỹ thuật viên cao đẳng (Xưởng Quang học) | https://www.optica.inaoep.mx
+p: Emilia Cruz Zavala | Kỹ sư (Xưởng Quang học) | https://www.optica.inaoep.mx
+p: Javier Arriaga Petrona | Kỹ sư (Xưởng Quang học) | https://www.optica.inaoep.mx
+
+#unit Học viên thạc sĩ (THS) — Khoa học và Công nghệ Không gian / Điện tử
+kind: Nhóm học viên sau đại học
+parent: INAOE
+topics: Cảm biến hướng CubeSat, điều khiển tư thế vệ tinh nhỏ, đường lên băng X, liên kết UHF, dẫn đường ngoài hành tinh và anten 28 GHz.
+url: https://inaoe.repositorioinstitucional.mx/
+src: https://inaoe.repositorioinstitucional.mx/
+p: Carlos Solís Borja | Học viên thạc sĩ / học viên thạc sĩ Khoa học và Công nghệ Không gian (cảm biến hướng CubeSat) | https://inaoe.repositorioinstitucional.mx/jspui/handle/1009/1689
+p: Sergio Ramos Garcés | Học viên thạc sĩ / học viên thạc sĩ (hệ thống điều khiển tư thế vệ tinh nhỏ, 2022) | https://inaoe.repositorioinstitucional.mx/jspui/handle/1009/2877
+p: Luis Alberto Rodríguez Meneses | Học viên thạc sĩ / học viên thạc sĩ Điện tử (liên kết vô tuyến UHF vệ tinh) | https://inaoe.repositorioinstitucional.mx/jspui/handle/1009/192
+p: José Martínez | Học viên thạc sĩ / học viên thạc sĩ (mô phỏng tiếp cận và ghép nối vệ tinh nhỏ, 2021) | https://inaoe.repositorioinstitucional.mx/jspui/handle/1009/2432
+p: Serafín Chávez Barranco | Học viên thạc sĩ / học viên thạc sĩ (thiết kế mô phỏng dẫn đường hàng không vũ trụ) | https://inaoe.repositorioinstitucional.mx/jspui/handle/1009/304
+p: Julieta Cortez Green | Học viên thạc sĩ / học viên thạc sĩ Khoa học và Công nghệ Không gian (đường lên băng X vệ tinh, 2023) | https://inaoe.repositorioinstitucional.mx/
+p: Judit Guadalupe Morales Chávez | Học viên thạc sĩ / học viên thạc sĩ Khoa học và Công nghệ Không gian (phân loại tiểu hành tinh gần Trái Đất, 2023) | https://inaoe.repositorioinstitucional.mx/
+p: Gerardo Maldonado | Học viên thạc sĩ / học viên thạc sĩ Khoa học và Công nghệ Không gian (đánh giá địa hình Sao Hỏa, 2023) | https://inaoe.repositorioinstitucional.mx/
+p: Benjamín Ramos Olán | Học viên thạc sĩ / học viên thạc sĩ Khoa học và Công nghệ Không gian (dẫn đường UAV khí quyển ngoài Trái Đất, 2023) | https://inaoe.repositorioinstitucional.mx/
+p: Aurea Patricia Medrano Montalvo | Học viên thạc sĩ / học viên thạc sĩ (anten linh hoạt 28 GHz cho 5G, 2023) | https://inaoe.repositorioinstitucional.mx/
 
 @inst CICESE — Centro de Investigación Científica y de Educación Superior de Ensenada
 city: ensenada
@@ -438,18 +561,18 @@ topics: Hệ thống vi sóng, mạng vô tuyến, truyền thông quang không 
 url: https://www.cicese.edu.mx/
 src: https://posgrados.cicese.mx/
 p: Horacio Soto Ortiz | Giám đốc Khối Vật lý Ứng dụng; NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Francisco Javier Mendieta Jiménez | NCV (viễn thông và hệ thống quang không gian; cựu Tổng giám đốc AEM) | https://www.cicese.edu.mx/
-p: David Hilario Covarrubias Rosales | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Humberto Lobato Morales | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Marco Antonio Panduro Mendoza | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: J. Apolinar Reynoso Hernández | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Raúl Rivera Rodríguez | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Javier Pliego Jiménez | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Jassiel Rolando Rodríguez Barreras | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Jaime Sánchez García | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Daniel Sauceda Carvajal | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Salvador Villarreal Reyes | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
-p: Ivett Zavala Guillén | NCV Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Francisco Javier Mendieta Jiménez | Nghiên cứu viên (viễn thông và hệ thống quang không gian; cựu Tổng giám đốc AEM) | https://www.cicese.edu.mx/
+p: David Hilario Covarrubias Rosales | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Humberto Lobato Morales | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Marco Antonio Panduro Mendoza | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: J. Apolinar Reynoso Hernández | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Raúl Rivera Rodríguez | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Javier Pliego Jiménez | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Jassiel Rolando Rodríguez Barreras | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Jaime Sánchez García | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Daniel Sauceda Carvajal | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Salvador Villarreal Reyes | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
+p: Ivett Zavala Guillén | Nghiên cứu viên Điện tử và Viễn thông | https://www.cicese.edu.mx/
 
 #unit Bộ môn Quang học
 kind: Bộ môn nghiên cứu
@@ -458,27 +581,37 @@ topics: Laser, sợi quang và ống dẫn quang, cảm biến quang, quang họ
 url: https://www.cicese.edu.mx/
 src: https://www.cicese.edu.mx/
 p: Daniel Jáuregui Vázquez | Điều phối chương trình Sau đại học Quang học | https://www.cicese.edu.mx/
-p: Santiago Camacho López | NCV Quang học | https://www.cicese.edu.mx/
-p: Roger Sean Cudney Bueno | NCV Quang học | https://www.cicese.edu.mx/
-p: Karina Garay Palmett | NCV Quang học | https://www.cicese.edu.mx/
-p: Anatoly Khomenko | NCV Quang học | https://www.cicese.edu.mx/
-p: Serguei Miridonov | NCV Quang học | https://www.cicese.edu.mx/
-p: Kevin Arthur O'Donnel | NCV Quang học | https://www.cicese.edu.mx/
-p: Raúl Rangel Rojo | NCV Quang học | https://www.cicese.edu.mx/
-p: Israel Rocha Mendoza | NCV Quang học | https://www.cicese.edu.mx/
-p: Serguei Stepanov | NCV Quang học | https://www.cicese.edu.mx/
-p: Eugenio Rafael Méndez Méndez | NCV Quang học | https://www.cicese.edu.mx/
-p: Mikhail Shlyagin | NCV Quang học (cảm biến sợi quang) | https://www.cicese.edu.mx/
-p: Elena Tchaikina Kolesnikova | NCV Quang học | https://www.cicese.edu.mx/
-p: Diana Tentori Santa Cruz | NCV Quang học | https://www.cicese.edu.mx/
-p: Alfonso García Weidner | NCV Quang học | https://www.cicese.edu.mx/
-p: Heriberto Márquez Becerra | NCV Quang học | https://www.cicese.edu.mx/
-p: Alma Georgina Navarrete Alcalá | NCV Quang học | https://www.cicese.edu.mx/
-p: David Salazar Miranda | NCV Quang học | https://www.cicese.edu.mx/
-p: Héctor Manuel Escamilla Taylor | NCV Quang học | https://www.cicese.edu.mx/
-p: Pedro Negrete Regagnon | NCV Quang học | https://www.cicese.edu.mx/
-p: Víctor Ruiz Cortes | NCV Quang học | https://www.cicese.edu.mx/
-p: Francisco Antonio Dominguez Serna | NCV Quang học | https://www.cicese.edu.mx/
+p: Santiago Camacho López | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Roger Sean Cudney Bueno | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Karina Garay Palmett | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Anatoly Khomenko | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Serguei Miridonov | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Kevin Arthur O'Donnel | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Raúl Rangel Rojo | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Israel Rocha Mendoza | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Serguei Stepanov | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Eugenio Rafael Méndez Méndez | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Mikhail Shlyagin | Nghiên cứu viên Quang học (cảm biến sợi quang) | https://www.cicese.edu.mx/
+p: Elena Tchaikina Kolesnikova | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Diana Tentori Santa Cruz | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Alfonso García Weidner | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Heriberto Márquez Becerra | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Alma Georgina Navarrete Alcalá | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: David Salazar Miranda | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Héctor Manuel Escamilla Taylor | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Pedro Negrete Regagnon | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Víctor Ruiz Cortes | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+p: Francisco Antonio Dominguez Serna | Nghiên cứu viên Quang học | https://www.cicese.edu.mx/
+
+#unit Nghiên cứu sinh (NCS) và Học viên thạc sĩ (THS) — Vệ tinh và Viễn thông
+kind: Nhóm nghiên cứu sinh và học viên
+parent: CICESE
+topics: Giao thức định tuyến mạng vệ tinh CubeSat, siêu chòm sao LEO/VLEO 5G/6G và anten Isoflux cho vệ tinh quỹ đạo thấp.
+url: https://cicese.repositorioinstitucional.mx/
+src: https://cicese.repositorioinstitucional.mx/
+p: Eduardo García Loya | Nghiên cứu sinh / nghiên cứu sinh tiến sĩ Điện tử và Viễn thông (định tuyến mạng vệ tinh CubeSat, 2025) | https://cicese.repositorioinstitucional.mx/jspui/handle/1007/4307
+p: Itzel Arellano Cepeda | Học viên thạc sĩ / học viên thạc sĩ (siêu chòm sao vệ tinh LEO/VLEO 5G/6G, 2024) | https://cicese.repositorioinstitucional.mx/jspui/handle/1007/4201
+p: Charlien Talancón Mesta | Học viên thạc sĩ / học viên thạc sĩ Điện tử và Viễn thông (anten Isoflux cho vệ tinh LEO, 2024) | https://cicese.repositorioinstitucional.mx/jspui/handle/1007/4137
 
 @inst Tecnológico de Monterrey (Tec) — Escuela de Ingeniería y Ciencias
 city: monterrey
@@ -496,14 +629,14 @@ parent: Tecnológico de Monterrey
 topics: CubeSat, chẩn đoán plasma, robot không gian/vận hành quỹ đạo, anten parabol vệ tinh, kỹ thuật hàng không và kinh tế không gian mới.
 url: https://research.tec.mx
 src: https://research.tec.mx
-p: Juan Carlos Cisneros-Ortega | GV cơ sở Puebla (chủ nhiệm tối ưu hóa kết cấu kim loại CubeSat AzTechSat-1) | https://research.tec.mx
-p: Javier Izquierdo-Reyes | PGS cơ sở CDMX (CubeSat, chẩn đoán plasma và hệ thống tự hành) | https://research.tec.mx
-p: Luis Arturo Montesinos-Silva | TrGS nghiên cứu cơ sở CDMX (robot không gian và vận hành quỹ đạo) | https://research.tec.mx
-p: Jorge Peñalva-Soto | GS / Điều phối học thuật cơ sở Querétaro (kỹ thuật hàng không và sản xuất hàng không vũ trụ) | https://research.tec.mx
-p: Joel Carlos Huegel West | GS cơ sở Guadalajara (cơ điện tử; kinh nghiệm kỹ thuật anten parabol truyền thông vệ tinh) | https://research.tec.mx
-p: Juan Manuel Campos-Sandoval | GS / Giám đốc chương trình cơ sở Aguascalientes (hợp tác nghiên cứu không gian với ESA) | https://research.tec.mx
-p: Miguel Ignacio Córdova-Espinoza | PGS Trường Kinh doanh (Kinh tế không gian mới và chuỗi cung ứng toàn cầu) | https://research.tec.mx
-p: Luis Angel Miró-Zárate | GS cơ sở Santa Fe (kỹ thuật nhiệt và chẩn đoán động cơ hàng không) | https://research.tec.mx
+p: Juan Carlos Cisneros-Ortega | Giảng viên cơ sở Puebla (chủ nhiệm tối ưu hóa kết cấu kim loại CubeSat AzTechSat-1) | https://research.tec.mx
+p: Javier Izquierdo-Reyes | Phó giáo sư cơ sở CDMX (CubeSat, chẩn đoán plasma và hệ thống tự hành) | https://research.tec.mx
+p: Luis Arturo Montesinos-Silva | Trợ lý giáo sư nghiên cứu cơ sở CDMX (robot không gian và vận hành quỹ đạo) | https://research.tec.mx
+p: Jorge Peñalva-Soto | Giáo sư / Điều phối học thuật cơ sở Querétaro (kỹ thuật hàng không và sản xuất hàng không vũ trụ) | https://research.tec.mx
+p: Joel Carlos Huegel West | Giáo sư cơ sở Guadalajara (cơ điện tử; kinh nghiệm kỹ thuật anten parabol truyền thông vệ tinh) | https://research.tec.mx
+p: Juan Manuel Campos-Sandoval | Giáo sư / Giám đốc chương trình cơ sở Aguascalientes (hợp tác nghiên cứu không gian với ESA) | https://research.tec.mx
+p: Miguel Ignacio Córdova-Espinoza | Phó giáo sư Trường Kinh doanh (Kinh tế không gian mới và chuỗi cung ứng toàn cầu) | https://research.tec.mx
+p: Luis Angel Miró-Zárate | Giáo sư cơ sở Santa Fe (kỹ thuật nhiệt và chẩn đoán động cơ hàng không) | https://research.tec.mx
 
 @inst CINVESTAV — Unidad Zacatenco (Sección de Comunicaciones)
 city: cdmx
@@ -521,13 +654,14 @@ parent: CINVESTAV Unidad Zacatenco
 topics: Truyền sóng vô tuyến, truyền thông không gian và UAV, mạng thông tin thông minh, xử lý tín hiệu số và hệ thống xác định/điều khiển tư thế cho nanosat.
 url: https://comunica.cinvestav.mx
 src: https://comunica.cinvestav.mx
-p: Giselle Monserrat Galván Tejada | NCV (truyền sóng, anten băng rộng và truyền thông không gian/UAV) | https://comunica.cinvestav.mx
-p: Felipe Alejandro Cruz Pérez | NCV (mạng truyền thông di động 4G/5G và quản lý tài nguyên) | https://comunica.cinvestav.mx
-p: Raúl García Ruiz | NCV (mạng truyền thông) | https://comunica.cinvestav.mx
-p: Hildeberto Jardón Aguilar | NCV (vô tuyến và tương thích điện từ cao tần) | https://comunica.cinvestav.mx
-p: Mauricio Lara Barrón | NCV (lý thuyết truyền thông và mạng thông minh) | https://comunica.cinvestav.mx
-p: Aldo Gustavo Orozco Lugo | NCV (lý thuyết truyền thông và xử lý tín hiệu số) | https://comunica.cinvestav.mx
-p: Hugo Rodríguez Cortés | NCV (điều khiển tự động, xác định và điều khiển tư thế cho nanosat hợp tác AEM) | https://www.cinvestav.mx
+p: Giselle Monserrat Galván Tejada | Nghiên cứu viên (truyền sóng, anten băng rộng và truyền thông không gian/UAV) | https://comunica.cinvestav.mx
+p: Felipe Alejandro Cruz Pérez | Nghiên cứu viên (mạng truyền thông di động 4G/5G và quản lý tài nguyên) | https://comunica.cinvestav.mx
+p: Raúl García Ruiz | Nghiên cứu viên (mạng truyền thông) | https://comunica.cinvestav.mx
+p: Hildeberto Jardón Aguilar | Nghiên cứu viên (vô tuyến và tương thích điện từ cao tần) | https://comunica.cinvestav.mx
+p: Mauricio Lara Barrón | Nghiên cứu viên (lý thuyết truyền thông và mạng thông minh) | https://comunica.cinvestav.mx
+p: Aldo Gustavo Orozco Lugo | Nghiên cứu viên (lý thuyết truyền thông và xử lý tín hiệu số) | https://comunica.cinvestav.mx
+p: Hugo Rodríguez Cortés | Nghiên cứu viên (điều khiển tự động, xác định và điều khiển tư thế cho nanosat hợp tác AEM) | https://www.cinvestav.mx
+p: Mariano Gamboa Zúñiga | Nghiên cứu viên (chiến lược hạ tầng và hệ sinh thái vệ tinh Mexico) | https://www.cinvestav.mx
 
 @inst CINVESTAV — Unidad Guadalajara (Telecomunicaciones)
 city: guadalajara
@@ -545,11 +679,11 @@ parent: CINVESTAV Unidad Guadalajara
 topics: Hệ thống radar và dẫn đường, mã hóa kênh/MIMO, kiến trúc chuyển mạch số tốc độ cao và truyền thông cho IoT.
 url: https://unidad.gdl.cinvestav.mx/
 src: https://unidad.gdl.cinvestav.mx/
-p: Deni Librado Torres Román | NCV Viễn thông | https://unidad.gdl.cinvestav.mx/
-p: Pedro Mejía Álvarez | NCV Viễn thông / Hệ thống thời gian thực và IoT | https://unidad.gdl.cinvestav.mx/
-p: Arturo Díaz Pérez | NCV Viễn thông | https://unidad.gdl.cinvestav.mx/
-p: Fernando Peña Campos | NCV (hệ thống truyền thông không dây và 5G) | https://unidad.gdl.cinvestav.mx/
-p: Ramón Parra Michel | NCV (mô hình hóa kênh vô tuyến và xử lý tín hiệu ngẫu nhiên) | https://unidad.gdl.cinvestav.mx/
+p: Deni Librado Torres Román | Nghiên cứu viên Viễn thông | https://unidad.gdl.cinvestav.mx/
+p: Pedro Mejía Álvarez | Nghiên cứu viên Viễn thông / Hệ thống thời gian thực và IoT | https://unidad.gdl.cinvestav.mx/
+p: Arturo Díaz Pérez | Nghiên cứu viên Viễn thông | https://unidad.gdl.cinvestav.mx/
+p: Fernando Peña Campos | Nghiên cứu viên (hệ thống truyền thông không dây và 5G) | https://unidad.gdl.cinvestav.mx/
+p: Ramón Parra Michel | Nghiên cứu viên (mô hình hóa kênh vô tuyến và xử lý tín hiệu ngẫu nhiên) | https://unidad.gdl.cinvestav.mx/
 
 @inst UABC — Ingeniería Aeroespacial (Mexicali & Tijuana)
 city: mexicali
@@ -567,12 +701,21 @@ parent: UABC
 topics: Vệ tinh nhỏ, cảm biến quán tính, thiết kế/chế tạo hàng không vũ trụ, cơ học chất lưu, hệ thống đẩy và vệ tinh giáo dục CanSat/CubeSat.
 url: https://www.uabc.mx
 src: https://www.uabc.mx
-p: José Manuel Ramírez Zárate | NCV FIM Mexicali (vệ tinh nhỏ, cảm biến quán tính và giám sát thiết bị bay) | https://www.uabc.mx
-p: Alejandro Sebastián Ortiz Pérez | NCV / Phụ trách chương trình Kỹ thuật Hàng không Vũ trụ FIM Mexicali | https://www.uabc.mx
-p: Luis Antonio González Uribe | NCV FIM Mexicali (động lực học chất lưu và hệ thống đẩy) | https://www.uabc.mx
-p: Emmanuel Santiago Durazo Romero | NCV FIM Mexicali (truyền nhiệt và công nghệ chế tạo hàng không vũ trụ) | https://www.uabc.mx
+p: José Manuel Ramírez Zárate | Nghiên cứu viên FIM Mexicali (vệ tinh nhỏ, cảm biến quán tính và giám sát thiết bị bay) | https://www.uabc.mx
+p: Alejandro Sebastián Ortiz Pérez | Nghiên cứu viên / Phụ trách chương trình Kỹ thuật Hàng không Vũ trụ FIM Mexicali | https://www.uabc.mx
+p: Luis Antonio González Uribe | Nghiên cứu viên FIM Mexicali (động lực học chất lưu và hệ thống đẩy) | https://www.uabc.mx
+p: Emmanuel Santiago Durazo Romero | Nghiên cứu viên FIM Mexicali (truyền nhiệt và công nghệ chế tạo hàng không vũ trụ) | https://www.uabc.mx
 p: Irma Uriarte Ramírez | Điều phối chương trình Kỹ thuật Hàng không Vũ trụ FCITEC Tijuana | https://www.uabc.mx
-p: Antonio Gómez Roa | NCV FCITEC Tijuana (tên lửa thực nghiệm và vệ tinh giáo dục) | https://www.uabc.mx
+p: Antonio Gómez Roa | Nghiên cứu viên FCITEC Tijuana (tên lửa thực nghiệm và vệ tinh giáo dục) | https://www.uabc.mx
+
+#unit Nghiên cứu vệ tinh nano (Ensenada)
+kind: Nhóm nghiên cứu và luận văn
+parent: UABC
+topics: Mô hình hóa toán học, mô phỏng động lực học tư thế và thiết kế bộ điều khiển cho vệ tinh nano CubeSat.
+url: https://hdl.handle.net/20.500.12930/9266
+src: https://hdl.handle.net/20.500.12930/9266
+p: Eloísa del Carmen García Canseco | Nghiên cứu viên UABC (hướng dẫn luận văn điều khiển CubeSat) | https://hdl.handle.net/20.500.12930/9266
+p: Leonardo Ociel Espinoza Zepeda | Học viên thạc sĩ / học viên thạc sĩ (mô hình hóa và mô phỏng CubeSat) | https://hdl.handle.net/20.500.12930/9266
 
 @inst UANL — CIIIA / FIME (Centro de Investigación e Innovación en Ingeniería Aeronáutica)
 city: monterrey
@@ -590,15 +733,25 @@ parent: UANL FIME
 topics: Thử nghiệm nhiệt–cơ–chân không vệ tinh (chứng nhận Kyutech), CanSat/CubeSat (UNISEC-México), kết cấu/vật liệu hàng không vũ trụ và dẫn đường.
 url: https://www.fime.uanl.mx/ciiia/
 src: https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Bárbara Bermúdez Reyes | NCV CIIIA; đại diện quốc gia UNISEC-México (thử nghiệm nhiệt–chân không vệ tinh và CanSat) | https://www.fime.uanl.mx/ciiia/
-p: Pedro López Cruz | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Patricia del Carmen Zambrano Robledo | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Facundo Almeraya Calderón | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Ulises Matías García Pérez | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Luis Arturo Reyes Osorio | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Pablo Ernesto Tapia González | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Citlalli Gaona Tiburcio | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
-p: Octavio García Salazar | NCV chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Bárbara Bermúdez Reyes | Nghiên cứu viên CIIIA; đại diện quốc gia UNISEC-México (thử nghiệm nhiệt–chân không vệ tinh và CanSat) | https://www.fime.uanl.mx/ciiia/
+p: Pedro López Cruz | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Patricia del Carmen Zambrano Robledo | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Facundo Almeraya Calderón | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Ulises Matías García Pérez | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Luis Arturo Reyes Osorio | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Pablo Ernesto Tapia González | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Citlalli Gaona Tiburcio | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+p: Octavio García Salazar | Nghiên cứu viên chương trình Thạc sĩ Kỹ thuật Hàng không FIME | https://www.fime.uanl.mx/personal-de-la-maestria-en-ingenieria-en-aeronautica/
+
+#unit Nhóm vệ tinh nhỏ CanSat / CubeSat và luận văn
+kind: Nhóm nghiên cứu và học viên
+parent: UANL
+topics: Vệ tinh pico CanSat (CLTP Nhật Bản), mô phỏng truyền nhiệt quỹ đạo CubeSat và thiết kế kết cấu rào cản nhiệt.
+url: https://www.uanl.mx
+src: https://eprints.uanl.mx/
+p: Ángel Colín | Nghiên cứu viên Khoa Vật lý Toán học UANL (vệ tinh pico CanSat và đào tạo CLTP Nhật Bản) | https://www.uanl.mx
+p: Roberto Carlos Cabriales-Gómez | Nghiên cứu viên FIME UANL (truyền nhiệt quỹ đạo CubeSat) | https://www.uanl.mx
+p: Jorge Enrique Herrera Arroyave | Học viên thạc sĩ / học viên thạc sĩ Kỹ thuật Hàng không FIME (kết cấu và rào cản nhiệt CubeSat) | https://eprints.uanl.mx/
 
 @inst UASLP — Universidad Autónoma de San Luis Potosí (Geoinformática & Telecomunicaciones)
 city: sanluispotosi
@@ -626,12 +779,12 @@ topics: Truyền thông vô tuyến, anten và module RF cho liên kết không 
 url: https://www.uaslp.mx
 src: https://www.uaslp.mx
 p: Jesús Acosta Elías | Điều phối ngành Kỹ thuật Viễn thông | https://www.uaslp.mx
-p: Martín Luna Rivera | NCV / Trưởng nhóm học thuật Viễn thông (CATEL) | https://www.uaslp.mx
-p: Enrique Stevens Navarro | NCV nhóm CATEL | https://www.uaslp.mx
-p: Carlos Adrián Gutiérrez Díaz de León | NCV nhóm CATEL | https://www.uaslp.mx
-p: Marco Aurelio Cárdenas Juárez | NCV nhóm CATEL | https://www.uaslp.mx
-p: José Luis Tecpanecatl Xihuitl | NCV Sau đại học Kỹ thuật Điện tử | https://www.uaslp.mx
-p: Ulises Pineda Rico | NCV Sau đại học Kỹ thuật Điện tử | https://www.uaslp.mx
+p: Martín Luna Rivera | Nghiên cứu viên / Trưởng nhóm học thuật Viễn thông (CATEL) | https://www.uaslp.mx
+p: Enrique Stevens Navarro | Nghiên cứu viên nhóm CATEL | https://www.uaslp.mx
+p: Carlos Adrián Gutiérrez Díaz de León | Nghiên cứu viên nhóm CATEL | https://www.uaslp.mx
+p: Marco Aurelio Cárdenas Juárez | Nghiên cứu viên nhóm CATEL | https://www.uaslp.mx
+p: José Luis Tecpanecatl Xihuitl | Nghiên cứu viên Sau đại học Kỹ thuật Điện tử | https://www.uaslp.mx
+p: Ulises Pineda Rico | Nghiên cứu viên Sau đại học Kỹ thuật Điện tử | https://www.uaslp.mx
 
 @inst UDLAP — Universidad de las Américas Puebla (Escuela de Ingeniería)
 city: cholula
@@ -649,7 +802,130 @@ parent: UDLAP Escuela de Ingeniería
 topics: Cảm biến điện–quang, truyền thông quang, vi sóng (kinh nghiệm dự án GTM/INAOE), điện tử công suất và xử lý tín hiệu thông minh.
 url: https://www.udlap.mx/investigacion/investigadores-snii.aspx
 src: https://www.udlap.mx/investigacion/investigadores-snii.aspx
-p: Jorge Rodríguez Asomoza | GS toàn thời gian (cảm biến điện–quang, truyền thông quang; từng tham gia dự án GTM tại INAOE) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
-p: Roberto Rosas Romero | GS hệ thống thông minh (xử lý tín hiệu và ứng dụng phát hiện ngoại hành tinh) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
-p: Pedro Bañuelos Sánchez | GS / NCV SNII (điện tử công suất và nguồn năng lượng cho hệ tự hành) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
-p: Oleg Starostenko | GS (hệ thống truyền dẫn, xử lý đa phương tiện và mạng không dây) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
+p: Jorge Rodríguez Asomoza | Giáo sư toàn thời gian (cảm biến điện–quang, truyền thông quang; từng tham gia dự án GTM tại INAOE) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
+p: Roberto Rosas Romero | Giáo sư hệ thống thông minh (xử lý tín hiệu và ứng dụng phát hiện ngoại hành tinh) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
+p: Pedro Bañuelos Sánchez | Giáo sư / NCV SNII (điện tử công suất và nguồn năng lượng cho hệ tự hành) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
+p: Oleg Starostenko | Giáo sư (hệ thống truyền dẫn, xử lý đa phương tiện và mạng không dây) | https://www.udlap.mx/investigacion/investigadores-snii.aspx
+
+@inst ITESO — Proyecto ITESAT / EMIDSS (DESI)
+city: guadalajara
+type: university
+url: https://www.iteso.mx
+research: Thiết kế và thử nghiệm vệ tinh nano chuẩn CubeSat (ITESAT), máy tính bay tái cấu hình (ZYNQ/FPGA), phần mềm nhúng năng lượng thấp và nhiệm vụ khinh khí cầu tầng bình lưu EMIDSS phối hợp với IPN, UNAM và NASA.
+coverage: partial
+structure: 
+structureUrl: https://rei.iteso.mx/
+scope: Theo thông tin chính thức dự án ITESAT / EMIDSS trên iteso.mx và kho lưu trữ học thuật rei.iteso.mx (ghi nhận giảng viên điều phối chính; nhóm sinh viên và cựu sinh viên luân phiên chưa có danh bạ công khai đầy đủ).
+
+#unit Dự án ITESAT và nhiệm vụ tầng bình lưu EMIDSS
+kind: Nhóm dự án vệ tinh
+parent: ITESO (DESI)
+topics: Vệ tinh nano CubeSat ITESAT, máy tính bay chịu lỗi, cảm biến ozon/metan có AI hiệu chuẩn và bay thử nghiệm tầng bình lưu tại Fort Sumner (NASA CSBF).
+url: https://www.iteso.mx
+src: https://rei.iteso.mx/
+p: Luis Rizo Domínguez | Giáo sư / NCV DESI; Trưởng dự án ITESAT và điều phối sứ mệnh EMIDSS của ITESO với NASA | https://www.iteso.mx
+
+@inst Universidad Panamericana (UP) — Laboratorio Espacial Colibrí (Pakal)
+city: cdmx
+type: university
+url: https://www.up.edu.mx
+research: Thiết kế vệ tinh nano CubeSat 3U Pakal đo mật độ khí quyển quỹ đạo thấp (LEO) phục vụ nghiên cứu tầng điện ly và giảm thiểu rác vũ trụ; hợp tác với MIT SPL, NASA JPL và AEM.
+coverage: leaders
+structure: 
+structureUrl: https://www.up.edu.mx
+scope: Theo thông tin chính thức Misión Pakal và Laboratorio Espacial Colibrí trên up.edu.mx; ghi nhận ban giám đốc phòng thí nghiệm, lãnh đạo dự án ban đầu và lãnh đạo khoa kỹ thuật.
+
+#unit Ban điều hành Laboratorio Espacial Colibrí và sứ mệnh Pakal
+kind: Phòng thí nghiệm không gian
+parent: Universidad Panamericana
+topics: Vệ tinh nano CubeSat 3U Pakal, cơ chế giải phóng nhỏ gọn đã đăng ký sáng chế, đo mật độ tầng nhiệt quyển/điện ly và đào tạo sinh viên đa ngành.
+url: https://www.up.edu.mx
+src: https://www.up.edu.mx
+p: Ángel García Hernández | Giám đốc Phòng thí nghiệm Không gian Colibrí | https://www.up.edu.mx
+p: Carlos Laguna Juárez | Cựu trưởng dự án / kỹ sư sứ mệnh Pakal | https://www.up.edu.mx
+p: Alejandro Ordóñez Torres | Giám đốc Khoa Kỹ thuật Cơ sở Mexico | https://www.up.edu.mx
+p: Juan Carlos García Sánchez | Giám đốc Khoa Kỹ thuật Cơ sở Aguascalientes | https://www.up.edu.mx
+
+@inst BUAP — Facultad de Ciencias Físico Matemáticas (TUS / Lomonosov)
+city: puebla
+type: university
+url: https://www.buap.mx
+research: Thiết kế quang học và camera tia cực tím cho thiết bị không gian TUS trên vệ tinh M. Lomonosov (hợp tác Đại học Quốc gia Moscow), sứ mệnh Tatyana và mô phỏng nhiệt/ăng-ten cho CubeSat.
+coverage: partial
+structure: 
+structureUrl: https://www.buap.mx
+scope: Theo thông tin chính thức của BUAP về nhóm nghiên cứu FCFM tham gia chế tạo camera UV và gương chính cho thiết bị không gian TUS trên vệ tinh M. Lomonosov.
+
+#unit Nhóm thiết bị không gian TUS / Lomonosov (FCFM)
+kind: Nhóm nghiên cứu
+parent: Benemérita Universidad Autónoma de Puebla (BUAP)
+topics: Camera UV, thiết kế gương chính cho kính thiên văn tia cực tím quỹ đạo TUS, quan sát tia vũ trụ năng lượng siêu cao và nền tảng hồng ngoại hợp tác INAOE.
+url: https://www.buap.mx
+src: https://www.buap.mx
+p: Humberto Salazar Ibargüen | Nghiên cứu viên FCFM (thiết kế và thử nghiệm camera UV thiết bị TUS trên vệ tinh M. Lomonosov) | https://www.buap.mx
+p: Óscar Martínez Bravo | Nghiên cứu viên FCFM (sứ mệnh không gian Tatyana và TUS/Lomonosov) | https://www.buap.mx
+p: Epifanio Ponce Lancho | Nghiên cứu viên FCFM (thiết bị TUS trên vệ tinh M. Lomonosov) | https://www.buap.mx
+p: Alberto Cordero Dávila | Nghiên cứu viên FCFM (thiết kế quang học gương chính TUS/Lomonosov) | https://www.buap.mx
+p: Carlos Ignacio Robledo Sánchez | Nghiên cứu viên FCFM (Xưởng Quang học, gương chính TUS/Lomonosov) | https://www.buap.mx
+
+@inst UAM — Universidad Autónoma Metropolitana (Iztapalapa & Azcapotzalco)
+city: cdmx
+type: university
+url: https://www.uam.mx
+research: Động lực học hàng không vũ trụ và thiết kế quỹ đạo, mạng truyền thông quang và vệ tinh, viễn thông không gian và dự án vệ tinh giáo dục CanSat / CubeSat (Ion Cube Sat, AN-ki 1).
+coverage: partial
+structure: 
+structureUrl: https://www.uam.mx
+scope: Theo hồ sơ chính thức các nhà nghiên cứu có hướng động lực học vũ trụ, viễn thông vệ tinh và hướng dẫn dự án vệ tinh nhỏ tại hai cơ sở Iztapalapa và Azcapotzalco trên uam.mx.
+
+#unit Động lực học vũ trụ và Truyền thông vệ tinh (Iztapalapa & Azcapotzalco)
+kind: Nhóm giảng viên nghiên cứu
+parent: Universidad Autónoma Metropolitana (UAM)
+topics: Quỹ đạo chuyển tiếp và cơ học thiên thể, mạng quang/vệ tinh dung lượng cao, hợp tác viễn thông không gian TESA và hệ thống CanSat/CubeSat.
+url: https://www.uam.mx
+src: https://www.uam.mx
+p: Lidia Georgina Jiménez Lara | Nghiên cứu viên Vật lý, Cơ sở Iztapalapa (động lực học hàng không vũ trụ và thiết kế quỹ đạo) | https://www.uam.mx
+p: Enrique Rodríguez de la Colina | Nghiên cứu viên Kỹ thuật Điện, Cơ sở Iztapalapa (mạng quang và vệ tinh) | https://www.uam.mx
+p: Alfonso Prieto Guerrero | Nghiên cứu viên Kỹ thuật Điện, Cơ sở Iztapalapa (viễn thông không gian, hợp tác TESA Pháp) | https://www.uam.mx
+p: Genaro Hernández Valdez | Nghiên cứu viên Cơ sở Azcapotzalco (truyền thông vệ tinh và dự án CanSat) | https://www.uam.mx
+
+@inst ECOSUR — ERIS-Chetumal (Estación para la Recepción de Información Satelital)
+city: chetumal
+type: institute
+url: https://www.ecosur.mx
+research: Vận hành trạm thu dữ liệu vệ tinh ERIS-Chetumal (thành lập năm 2007 cùng DLR Đức, hiện đại hóa cùng AEM và CIATEQ) phục vụ viễn thám môi trường, khí hậu và giám sát hệ sinh thái vùng bán đảo Yucatán.
+coverage: partial
+structure: 
+structureUrl: https://www.conabio.gob.mx
+scope: Theo hồ sơ chính thức dự án ERIS-Chetumal trên ecosur.mx và conabio.gob.mx gồm ban điều phối và đội ngũ kỹ sư vận hành trạm anten vệ tinh.
+
+#unit Trạm thu thông tin vệ tinh ERIS-Chetumal
+kind: Trạm thu vệ tinh
+parent: El Colegio de la Frontera Sur (ECOSUR)
+topics: Thu nhận, giải mã và vận hành anten vệ tinh quan sát Trái Đất cho nghiên cứu môi trường, khí hậu và đa dạng sinh học.
+url: https://www.ecosur.mx
+src: https://www.conabio.gob.mx
+p: Héctor Hernández Arana | Nghiên cứu viên / cựu GD ECOSUR Cơ sở Chetumal (điều phối hiện đại hóa trạm ERIS) | https://www.ecosur.mx
+p: Edward Arturo May Iuit | Kỹ sư vận hành trạm thu vệ tinh ERIS-Chetumal | https://www.conabio.gob.mx
+p: Christian Josué Gómez Villalobos | Kỹ sư vận hành trạm thu vệ tinh ERIS-Chetumal | https://www.conabio.gob.mx
+p: Santiago Azael de La Cruz Peraza | Chuyên viên vận hành trạm thu vệ tinh ERIS-Chetumal | https://www.conabio.gob.mx
+
+@inst CIMAT — Centro de Investigación en Matemáticas (Procesamiento de Imágenes Satelitales)
+city: guanajuato
+type: institute
+url: https://www.cimat.mx
+research: Mô hình toán học, thị giác máy tính và xử lý ảnh vệ tinh (hợp nhất dữ liệu MODIS/VIIRS, phân đoạn ảnh Landsat TM, viễn thám siêu phổ và phát hiện biến đổi đô thị/môi trường).
+coverage: partial
+structure: 
+structureUrl: https://www.cimat.mx
+scope: Theo danh bạ chính thức Khoa Khoa học Máy tính của CIMAT trên cimat.mx (tập trung vào các nhà nghiên cứu chủ chốt về xử lý ảnh vệ tinh và viễn thám).
+
+#unit Khoa Khoa học Máy tính — Nhóm Xử lý Ảnh Vệ tinh và Viễn thám
+kind: Bộ môn nghiên cứu
+parent: CIMAT
+topics: Hợp nhất dữ liệu đa cảm biến MODIS/VIIRS, nâng cao độ phân giải, phân đoạn ảnh Landsat TM và học sâu cho viễn thám vệ tinh.
+url: https://www.cimat.mx
+src: https://www.cimat.mx
+p: Mariano José Juan Rivera Meraz | Nghiên cứu viên chính (Titular C, SNI 3; xử lý ảnh vệ tinh và hợp nhất dữ liệu MODIS/VIIRS) | https://www.cimat.mx
+p: Salvador Botello Rionda | Nghiên cứu viên chính (Titular C, SNI 3; mô hình số và phân đoạn ảnh vệ tinh) | https://www.cimat.mx
+p: José Luis Marroquín Zaleta | Nghiên cứu viên Khoa học Máy tính (phân đoạn ảnh Landsat TM và thị giác máy tính) | https://www.cimat.mx
