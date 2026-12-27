@@ -1,6 +1,131 @@
 {
  "cities": [
   {
+   "id": "kiel",
+   "city": "Kiel",
+   "coordinates": [
+    10.14,
+    54.32
+   ],
+   "institutions": [
+    {
+     "name": "GEOMAR Helmholtz-Zentrum für Ozeanforschung Kiel",
+     "type": "institute",
+     "research": "Nghiên cứu đại dương: động lực khí hậu, mô hình hệ Trái Đất, hải dương học sinh địa hóa, địa động lực đáy biển.",
+     "url": "https://www.geomar.de",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://geomar.de/en/fb1-me/team",
+     "scopeNote": "Đợt này mới có nhóm Earth System Modelling (FB1-ME). Bỏ: senior professor, khách mời, kỹ thuật viên, điều phối, lập trình viên.",
+     "units": [
+      {
+       "name": "GEOMAR — Khí quyển, khí tượng & khoa học khí hậu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Khí quyển, khí tượng & khoa học khí hậu",
+       "url": "https://geomar.de/en/fb1-me/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nadine Mengis",
+          "role": "Trưởng nhóm nghiên cứu (Head)",
+          "url": "https://www.geomar.de/en/nmengis"
+         },
+         {
+          "name": "Sabine Bischof",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/sbischof"
+         },
+         {
+          "name": "Makcim De Sisto",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/mdesisto"
+         },
+         {
+          "name": "Wenjuan Huo",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/whuo"
+         },
+         {
+          "name": "Franz Kanngießer",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/fkanngiesser"
+         },
+         {
+          "name": "Thomas Martin",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/tmartin"
+         },
+         {
+          "name": "Estela Monteiro",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/emonteiro"
+         },
+         {
+          "name": "Hyacinth Nnamchi",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/hnnamchi"
+         },
+         {
+          "name": "Sayantani Ojha",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/sojha"
+         },
+         {
+          "name": "Christopher Somes",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/csomes"
+         },
+         {
+          "name": "Giang Tran",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/gtran"
+         },
+         {
+          "name": "Hao-wei Wey",
+          "role": "Nhà nghiên cứu (Scientist)",
+          "url": "https://www.geomar.de/en/hwey"
+         },
+         {
+          "name": "Judith Matz",
+          "role": "Nghiên cứu sinh (Doctoral Researcher)",
+          "url": "https://www.geomar.de/en/jmatz"
+         },
+         {
+          "name": "Tabea Rahm",
+          "role": "Nghiên cứu sinh (Doctoral Researcher)",
+          "url": "https://www.geomar.de/en/trahm"
+         },
+         {
+          "name": "Janika Rhein",
+          "role": "Nghiên cứu sinh (Doctoral Researcher)",
+          "url": "https://geomar.de/en/fb1-me/team"
+         },
+         {
+          "name": "Yingxue Liu",
+          "role": "Chưa rõ — trang ghi \"Scholarship holder\"",
+          "url": "https://www.geomar.de/en/yiliu"
+         },
+         {
+          "name": "Qi Zhang",
+          "role": "Chưa rõ — trang ghi \"Scholarship holder\"",
+          "url": "https://www.geomar.de/en/qzhang"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://geomar.de/en/fb1-me/team"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "bonn",
    "city": "Bonn",
    "coordinates": [

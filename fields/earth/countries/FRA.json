@@ -1,6 +1,1229 @@
 {
  "cities": [
   {
+   "id": "montpellier",
+   "city": "Montpellier",
+   "coordinates": [
+    3.88,
+    43.61
+   ],
+   "institutions": [
+    {
+     "name": "Géosciences Montpellier (UMR 5243 — CNRS, Université de Montpellier)",
+     "type": "institute",
+     "research": "Động lực thạch quyển, manti và các mặt ranh giới, địa vật lý ảnh và không gian, địa chất – địa vật lý vùng tới hạn, chuyển vận trong môi trường rỗng, địa chất bể chứa và tài nguyên.",
+     "url": "https://www.gm.umontpellier.fr",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf",
+     "scopeNote": "Sơ đồ tổ chức tháng 3/2026 của phòng thí nghiệm. Giữ: PR, MCF/MC, DR, CR, ATER, CDI chercheur, postdoc, nghiên cứu sinh. Bỏ: kỹ sư (IR, IE, AI), kỹ thuật viên, hành chính, emeritus. Bố cục PDF có thể khiến vài người bị xếp nhầm nhóm. Họ viết hoa được đổi sang chữ thường.",
+     "units": [
+      {
+       "name": "Géosciences Montpellier — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Benoît Ildefonse",
+          "role": "Nghiên cứu viên cao cấp (DR1 CNRS; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Manuel Muñoz",
+          "role": "Giáo sư (PR1 UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Delphine Bosch",
+          "role": "Nghiên cứu viên cao cấp (DR CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Nestor Cerpa",
+          "role": "Nghiên cứu viên (CR CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Delphine Roubinet",
+          "role": "Nghiên cứu viên (CR CNRS; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Bruno Dhuime",
+          "role": "Nghiên cứu viên cao cấp (DR CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Diane Arcay",
+          "role": "Nghiên cứu viên (CR CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Nicolas Arnaud",
+          "role": "Nghiên cứu viên cao cấp (DRCE CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Ali Aslanli",
+          "role": "Nghiên cứu sinh (Doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Lorine Bonnamy",
+          "role": "Nghiên cứu sinh (Doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Noémie Bosc",
+          "role": "Nghiên cứu sinh (Doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Simon Bufferal",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Anne-Catherine Domoison",
+          "role": "Nghiên cứu sinh (Doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Josselin Gremmel",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Arnauld Heuret",
+          "role": "Giảng viên (MC UG; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Clarisse Kercret",
+          "role": "Nghiên cứu sinh (Doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Jean-Frédéric Lebrun",
+          "role": "Giáo sư (PR2 UA; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Yves Mazabraud",
+          "role": "Giảng viên (MCF UA; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Philippe Münch",
+          "role": "Giáo sư (PR1 UM; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Calimeria Passos do Carmo",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Mélody Philippon",
+          "role": "Giảng viên (MCF UA; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Pascal Philippot",
+          "role": "Nghiên cứu viên cao cấp (DRCE CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Françoise Roger",
+          "role": "Nghiên cứu viên (CR CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Christel Tiberi",
+          "role": "Nghiên cứu viên cao cấp (DR2 CNRS; Dynamique de la lithosphère)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Alain Chauvet",
+          "role": "Nghiên cứu viên cao cấp (DR2 CNRS; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Grégory Ballas",
+          "role": "Giảng viên (MCF UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Manon Bulliard",
+          "role": "Nghiên cứu sinh (Doc; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Ibtissam Chraiki",
+          "role": "Giảng viên-nghiên cứu viên tạm thời (ATER) (ATER; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Paul Coutable",
+          "role": "Nghiên cứu sinh (Doc; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Lucas Danjon-Guillou",
+          "role": "Nghiên cứu sinh (Doc; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Samuel Echat",
+          "role": "Nghiên cứu sinh (Doc; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Aurélien Gay",
+          "role": "Giảng viên (MCFHC UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Flavia Girard",
+          "role": "Giảng viên (MCF UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Christine Lauer-Leredde",
+          "role": "Giảng viên (MCFHC UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Didier Loggia",
+          "role": "Giảng viên (MCF UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Abdullahi Muhammed",
+          "role": "Nghiên cứu sinh (Doc; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Camille Porceillon",
+          "role": "Nghiên cứu sinh (Doc; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Nicolas Saspiturry",
+          "role": "Giảng viên (MCF UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Michel Séranne",
+          "role": "Nghiên cứu viên (CRHC CNRS; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Roger Soliva",
+          "role": "Giáo sư (PR2 UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Alfredo Taboada",
+          "role": "Giảng viên (MCFHC UM; Géologie des réservoirs & ressources)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Youssef Ahechach",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Rodolf Azefack Mbounou",
+          "role": "Giảng viên-nghiên cứu viên tạm thời (ATER) (ATER; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Valentine Blumstein",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Bénédicte Cenki",
+          "role": "Giáo sư (PR2 UM; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Fanny Garel",
+          "role": "Giảng viên (MCF UM; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Benoît Gibert",
+          "role": "Giảng viên (MCFHC UM; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Marguerite Godard",
+          "role": "Nghiên cứu viên cao cấp (DR1 CNRS; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Frédéric Gueydan",
+          "role": "Giáo sư (PR1 UM; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Maxime Jamet",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Antoine Maitre",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Kazuki Matsuyama",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Thomas Mineau",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Lison Moynier",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Émilien Oliot",
+          "role": "Giảng viên (MCF UM; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Julie Orhant",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Fleurice Parat",
+          "role": "Giáo sư (PR2 UM; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Felipe Saez Leiva",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Romain Tilhac",
+          "role": "Nghiên cứu viên (CR CNRS; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Catherine Thoraval",
+          "role": "Nghiên cứu viên (CRHC CNRS; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Andrea Tommasi",
+          "role": "Nghiên cứu viên cao cấp (DRCE CNRS; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Étienne Van Broeck",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Lilou Zeller",
+          "role": "Nghiên cứu sinh (Doc; Manteau & interfaces)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Lila Bahroun",
+          "role": "Nghiên cứu sinh (Doc; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Frédéric Bouchette",
+          "role": "Giáo sư (PR2 UM; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Léo Chapuis",
+          "role": "Nghiên cứu sinh (Doc; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Philippe Gouze",
+          "role": "Nghiên cứu viên cao cấp (DR2 CNRS; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Ruhul A. E. Haque",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Erwan Le Ber",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Johanna Lofi",
+          "role": "Giảng viên (MCF UM; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Linda Luquot",
+          "role": "Nghiên cứu viên (CR CNRS; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Amine Mohammedi",
+          "role": "Nghiên cứu sinh (Doc; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Fadl Raad",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Transferts en milieux poreux)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Géosciences Montpellier — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf",
+       "researchers": {
+        "people": [
+         {
+          "name": "Cécilia Cadio",
+          "role": "Giảng viên (MCF UM; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Rodolphe Cattin",
+          "role": "Giáo sư (PR1 UM; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Stéphane Dominguez",
+          "role": "Nghiên cứu viên (CR CNRS; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Matthieu Ferry",
+          "role": "Giảng viên (MCFHC UM; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Stéphanie Gautier",
+          "role": "Giảng viên (MCFHC UM; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Louise Jeandet",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Alexander Jones",
+          "role": "Nghiên cứu sinh (Doc; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Sophie Peyrat",
+          "role": "Giảng viên (MCF UM; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Matteo Scarponi",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Imagerie géophysique & spatiale)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Paul Antonio",
+          "role": "Nghiên cứu viên (CDI chercheur; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Pierre Camps",
+          "role": "Nghiên cứu viên cao cấp (DR2 CNRS; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Cédric Champollion",
+          "role": "Giảng viên (MCFHC UM; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Jean Chéry",
+          "role": "Nghiên cứu viên cao cấp (DR1 CNRS; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Lise Durand",
+          "role": "Nghiên cứu sinh (Doc; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Martin Foin",
+          "role": "Nghiên cứu sinh (Doc; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Léa Lelimouzin",
+          "role": "Nghiên cứu sinh (Doc; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Yann Leredde",
+          "role": "Giảng viên (MCFHC UM; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Vivien Mai Yung Sen",
+          "role": "Nghiên cứu sau tiến sĩ (Post-doc; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Jean-François Ritz",
+          "role": "Nghiên cứu viên cao cấp (DR1 CNRS; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         },
+         {
+          "name": "Philippe Vernant",
+          "role": "Giảng viên (MCFHC UM; Géologie & géophysique de la zone critique)",
+          "url": "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.gm.umontpellier.fr/wp-content/uploads/2026/02/Organigramme-mars-2026.pdf"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "brest",
+   "city": "Brest",
+   "coordinates": [
+    -4.49,
+    48.39
+   ],
+   "institutions": [
+    {
+     "name": "Geo-Ocean (UMR 6538 — UBO, CNRS, Ifremer, UBS)",
+     "type": "institute",
+     "research": "Địa chất và địa vật lý biển, trầm tích học biển, địa hóa, thạch học magma, địa động lực sống núi đại dương, hydrate khí, địa chấn và cấu trúc vỏ, động lực bờ biển.",
+     "url": "https://www.geo-ocean.fr",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel",
+     "scopeNote": "Danh bạ nhân sự của Geo-Ocean. Giữ: giáo sư, giảng viên (MCF, enseignant-chercheur), nghiên cứu viên (CNRS, Ifremer, CNAP), postdoc, nghiên cứu sinh. Bỏ: kỹ sư, kỹ thuật viên, hành chính/tài chính, học viên vừa học vừa làm (alternant), phiên dịch, nghiên cứu viên liên kết, emeritus. Họ viết hoa trên nguồn được đổi sang chữ thường (giữ dấu).",
+     "units": [
+      {
+       "name": "Geo-Ocean — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel",
+       "researchers": {
+        "people": [
+         {
+          "name": "Arnaud Agranier",
+          "role": "Giảng viên (Maître de Conférences; Géosciences Marines, magmatisme et géochimie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Germain Bayon",
+          "role": "Nghiên cứu viên (Chercheur; Géochimie Sédimentaire)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Pierre Bonnand",
+          "role": "Giảng viên (Enseignant-chercheur; Géochimie isotopique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Cécile Cathalot",
+          "role": "Nghiên cứu viên (Chercheure; Biogéochimie marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Gilles Chazot",
+          "role": "Giáo sư (Professeur; Pétrologie et géochimie magmatique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Olivia Fandino",
+          "role": "Nghiên cứu viên (Chercheure; Physico-chimie des hydrates de gaz)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Masoumeh Gheiasvand",
+          "role": "Nghiên cứu sinh (Post-doctorante; Foraminifères, géochimie, paléobiogéographie, paléoocéanographie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Thomas Giunta",
+          "role": "Nghiên cứu viên (Chercheur; Géochimie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Morgane Leon",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher; Marine geochemistry)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Alexandra Loppin",
+          "role": "Nghiên cứu sinh (Doctorante; Géochimie magmatique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Loïc Madec",
+          "role": "Nghiên cứu sinh (Doctorant; Géochimiste)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Emmanuel Rinnert",
+          "role": "Nghiên cứu viên (Chercheur; Géochimie des gaz dans la colonne d'eau)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Krete Roopold",
+          "role": "Nghiên cứu sinh (Doctorante; Géochimie marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Layla Creac'h",
+          "role": "Nghiên cứu sinh (Post-doctorante; Géochimie marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Elsa Dollinger",
+          "role": "Nghiên cứu sinh (Doctorante; Géochimie isotopique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Sambhabana Lenka",
+          "role": "Nghiên cứu sinh (Post-doctorante; Isotope Geochemistry)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Mathieu Rospabe",
+          "role": "Nghiên cứu viên (Chercheur; Pétrologie et géochimie de la lithosphère océanique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Apolline Samin",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral Researcher; Geochemistry)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geo-Ocean — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nathalie Babonneau",
+          "role": "Giảng viên (Maître de Conférence; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Hélène Belliard",
+          "role": "Nghiên cứu sinh (Doctorante; Sédimentologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Emilie Bruand",
+          "role": "Nghiên cứu viên (Chargé de recherches; Pétrologie magmatique et métamorphique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Antoine Cremiere",
+          "role": "Giáo sư trẻ (Professeur junior; Étude du méthane)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Paul Daguinos",
+          "role": "Giảng viên (Enseignant-chercheur; Sédimentologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Stéphanie Dupre",
+          "role": "Nghiên cứu viên (Chercheure; Fluides et hydrates de gaz)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Axel Ehrhold",
+          "role": "Nghiên cứu viên (Chercheur; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Laurent Geoffroy",
+          "role": "Giáo sư (Professeur; Tectonique et géodynamique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Evelyne Goubert",
+          "role": "Giảng viên (Maître de conférence; Bio-indicateurs, environnements littoraux holocènes et actuels)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Cécile Grigne",
+          "role": "Giảng viên (Maître de conférences; Géodynamique globale)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Sophie Hage",
+          "role": "Nghiên cứu viên (Chargée de recherche; Marine sedimentology and carbon cycle)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Léa Kerouedan",
+          "role": "Nghiên cứu sinh (Doctorante)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Johanna Klein",
+          "role": "Nghiên cứu sinh (Doctorante; Structures crustales et fluides)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Bernard Le Gall",
+          "role": "Nghiên cứu viên (Chercheur; Géologie structurale)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Jean-Luc Le Pennec",
+          "role": "Nghiên cứu viên cao cấp (Directeur de recherche; Volcanisme ancien à actuel)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Pascal Le Roy",
+          "role": "Giảng viên (Maître de conférence; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Clara Lery",
+          "role": "Nghiên cứu sinh (Doctorante)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Timothé Lin",
+          "role": "Nghiên cứu sinh (Doctorant; Hydrothermal vents)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Manyano Makuzeni",
+          "role": "Nghiên cứu sinh (Doctorante; Géologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Jerôme Mathey",
+          "role": "Nghiên cứu sinh (Doctorant; Écosystèmes lagonaires)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "David Menier",
+          "role": "Giáo sư (Professeur, Président de l'UBS; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Arthur Monjot",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher; Lacustrine ecosystems)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Aurélie Penaud",
+          "role": "Giảng viên (Maître de Conférence; Palynologie marine et paléoclimatologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Marina Rabineau",
+          "role": "Nghiên cứu viên cao cấp (Directeur de recherche; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Clara Saint Jean",
+          "role": "Nghiên cứu sinh (Doctorante)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Benjamin Sautter",
+          "role": "Giáo sư trẻ (Chaire Professeur Junior; Géologue structuraliste)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Henrique Serratt",
+          "role": "Nghiên cứu sinh (Doctorant; Pétrologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Pascal Tarits",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Marco Terzariol",
+          "role": "Nghiên cứu viên (Chercheur; Instabilités et hydrates de gaz)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Eva Thicot",
+          "role": "Nghiên cứu sinh (Doctorante; Géodynamique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Juliette Thomas",
+          "role": "Nghiên cứu sinh (Doctorante; Structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Elsa Tournadour",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher; Sedimentology)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Lorraine Tual",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher; Metamorphic geology)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Natalia Vazquez Riveiros",
+          "role": "Nghiên cứu viên (Chercheur; Micro-paléontologie et paléoclimatologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Santiana Vissiere",
+          "role": "Nghiên cứu sinh (Doctorante; Tectonique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Muhammad Naveed Zafar",
+          "role": "Nghiên cứu viên (Cadre de recherche; Modélisation numérique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Daniel Aslanian",
+          "role": "Nghiên cứu viên (Chercheur; Géodynamique • Géologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Christine Authemayou",
+          "role": "Giảng viên (Maître de conférences; Géologie structurale et géomorphologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Stéphane Bertin",
+          "role": "Nghiên cứu viên (Chercheur; Morphodynamique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Manon Bickert",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher; Structural geology)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Anne Briais",
+          "role": "Nghiên cứu viên (Chargé de recherches; Géodynamique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Martial Caroff",
+          "role": "Giảng viên (Maître de conférences; Pétrologie magmatique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Stefano Collico",
+          "role": "Nghiên cứu viên (Chercheur; Modélisation numérique en géomécanique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Manuel Combes",
+          "role": "Nghiên cứu viên (Chercheur)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Ricardo Da Silva Jacinto",
+          "role": "Nghiên cứu viên (Chercheur; Processus hydrosédimentaire et modélisation)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Bernard Dennielou",
+          "role": "Nghiên cứu viên (Chercheur; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Ivan Girault",
+          "role": "Nghiên cứu sinh (Doctorant; Géomicrobiologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Flavie Gourdon",
+          "role": "Nghiên cứu sinh (Doctorante)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "David Graindorge",
+          "role": "Giảng viên (Maître de conférences; Structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Christophe Hemond",
+          "role": "Giáo sư (Professeur)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Vincent Iratcabal",
+          "role": "Nghiên cứu sinh (Doctorant; Sédimentologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Gwenaël Jouet",
+          "role": "Nghiên cứu viên (Chercheur; Sédimentologie Marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Stéphan Ker",
+          "role": "Nghiên cứu viên (Chercheur; Structures crustales et fluides)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Frauke Klingelhoefer",
+          "role": "Nghiên cứu viên (Chercheuse; Structures crustales et fluides)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Clément Lambert",
+          "role": "Giảng viên (Maître de conférence; Paléoenvironnements et palynologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Florian Le Pape",
+          "role": "Nghiên cứu viên (Chercheur; Structures crustales et déformation)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Maxence Le Picard",
+          "role": "Nghiên cứu sinh (Doctorant)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Perig Le Tallec-Carado",
+          "role": "Nghiên cứu sinh (Doctorant; Calotte glaciaire patagonienne)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Estelle Leroux",
+          "role": "Nghiên cứu viên (Chercheuse; Géologie Sédimentaire et Modélisation)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Mathilde Levacher",
+          "role": "Nghiên cứu sinh (Doctorante)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Venilla Manikanta",
+          "role": "Nghiên cứu sinh (Doctorante; Instabilités)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Maryline Moulin",
+          "role": "Nghiên cứu viên (Chercheuse; Géologie / Géodynamique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Patrick Mutabaruka",
+          "role": "Nghiên cứu viên (Chercheur; Physique . Micro-Mécanique . GéoMécanique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Martin Patriat",
+          "role": "Nghiên cứu viên (Chercheur; Structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Ewan Pelleter",
+          "role": "Nghiên cứu viên (Chercheur; Métallogénie des grands fonds)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Tymea Perret",
+          "role": "Nghiên cứu viên (Chercheure; Fluides)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Remisha Rajeevan",
+          "role": "Nghiên cứu sinh (Doctorante; Géologie structurale)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Vincent Riboulot",
+          "role": "Nghiên cứu viên (Chercheur; Fluides et hydrates de gaz)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Walter Roest",
+          "role": "Nghiên cứu viên (Chercheur; Structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Olivier Rouxel",
+          "role": "Nghiên cứu viên (Chercheur)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Romain Safran",
+          "role": "Nghiên cứu sinh (Doctorant; Géologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Carla Scalabrin",
+          "role": "Nghiên cứu viên (Chercheur)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Alexey Sukhovitch",
+          "role": "Giảng viên (Maître de conférences)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Samuel Toucanne",
+          "role": "Nghiên cứu viên (Chercheur; Sédimentologie Marine et Paléoclimatologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Muriel Vidal",
+          "role": "Giảng viên (Maître de Conférence; Paléontologie, Palynologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Tingting Wang",
+          "role": "Nghiên cứu sinh (Doctorante; Numerical modelling)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geo-Ocean — Địa vật lý & cấu trúc sâu Trái Đất",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa vật lý & cấu trúc sâu Trái Đất",
+       "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nitarani Bishoyi",
+          "role": "Nghiên cứu sinh (Doctorante; Géophysique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Julien Collot",
+          "role": "Giáo sư trẻ (Professeur junior; Géologie et géophysique marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Charline Coudun",
+          "role": "Nghiên cứu sinh (Post-doctorante; Géophysique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Séverine Furst",
+          "role": "Nghiên cứu viên (Physicienne adjointe; Géophysique appliquée)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Helene-Sophie Hilbert",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoctoral researcher; Marine geophysics)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Jean Ralph Massenat",
+          "role": "Nghiên cứu sinh (Doctorant; Séismicité)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Shane Murphy",
+          "role": "Nghiên cứu viên (Chercheur; Séismicité et sources des tsunamis)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Laura Parisi",
+          "role": "Nghiên cứu viên (Chercheuse; Sismologue)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Julie Perrot",
+          "role": "Giảng viên (Maître de conférences; Séismicité et structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Erwann Rouzaud",
+          "role": "Nghiên cứu sinh (Doctorant; Géophysique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Philippe Schnurle",
+          "role": "Nghiên cứu viên (Chercheur; Géophysique et géologie marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Chastity Aiken",
+          "role": "Nghiên cứu viên (Chercheuse; Séismicité et structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Thibaut Barreyre",
+          "role": "Nghiên cứu viên (Chercheur; Océanographie, géophysique marine)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Sara Bazin",
+          "role": "Nghiên cứu viên (Physicienne; Séismicité et structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Antonio Cattaneo",
+          "role": "Nghiên cứu viên (Chercheur; Séismicité et instabilités)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Christophe Delacourt",
+          "role": "Giáo sư (Professeur; Géophysique littorale)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Mikael Evain",
+          "role": "Nghiên cứu viên (Chercheur; Géophysique et géosciences marines)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Louis Geli",
+          "role": "Nghiên cứu viên (Chercheur; Séismicité et fluides)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Marc-André Gutscher",
+          "role": "Nghiên cứu viên cao cấp (Directeur de recherche; Séismicité et structures crustales)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Sonia Heuninck",
+          "role": "Nghiên cứu sinh (Doctorante; Géophysique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Chloé Seibert",
+          "role": "Nghiên cứu sinh (Post-Doctorante; Paléosismologie)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Ronan Serre",
+          "role": "Nghiên cứu sinh (Post-Doctorant; Acoustique)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geo-Ocean — Hải dương học, băng quyển & thủy văn lục địa",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Hải dương học, băng quyển & thủy văn lục địa",
+       "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel",
+       "researchers": {
+        "people": [
+         {
+          "name": "France Floch",
+          "role": "Giảng viên (Maître de conférences; Physique du littoral)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Mila Geindre",
+          "role": "Nghiên cứu sinh (Doctorante; Hydrodynamique littorale)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Théo Le Hir",
+          "role": "Nghiên cứu sinh (Doctorant; Physique de l'océan)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Erwan Gensac",
+          "role": "Giảng viên (Maître de conférences; Sédimentologie côtière)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Jérôme Goslin",
+          "role": "Nghiên cứu viên (Chercheur; Sédimentologie côtière)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         },
+         {
+          "name": "Marcia Maia",
+          "role": "Nghiên cứu viên (Chercheure; Géodynamique des dorsales océaniques)",
+          "url": "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo-ocean.fr/en/Qui-sommes-nous/Annuaire/Personnel"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "grenoble",
    "city": "Grenoble",
    "coordinates": [

@@ -1,6 +1,523 @@
 {
  "cities": [
   {
+   "id": "bern",
+   "city": "Bern",
+   "coordinates": [
+    7.44,
+    46.95
+   ],
+   "institutions": [
+    {
+     "name": "Universität Bern — Institut für Geologie (Institute of Geological Sciences)",
+     "type": "university",
+     "research": "Địa chất Đệ tứ và cổ khí hậu, địa chất băng hà, kiến tạo, khoáng vật học, thạch học, địa hóa môi trường, địa hóa đồng vị, tương tác đá–nước, động lực trầm tích.",
+     "url": "https://www.geo.unibe.ch",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/index_eng.html",
+     "scopeNote": "Danh bạ thành viên viện (giáo sư, Senior Lecturer, nhân sự khoa học khác, nghiên cứu sinh). Bỏ: emeritus, nghiên cứu sinh khách, giảng viên thỉnh giảng (Lectureship), kỹ thuật, hành chính.",
+     "units": [
+      {
+       "name": "Geologie Bern — Địa chất học, khoáng vật & kiến tạo mảng",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa chất học, khoáng vật & kiến tạo mảng",
+       "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Naki Akçar",
+          "role": "Phó giáo sư (Associate Professor; Glacial Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_akar_naki/index_eng.html"
+         },
+         {
+          "name": "Flavio Anselmetti",
+          "role": "Giáo sư (Professor for Quaternary Geology and Paleoclimatology; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_anselmetti_flavio/index_eng.html"
+         },
+         {
+          "name": "Alfons Berger",
+          "role": "Phó giáo sư (Associate Professor; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=86523552"
+         },
+         {
+          "name": "Sergey Churakov",
+          "role": "Giáo sư (Professor for Mineralogy; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_churakov_sergey/index_eng.html"
+         },
+         {
+          "name": "Jörg Hermann",
+          "role": "Giáo sư (Professor for Petrology; Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_hermann_joerg/index_eng.html"
+         },
+         {
+          "name": "Marco Herwegh",
+          "role": "Giáo sư (Professor for Structural Geology; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_herwegh_marco/index_eng.html"
+         },
+         {
+          "name": "Katrina Kremer",
+          "role": "Giáo sư (SNF Professor; Sediment Dynamics)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_kremer_katrina/index_eng.html"
+         },
+         {
+          "name": "Fritz Schlunegger",
+          "role": "Giáo sư (Professor for Exogene Geology; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_schlunegger_fritz/index_eng.html"
+         },
+         {
+          "name": "Georgia Cametti",
+          "role": "Privatdozent (PD, Senior Lecturer; Mineralogy, Mineralogical Cristallography)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/pd_dr_cametti_georgia/index_eng.html"
+         },
+         {
+          "name": "Miriam Andres",
+          "role": "Trợ lý khoa học (Assistant; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=37673147"
+         },
+         {
+          "name": "Manuel dos Santos Pimenta Neves Da Silva",
+          "role": "Nghiên cứu sau tiến sĩ (Postdoc; Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/index_eng.html"
+         },
+         {
+          "name": "Urs Eggenberger",
+          "role": "Nghiên cứu viên (Scientific Advisor; Mineralogy, Competence Center Secondary Raw Materials)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=45848237"
+         },
+         {
+          "name": "Michelle Ernst",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=41749485"
+         },
+         {
+          "name": "Philippos Garefalakis",
+          "role": "Nghiên cứu sau tiến sĩ (Early Postdoc; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=65253607"
+         },
+         {
+          "name": "Nils Benjamin Gies",
+          "role": "Nghiên cứu sau tiến sĩ (Early Postdoc; Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=44454578"
+         },
+         {
+          "name": "David Mair",
+          "role": "Nghiên cứu viên (Scientific Staff; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_mair_david/index_eng.html"
+         },
+         {
+          "name": "Sebastian Schaller",
+          "role": "Nghiên cứu viên (Scientific Staff; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=69242842"
+         },
+         {
+          "name": "Chantal Laeticia Schmidt",
+          "role": "Nghiên cứu sau tiến sĩ (Early Postdoc; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=77252078"
+         },
+         {
+          "name": "Berit Schwichtenberg",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=36400346"
+         },
+         {
+          "name": "Michael Strupler",
+          "role": "Nghiên cứu viên (Scientific Staff; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_strupler_michael/index_eng.html"
+         },
+         {
+          "name": "Alexander Weh",
+          "role": "Nghiên cứu viên (Scientific Staff; Mineralogy, Competence Center Secondary Raw Materials)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=54635479"
+         },
+         {
+          "name": "Gisela Weibel",
+          "role": "Nghiên cứu viên (Scientific Staff; Mineralogy, Competence Center Secondary Raw Materials)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_weibel_gisela/index_eng.html"
+         },
+         {
+          "name": "Mirjam Wolffers",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Assistant; Mineralogy, Competence Center Secondary Raw Materials)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_wolffers_mirjam/index_eng.html"
+         },
+         {
+          "name": "Martin Ulrich Wyss",
+          "role": "Nghiên cứu viên (Scientific Staff; Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=40308784"
+         },
+         {
+          "name": "Meruyert Alisher",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=66670809"
+         },
+         {
+          "name": "Jiaxing Ban",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=43394995"
+         },
+         {
+          "name": "Micha Philipp Baur",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=26508964"
+         },
+         {
+          "name": "Clélia Bouchaud-Deliot",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=89055738"
+         },
+         {
+          "name": "Jules Bredon",
+          "role": "Nghiên cứu sinh (PhD Student; Glacial Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=92704561"
+         },
+         {
+          "name": "Sarah Degen",
+          "role": "Nghiên cứu sinh (PhD Student; Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=45965504"
+         },
+         {
+          "name": "Giuditta Devalis",
+          "role": "Nghiên cứu sinh (PhD Student; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=82706598"
+         },
+         {
+          "name": "Sebastian Drvoderic",
+          "role": "Nghiên cứu sinh (PhD Student; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=63075796"
+         },
+         {
+          "name": "Martin Heinrich Felder",
+          "role": "Nghiên cứu sinh (PhD Student; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=63687913"
+         },
+         {
+          "name": "Matteo Furlan",
+          "role": "Nghiên cứu sinh (PhD Student; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=57777941"
+         },
+         {
+          "name": "Sofia Garipova",
+          "role": "Nghiên cứu sinh (PhD Student; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=79629820"
+         },
+         {
+          "name": "Philipp Hänggi",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy, Competence Center Secondary Raw Materials)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=18311460"
+         },
+         {
+          "name": "Siro Hosmann",
+          "role": "Nghiên cứu sinh (PhD Student; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=97793553"
+         },
+         {
+          "name": "Ignatius de Loyola (Arga) Indi",
+          "role": "Nghiên cứu sinh (PhD Student; Quaternary Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=26302995"
+         },
+         {
+          "name": "Pantila Jührendt",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=18257112"
+         },
+         {
+          "name": "Kingshuk Kapuri",
+          "role": "Nghiên cứu sinh (PhD Student; Tectonics and Structural Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=36041106"
+         },
+         {
+          "name": "Neal Allan Mathes",
+          "role": "Nghiên cứu sinh (PhD Student; Glacial Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=47652331"
+         },
+         {
+          "name": "Paula Montserrat Torres",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=11882065"
+         },
+         {
+          "name": "Francesco Pellegrini",
+          "role": "Nghiên cứu sinh (PhD Student; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=19187632"
+         },
+         {
+          "name": "Irem Salman",
+          "role": "Nghiên cứu sinh (PhD Student; Glacial Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=50912211"
+         },
+         {
+          "name": "Lovro Saric",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy, Mineralogical Cristallography)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=80602937"
+         },
+         {
+          "name": "Gaétan Sauter",
+          "role": "Nghiên cứu sinh (PhD Student; Sediment Dynamics)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=17043328"
+         },
+         {
+          "name": "Jan Schmitt",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=25591483"
+         },
+         {
+          "name": "Sophia Johanna Swaton",
+          "role": "Nghiên cứu sinh (PhD Student; Exogene Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=27008094"
+         },
+         {
+          "name": "Sharon (Shiu Hei) Tao",
+          "role": "Nghiên cứu sinh (PhD Student; Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=91405015"
+         },
+         {
+          "name": "Ainhoa Val Pascua",
+          "role": "Nghiên cứu sinh (PhD Student; Glacial Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=45434103"
+         },
+         {
+          "name": "Ruotao Yang",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=74196659"
+         },
+         {
+          "name": "Zeyu Zhou",
+          "role": "Nghiên cứu sinh (PhD Student; Mineralogy)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=25971515"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.unibe.ch/about_us/the_institute/institute_members/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      },
+      {
+       "name": "Geologie Bern — Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "",
+       "topics": "Nhánh: Địa hóa học, chu trình sinh địa hóa & địa môi trường",
+       "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/index_eng.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Anna Lee Harrison",
+          "role": "Giáo sư (Professor for Environmental Geochemistry; Environmental Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_harrison_anna/index_eng.html"
+         },
+         {
+          "name": "Thomas Pettke",
+          "role": "Phó giáo sư (Associate Professor; Deep Fluids Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_pettke_thomas/index_eng.html"
+         },
+         {
+          "name": "Daniela Rubatto",
+          "role": "Phó giáo sư (Associate Professor; Metamorphic Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_rubatto_daniela/index_eng.html"
+         },
+         {
+          "name": "Suzette Timmerman",
+          "role": "Giáo sư (Professor for Isotope Geology; Isotope Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_timmerman_suzette/index_eng.html"
+         },
+         {
+          "name": "Hendrik Vogel",
+          "role": "Giáo sư (Professor of Climate Geochemistry; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/prof_vogel_hendrik/index_eng.html"
+         },
+         {
+          "name": "Peter Alt-Epping",
+          "role": "Privatdozent (PD, Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_alt_epping_peter/index_eng.html"
+         },
+         {
+          "name": "Vasileios Mavromatis",
+          "role": "Privatdozent (PD, Senior Lecturer; Aqueous Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/pd_dr_mavromatis_vasileios/index_eng.html"
+         },
+         {
+          "name": "Christoph Wanner",
+          "role": "Privatdozent (PD, Senior Lecturer; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/pd_dr_wanner_christoph/index_eng.html"
+         },
+         {
+          "name": "Martin Wille",
+          "role": "Privatdozent (PD, Senior Lecturer; Isotope Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=44808304"
+         },
+         {
+          "name": "Lukas Aschwanden",
+          "role": "Nghiên cứu viên (Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=63600697"
+         },
+         {
+          "name": "Thomas Binder",
+          "role": "Nghiên cứu sau tiến sĩ (Early Postdoc; Isotope Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=20989733"
+         },
+         {
+          "name": "Arnaud Claude Maurice Bouissonnié",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Environmental Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=78221703"
+         },
+         {
+          "name": "Jean-Michel Brazier",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Environmental Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=40259068"
+         },
+         {
+          "name": "Stefan Farsang",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Deep Fluids Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=50248332"
+         },
+         {
+          "name": "Jebril Hadi",
+          "role": "Nghiên cứu viên (Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=78279401"
+         },
+         {
+          "name": "Andreas Jenni",
+          "role": "Nghiên cứu viên (Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_jenni_andreas/index_eng.html"
+         },
+         {
+          "name": "Mirjam Kiczka-Cyriac",
+          "role": "Nghiên cứu viên (Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=28947798"
+         },
+         {
+          "name": "Jin Ma",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=51133689"
+         },
+         {
+          "name": "Ophélie Mcintosh",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Aqueous Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=79692610"
+         },
+         {
+          "name": "Maïlys Picard",
+          "role": "Nghiên cứu sau tiến sĩ (Early Postdoc; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=52482780"
+         },
+         {
+          "name": "Francesca Piccoli",
+          "role": "Nghiên cứu viên (Scientific Staff; Metamorphic Geochemistry, Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=35072189"
+         },
+         {
+          "name": "Daniel Rufer",
+          "role": "Nghiên cứu viên (Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=78104322"
+         },
+         {
+          "name": "Tobias Schneider",
+          "role": "Nghiên cứu viên (Scientific Staff; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=84316485"
+         },
+         {
+          "name": "Camille Thomas",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Assistant; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_thomas_camille/index_eng.html"
+         },
+         {
+          "name": "Daniela Van den Heuvel",
+          "role": "Nghiên cứu viên (Scientific Staff; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=47572940"
+         },
+         {
+          "name": "Petra Zahajská",
+          "role": "Nghiên cứu viên cao cấp (Senior Research Assistant/Ambizione Fellow; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/personen/dr_zahajsk_petra/index_eng.html"
+         },
+         {
+          "name": "Carmen Zwahlen",
+          "role": "Nghiên cứu sau tiến sĩ (Advanced Postdoc; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=95355494"
+         },
+         {
+          "name": "Ankan Bhattacharyya",
+          "role": "Nghiên cứu sinh (PhD Student; Metamorphic Geochemistry, Petrology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=50888140"
+         },
+         {
+          "name": "Julia Elisabeth Dietrich",
+          "role": "Nghiên cứu sinh (PhD Student; Deep Fluids Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=92436459"
+         },
+         {
+          "name": "Marie Hakimi",
+          "role": "Nghiên cứu sinh (PhD Student; Environmental Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=65514975"
+         },
+         {
+          "name": "Aliisa Laakkonen",
+          "role": "Nghiên cứu sinh (PhD Student; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=43677924"
+         },
+         {
+          "name": "Carole Lachavanne",
+          "role": "Nghiên cứu sinh (PhD Student; Deep Fluids Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=20615901"
+         },
+         {
+          "name": "Baichan Li",
+          "role": "Nghiên cứu sinh (PhD Student; Environmental Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=56748827"
+         },
+         {
+          "name": "Nathan Mäder",
+          "role": "Nghiên cứu sinh (PhD Student; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=93588864"
+         },
+         {
+          "name": "Luca Pacchiega",
+          "role": "Nghiên cứu sinh (PhD Student; Metamorphic Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=19792013"
+         },
+         {
+          "name": "Joshua Paris Richards",
+          "role": "Nghiên cứu sinh (PhD Student; Rock-Water Interaction)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=60798934"
+         },
+         {
+          "name": "Sebastian Stumpf",
+          "role": "Nghiên cứu sinh (PhD Student; Deep Fluids Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=48784903"
+         },
+         {
+          "name": "Diego Ignacio Toro Vivanco",
+          "role": "Nghiên cứu sinh (PhD Student; Isotope Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=25338958"
+         },
+         {
+          "name": "Robert Anthony Webster",
+          "role": "Nghiên cứu sinh (PhD Student; Isotope Geology)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=10323305"
+         },
+         {
+          "name": "Hanyu Xu",
+          "role": "Nghiên cứu sinh (PhD Student; Climate Geochemistry)",
+          "url": "https://www.geo.unibe.ch/about_us/the_institute/institute_members/personendetail/index_eng.html?PID=55194774"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.geo.unibe.ch/about_us/the_institute/institute_members/index_eng.html"
+        ],
+        "note": "",
+        "checked": "2026-12-27"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
    "id": "zurich",
    "city": "Zürich",
    "coordinates": [

@@ -103,3 +103,12 @@ Không lấy được: danh bạ ISTerre không ghi chức danh nên chỉ lấy
 
 Đã bỏ ra: MISU bỏ emeritus, kỹ sư, lập trình viên, trợ lý nghiên cứu, khách mời, liên kết; GEO3BCN bỏ kỹ thuật và dịch vụ chung, "Graduate Researcher" để Chưa rõ; UiB bỏ kỹ sư, kỹ thuật viên, hành chính/cố vấn/điều phối, tư vấn, khách mời, emeritus.
 Không lấy được: danh sách nghiên cứu sinh Utrecht hiện trống; IPGP từ chối trình duyệt; danh bạ UiT không tải.
+
+## Đợt 9 (27/12/2026) — Pháp, Ý, Thụy Sĩ, GEOMAR
+
+- **Geo-Ocean Brest** (122): danh bạ nhân sự; chức danh và chủ đề lấy từ nguồn. Bỏ kỹ sư, kỹ thuật viên, hành chính, alternant, nghiên cứu viên liên kết, emeritus. Link chung là trang danh bạ.
+- **Géosciences Montpellier** (93): sơ đồ tổ chức PDF tháng 3/2026, có mã chức danh (PR, MCF, DR, CR, ATER, Doc, Post-doc). Bỏ IR/IE/AI/kỹ thuật, emeritus. Bố cục PDF có thể làm sai nhóm của vài người.
+- **Padova Geoscienze** (89): danh sách giảng viên theo hạng + danh sách assegnisti; 4 người trùng chỉ ghi một lần. Nhánh chưa gán.
+- **Bern Institut für Geologie** (92): danh bạ viện (tải qua trình duyệt), có trang cá nhân cho từng người. Bỏ emeritus, nghiên cứu sinh khách, giảng viên thỉnh giảng.
+- **GEOMAR Kiel — Earth System Modelling** (17): trang nhóm, có trang cá nhân. 2 người "Scholarship holder" để "Chưa rõ".
+- Không lấy được: IPGP (trang không tải), danh bạ Complutense (không có tên), LSCE (trang thành viên không ghi chức danh).
